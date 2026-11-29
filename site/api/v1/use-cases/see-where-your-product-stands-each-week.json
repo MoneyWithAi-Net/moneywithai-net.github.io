@@ -1,0 +1,117 @@
+{
+  "type": "use-case",
+  "slug": "see-where-your-product-stands-each-week",
+  "title": "See Where Your Product Stands Each Week",
+  "category": "Research and Ops",
+  "category_slug": "research-and-ops",
+  "money_model": "Grow sales",
+  "difficulty": "Beginner",
+  "summary": "Map the alternatives to a trending product each week, so you can see which corners of your market are thin.",
+  "money_potential": {
+    "tier": 1,
+    "symbol": "$",
+    "label": "Low",
+    "basis": "Assumes you track rivals yourself today; the value is a weekly view that takes less time to gather.",
+    "claim_label": "E",
+    "note": "Value tiers are our rough estimates (labeled Estimate) of relative value to the business, each with its assumption. They are not promises, income claims or advice. Results depend on your market, offer and effort."
+  },
+  "how_it_makes_money": [
+    "A clear view of where a new product can stand out.",
+    "Less time spent gathering rival details by hand."
+  ],
+  "who_its_for": [
+    "Founders checking their position in a crowded market.",
+    "Small product teams with no research analyst."
+  ],
+  "stack": [
+    {
+      "bot": "competitor-mapper",
+      "name": "Competitor Mapper",
+      "role": "Maps the alternatives and builds the weekly gap matrix.",
+      "creator": "cu30rry_",
+      "tools": [
+        "Grok"
+      ],
+      "url": "https://moneywithai.net/bots/competitor-mapper/",
+      "official_share_url": "https://x.ai/bot/9FdrISzxvOd2kTaE36eon"
+    },
+    {
+      "bot": "competitor-watch",
+      "name": "Competitor Watch",
+      "role": "Tracks rival pricing and product pages you choose.",
+      "creator": "Shimecki",
+      "tools": [
+        "Grok"
+      ],
+      "url": "https://moneywithai.net/bots/competitor-watch/",
+      "official_share_url": "https://x.ai/bot/aw0Zj54sIsAK7vMnajdz0"
+    }
+  ],
+  "tools": [
+    "Grok"
+  ],
+  "diagram": {
+    "engine": "Grok Bot",
+    "inputs": [
+      {
+        "label": "Product space and rival list",
+        "tool": null
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "by": "competitor-mapper",
+        "name": "Competitor Mapper",
+        "does": "Maps alternatives and gaps",
+        "tools": [
+          "Grok"
+        ]
+      },
+      {
+        "order": 2,
+        "by": "competitor-watch",
+        "name": "Competitor Watch",
+        "does": "Flags rival page changes",
+        "tools": [
+          "Grok"
+        ]
+      },
+      {
+        "order": 3,
+        "by": "you",
+        "name": "You",
+        "does": "Decides what to act on",
+        "tools": []
+      }
+    ],
+    "outputs": [
+      "A weekly competitors file",
+      "A gap matrix"
+    ]
+  },
+  "steps": [
+    "Name the product space you want mapped.",
+    "Read the weekly competitor file each week.",
+    "Check the cited pricing on each vendor page.",
+    "Decide what to build or position against."
+  ],
+  "guardrails": [
+    "Check pricing on the vendor page before you quote it.",
+    "The matrix is research, not a market forecast."
+  ],
+  "claims": [],
+  "latest_bot_added_at": "2026-11-29T10:00:00.000Z",
+  "featured": {
+    "rank": 195,
+    "score": 69,
+    "money": 13,
+    "profile": 26,
+    "visuals": 20,
+    "difficulty": 10,
+    "override": null,
+    "rules": "https://moneywithai.net/llms.txt"
+  },
+  "url": "https://moneywithai.net/use-cases/see-where-your-product-stands-each-week/",
+  "json_url": "https://moneywithai.net/api/v1/use-cases/see-where-your-product-stands-each-week.json"
+}

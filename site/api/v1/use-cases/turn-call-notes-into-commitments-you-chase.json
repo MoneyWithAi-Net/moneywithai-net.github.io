@@ -1,0 +1,120 @@
+{
+  "type": "use-case",
+  "slug": "turn-call-notes-into-commitments-you-chase",
+  "title": "Turn Call Notes into Commitments You Chase",
+  "category": "Client Services",
+  "category_slug": "client-services",
+  "money_model": "Save time",
+  "difficulty": "Beginner",
+  "summary": "Paste call notes and get a recap, every commitment on both sides, and a dated list of what to chase next.",
+  "money_potential": {
+    "tier": 1,
+    "symbol": "$",
+    "label": "Low",
+    "basis": "Assumes you take calls and write follow-ups yourself; the value is fewer forgotten commitments.",
+    "claim_label": "E",
+    "note": "Value tiers are our rough estimates (labeled Estimate) of relative value to the business, each with its assumption. They are not promises, income claims or advice. Results depend on your market, offer and effort."
+  },
+  "how_it_makes_money": [
+    "Fewer promises made on a call and then forgotten.",
+    "A recap written in minutes instead of at the end of the day."
+  ],
+  "who_its_for": [
+    "Home-service owners who write up jobs after a visit.",
+    "Service firms that make commitments on calls."
+  ],
+  "stack": [
+    {
+      "bot": "promise-ledger",
+      "name": "Promise Ledger",
+      "role": "Writes the recap and lists each commitment with a date.",
+      "creator": "AirbossHVAC",
+      "tools": [
+        "Grok"
+      ],
+      "url": "https://moneywithai.net/bots/promise-ledger/",
+      "official_share_url": "https://x.ai/bot/srdRIiBSYskKc70-TRwG1"
+    },
+    {
+      "bot": "follow-up-nudge",
+      "name": "Follow-Up Nudge",
+      "role": "Reminds you when a dated item comes due.",
+      "creator": "Mike Mosley",
+      "tools": [
+        "Grok",
+        "Threads"
+      ],
+      "url": "https://moneywithai.net/bots/follow-up-nudge/",
+      "official_share_url": "https://x.ai/bot/ylBNvuYu7IDolbSmmKHUU"
+    }
+  ],
+  "tools": [
+    "Grok",
+    "Threads"
+  ],
+  "diagram": {
+    "engine": "Grok Bot",
+    "inputs": [
+      {
+        "label": "Call notes or a transcript",
+        "tool": null
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "by": "promise-ledger",
+        "name": "Promise Ledger",
+        "does": "Writes the recap and commitments",
+        "tools": [
+          "Grok"
+        ]
+      },
+      {
+        "order": 2,
+        "by": "follow-up-nudge",
+        "name": "Follow-Up Nudge",
+        "does": "Flags dated items",
+        "tools": [
+          "Grok",
+          "Threads"
+        ]
+      },
+      {
+        "order": 3,
+        "by": "you",
+        "name": "You",
+        "does": "Sends and chases",
+        "tools": []
+      }
+    ],
+    "outputs": [
+      "A recap",
+      "A dated chase list"
+    ]
+  },
+  "steps": [
+    "Paste the notes straight after the call.",
+    "Check the commitments against what was said.",
+    "Send the recap yourself once it is right.",
+    "Chase the dated items on the list."
+  ],
+  "guardrails": [
+    "Check each commitment before you send a recap.",
+    "Nothing is sent to the customer by the bot."
+  ],
+  "claims": [],
+  "latest_bot_added_at": "2026-11-29T10:00:00.000Z",
+  "featured": {
+    "rank": 210,
+    "score": 69,
+    "money": 13,
+    "profile": 26,
+    "visuals": 20,
+    "difficulty": 10,
+    "override": null,
+    "rules": "https://moneywithai.net/llms.txt"
+  },
+  "url": "https://moneywithai.net/use-cases/turn-call-notes-into-commitments-you-chase/",
+  "json_url": "https://moneywithai.net/api/v1/use-cases/turn-call-notes-into-commitments-you-chase.json"
+}

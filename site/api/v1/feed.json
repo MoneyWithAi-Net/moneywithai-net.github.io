@@ -1,10 +1,75 @@
 {
-  "generated_at": "2026-11-28T10:06:22.000Z",
+  "generated_at": "2026-11-29T10:04:54.000Z",
   "api_version": "v1",
   "schema_revision": 2,
   "status_url": "https://moneywithai.net/api/v1/status.json",
-  "count": 933,
+  "count": 943,
   "items": [
+    {
+      "type": "bot",
+      "slug": "bfcm-email-planner",
+      "title": "BFCM Email Planner",
+      "category": "Content and Marketing",
+      "sub_use_case": "Newsletters and email",
+      "summary": "Lays out a full holiday email campaign for an online shop, with a date, audience, offer angle and subject line for every send.",
+      "creator": "ecomchasedimond",
+      "url": "https://moneywithai.net/bots/bfcm-email-planner/",
+      "detail_url": "https://moneywithai.net/api/v1/bots/bfcm-email-planner.json",
+      "official_share_url": "https://x.ai/bot/Uf1bydmjxYZZpgymtOzSZ",
+      "added_at": "2026-11-29T10:00:00.000Z"
+    },
+    {
+      "type": "bot",
+      "slug": "competitor-mapper",
+      "title": "Competitor Mapper",
+      "category": "Research and Ops",
+      "sub_use_case": "Market notes",
+      "summary": "Each week it maps the alternatives to a trending product in your space, comparing features, pricing and platforms in one gap matrix.",
+      "creator": "cu30rry_",
+      "url": "https://moneywithai.net/bots/competitor-mapper/",
+      "detail_url": "https://moneywithai.net/api/v1/bots/competitor-mapper.json",
+      "official_share_url": "https://x.ai/bot/9FdrISzxvOd2kTaE36eon",
+      "added_at": "2026-11-29T10:00:00.000Z"
+    },
+    {
+      "type": "bot",
+      "slug": "profit-finder",
+      "title": "Profit Finder",
+      "category": "Finance",
+      "sub_use_case": "Revenue recovery",
+      "summary": "A structured profit review for a small business: pricing gaps, offer packaging, expansion options and costs that are safe to cut, as drafts.",
+      "creator": "JonStenstrom",
+      "url": "https://moneywithai.net/bots/profit-finder/",
+      "detail_url": "https://moneywithai.net/api/v1/bots/profit-finder.json",
+      "official_share_url": "https://x.ai/bot/vc-0ahZfJwuo-DyPUcmj7",
+      "added_at": "2026-11-29T10:00:00.000Z"
+    },
+    {
+      "type": "bot",
+      "slug": "promise-ledger",
+      "title": "Promise Ledger",
+      "category": "Client Services",
+      "sub_use_case": "Client delivery",
+      "summary": "Paste notes from a customer call and get a short recap, every commitment made on both sides, and a dated list of what to chase next.",
+      "creator": "AirbossHVAC",
+      "url": "https://moneywithai.net/bots/promise-ledger/",
+      "detail_url": "https://moneywithai.net/api/v1/bots/promise-ledger.json",
+      "official_share_url": "https://x.ai/bot/srdRIiBSYskKc70-TRwG1",
+      "added_at": "2026-11-29T10:00:00.000Z"
+    },
+    {
+      "type": "bot",
+      "slug": "what-should-my-bot-do",
+      "title": "What Should My Bot Do",
+      "category": "Research and Ops",
+      "sub_use_case": "Planning and projects",
+      "summary": "An intake for business owners who have not picked an agent yet: five questions, then one starter agent with a drafts-only prompt.",
+      "creator": "RoshelPere15695",
+      "url": "https://moneywithai.net/bots/what-should-my-bot-do/",
+      "detail_url": "https://moneywithai.net/api/v1/bots/what-should-my-bot-do.json",
+      "official_share_url": "https://x.ai/bot/KOJbYHQwZmEacXcdpkdUZ",
+      "added_at": "2026-11-29T10:00:00.000Z"
+    },
     {
       "type": "bot",
       "slug": "customer-care",
@@ -11166,6 +11231,20 @@
     },
     {
       "type": "use-case",
+      "slug": "pick-a-first-agent-without-the-guesswork",
+      "title": "Pick a First Agent Without the Guesswork",
+      "category": "Research and Ops",
+      "summary": "Answer five questions about the business and get one starter agent with a drafts-only prompt.",
+      "bots": [
+        "what-should-my-bot-do",
+        "calendar-manager"
+      ],
+      "url": "https://moneywithai.net/use-cases/pick-a-first-agent-without-the-guesswork/",
+      "detail_url": "https://moneywithai.net/api/v1/use-cases/pick-a-first-agent-without-the-guesswork.json",
+      "added_at": "2026-10-24T00:00:00.000Z"
+    },
+    {
+      "type": "use-case",
       "slug": "pitch-ad-management-to-active-advertisers",
       "title": "Sell Ad Management to Businesses Already Running Ads",
       "category": "Leads and Sales",
@@ -11207,6 +11286,20 @@
       ],
       "url": "https://moneywithai.net/use-cases/plan-an-online-business-with-a-helper-crew/",
       "detail_url": "https://moneywithai.net/api/v1/use-cases/plan-an-online-business-with-a-helper-crew.json",
+      "added_at": "2026-10-24T00:00:00.000Z"
+    },
+    {
+      "type": "use-case",
+      "slug": "plan-the-holiday-email-run-before-traffic-arrives",
+      "title": "Plan the Holiday Email Run Before Traffic Arrives",
+      "category": "Content and Marketing",
+      "summary": "Lay out every holiday send with its date, audience, offer and subject line before the shop gets busy.",
+      "bots": [
+        "bfcm-email-planner",
+        "small-biz-holiday-rush-desk"
+      ],
+      "url": "https://moneywithai.net/use-cases/plan-the-holiday-email-run-before-traffic-arrives/",
+      "detail_url": "https://moneywithai.net/api/v1/use-cases/plan-the-holiday-email-run-before-traffic-arrives.json",
       "added_at": "2026-10-24T00:00:00.000Z"
     },
     {
@@ -11576,6 +11669,20 @@
     },
     {
       "type": "use-case",
+      "slug": "review-pricing-and-costs-each-month",
+      "title": "Review Pricing and Costs Each Month",
+      "category": "Finance",
+      "summary": "Run a monthly profit review that flags pricing gaps and costs that are safe to trim, as drafts for your approval.",
+      "bots": [
+        "profit-finder",
+        "finance-bot"
+      ],
+      "url": "https://moneywithai.net/use-cases/review-pricing-and-costs-each-month/",
+      "detail_url": "https://moneywithai.net/api/v1/use-cases/review-pricing-and-costs-each-month.json",
+      "added_at": "2026-10-24T00:00:00.000Z"
+    },
+    {
+      "type": "use-case",
       "slug": "run-a-repair-and-parts-shop",
       "title": "Run a Repair and Parts Shop Without the Paperwork",
       "category": "E-Commerce",
@@ -11712,6 +11819,20 @@
       ],
       "url": "https://moneywithai.net/use-cases/security-review-deal-acceleration/",
       "detail_url": "https://moneywithai.net/api/v1/use-cases/security-review-deal-acceleration.json",
+      "added_at": "2026-10-24T00:00:00.000Z"
+    },
+    {
+      "type": "use-case",
+      "slug": "see-where-your-product-stands-each-week",
+      "title": "See Where Your Product Stands Each Week",
+      "category": "Research and Ops",
+      "summary": "Map the alternatives to a trending product each week, so you can see which corners of your market are thin.",
+      "bots": [
+        "competitor-mapper",
+        "competitor-watch"
+      ],
+      "url": "https://moneywithai.net/use-cases/see-where-your-product-stands-each-week/",
+      "detail_url": "https://moneywithai.net/api/v1/use-cases/see-where-your-product-stands-each-week.json",
       "added_at": "2026-10-24T00:00:00.000Z"
     },
     {
@@ -12313,6 +12434,20 @@
       ],
       "url": "https://moneywithai.net/use-cases/triage-the-shared-inbox/",
       "detail_url": "https://moneywithai.net/api/v1/use-cases/triage-the-shared-inbox.json",
+      "added_at": "2026-10-24T00:00:00.000Z"
+    },
+    {
+      "type": "use-case",
+      "slug": "turn-call-notes-into-commitments-you-chase",
+      "title": "Turn Call Notes into Commitments You Chase",
+      "category": "Client Services",
+      "summary": "Paste call notes and get a recap, every commitment on both sides, and a dated list of what to chase next.",
+      "bots": [
+        "promise-ledger",
+        "follow-up-nudge"
+      ],
+      "url": "https://moneywithai.net/use-cases/turn-call-notes-into-commitments-you-chase/",
+      "detail_url": "https://moneywithai.net/api/v1/use-cases/turn-call-notes-into-commitments-you-chase.json",
       "added_at": "2026-10-24T00:00:00.000Z"
     },
     {

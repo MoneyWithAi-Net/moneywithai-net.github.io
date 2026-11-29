@@ -1,0 +1,117 @@
+{
+  "type": "use-case",
+  "slug": "pick-a-first-agent-without-the-guesswork",
+  "title": "Pick a First Agent Without the Guesswork",
+  "category": "Research and Ops",
+  "category_slug": "research-and-ops",
+  "money_model": "Save time",
+  "difficulty": "Beginner",
+  "summary": "Answer five questions about the business and get one starter agent with a drafts-only prompt.",
+  "money_potential": {
+    "tier": 1,
+    "symbol": "$",
+    "label": "Low",
+    "basis": "Assumes you have not yet picked an agent; the value is a first choice that fits your hours.",
+    "claim_label": "E",
+    "note": "Value tiers are our rough estimates (labeled Estimate) of relative value to the business, each with its assumption. They are not promises, income claims or advice. Results depend on your market, offer and effort."
+  },
+  "how_it_makes_money": [
+    "A first agent aimed at the task that eats the most hours.",
+    "Less trial and error on an agent that does not fit."
+  ],
+  "who_its_for": [
+    "Owners who keep hearing about agents but have not chosen one.",
+    "Small teams that want one clear first step."
+  ],
+  "stack": [
+    {
+      "bot": "what-should-my-bot-do",
+      "name": "What Should My Bot Do",
+      "role": "Asks five questions and returns one starter agent.",
+      "creator": "RoshelPere15695",
+      "tools": [
+        "Grok"
+      ],
+      "url": "https://moneywithai.net/bots/what-should-my-bot-do/",
+      "official_share_url": "https://x.ai/bot/KOJbYHQwZmEacXcdpkdUZ"
+    },
+    {
+      "bot": "calendar-manager",
+      "name": "Calendar Manager",
+      "role": "Handles scheduling once you choose a task for the agent.",
+      "creator": "@josephscottelli",
+      "tools": [
+        "Grok"
+      ],
+      "url": "https://moneywithai.net/bots/calendar-manager/",
+      "official_share_url": "https://x.ai/bot/Awo50vxQeDKxmot5ZjphN"
+    }
+  ],
+  "tools": [
+    "Grok"
+  ],
+  "diagram": {
+    "engine": "Grok Bot",
+    "inputs": [
+      {
+        "label": "Answers about your business, team and tools",
+        "tool": null
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "by": "what-should-my-bot-do",
+        "name": "What Should My Bot Do",
+        "does": "Asks questions and drafts a starter agent",
+        "tools": [
+          "Grok"
+        ]
+      },
+      {
+        "order": 2,
+        "by": "calendar-manager",
+        "name": "Calendar Manager",
+        "does": "Books the trial session on your calendar",
+        "tools": [
+          "Grok"
+        ]
+      },
+      {
+        "order": 3,
+        "by": "you",
+        "name": "You",
+        "does": "Tests the agent on one task",
+        "tools": []
+      }
+    ],
+    "outputs": [
+      "One starter agent",
+      "A list of tasks to keep with you"
+    ]
+  },
+  "steps": [
+    "Answer the five questions with real examples.",
+    "Read the starter agent and its drafts-only prompt.",
+    "Test it on one small task you already do.",
+    "Keep it only if the drafts save time."
+  ],
+  "guardrails": [
+    "The starter agent connects to nothing on its own.",
+    "Keep tasks that need judgment with you."
+  ],
+  "claims": [],
+  "latest_bot_added_at": "2026-11-29T10:00:00.000Z",
+  "featured": {
+    "rank": 184,
+    "score": 69,
+    "money": 13,
+    "profile": 26,
+    "visuals": 20,
+    "difficulty": 10,
+    "override": null,
+    "rules": "https://moneywithai.net/llms.txt"
+  },
+  "url": "https://moneywithai.net/use-cases/pick-a-first-agent-without-the-guesswork/",
+  "json_url": "https://moneywithai.net/api/v1/use-cases/pick-a-first-agent-without-the-guesswork.json"
+}

@@ -1,0 +1,41 @@
+{
+  "type": "bot",
+  "slug": "profit-finder",
+  "name": "Profit Finder",
+  "category": "Finance",
+  "sub_use_case": "Revenue recovery",
+  "summary": "A structured profit review for a small business: pricing gaps, offer packaging, expansion options and costs that are safe to cut, as drafts.",
+  "tools": [
+    "Grok"
+  ],
+  "creator": {
+    "handle": "JonStenstrom",
+    "url": "https://x.com/JonStenstrom"
+  },
+  "scouted_by": null,
+  "source": {
+    "kind": "web",
+    "url": "https://x.ai/bot/vc-0ahZfJwuo-DyPUcmj7"
+  },
+  "official_share_url": "https://x.ai/bot/vc-0ahZfJwuo-DyPUcmj7",
+  "found_via": null,
+  "prompt_included": false,
+  "proof_level": "source_verified",
+  "last_checked": "2026-11-29",
+  "url": "https://moneywithai.net/bots/profit-finder/",
+  "json_url": "https://moneywithai.net/api/v1/bots/profit-finder.json",
+  "use_cases": [
+    "https://moneywithai.net/use-cases/review-pricing-and-costs-each-month/"
+  ],
+  "added_at": "2026-11-29T10:00:00.000Z",
+  "featured": {
+    "rank": 221,
+    "score": 83,
+    "money": 27,
+    "profile": 30,
+    "visuals": 20,
+    "difficulty": 6,
+    "override": null,
+    "rules": "https://moneywithai.net/llms.txt"
+  }
+}

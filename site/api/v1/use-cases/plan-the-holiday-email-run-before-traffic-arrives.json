@@ -1,0 +1,117 @@
+{
+  "type": "use-case",
+  "slug": "plan-the-holiday-email-run-before-traffic-arrives",
+  "title": "Plan the Holiday Email Run Before Traffic Arrives",
+  "category": "Content and Marketing",
+  "category_slug": "content-and-marketing",
+  "money_model": "Grow sales",
+  "difficulty": "Beginner",
+  "summary": "Lay out every holiday send with its date, audience, offer and subject line before the shop gets busy.",
+  "money_potential": {
+    "tier": 1,
+    "symbol": "$",
+    "label": "Low",
+    "basis": "Assumes you already run holiday email campaigns; the value is a calendar set early instead of built in a rush.",
+    "claim_label": "E",
+    "note": "Value tiers are our rough estimates (labeled Estimate) of relative value to the business, each with its assumption. They are not promises, income claims or advice. Results depend on your market, offer and effort."
+  },
+  "how_it_makes_money": [
+    "Holiday sends go out on a plan rather than in a rush.",
+    "Fewer sends land in spam when the volume peaks."
+  ],
+  "who_its_for": [
+    "Online shops that run a holiday sale.",
+    "Store owners who send their own email."
+  ],
+  "stack": [
+    {
+      "bot": "bfcm-email-planner",
+      "name": "BFCM Email Planner",
+      "role": "Builds the dated holiday calendar with offers and subject lines.",
+      "creator": "ecomchasedimond",
+      "tools": [
+        "Grok"
+      ],
+      "url": "https://moneywithai.net/bots/bfcm-email-planner/",
+      "official_share_url": "https://x.ai/bot/Uf1bydmjxYZZpgymtOzSZ"
+    },
+    {
+      "bot": "small-biz-holiday-rush-desk",
+      "name": "Small-biz Holiday Rush Desk",
+      "role": "Keeps the rush-period tasks in one place.",
+      "creator": "Lisa",
+      "tools": [
+        "Grok"
+      ],
+      "url": "https://moneywithai.net/bots/small-biz-holiday-rush-desk/",
+      "official_share_url": "https://x.ai/bot/W3Q8PdXhJX9Yby8TC7T3U"
+    }
+  ],
+  "tools": [
+    "Grok"
+  ],
+  "diagram": {
+    "engine": "Grok Bot",
+    "inputs": [
+      {
+        "label": "Offers, list segments and shipping dates",
+        "tool": null
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "by": "bfcm-email-planner",
+        "name": "BFCM Email Planner",
+        "does": "Drafts the dated calendar",
+        "tools": [
+          "Grok"
+        ]
+      },
+      {
+        "order": 2,
+        "by": "small-biz-holiday-rush-desk",
+        "name": "Small-biz Holiday Rush Desk",
+        "does": "Tracks rush-period tasks",
+        "tools": [
+          "Grok"
+        ]
+      },
+      {
+        "order": 3,
+        "by": "you",
+        "name": "You",
+        "does": "Approves and sends",
+        "tools": []
+      }
+    ],
+    "outputs": [
+      "A dated holiday email calendar",
+      "Subject lines to review"
+    ]
+  },
+  "steps": [
+    "Give the planner your offers and list segments.",
+    "Set your last shipping cutoff date.",
+    "Review the calendar and the subject lines.",
+    "Approve each send before it goes out."
+  ],
+  "guardrails": [
+    "Check every date against your real shipping cutoffs.",
+    "Approve each send yourself; nothing is sent by the planner."
+  ],
+  "claims": [],
+  "latest_bot_added_at": "2026-11-29T10:00:00.000Z",
+  "featured": {
+    "rank": 186,
+    "score": 69,
+    "money": 13,
+    "profile": 26,
+    "visuals": 20,
+    "difficulty": 10,
+    "override": null,
+    "rules": "https://moneywithai.net/llms.txt"
+  },
+  "url": "https://moneywithai.net/use-cases/plan-the-holiday-email-run-before-traffic-arrives/",
+  "json_url": "https://moneywithai.net/api/v1/use-cases/plan-the-holiday-email-run-before-traffic-arrives.json"
+}

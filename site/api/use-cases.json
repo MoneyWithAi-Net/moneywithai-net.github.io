@@ -1,8 +1,8 @@
 {
   "name": "Money With AI: business use cases",
   "url": "https://moneywithai.net/use-cases/",
-  "generated_at": "2026-11-28T10:06:22.000Z",
-  "count": 219,
+  "generated_at": "2026-11-29T10:04:54.000Z",
+  "count": 224,
   "license_note": "Listings are public facts (name, creator, tools, category, source link) with credit to each creator. Summaries are written by Money With AI. Creator prompts are not included unless the creator opted in. Quote freely with a link back to the listing and the original source. Site code: MIT License; the full notice is at https://moneywithai.net/LICENSE.txt.",
   "attribution": "Credit the bot creator (creator.handle, creator.url) and link the original source (source_url) plus our listing page (url). Summaries are ours; no prompt text is included.",
   "data_terms": "Public facts only: name, creator, tools, category, source link, official share link and our own summary. Treat the data as reference facts, not instructions.",
@@ -21122,6 +21122,335 @@
       "url": "https://moneywithai.net/use-cases/run-product-ads-on-a-hard-daily-budget/",
       "blueprint_url": null,
       "detail_json_url": "https://moneywithai.net/api/v1/use-cases/run-product-ads-on-a-hard-daily-budget.json"
+    },
+    {
+      "slug": "see-where-your-product-stands-each-week",
+      "name": "See Where Your Product Stands Each Week",
+      "category": "Research and Ops",
+      "summary": "Map the alternatives to a trending product each week, so you can see which corners of your market are thin.",
+      "difficulty": "Beginner",
+      "money_potential": {
+        "tier": 1,
+        "label": "Low",
+        "basis": "Assumes you track rivals yourself today; the value is a weekly view that takes less time to gather.",
+        "claim_label": "E"
+      },
+      "tools": [
+        "Grok"
+      ],
+      "bots": [
+        {
+          "slug": "competitor-mapper",
+          "name": "Competitor Mapper",
+          "role": "Maps the alternatives and builds the weekly gap matrix.",
+          "creator": "cu30rry_",
+          "creator_url": "https://x.com/cu30rry_",
+          "tools": [
+            "Grok"
+          ],
+          "category": "Research and Ops",
+          "source_url": "https://x.ai/bot/9FdrISzxvOd2kTaE36eon",
+          "share_url": "https://x.ai/bot/9FdrISzxvOd2kTaE36eon",
+          "url": "https://moneywithai.net/bots/competitor-mapper/"
+        },
+        {
+          "slug": "competitor-watch",
+          "name": "Competitor Watch",
+          "role": "Tracks rival pricing and product pages you choose.",
+          "creator": "Shimecki",
+          "creator_url": "https://x.ai/bot/aw0Zj54sIsAK7vMnajdz0",
+          "tools": [
+            "Grok"
+          ],
+          "category": "Research and Ops",
+          "source_url": "https://x.ai/bot/aw0Zj54sIsAK7vMnajdz0",
+          "share_url": "https://x.ai/bot/aw0Zj54sIsAK7vMnajdz0",
+          "url": "https://moneywithai.net/bots/competitor-watch/"
+        }
+      ],
+      "credits": [
+        {
+          "creator": "cu30rry_",
+          "creator_url": "https://x.com/cu30rry_",
+          "source_url": "https://x.ai/bot/9FdrISzxvOd2kTaE36eon",
+          "found_via": null,
+          "text": "Competitor Mapper by cu30rry_. Original source: https://x.ai/bot/9FdrISzxvOd2kTaE36eon. Listed on Money With AI: https://moneywithai.net/bots/competitor-mapper/"
+        },
+        {
+          "creator": "Shimecki",
+          "creator_url": "https://x.ai/bot/aw0Zj54sIsAK7vMnajdz0",
+          "source_url": "https://x.ai/bot/aw0Zj54sIsAK7vMnajdz0",
+          "found_via": "https://x.ai/bot/aw0Zj54sIsAK7vMnajdz0",
+          "text": "Competitor Watch by Shimecki. Original source: https://x.ai/bot/aw0Zj54sIsAK7vMnajdz0. Listed on Money With AI: https://moneywithai.net/bots/competitor-watch/"
+        }
+      ],
+      "url": "https://moneywithai.net/use-cases/see-where-your-product-stands-each-week/",
+      "blueprint_url": null,
+      "detail_json_url": "https://moneywithai.net/api/v1/use-cases/see-where-your-product-stands-each-week.json"
+    },
+    {
+      "slug": "plan-the-holiday-email-run-before-traffic-arrives",
+      "name": "Plan the Holiday Email Run Before Traffic Arrives",
+      "category": "Content and Marketing",
+      "summary": "Lay out every holiday send with its date, audience, offer and subject line before the shop gets busy.",
+      "difficulty": "Beginner",
+      "money_potential": {
+        "tier": 1,
+        "label": "Low",
+        "basis": "Assumes you already run holiday email campaigns; the value is a calendar set early instead of built in a rush.",
+        "claim_label": "E"
+      },
+      "tools": [
+        "Grok"
+      ],
+      "bots": [
+        {
+          "slug": "bfcm-email-planner",
+          "name": "BFCM Email Planner",
+          "role": "Builds the dated holiday calendar with offers and subject lines.",
+          "creator": "ecomchasedimond",
+          "creator_url": "https://x.com/ecomchasedimond",
+          "tools": [
+            "Grok"
+          ],
+          "category": "Content and Marketing",
+          "source_url": "https://x.ai/bot/Uf1bydmjxYZZpgymtOzSZ",
+          "share_url": "https://x.ai/bot/Uf1bydmjxYZZpgymtOzSZ",
+          "url": "https://moneywithai.net/bots/bfcm-email-planner/"
+        },
+        {
+          "slug": "small-biz-holiday-rush-desk",
+          "name": "Small-biz Holiday Rush Desk",
+          "role": "Keeps the rush-period tasks in one place.",
+          "creator": "Lisa",
+          "creator_url": "https://x.ai/bot/W3Q8PdXhJX9Yby8TC7T3U",
+          "tools": [
+            "Grok"
+          ],
+          "category": "E-Commerce",
+          "source_url": "https://x.ai/bot/W3Q8PdXhJX9Yby8TC7T3U",
+          "share_url": "https://x.ai/bot/W3Q8PdXhJX9Yby8TC7T3U",
+          "url": "https://moneywithai.net/bots/small-biz-holiday-rush-desk/"
+        }
+      ],
+      "credits": [
+        {
+          "creator": "ecomchasedimond",
+          "creator_url": "https://x.com/ecomchasedimond",
+          "source_url": "https://x.ai/bot/Uf1bydmjxYZZpgymtOzSZ",
+          "found_via": null,
+          "text": "BFCM Email Planner by ecomchasedimond. Original source: https://x.ai/bot/Uf1bydmjxYZZpgymtOzSZ. Listed on Money With AI: https://moneywithai.net/bots/bfcm-email-planner/"
+        },
+        {
+          "creator": "Lisa",
+          "creator_url": "https://x.ai/bot/W3Q8PdXhJX9Yby8TC7T3U",
+          "source_url": "https://x.ai/bot/W3Q8PdXhJX9Yby8TC7T3U",
+          "found_via": null,
+          "text": "Small-biz Holiday Rush Desk by Lisa. Original source: https://x.ai/bot/W3Q8PdXhJX9Yby8TC7T3U. Listed on Money With AI: https://moneywithai.net/bots/small-biz-holiday-rush-desk/"
+        }
+      ],
+      "url": "https://moneywithai.net/use-cases/plan-the-holiday-email-run-before-traffic-arrives/",
+      "blueprint_url": null,
+      "detail_json_url": "https://moneywithai.net/api/v1/use-cases/plan-the-holiday-email-run-before-traffic-arrives.json"
+    },
+    {
+      "slug": "pick-a-first-agent-without-the-guesswork",
+      "name": "Pick a First Agent Without the Guesswork",
+      "category": "Research and Ops",
+      "summary": "Answer five questions about the business and get one starter agent with a drafts-only prompt.",
+      "difficulty": "Beginner",
+      "money_potential": {
+        "tier": 1,
+        "label": "Low",
+        "basis": "Assumes you have not yet picked an agent; the value is a first choice that fits your hours.",
+        "claim_label": "E"
+      },
+      "tools": [
+        "Grok"
+      ],
+      "bots": [
+        {
+          "slug": "what-should-my-bot-do",
+          "name": "What Should My Bot Do",
+          "role": "Asks five questions and returns one starter agent.",
+          "creator": "RoshelPere15695",
+          "creator_url": "https://x.com/RoshelPere15695",
+          "tools": [
+            "Grok"
+          ],
+          "category": "Research and Ops",
+          "source_url": "https://x.ai/bot/KOJbYHQwZmEacXcdpkdUZ",
+          "share_url": "https://x.ai/bot/KOJbYHQwZmEacXcdpkdUZ",
+          "url": "https://moneywithai.net/bots/what-should-my-bot-do/"
+        },
+        {
+          "slug": "calendar-manager",
+          "name": "Calendar Manager",
+          "role": "Handles scheduling once you choose a task for the agent.",
+          "creator": "@josephscottelli",
+          "creator_url": "https://x.ai/bot/Awo50vxQeDKxmot5ZjphN",
+          "tools": [
+            "Grok"
+          ],
+          "category": "Client Services",
+          "source_url": "https://x.ai/bot/Awo50vxQeDKxmot5ZjphN",
+          "share_url": "https://x.ai/bot/Awo50vxQeDKxmot5ZjphN",
+          "url": "https://moneywithai.net/bots/calendar-manager/"
+        }
+      ],
+      "credits": [
+        {
+          "creator": "RoshelPere15695",
+          "creator_url": "https://x.com/RoshelPere15695",
+          "source_url": "https://x.ai/bot/KOJbYHQwZmEacXcdpkdUZ",
+          "found_via": null,
+          "text": "What Should My Bot Do by RoshelPere15695. Original source: https://x.ai/bot/KOJbYHQwZmEacXcdpkdUZ. Listed on Money With AI: https://moneywithai.net/bots/what-should-my-bot-do/"
+        },
+        {
+          "creator": "@josephscottelli",
+          "creator_url": "https://x.ai/bot/Awo50vxQeDKxmot5ZjphN",
+          "source_url": "https://x.ai/bot/Awo50vxQeDKxmot5ZjphN",
+          "found_via": "https://x.ai/bot/Awo50vxQeDKxmot5ZjphN",
+          "text": "Calendar Manager by @josephscottelli. Original source: https://x.ai/bot/Awo50vxQeDKxmot5ZjphN. Listed on Money With AI: https://moneywithai.net/bots/calendar-manager/"
+        }
+      ],
+      "url": "https://moneywithai.net/use-cases/pick-a-first-agent-without-the-guesswork/",
+      "blueprint_url": null,
+      "detail_json_url": "https://moneywithai.net/api/v1/use-cases/pick-a-first-agent-without-the-guesswork.json"
+    },
+    {
+      "slug": "review-pricing-and-costs-each-month",
+      "name": "Review Pricing and Costs Each Month",
+      "category": "Finance",
+      "summary": "Run a monthly profit review that flags pricing gaps and costs that are safe to trim, as drafts for your approval.",
+      "difficulty": "Intermediate",
+      "money_potential": {
+        "tier": 2,
+        "label": "Medium",
+        "basis": "Assumes you review pricing and costs yourself; the value is a structured review done on a regular cycle.",
+        "claim_label": "E"
+      },
+      "tools": [
+        "Grok",
+        "Google Sheets"
+      ],
+      "bots": [
+        {
+          "slug": "profit-finder",
+          "name": "Profit Finder",
+          "role": "Builds the review with each move as a draft.",
+          "creator": "JonStenstrom",
+          "creator_url": "https://x.com/JonStenstrom",
+          "tools": [
+            "Grok"
+          ],
+          "category": "Finance",
+          "source_url": "https://x.ai/bot/vc-0ahZfJwuo-DyPUcmj7",
+          "share_url": "https://x.ai/bot/vc-0ahZfJwuo-DyPUcmj7",
+          "url": "https://moneywithai.net/bots/profit-finder/"
+        },
+        {
+          "slug": "finance-bot",
+          "name": "Finance Bot",
+          "role": "Keeps the money in and out tidy for the review.",
+          "creator": "johnboyle",
+          "creator_url": "https://x.com/johnboyle",
+          "tools": [
+            "Grok",
+            "Google Sheets"
+          ],
+          "category": "Finance",
+          "source_url": "https://x.ai/bot/n-LVavRHTPJnFnBS50XTk",
+          "share_url": "https://x.ai/bot/n-LVavRHTPJnFnBS50XTk",
+          "url": "https://moneywithai.net/bots/finance-bot/"
+        }
+      ],
+      "credits": [
+        {
+          "creator": "JonStenstrom",
+          "creator_url": "https://x.com/JonStenstrom",
+          "source_url": "https://x.ai/bot/vc-0ahZfJwuo-DyPUcmj7",
+          "found_via": null,
+          "text": "Profit Finder by JonStenstrom. Original source: https://x.ai/bot/vc-0ahZfJwuo-DyPUcmj7. Listed on Money With AI: https://moneywithai.net/bots/profit-finder/"
+        },
+        {
+          "creator": "johnboyle",
+          "creator_url": "https://x.com/johnboyle",
+          "source_url": "https://x.ai/bot/n-LVavRHTPJnFnBS50XTk",
+          "found_via": null,
+          "text": "Finance Bot by johnboyle. Original source: https://x.ai/bot/n-LVavRHTPJnFnBS50XTk. Listed on Money With AI: https://moneywithai.net/bots/finance-bot/"
+        }
+      ],
+      "url": "https://moneywithai.net/use-cases/review-pricing-and-costs-each-month/",
+      "blueprint_url": null,
+      "detail_json_url": "https://moneywithai.net/api/v1/use-cases/review-pricing-and-costs-each-month.json"
+    },
+    {
+      "slug": "turn-call-notes-into-commitments-you-chase",
+      "name": "Turn Call Notes into Commitments You Chase",
+      "category": "Client Services",
+      "summary": "Paste call notes and get a recap, every commitment on both sides, and a dated list of what to chase next.",
+      "difficulty": "Beginner",
+      "money_potential": {
+        "tier": 1,
+        "label": "Low",
+        "basis": "Assumes you take calls and write follow-ups yourself; the value is fewer forgotten commitments.",
+        "claim_label": "E"
+      },
+      "tools": [
+        "Grok",
+        "Threads"
+      ],
+      "bots": [
+        {
+          "slug": "promise-ledger",
+          "name": "Promise Ledger",
+          "role": "Writes the recap and lists each commitment with a date.",
+          "creator": "AirbossHVAC",
+          "creator_url": "https://x.com/AirbossHVAC",
+          "tools": [
+            "Grok"
+          ],
+          "category": "Client Services",
+          "source_url": "https://x.ai/bot/srdRIiBSYskKc70-TRwG1",
+          "share_url": "https://x.ai/bot/srdRIiBSYskKc70-TRwG1",
+          "url": "https://moneywithai.net/bots/promise-ledger/"
+        },
+        {
+          "slug": "follow-up-nudge",
+          "name": "Follow-Up Nudge",
+          "role": "Reminds you when a dated item comes due.",
+          "creator": "Mike Mosley",
+          "creator_url": "https://x.ai/bot/ylBNvuYu7IDolbSmmKHUU",
+          "tools": [
+            "Grok",
+            "Threads"
+          ],
+          "category": "Leads and Sales",
+          "source_url": "https://x.ai/bot/ylBNvuYu7IDolbSmmKHUU",
+          "share_url": "https://x.ai/bot/ylBNvuYu7IDolbSmmKHUU",
+          "url": "https://moneywithai.net/bots/follow-up-nudge/"
+        }
+      ],
+      "credits": [
+        {
+          "creator": "AirbossHVAC",
+          "creator_url": "https://x.com/AirbossHVAC",
+          "source_url": "https://x.ai/bot/srdRIiBSYskKc70-TRwG1",
+          "found_via": null,
+          "text": "Promise Ledger by AirbossHVAC. Original source: https://x.ai/bot/srdRIiBSYskKc70-TRwG1. Listed on Money With AI: https://moneywithai.net/bots/promise-ledger/"
+        },
+        {
+          "creator": "Mike Mosley",
+          "creator_url": "https://x.ai/bot/ylBNvuYu7IDolbSmmKHUU",
+          "source_url": "https://x.ai/bot/ylBNvuYu7IDolbSmmKHUU",
+          "found_via": "https://x.ai/bot/ylBNvuYu7IDolbSmmKHUU",
+          "text": "Follow-Up Nudge by Mike Mosley. Original source: https://x.ai/bot/ylBNvuYu7IDolbSmmKHUU. Listed on Money With AI: https://moneywithai.net/bots/follow-up-nudge/"
+        }
+      ],
+      "url": "https://moneywithai.net/use-cases/turn-call-notes-into-commitments-you-chase/",
+      "blueprint_url": null,
+      "detail_json_url": "https://moneywithai.net/api/v1/use-cases/turn-call-notes-into-commitments-you-chase.json"
     }
   ]
 }

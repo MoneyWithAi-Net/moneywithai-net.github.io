@@ -1,0 +1,29 @@
+{
+  "license_note": "Listings are public facts (name, creator, tools, category, source link) with credit to each creator. Summaries are written by Money With AI. Creator prompts are not included unless the creator opted in. Quote freely with a link back to the listing and the original source. Site code: MIT License; the full notice is at https://moneywithai.net/LICENSE.txt.",
+  "bot": {
+    "slug": "competitor-mapper",
+    "name": "Competitor Mapper",
+    "category": "Research and Ops",
+    "sub_use_case": "Market notes",
+    "summary": "Each week it maps the alternatives to a trending product in your space, comparing features, pricing and platforms in one gap matrix.",
+    "tools": [
+      "Grok"
+    ],
+    "creator": {
+      "handle": "cu30rry_",
+      "url": "https://x.com/cu30rry_"
+    },
+    "scouted_by": null,
+    "source": {
+      "kind": "web",
+      "url": "https://x.ai/bot/9FdrISzxvOd2kTaE36eon"
+    },
+    "official_share_url": "https://x.ai/bot/9FdrISzxvOd2kTaE36eon",
+    "found_via": null,
+    "prompt_included": false,
+    "proof_level": "source_verified",
+    "last_checked": "2026-11-29",
+    "url": "https://moneywithai.net/bots/competitor-mapper/",
+    "json_url": "https://moneywithai.net/api/bots/competitor-mapper.json"
+  }
+}

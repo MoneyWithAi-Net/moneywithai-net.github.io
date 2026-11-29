@@ -1,0 +1,41 @@
+{
+  "type": "bot",
+  "slug": "competitor-mapper",
+  "name": "Competitor Mapper",
+  "category": "Research and Ops",
+  "sub_use_case": "Market notes",
+  "summary": "Each week it maps the alternatives to a trending product in your space, comparing features, pricing and platforms in one gap matrix.",
+  "tools": [
+    "Grok"
+  ],
+  "creator": {
+    "handle": "cu30rry_",
+    "url": "https://x.com/cu30rry_"
+  },
+  "scouted_by": null,
+  "source": {
+    "kind": "web",
+    "url": "https://x.ai/bot/9FdrISzxvOd2kTaE36eon"
+  },
+  "official_share_url": "https://x.ai/bot/9FdrISzxvOd2kTaE36eon",
+  "found_via": null,
+  "prompt_included": false,
+  "proof_level": "source_verified",
+  "last_checked": "2026-11-29",
+  "url": "https://moneywithai.net/bots/competitor-mapper/",
+  "json_url": "https://moneywithai.net/api/v1/bots/competitor-mapper.json",
+  "use_cases": [
+    "https://moneywithai.net/use-cases/see-where-your-product-stands-each-week/"
+  ],
+  "added_at": "2026-11-29T10:00:00.000Z",
+  "featured": {
+    "rank": 303,
+    "score": 73,
+    "money": 13,
+    "profile": 30,
+    "visuals": 20,
+    "difficulty": 10,
+    "override": null,
+    "rules": "https://moneywithai.net/llms.txt"
+  }
+}
