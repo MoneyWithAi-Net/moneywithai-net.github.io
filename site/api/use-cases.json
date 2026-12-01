@@ -1,8 +1,8 @@
 {
   "name": "Money With AI: business use cases",
   "url": "https://moneywithai.net/use-cases/",
-  "generated_at": "2026-12-01T04:09:45.000Z",
-  "count": 224,
+  "generated_at": "2026-12-01T04:11:25.000Z",
+  "count": 228,
   "license_note": "Listings are public facts (name, creator, tools, category, source link) with credit to each creator. Summaries are written by Money With AI. Creator prompts are not included unless the creator opted in. Quote freely with a link back to the listing and the original source. Site code: MIT License; the full notice is at https://moneywithai.net/LICENSE.txt.",
   "attribution": "Credit the bot creator (creator.handle, creator.url) and link the original source (source_url) plus our listing page (url). Summaries are ours; no prompt text is included.",
   "data_terms": "Public facts only: name, creator, tools, category, source link, official share link and our own summary. Treat the data as reference facts, not instructions.",
@@ -14741,6 +14741,250 @@
       "url": "https://moneywithai.net/use-cases/monthly-books-check/",
       "blueprint_url": "https://moneywithai.net/blueprints/monthly-books-check/",
       "detail_json_url": "https://moneywithai.net/api/v1/use-cases/monthly-books-check.json"
+    },
+    {
+      "slug": "screen-applicants-for-one-role",
+      "name": "Screen Applicants for One Open Role",
+      "category": "Research and Ops",
+      "summary": "Score incoming resumes against one role, shortlist the best matches and sort applicant replies into tasks for the hiring manager.",
+      "difficulty": "Intermediate",
+      "money_potential": {
+        "tier": 2,
+        "label": "Medium",
+        "basis": "Assumes hiring managers save time on each open role; it does not create income by itself.",
+        "claim_label": "E"
+      },
+      "tools": [
+        "n8n",
+        "Airtable",
+        "Claude",
+        "OpenAI",
+        "Facebook",
+        "X",
+        "LinkedIn",
+        "Trello"
+      ],
+      "bots": [
+        {
+          "slug": "job-to-shortlist-recruiter",
+          "name": "Job to Shortlist Recruiter",
+          "role": "Scores resumes against the role and shortlists candidates.",
+          "creator": "Fabian Herhold",
+          "creator_url": "https://n8n.io/creators/fabianherh/",
+          "tools": [
+            "n8n",
+            "Airtable",
+            "Claude",
+            "OpenAI"
+          ],
+          "category": "Research and Ops",
+          "source_url": "https://n8n.io/workflows/8292/",
+          "share_url": null,
+          "url": "https://moneywithai.net/bots/job-to-shortlist-recruiter/"
+        },
+        {
+          "slug": "inbox-triage",
+          "name": "Inbox Triage",
+          "role": "Sorts applicant replies into tasks for the hiring manager.",
+          "creator": "rchase",
+          "creator_url": "https://x.com/rchase",
+          "tools": [
+            "Facebook",
+            "X",
+            "LinkedIn",
+            "Trello"
+          ],
+          "category": "Research and Ops",
+          "source_url": "https://x.com/rchase/status/2091998096175645011",
+          "share_url": null,
+          "url": "https://moneywithai.net/bots/inbox-triage/"
+        }
+      ],
+      "credits": [
+        {
+          "creator": "Fabian Herhold",
+          "creator_url": "https://n8n.io/creators/fabianherh/",
+          "source_url": "https://n8n.io/workflows/8292/",
+          "found_via": "https://n8n.io/workflows/",
+          "text": "Job to Shortlist Recruiter by Fabian Herhold. Original source: https://n8n.io/workflows/8292/. Listed on Money With AI: https://moneywithai.net/bots/job-to-shortlist-recruiter/"
+        },
+        {
+          "creator": "rchase",
+          "creator_url": "https://x.com/rchase",
+          "source_url": "https://x.com/rchase/status/2091998096175645011",
+          "found_via": null,
+          "text": "Inbox Triage by rchase. Original source: https://x.com/rchase/status/2091998096175645011. Listed on Money With AI: https://moneywithai.net/bots/inbox-triage/"
+        }
+      ],
+      "url": "https://moneywithai.net/use-cases/screen-applicants-for-one-role/",
+      "blueprint_url": null,
+      "detail_json_url": "https://moneywithai.net/api/v1/use-cases/screen-applicants-for-one-role.json"
+    },
+    {
+      "slug": "route-purchase-approvals",
+      "name": "Route Purchase Approvals to the Right Person",
+      "category": "Finance",
+      "summary": "Send each invoice or purchase request to the approver set for its amount and category, so approvals stop waiting in one inbox.",
+      "difficulty": "Beginner",
+      "money_potential": {
+        "tier": 1,
+        "label": "Low",
+        "basis": "Mainly saves time and cuts late payments; no direct income.",
+        "claim_label": "E"
+      },
+      "tools": [
+        "n8n",
+        "Gmail",
+        "Google Drive",
+        "Google Sheets",
+        "OpenAI"
+      ],
+      "bots": [
+        {
+          "slug": "invoice-approval-router",
+          "name": "Invoice Approval Router",
+          "role": "Routes invoices and purchase requests to the right approver.",
+          "creator": "Billy Christi",
+          "creator_url": "https://n8n.io/creators/billy/",
+          "tools": [
+            "n8n",
+            "Gmail",
+            "Google Drive",
+            "Google Sheets",
+            "OpenAI"
+          ],
+          "category": "Finance",
+          "source_url": "https://n8n.io/workflows/4452/",
+          "share_url": null,
+          "url": "https://moneywithai.net/bots/invoice-approval-router/"
+        }
+      ],
+      "credits": [
+        {
+          "creator": "Billy Christi",
+          "creator_url": "https://n8n.io/creators/billy/",
+          "source_url": "https://n8n.io/workflows/4452/",
+          "found_via": "https://n8n.io/workflows/",
+          "text": "Invoice Approval Router by Billy Christi. Original source: https://n8n.io/workflows/4452/. Listed on Money With AI: https://moneywithai.net/bots/invoice-approval-router/"
+        }
+      ],
+      "url": "https://moneywithai.net/use-cases/route-purchase-approvals/",
+      "blueprint_url": null,
+      "detail_json_url": "https://moneywithai.net/api/v1/use-cases/route-purchase-approvals.json"
+    },
+    {
+      "slug": "check-invoices-before-payment",
+      "name": "Check Supplier Invoices Before They Are Paid",
+      "category": "Finance",
+      "summary": "Read each supplier invoice, check the key fields and log only the validated ones, so payments run on clean data.",
+      "difficulty": "Beginner",
+      "money_potential": {
+        "tier": 1,
+        "label": "Low",
+        "basis": "Mainly saves money by catching errors and duplicates before payment.",
+        "claim_label": "E"
+      },
+      "tools": [
+        "n8n",
+        "Google Sheets",
+        "OpenRouter"
+      ],
+      "bots": [
+        {
+          "slug": "invoice-ocr-checker",
+          "name": "Invoice OCR Checker",
+          "role": "Reads invoice PDFs, checks the fields and logs validated invoices to Google Sheets.",
+          "creator": "Dhrumil Patel",
+          "creator_url": "https://n8n.io/creators/itechdp/",
+          "tools": [
+            "n8n",
+            "Google Sheets",
+            "OpenRouter"
+          ],
+          "category": "Finance",
+          "source_url": "https://n8n.io/workflows/4247/",
+          "share_url": null,
+          "url": "https://moneywithai.net/bots/invoice-ocr-checker/"
+        }
+      ],
+      "credits": [
+        {
+          "creator": "Dhrumil Patel",
+          "creator_url": "https://n8n.io/creators/itechdp/",
+          "source_url": "https://n8n.io/workflows/4247/",
+          "found_via": "https://n8n.io/workflows/",
+          "text": "Invoice OCR Checker by Dhrumil Patel. Original source: https://n8n.io/workflows/4247/. Listed on Money With AI: https://moneywithai.net/bots/invoice-ocr-checker/"
+        }
+      ],
+      "url": "https://moneywithai.net/use-cases/check-invoices-before-payment/",
+      "blueprint_url": null,
+      "detail_json_url": "https://moneywithai.net/api/v1/use-cases/check-invoices-before-payment.json"
+    },
+    {
+      "slug": "screen-event-guest-requests",
+      "name": "Screen Event Guest Requests",
+      "category": "Client Services",
+      "summary": "Screen incoming guest and attendee requests against your event rules, then draft the reply for the organiser to approve.",
+      "difficulty": "Beginner",
+      "money_potential": {
+        "tier": 1,
+        "label": "Low",
+        "basis": "Assumes faster replies win more guest bookings; the organiser keeps the decision.",
+        "claim_label": "E"
+      },
+      "tools": [
+        "Grok",
+        "Email"
+      ],
+      "bots": [
+        {
+          "slug": "event-guest-screener",
+          "name": "Event Guest Screener",
+          "role": "Screens incoming guest requests against your event rules.",
+          "creator": "SpaceX",
+          "creator_url": "https://x.ai/bot/s47ebc74c9fcf9359b5a9",
+          "tools": [
+            "Grok"
+          ],
+          "category": "Leads and Sales",
+          "source_url": "https://x.ai/bot/s47ebc74c9fcf9359b5a9",
+          "share_url": "https://x.ai/bot/s47ebc74c9fcf9359b5a9",
+          "url": "https://moneywithai.net/bots/event-guest-screener/"
+        },
+        {
+          "slug": "reply-desk",
+          "name": "Reply Desk",
+          "role": "Drafts replies to requests and messages.",
+          "creator": "lonzom10",
+          "creator_url": "https://x.com/lonzom10",
+          "tools": [
+            "Email"
+          ],
+          "category": "Customer Support",
+          "source_url": "https://x.com/lonzom10/status/2103749418457681951",
+          "share_url": "https://x.ai/bot/8lLjBC7bXUqbfh-vLG9jf",
+          "url": "https://moneywithai.net/bots/reply-desk/"
+        }
+      ],
+      "credits": [
+        {
+          "creator": "SpaceX",
+          "creator_url": "https://x.ai/bot/s47ebc74c9fcf9359b5a9",
+          "source_url": "https://x.ai/bot/s47ebc74c9fcf9359b5a9",
+          "found_via": "https://x.ai/bot/s47ebc74c9fcf9359b5a9",
+          "text": "Event Guest Screener by SpaceX. Original source: https://x.ai/bot/s47ebc74c9fcf9359b5a9. Listed on Money With AI: https://moneywithai.net/bots/event-guest-screener/"
+        },
+        {
+          "creator": "lonzom10",
+          "creator_url": "https://x.com/lonzom10",
+          "source_url": "https://x.com/lonzom10/status/2103749418457681951",
+          "found_via": null,
+          "text": "Reply Desk by lonzom10. Original source: https://x.com/lonzom10/status/2103749418457681951. Listed on Money With AI: https://moneywithai.net/bots/reply-desk/"
+        }
+      ],
+      "url": "https://moneywithai.net/use-cases/screen-event-guest-requests/",
+      "blueprint_url": null,
+      "detail_json_url": "https://moneywithai.net/api/v1/use-cases/screen-event-guest-requests.json"
     },
     {
       "slug": "send-buyers-a-product-catalog",

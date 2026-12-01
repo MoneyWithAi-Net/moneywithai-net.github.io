@@ -1,0 +1,138 @@
+{
+  "type": "use-case",
+  "slug": "screen-applicants-for-one-role",
+  "title": "Screen Applicants for One Open Role",
+  "category": "Research and Ops",
+  "category_slug": "research-and-ops",
+  "money_model": "Save costs",
+  "difficulty": "Intermediate",
+  "summary": "Score incoming resumes against one role, shortlist the best matches and sort applicant replies into tasks for the hiring manager.",
+  "money_potential": {
+    "tier": 2,
+    "symbol": "$$",
+    "label": "Medium",
+    "basis": "Assumes hiring managers save time on each open role; it does not create income by itself.",
+    "claim_label": "E",
+    "note": "Value tiers are our rough estimates (labeled Estimate) of relative value to the business, each with its assumption. They are not promises, income claims or advice. Results depend on your market, offer and effort."
+  },
+  "how_it_makes_money": [
+    "Hiring managers review a shortlist instead of every resume.",
+    "Applicant replies get answered sooner."
+  ],
+  "who_its_for": [
+    "Small and mid-size teams hiring for one role at a time."
+  ],
+  "stack": [
+    {
+      "bot": "job-to-shortlist-recruiter",
+      "name": "Job to Shortlist Recruiter",
+      "role": "Scores resumes against the role and shortlists candidates.",
+      "creator": "Fabian Herhold",
+      "tools": [
+        "n8n",
+        "Airtable",
+        "Claude",
+        "OpenAI"
+      ],
+      "url": "https://moneywithai.net/bots/job-to-shortlist-recruiter/",
+      "official_share_url": null
+    },
+    {
+      "bot": "inbox-triage",
+      "name": "Inbox Triage",
+      "role": "Sorts applicant replies into tasks for the hiring manager.",
+      "creator": "rchase",
+      "tools": [
+        "Facebook",
+        "X",
+        "LinkedIn",
+        "Trello"
+      ],
+      "url": "https://moneywithai.net/bots/inbox-triage/",
+      "official_share_url": null
+    }
+  ],
+  "tools": [
+    "n8n",
+    "Airtable",
+    "Claude",
+    "OpenAI",
+    "Facebook",
+    "X",
+    "LinkedIn",
+    "Trello"
+  ],
+  "diagram": {
+    "engine": "Grok Bot",
+    "inputs": [
+      {
+        "label": "Applicant resumes and replies",
+        "tool": "Email"
+      },
+      {
+        "label": "Role requirements",
+        "tool": null
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "by": "job-to-shortlist-recruiter",
+        "name": "Job to Shortlist Recruiter",
+        "does": "Scores resumes and shortlists candidates",
+        "tools": [
+          "n8n",
+          "Airtable",
+          "Claude",
+          "OpenAI"
+        ]
+      },
+      {
+        "order": 2,
+        "by": "inbox-triage",
+        "name": "Inbox Triage",
+        "does": "Sorts applicant replies into tasks",
+        "tools": [
+          "Facebook",
+          "X",
+          "LinkedIn",
+          "Trello"
+        ]
+      },
+      {
+        "order": 3,
+        "by": "you",
+        "name": "You",
+        "does": "Make every hiring decision",
+        "tools": []
+      }
+    ],
+    "outputs": [
+      "A scored shortlist",
+      "Applicant replies sorted into tasks"
+    ]
+  },
+  "steps": [
+    "Write the role requirements and connect the applicant inbox.",
+    "Review the first shortlist against two known good candidates.",
+    "Let the triage bot sort replies; you send every reply."
+  ],
+  "guardrails": [
+    "A person makes every hiring decision.",
+    "Check the hiring-law rules for your location before screening."
+  ],
+  "claims": [],
+  "latest_bot_added_at": "2026-10-25T06:00:00.000Z",
+  "featured": {
+    "rank": 127,
+    "score": 79,
+    "money": 27,
+    "profile": 26,
+    "visuals": 20,
+    "difficulty": 6,
+    "override": null,
+    "rules": "https://moneywithai.net/llms.txt"
+  },
+  "url": "https://moneywithai.net/use-cases/screen-applicants-for-one-role/",
+  "json_url": "https://moneywithai.net/api/v1/use-cases/screen-applicants-for-one-role.json"
+}

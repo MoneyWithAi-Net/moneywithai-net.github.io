@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-01T04:09:45.000Z",
+  "generated_at": "2026-12-01T04:11:25.000Z",
   "api_version": "v1",
   "schema_revision": 2,
   "status_url": "https://moneywithai.net/api/v1/status.json",
-  "count": 943,
+  "count": 947,
   "items": [
     {
       "type": "bot",
@@ -9896,6 +9896,19 @@
     },
     {
       "type": "use-case",
+      "slug": "check-invoices-before-payment",
+      "title": "Check Supplier Invoices Before They Are Paid",
+      "category": "Finance",
+      "summary": "Read each supplier invoice, check the key fields and log only the validated ones, so payments run on clean data.",
+      "bots": [
+        "invoice-ocr-checker"
+      ],
+      "url": "https://moneywithai.net/use-cases/check-invoices-before-payment/",
+      "detail_url": "https://moneywithai.net/api/v1/use-cases/check-invoices-before-payment.json",
+      "added_at": "2026-10-24T00:00:00.000Z"
+    },
+    {
+      "type": "use-case",
       "slug": "check-the-workbook-before-it-goes-out",
       "title": "Check a Workbook Before It Goes Out",
       "category": "Research and Ops",
@@ -11683,6 +11696,19 @@
     },
     {
       "type": "use-case",
+      "slug": "route-purchase-approvals",
+      "title": "Route Purchase Approvals to the Right Person",
+      "category": "Finance",
+      "summary": "Send each invoice or purchase request to the approver set for its amount and category, so approvals stop waiting in one inbox.",
+      "bots": [
+        "invoice-approval-router"
+      ],
+      "url": "https://moneywithai.net/use-cases/route-purchase-approvals/",
+      "detail_url": "https://moneywithai.net/api/v1/use-cases/route-purchase-approvals.json",
+      "added_at": "2026-10-24T00:00:00.000Z"
+    },
+    {
+      "type": "use-case",
       "slug": "run-a-repair-and-parts-shop",
       "title": "Run a Repair and Parts Shop Without the Paperwork",
       "category": "E-Commerce",
@@ -11803,6 +11829,34 @@
       ],
       "url": "https://moneywithai.net/use-cases/sales-call-insights-to-product/",
       "detail_url": "https://moneywithai.net/api/v1/use-cases/sales-call-insights-to-product.json",
+      "added_at": "2026-10-24T00:00:00.000Z"
+    },
+    {
+      "type": "use-case",
+      "slug": "screen-applicants-for-one-role",
+      "title": "Screen Applicants for One Open Role",
+      "category": "Research and Ops",
+      "summary": "Score incoming resumes against one role, shortlist the best matches and sort applicant replies into tasks for the hiring manager.",
+      "bots": [
+        "job-to-shortlist-recruiter",
+        "inbox-triage"
+      ],
+      "url": "https://moneywithai.net/use-cases/screen-applicants-for-one-role/",
+      "detail_url": "https://moneywithai.net/api/v1/use-cases/screen-applicants-for-one-role.json",
+      "added_at": "2026-10-24T00:00:00.000Z"
+    },
+    {
+      "type": "use-case",
+      "slug": "screen-event-guest-requests",
+      "title": "Screen Event Guest Requests",
+      "category": "Client Services",
+      "summary": "Screen incoming guest and attendee requests against your event rules, then draft the reply for the organiser to approve.",
+      "bots": [
+        "event-guest-screener",
+        "reply-desk"
+      ],
+      "url": "https://moneywithai.net/use-cases/screen-event-guest-requests/",
+      "detail_url": "https://moneywithai.net/api/v1/use-cases/screen-event-guest-requests.json",
       "added_at": "2026-10-24T00:00:00.000Z"
     },
     {

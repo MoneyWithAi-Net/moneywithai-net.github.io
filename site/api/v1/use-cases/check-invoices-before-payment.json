@@ -1,0 +1,105 @@
+{
+  "type": "use-case",
+  "slug": "check-invoices-before-payment",
+  "title": "Check Supplier Invoices Before They Are Paid",
+  "category": "Finance",
+  "category_slug": "finance",
+  "money_model": "Save costs",
+  "difficulty": "Beginner",
+  "summary": "Read each supplier invoice, check the key fields and log only the validated ones, so payments run on clean data.",
+  "money_potential": {
+    "tier": 1,
+    "symbol": "$",
+    "label": "Low",
+    "basis": "Mainly saves money by catching errors and duplicates before payment.",
+    "claim_label": "E",
+    "note": "Value tiers are our rough estimates (labeled Estimate) of relative value to the business, each with its assumption. They are not promises, income claims or advice. Results depend on your market, offer and effort."
+  },
+  "how_it_makes_money": [
+    "Fewer duplicate or wrong payments.",
+    "Less time spent keying invoices by hand."
+  ],
+  "who_its_for": [
+    "Small businesses that pay suppliers from invoices."
+  ],
+  "stack": [
+    {
+      "bot": "invoice-ocr-checker",
+      "name": "Invoice OCR Checker",
+      "role": "Reads invoice PDFs, checks the fields and logs validated invoices to Google Sheets.",
+      "creator": "Dhrumil Patel",
+      "tools": [
+        "n8n",
+        "Google Sheets",
+        "OpenRouter"
+      ],
+      "url": "https://moneywithai.net/bots/invoice-ocr-checker/",
+      "official_share_url": null
+    }
+  ],
+  "tools": [
+    "n8n",
+    "Google Sheets",
+    "OpenRouter"
+  ],
+  "diagram": {
+    "engine": "Grok Bot",
+    "inputs": [
+      {
+        "label": "Supplier invoice PDFs",
+        "tool": "Google Drive"
+      },
+      {
+        "label": "Required fields",
+        "tool": null
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "by": "invoice-ocr-checker",
+        "name": "Invoice OCR Checker",
+        "does": "Reads invoices and checks the key fields",
+        "tools": [
+          "n8n",
+          "Google Sheets",
+          "OpenRouter"
+        ]
+      },
+      {
+        "order": 2,
+        "by": "you",
+        "name": "You",
+        "does": "Pay only the validated invoices",
+        "tools": []
+      }
+    ],
+    "outputs": [
+      "Validated invoices logged to Sheets",
+      "Fewer duplicate or wrong payments"
+    ]
+  },
+  "steps": [
+    "Connect the shared invoice folder or inbox.",
+    "Check the first ten invoices against the originals.",
+    "Pay only from the validated list; send the rest for review."
+  ],
+  "guardrails": [
+    "The checker never pays or changes a record.",
+    "Keep the originals for your records."
+  ],
+  "claims": [],
+  "latest_bot_added_at": "2026-10-25T06:00:00.000Z",
+  "featured": {
+    "rank": 225,
+    "score": 63,
+    "money": 13,
+    "profile": 20,
+    "visuals": 20,
+    "difficulty": 10,
+    "override": null,
+    "rules": "https://moneywithai.net/llms.txt"
+  },
+  "url": "https://moneywithai.net/use-cases/check-invoices-before-payment/",
+  "json_url": "https://moneywithai.net/api/v1/use-cases/check-invoices-before-payment.json"
+}

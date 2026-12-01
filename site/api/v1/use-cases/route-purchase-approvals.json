@@ -1,0 +1,111 @@
+{
+  "type": "use-case",
+  "slug": "route-purchase-approvals",
+  "title": "Route Purchase Approvals to the Right Person",
+  "category": "Finance",
+  "category_slug": "finance",
+  "money_model": "Save costs",
+  "difficulty": "Beginner",
+  "summary": "Send each invoice or purchase request to the approver set for its amount and category, so approvals stop waiting in one inbox.",
+  "money_potential": {
+    "tier": 1,
+    "symbol": "$",
+    "label": "Low",
+    "basis": "Mainly saves time and cuts late payments; no direct income.",
+    "claim_label": "E",
+    "note": "Value tiers are our rough estimates (labeled Estimate) of relative value to the business, each with its assumption. They are not promises, income claims or advice. Results depend on your market, offer and effort."
+  },
+  "how_it_makes_money": [
+    "Approvals move faster, with fewer late payments.",
+    "The owner sees one list of pending approvals."
+  ],
+  "who_its_for": [
+    "Small businesses where several people approve spending."
+  ],
+  "stack": [
+    {
+      "bot": "invoice-approval-router",
+      "name": "Invoice Approval Router",
+      "role": "Routes invoices and purchase requests to the right approver.",
+      "creator": "Billy Christi",
+      "tools": [
+        "n8n",
+        "Gmail",
+        "Google Drive",
+        "Google Sheets",
+        "OpenAI"
+      ],
+      "url": "https://moneywithai.net/bots/invoice-approval-router/",
+      "official_share_url": null
+    }
+  ],
+  "tools": [
+    "n8n",
+    "Gmail",
+    "Google Drive",
+    "Google Sheets",
+    "OpenAI"
+  ],
+  "diagram": {
+    "engine": "Grok Bot",
+    "inputs": [
+      {
+        "label": "Invoices and purchase requests",
+        "tool": "Email"
+      },
+      {
+        "label": "Approval rules",
+        "tool": null
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "by": "invoice-approval-router",
+        "name": "Invoice Approval Router",
+        "does": "Routes each request to the right approver",
+        "tools": [
+          "n8n",
+          "Gmail",
+          "Google Drive",
+          "Google Sheets",
+          "OpenAI"
+        ]
+      },
+      {
+        "order": 2,
+        "by": "you",
+        "name": "You",
+        "does": "Approve or decline the routed requests",
+        "tools": []
+      }
+    ],
+    "outputs": [
+      "Requests sent to the right approver",
+      "One list of pending approvals"
+    ]
+  },
+  "steps": [
+    "Write the approval rules: amount limits and categories.",
+    "Test the router on three past invoices.",
+    "Switch it on for live requests once routing matches your rules."
+  ],
+  "guardrails": [
+    "The router never approves or pays.",
+    "Review the rules each quarter."
+  ],
+  "claims": [],
+  "latest_bot_added_at": "2026-10-25T06:00:00.000Z",
+  "featured": {
+    "rank": 227,
+    "score": 63,
+    "money": 13,
+    "profile": 20,
+    "visuals": 20,
+    "difficulty": 10,
+    "override": null,
+    "rules": "https://moneywithai.net/llms.txt"
+  },
+  "url": "https://moneywithai.net/use-cases/route-purchase-approvals/",
+  "json_url": "https://moneywithai.net/api/v1/use-cases/route-purchase-approvals.json"
+}
