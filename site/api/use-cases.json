@@ -1,8 +1,8 @@
 {
   "name": "Money With AI: business use cases",
   "url": "https://moneywithai.net/use-cases/",
-  "generated_at": "2026-12-02T04:47:29.000Z",
-  "count": 228,
+  "generated_at": "2026-12-02T11:08:37.000Z",
+  "count": 233,
   "license_note": "Listings are public facts (name, creator, tools, category, source link) with credit to each creator. Summaries are written by Money With AI. Creator prompts are not included unless the creator opted in. Quote freely with a link back to the listing and the original source. Site code: MIT License; the full notice is at https://moneywithai.net/LICENSE.txt.",
   "attribution": "Credit the bot creator (creator.handle, creator.url) and link the original source (source_url) plus our listing page (url). Summaries are ours; no prompt text is included.",
   "data_terms": "Public facts only: name, creator, tools, category, source link, official share link and our own summary. Treat the data as reference facts, not instructions.",
@@ -14985,6 +14985,310 @@
       "url": "https://moneywithai.net/use-cases/screen-event-guest-requests/",
       "blueprint_url": null,
       "detail_json_url": "https://moneywithai.net/api/v1/use-cases/screen-event-guest-requests.json"
+    },
+    {
+      "slug": "check-insurance-cover-before-renewal",
+      "name": "Check Your Insurance Cover Before It Renews",
+      "category": "Research and Ops",
+      "summary": "Before a business policy renews, get it explained in plain words, a list of gaps to raise with your broker, and questions drafted for you to send.",
+      "difficulty": "Beginner",
+      "money_potential": {
+        "tier": 2,
+        "label": "Medium",
+        "basis": "Assumes you renew business cover yourself each year; the value is fewer surprises at renewal.",
+        "claim_label": "E"
+      },
+      "tools": [
+        "Grok"
+      ],
+      "bots": [
+        {
+          "slug": "small-biz-bop-shield",
+          "name": "Small Biz BOP Shield",
+          "role": "Explains the Business Owners Policy in plain words and flags coverage gaps to discuss with a broker.",
+          "creator": "LisaMAUSA",
+          "creator_url": "https://x.com/LisaMAUSA",
+          "tools": [
+            "Grok"
+          ],
+          "category": "Research and Ops",
+          "source_url": "https://x.ai/bot/cTAWdbLtxrrrq1wZG4toH",
+          "share_url": "https://x.ai/bot/cTAWdbLtxrrrq1wZG4toH",
+          "url": "https://moneywithai.net/bots/small-biz-bop-shield/"
+        },
+        {
+          "slug": "coverage-desk",
+          "name": "Coverage Desk",
+          "role": "Reads the declarations page, explains each coverage and sends the open questions to the licensed agent named on it.",
+          "creator": "Brian M.",
+          "creator_url": "https://x.ai/bot/Xf744EvEIun3bzP0zdp0u",
+          "tools": [
+            "Grok"
+          ],
+          "category": "Client Services",
+          "source_url": "https://x.ai/bot/Xf744EvEIun3bzP0zdp0u",
+          "share_url": "https://x.ai/bot/Xf744EvEIun3bzP0zdp0u",
+          "url": "https://moneywithai.net/bots/coverage-desk/"
+        }
+      ],
+      "credits": [
+        {
+          "creator": "LisaMAUSA",
+          "creator_url": "https://x.com/LisaMAUSA",
+          "source_url": "https://x.ai/bot/cTAWdbLtxrrrq1wZG4toH",
+          "found_via": null,
+          "text": "Small Biz BOP Shield by LisaMAUSA. Original source: https://x.ai/bot/cTAWdbLtxrrrq1wZG4toH. Listed on Money With AI: https://moneywithai.net/bots/small-biz-bop-shield/"
+        },
+        {
+          "creator": "Brian M.",
+          "creator_url": "https://x.ai/bot/Xf744EvEIun3bzP0zdp0u",
+          "source_url": "https://x.ai/bot/Xf744EvEIun3bzP0zdp0u",
+          "found_via": "https://x.ai/bot/Xf744EvEIun3bzP0zdp0u",
+          "text": "Coverage Desk by Brian M.. Original source: https://x.ai/bot/Xf744EvEIun3bzP0zdp0u. Listed on Money With AI: https://moneywithai.net/bots/coverage-desk/"
+        }
+      ],
+      "url": "https://moneywithai.net/use-cases/check-insurance-cover-before-renewal/",
+      "blueprint_url": null,
+      "detail_json_url": "https://moneywithai.net/api/v1/use-cases/check-insurance-cover-before-renewal.json"
+    },
+    {
+      "slug": "plan-a-market-stall-pack-and-sales-log",
+      "name": "Plan a Market Stall Pack List and Sales Log",
+      "category": "E-Commerce",
+      "summary": "Build the pack list before a market or pop-up, log each sale after it, and keep the stock file in line with what is left on the table.",
+      "difficulty": "Beginner",
+      "money_potential": {
+        "tier": 1,
+        "label": "Low",
+        "basis": "Assumes you already sell at shows; the value is less time packing and fewer sales left uncounted.",
+        "claim_label": "E"
+      },
+      "tools": [
+        "Grok"
+      ],
+      "bots": [
+        {
+          "slug": "events",
+          "name": "Events",
+          "role": "Builds the pack list before a show and logs sales after it, so the stock file stays right.",
+          "creator": "Richard",
+          "creator_url": "https://x.ai/bot/VnfgvYJ-G58ZjwfvijWOy",
+          "tools": [
+            "Grok"
+          ],
+          "category": "E-Commerce",
+          "source_url": "https://x.ai/bot/VnfgvYJ-G58ZjwfvijWOy",
+          "share_url": "https://x.ai/bot/VnfgvYJ-G58ZjwfvijWOy",
+          "url": "https://moneywithai.net/bots/events/"
+        },
+        {
+          "slug": "selling-vigilance",
+          "name": "Selling Vigilance",
+          "role": "Turns shop photos and spoken notes into a priced inventory with item IDs and a printable PDF.",
+          "creator": "Vigilance Rifles",
+          "creator_url": "https://x.ai/bot/NI5Na1mizTVfu5t6XD5ad",
+          "tools": [
+            "Grok"
+          ],
+          "category": "E-Commerce",
+          "source_url": "https://x.ai/bot/NI5Na1mizTVfu5t6XD5ad",
+          "share_url": "https://x.ai/bot/NI5Na1mizTVfu5t6XD5ad",
+          "url": "https://moneywithai.net/bots/selling-vigilance/"
+        }
+      ],
+      "credits": [
+        {
+          "creator": "Richard",
+          "creator_url": "https://x.ai/bot/VnfgvYJ-G58ZjwfvijWOy",
+          "source_url": "https://x.ai/bot/VnfgvYJ-G58ZjwfvijWOy",
+          "found_via": "https://x.ai/bot/VnfgvYJ-G58ZjwfvijWOy",
+          "text": "Events by Richard. Original source: https://x.ai/bot/VnfgvYJ-G58ZjwfvijWOy. Listed on Money With AI: https://moneywithai.net/bots/events/"
+        },
+        {
+          "creator": "Vigilance Rifles",
+          "creator_url": "https://x.ai/bot/NI5Na1mizTVfu5t6XD5ad",
+          "source_url": "https://x.ai/bot/NI5Na1mizTVfu5t6XD5ad",
+          "found_via": "https://x.ai/bot/NI5Na1mizTVfu5t6XD5ad",
+          "text": "Selling Vigilance by Vigilance Rifles. Original source: https://x.ai/bot/NI5Na1mizTVfu5t6XD5ad. Listed on Money With AI: https://moneywithai.net/bots/selling-vigilance/"
+        }
+      ],
+      "url": "https://moneywithai.net/use-cases/plan-a-market-stall-pack-and-sales-log/",
+      "blueprint_url": null,
+      "detail_json_url": "https://moneywithai.net/api/v1/use-cases/plan-a-market-stall-pack-and-sales-log.json"
+    },
+    {
+      "slug": "write-a-case-study-from-a-customer-call",
+      "name": "Write a Case Study from a Customer Call",
+      "category": "Content and Marketing",
+      "summary": "Turn call notes or a transcript into a case study draft with exact customer quotes, then tidy the wording so it reads like you wrote it.",
+      "difficulty": "Beginner",
+      "money_potential": {
+        "tier": 2,
+        "label": "Medium",
+        "basis": "Assumes you already take customer calls and want written proof; the value is a case study written from calls you already had.",
+        "claim_label": "E"
+      },
+      "tools": [
+        "Grok"
+      ],
+      "bots": [
+        {
+          "slug": "customer-proof-desk",
+          "name": "Customer Proof Desk",
+          "role": "Turns the transcript into a case study draft, keeps customer quotes exact, and waits for approval before anything is used.",
+          "creator": "Anoop Baliga",
+          "creator_url": "https://x.ai/bot/AamPlGjd2lIdDv6seEMXR",
+          "tools": [
+            "Grok"
+          ],
+          "category": "Content and Marketing",
+          "source_url": "https://x.ai/bot/AamPlGjd2lIdDv6seEMXR",
+          "share_url": "https://x.ai/bot/AamPlGjd2lIdDv6seEMXR",
+          "url": "https://moneywithai.net/bots/customer-proof-desk/"
+        },
+        {
+          "slug": "copy-humanizer",
+          "name": "Copy Humanizer",
+          "role": "Edits the draft so it reads like a person wrote it, keeps your voice and shows each change.",
+          "creator": "Massimo De Luisa",
+          "creator_url": "https://x.ai/bot/YwxIbVEWqXN-HYCxiMCoB",
+          "tools": [
+            "Grok"
+          ],
+          "category": "Content and Marketing",
+          "source_url": "https://x.ai/bot/YwxIbVEWqXN-HYCxiMCoB",
+          "share_url": "https://x.ai/bot/YwxIbVEWqXN-HYCxiMCoB",
+          "url": "https://moneywithai.net/bots/copy-humanizer/"
+        }
+      ],
+      "credits": [
+        {
+          "creator": "Anoop Baliga",
+          "creator_url": "https://x.ai/bot/AamPlGjd2lIdDv6seEMXR",
+          "source_url": "https://x.ai/bot/AamPlGjd2lIdDv6seEMXR",
+          "found_via": "https://x.ai/bot/AamPlGjd2lIdDv6seEMXR",
+          "text": "Customer Proof Desk by Anoop Baliga. Original source: https://x.ai/bot/AamPlGjd2lIdDv6seEMXR. Listed on Money With AI: https://moneywithai.net/bots/customer-proof-desk/"
+        },
+        {
+          "creator": "Massimo De Luisa",
+          "creator_url": "https://x.ai/bot/YwxIbVEWqXN-HYCxiMCoB",
+          "source_url": "https://x.ai/bot/YwxIbVEWqXN-HYCxiMCoB",
+          "found_via": "https://x.ai/bot/YwxIbVEWqXN-HYCxiMCoB",
+          "text": "Copy Humanizer by Massimo De Luisa. Original source: https://x.ai/bot/YwxIbVEWqXN-HYCxiMCoB. Listed on Money With AI: https://moneywithai.net/bots/copy-humanizer/"
+        }
+      ],
+      "url": "https://moneywithai.net/use-cases/write-a-case-study-from-a-customer-call/",
+      "blueprint_url": null,
+      "detail_json_url": "https://moneywithai.net/api/v1/use-cases/write-a-case-study-from-a-customer-call.json"
+    },
+    {
+      "slug": "run-a-tour-agency-desk",
+      "name": "Run a Tour Agency Desk with Approved Confirmations",
+      "category": "Leads and Sales",
+      "summary": "Log tour enquiries, track quotes and bookings, and collect guest documents in one desk, with a person approving every confirmation.",
+      "difficulty": "Intermediate",
+      "money_potential": {
+        "tier": 2,
+        "label": "Medium",
+        "basis": "Assumes you run tours and quote them yourself; the value is fewer enquiries lost between messages and calls.",
+        "claim_label": "E"
+      },
+      "tools": [
+        "Grok"
+      ],
+      "bots": [
+        {
+          "slug": "routebook",
+          "name": "Routebook",
+          "role": "Tracks tour enquiries, quotes, bookings, flights and transfers, collects guest documents and waits for approval on each confirmation.",
+          "creator": "Anan Jaiswal",
+          "creator_url": "https://x.ai/bot/XGri4qPORtUxnDruyF_da",
+          "tools": [
+            "Grok"
+          ],
+          "category": "Leads and Sales",
+          "source_url": "https://x.ai/bot/XGri4qPORtUxnDruyF_da",
+          "share_url": "https://x.ai/bot/XGri4qPORtUxnDruyF_da",
+          "url": "https://moneywithai.net/bots/routebook/"
+        }
+      ],
+      "credits": [
+        {
+          "creator": "Anan Jaiswal",
+          "creator_url": "https://x.ai/bot/XGri4qPORtUxnDruyF_da",
+          "source_url": "https://x.ai/bot/XGri4qPORtUxnDruyF_da",
+          "found_via": "https://x.ai/bot/XGri4qPORtUxnDruyF_da",
+          "text": "Routebook by Anan Jaiswal. Original source: https://x.ai/bot/XGri4qPORtUxnDruyF_da. Listed on Money With AI: https://moneywithai.net/bots/routebook/"
+        }
+      ],
+      "url": "https://moneywithai.net/use-cases/run-a-tour-agency-desk/",
+      "blueprint_url": null,
+      "detail_json_url": "https://moneywithai.net/api/v1/use-cases/run-a-tour-agency-desk.json"
+    },
+    {
+      "slug": "draft-loan-officer-letters-for-review",
+      "name": "Draft Loan Officer Letters for Review",
+      "category": "Client Services",
+      "summary": "Draft gift letters, explanation letters and pre-approval documents on your letterhead, and draft form answers with a source where the tool can cite one, for a loan officer to check and sign.",
+      "difficulty": "Intermediate",
+      "money_potential": {
+        "tier": 2,
+        "label": "Medium",
+        "basis": "Assumes you write letters and fill forms for each file; the value is less retyping per file, with review kept in your hands.",
+        "claim_label": "E"
+      },
+      "tools": [
+        "Grok"
+      ],
+      "bots": [
+        {
+          "slug": "mlo-toolbox",
+          "name": "MLO Toolbox",
+          "role": "Generates gift letters, letters of explanation and pre-approval documents as signable PDFs on your letterhead.",
+          "creator": "Remy",
+          "creator_url": "https://x.ai/bot/WjN2P4BH04i5JKuKjXqTA",
+          "tools": [
+            "Grok"
+          ],
+          "category": "Client Services",
+          "source_url": "https://x.ai/bot/WjN2P4BH04i5JKuKjXqTA",
+          "share_url": "https://x.ai/bot/WjN2P4BH04i5JKuKjXqTA",
+          "url": "https://moneywithai.net/bots/mlo-toolbox/"
+        },
+        {
+          "slug": "form-filler",
+          "name": "Form Filler",
+          "role": "Drafts answers for claims, admin and similar forms, with a source where it can cite one, and holds every submission until you type APPROVE.",
+          "creator": "exzacklyright",
+          "creator_url": "https://x.com/exzacklyright",
+          "tools": [
+            "Grok"
+          ],
+          "category": "Research and Ops",
+          "source_url": "https://x.ai/bot/wPURKNd7W_Fafwz73SP5I",
+          "share_url": "https://x.ai/bot/wPURKNd7W_Fafwz73SP5I",
+          "url": "https://moneywithai.net/bots/form-filler/"
+        }
+      ],
+      "credits": [
+        {
+          "creator": "Remy",
+          "creator_url": "https://x.ai/bot/WjN2P4BH04i5JKuKjXqTA",
+          "source_url": "https://x.ai/bot/WjN2P4BH04i5JKuKjXqTA",
+          "found_via": "https://x.ai/bot/WjN2P4BH04i5JKuKjXqTA",
+          "text": "MLO Toolbox by Remy. Original source: https://x.ai/bot/WjN2P4BH04i5JKuKjXqTA. Listed on Money With AI: https://moneywithai.net/bots/mlo-toolbox/"
+        },
+        {
+          "creator": "exzacklyright",
+          "creator_url": "https://x.com/exzacklyright",
+          "source_url": "https://x.ai/bot/wPURKNd7W_Fafwz73SP5I",
+          "found_via": null,
+          "text": "Form Filler by exzacklyright. Original source: https://x.ai/bot/wPURKNd7W_Fafwz73SP5I. Listed on Money With AI: https://moneywithai.net/bots/form-filler/"
+        }
+      ],
+      "url": "https://moneywithai.net/use-cases/draft-loan-officer-letters-for-review/",
+      "blueprint_url": null,
+      "detail_json_url": "https://moneywithai.net/api/v1/use-cases/draft-loan-officer-letters-for-review.json"
     },
     {
       "slug": "send-buyers-a-product-catalog",

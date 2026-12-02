@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T04:47:29.000Z",
+  "generated_at": "2026-12-02T11:08:37.000Z",
   "api_version": "v1",
   "schema_revision": 2,
   "status_url": "https://moneywithai.net/api/v1/status.json",
@@ -9,7 +9,7 @@
       "slug": "leads-and-sales",
       "label": "Leads and Sales",
       "bots": 125,
-      "use_cases": 44,
+      "use_cases": 45,
       "sub_use_cases": [
         {
           "slug": "local-seo-prospect-lists",
@@ -83,7 +83,7 @@
       "slug": "content-and-marketing",
       "label": "Content and Marketing",
       "bots": 171,
-      "use_cases": 48,
+      "use_cases": 49,
       "sub_use_cases": [
         {
           "slug": "x-posting",
@@ -167,7 +167,7 @@
       "slug": "e-commerce",
       "label": "E-Commerce",
       "bots": 37,
-      "use_cases": 24,
+      "use_cases": 25,
       "sub_use_cases": [
         {
           "slug": "store-operations",
@@ -201,7 +201,7 @@
       "slug": "client-services",
       "label": "Client Services",
       "bots": 42,
-      "use_cases": 27,
+      "use_cases": 28,
       "sub_use_cases": [
         {
           "slug": "client-confirmations",
@@ -323,7 +323,7 @@
       "slug": "research-and-ops",
       "label": "Research and Ops",
       "bots": 247,
-      "use_cases": 40,
+      "use_cases": 41,
       "sub_use_cases": [
         {
           "slug": "competitor-intel",

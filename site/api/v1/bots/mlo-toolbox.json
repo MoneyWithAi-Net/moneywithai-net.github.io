@@ -24,15 +24,17 @@
   "last_checked": "2026-10-31",
   "url": "https://moneywithai.net/bots/mlo-toolbox/",
   "json_url": "https://moneywithai.net/api/v1/bots/mlo-toolbox.json",
-  "use_cases": [],
+  "use_cases": [
+    "https://moneywithai.net/use-cases/draft-loan-officer-letters-for-review/"
+  ],
   "added_at": "2026-10-31T16:00:00.000Z",
   "featured": {
-    "rank": 563,
-    "score": 40,
-    "money": 0,
+    "rank": 222,
+    "score": 83,
+    "money": 27,
     "profile": 30,
-    "visuals": 10,
-    "difficulty": 0,
+    "visuals": 20,
+    "difficulty": 6,
     "override": null,
     "rules": "https://moneywithai.net/llms.txt"
   }

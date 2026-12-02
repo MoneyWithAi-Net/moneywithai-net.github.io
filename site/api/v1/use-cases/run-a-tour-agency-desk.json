@@ -1,0 +1,97 @@
+{
+  "type": "use-case",
+  "slug": "run-a-tour-agency-desk",
+  "title": "Run a Tour Agency Desk with Approved Confirmations",
+  "category": "Leads and Sales",
+  "category_slug": "leads-and-sales",
+  "money_model": "Grow sales",
+  "difficulty": "Intermediate",
+  "summary": "Log tour enquiries, track quotes and bookings, and collect guest documents in one desk, with a person approving every confirmation.",
+  "money_potential": {
+    "tier": 2,
+    "symbol": "$$",
+    "label": "Medium",
+    "basis": "Assumes you run tours and quote them yourself; the value is fewer enquiries lost between messages and calls.",
+    "claim_label": "E",
+    "note": "Value tiers are our rough estimates (labeled Estimate) of relative value to the business, each with its assumption. They are not promises, income claims or advice. Results depend on your market, offer and effort."
+  },
+  "how_it_makes_money": [
+    "Enquiries and quotes are tracked in one place, not across inboxes.",
+    "Confirmations go out only after a person has checked them."
+  ],
+  "who_its_for": [
+    "Small travel agencies that run group or private tours.",
+    "Tour operators and destination companies taking bookings."
+  ],
+  "stack": [
+    {
+      "bot": "routebook",
+      "name": "Routebook",
+      "role": "Tracks tour enquiries, quotes, bookings, flights and transfers, collects guest documents and waits for approval on each confirmation.",
+      "creator": "Anan Jaiswal",
+      "tools": [
+        "Grok"
+      ],
+      "url": "https://moneywithai.net/bots/routebook/",
+      "official_share_url": "https://x.ai/bot/XGri4qPORtUxnDruyF_da"
+    }
+  ],
+  "tools": [
+    "Grok"
+  ],
+  "diagram": {
+    "engine": "Grok Bot",
+    "inputs": [
+      {
+        "label": "Tour enquiry and rate sheet",
+        "tool": null
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "by": "routebook",
+        "name": "Routebook",
+        "does": "Tracks the lead, the quote and the booking",
+        "tools": [
+          "Grok"
+        ]
+      },
+      {
+        "order": 2,
+        "by": "you",
+        "name": "You",
+        "does": "Approves each confirmation before it is sent",
+        "tools": []
+      }
+    ],
+    "outputs": [
+      "A quote and booking status list",
+      "Confirmed bookings"
+    ]
+  },
+  "steps": [
+    "Log each tour enquiry with dates, party size and budget.",
+    "Track each quote and its status until it is accepted or closed.",
+    "Collect the guest documents the trip needs.",
+    "Approve each booking confirmation yourself before it is sent."
+  ],
+  "guardrails": [
+    "A person approves every confirmation before it is sent.",
+    "Keep guest documents only where your agency already holds them and where your data rules allow."
+  ],
+  "claims": [],
+  "latest_bot_added_at": "2026-10-31T17:00:00.000Z",
+  "featured": {
+    "rank": 167,
+    "score": 73,
+    "money": 27,
+    "profile": 20,
+    "visuals": 20,
+    "difficulty": 6,
+    "override": null,
+    "rules": "https://moneywithai.net/llms.txt"
+  },
+  "url": "https://moneywithai.net/use-cases/run-a-tour-agency-desk/",
+  "json_url": "https://moneywithai.net/api/v1/use-cases/run-a-tour-agency-desk.json"
+}

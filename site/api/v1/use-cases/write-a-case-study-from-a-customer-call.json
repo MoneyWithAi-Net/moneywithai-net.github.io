@@ -1,0 +1,117 @@
+{
+  "type": "use-case",
+  "slug": "write-a-case-study-from-a-customer-call",
+  "title": "Write a Case Study from a Customer Call",
+  "category": "Content and Marketing",
+  "category_slug": "content-and-marketing",
+  "money_model": "Grow sales",
+  "difficulty": "Beginner",
+  "summary": "Turn call notes or a transcript into a case study draft with exact customer quotes, then tidy the wording so it reads like you wrote it.",
+  "money_potential": {
+    "tier": 2,
+    "symbol": "$$",
+    "label": "Medium",
+    "basis": "Assumes you already take customer calls and want written proof; the value is a case study written from calls you already had.",
+    "claim_label": "E",
+    "note": "Value tiers are our rough estimates (labeled Estimate) of relative value to the business, each with its assumption. They are not promises, income claims or advice. Results depend on your market, offer and effort."
+  },
+  "how_it_makes_money": [
+    "A case study comes from a call you already had.",
+    "Quotes are kept exact and approved before anything is published."
+  ],
+  "who_its_for": [
+    "Service firms that finish work for customers who agree to be featured.",
+    "Consultants and agencies with call notes but no written case studies."
+  ],
+  "stack": [
+    {
+      "bot": "customer-proof-desk",
+      "name": "Customer Proof Desk",
+      "role": "Turns the transcript into a case study draft, keeps customer quotes exact, and waits for approval before anything is used.",
+      "creator": "Anoop Baliga",
+      "tools": [
+        "Grok"
+      ],
+      "url": "https://moneywithai.net/bots/customer-proof-desk/",
+      "official_share_url": "https://x.ai/bot/AamPlGjd2lIdDv6seEMXR"
+    },
+    {
+      "bot": "copy-humanizer",
+      "name": "Copy Humanizer",
+      "role": "Edits the draft so it reads like a person wrote it, keeps your voice and shows each change.",
+      "creator": "Massimo De Luisa",
+      "tools": [
+        "Grok"
+      ],
+      "url": "https://moneywithai.net/bots/copy-humanizer/",
+      "official_share_url": "https://x.ai/bot/YwxIbVEWqXN-HYCxiMCoB"
+    }
+  ],
+  "tools": [
+    "Grok"
+  ],
+  "diagram": {
+    "engine": "Grok Bot",
+    "inputs": [
+      {
+        "label": "Call notes or a transcript",
+        "tool": null
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "by": "customer-proof-desk",
+        "name": "Customer Proof Desk",
+        "does": "Drafts the case study with exact quotes",
+        "tools": [
+          "Grok"
+        ]
+      },
+      {
+        "order": 2,
+        "by": "copy-humanizer",
+        "name": "Copy Humanizer",
+        "does": "Edits the wording and shows each change",
+        "tools": [
+          "Grok"
+        ]
+      },
+      {
+        "order": 3,
+        "by": "you",
+        "name": "You",
+        "does": "Checks the quotes, gets approval and publishes",
+        "tools": []
+      }
+    ],
+    "outputs": [
+      "A case study draft",
+      "A change list for the edit"
+    ]
+  },
+  "steps": [
+    "Paste the call notes or transcript from a customer who agreed to be featured.",
+    "Check every quote against the transcript.",
+    "Review the copy edit, change by change.",
+    "Ask the customer to approve the final quotes before you publish."
+  ],
+  "guardrails": [
+    "Every quote is approved by the customer before it is published.",
+    "Quotes stay exact, and the bots publish nothing."
+  ],
+  "claims": [],
+  "latest_bot_added_at": "2026-10-31T16:00:00.000Z",
+  "featured": {
+    "rank": 88,
+    "score": 83,
+    "money": 27,
+    "profile": 26,
+    "visuals": 20,
+    "difficulty": 10,
+    "override": null,
+    "rules": "https://moneywithai.net/llms.txt"
+  },
+  "url": "https://moneywithai.net/use-cases/write-a-case-study-from-a-customer-call/",
+  "json_url": "https://moneywithai.net/api/v1/use-cases/write-a-case-study-from-a-customer-call.json"
+}

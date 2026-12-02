@@ -1,0 +1,117 @@
+{
+  "type": "use-case",
+  "slug": "plan-a-market-stall-pack-and-sales-log",
+  "title": "Plan a Market Stall Pack List and Sales Log",
+  "category": "E-Commerce",
+  "category_slug": "e-commerce",
+  "money_model": "Save costs",
+  "difficulty": "Beginner",
+  "summary": "Build the pack list before a market or pop-up, log each sale after it, and keep the stock file in line with what is left on the table.",
+  "money_potential": {
+    "tier": 1,
+    "symbol": "$",
+    "label": "Low",
+    "basis": "Assumes you already sell at shows; the value is less time packing and fewer sales left uncounted.",
+    "claim_label": "E",
+    "note": "Value tiers are our rough estimates (labeled Estimate) of relative value to the business, each with its assumption. They are not promises, income claims or advice. Results depend on your market, offer and effort."
+  },
+  "how_it_makes_money": [
+    "You pack from a list, not from memory.",
+    "The bots help keep stock counts in line with sales after each show."
+  ],
+  "who_its_for": [
+    "Makers and craft sellers at markets, fairs and pop-ups.",
+    "Small brands that restock between events."
+  ],
+  "stack": [
+    {
+      "bot": "events",
+      "name": "Events",
+      "role": "Builds the pack list before a show and logs sales after it, so the stock file stays right.",
+      "creator": "Richard",
+      "tools": [
+        "Grok"
+      ],
+      "url": "https://moneywithai.net/bots/events/",
+      "official_share_url": "https://x.ai/bot/VnfgvYJ-G58ZjwfvijWOy"
+    },
+    {
+      "bot": "selling-vigilance",
+      "name": "Selling Vigilance",
+      "role": "Turns shop photos and spoken notes into a priced inventory with item IDs and a printable PDF.",
+      "creator": "Vigilance Rifles",
+      "tools": [
+        "Grok"
+      ],
+      "url": "https://moneywithai.net/bots/selling-vigilance/",
+      "official_share_url": "https://x.ai/bot/NI5Na1mizTVfu5t6XD5ad"
+    }
+  ],
+  "tools": [
+    "Grok"
+  ],
+  "diagram": {
+    "engine": "Grok Bot",
+    "inputs": [
+      {
+        "label": "Stock photos and show date",
+        "tool": null
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "by": "selling-vigilance",
+        "name": "Selling Vigilance",
+        "does": "Builds a priced inventory with item IDs",
+        "tools": [
+          "Grok"
+        ]
+      },
+      {
+        "order": 2,
+        "by": "events",
+        "name": "Events",
+        "does": "Builds the pack list and logs sales after the show",
+        "tools": [
+          "Grok"
+        ]
+      },
+      {
+        "order": 3,
+        "by": "you",
+        "name": "You",
+        "does": "Checks each count against the cash box and what is left",
+        "tools": []
+      }
+    ],
+    "outputs": [
+      "A pack list for the show",
+      "An updated stock file"
+    ]
+  },
+  "steps": [
+    "Photograph or list the stock you are taking to the show.",
+    "Check the pack list the bot builds before you load the car.",
+    "Log each sale at the end of the day.",
+    "Check the stock file against the cash box and what is left."
+  ],
+  "guardrails": [
+    "You check every count against what you packed and sold.",
+    "The bots record and draft; you make each sale and post."
+  ],
+  "claims": [],
+  "latest_bot_added_at": "2026-10-31T17:00:00.000Z",
+  "featured": {
+    "rank": 190,
+    "score": 69,
+    "money": 13,
+    "profile": 26,
+    "visuals": 20,
+    "difficulty": 10,
+    "override": null,
+    "rules": "https://moneywithai.net/llms.txt"
+  },
+  "url": "https://moneywithai.net/use-cases/plan-a-market-stall-pack-and-sales-log/",
+  "json_url": "https://moneywithai.net/api/v1/use-cases/plan-a-market-stall-pack-and-sales-log.json"
+}

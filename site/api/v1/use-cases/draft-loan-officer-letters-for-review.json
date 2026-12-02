@@ -1,0 +1,121 @@
+{
+  "type": "use-case",
+  "slug": "draft-loan-officer-letters-for-review",
+  "title": "Draft Loan Officer Letters for Review",
+  "category": "Client Services",
+  "category_slug": "client-services",
+  "money_model": "Save costs",
+  "difficulty": "Intermediate",
+  "summary": "Draft gift letters, explanation letters and pre-approval documents on your letterhead, and draft form answers with a source where the tool can cite one, for a loan officer to check and sign.",
+  "money_potential": {
+    "tier": 2,
+    "symbol": "$$",
+    "label": "Medium",
+    "basis": "Assumes you write letters and fill forms for each file; the value is less retyping per file, with review kept in your hands.",
+    "claim_label": "E",
+    "note": "Value tiers are our rough estimates (labeled Estimate) of relative value to the business, each with its assumption. They are not promises, income claims or advice. Results depend on your market, offer and effort."
+  },
+  "how_it_makes_money": [
+    "Letters come off the page from file facts, not retyped each time.",
+    "You check and sign each letter, so the file stays yours."
+  ],
+  "who_its_for": [
+    "Mortgage loan officers and brokers who write letters for each file.",
+    "Loan processors who fill admin and claims-style forms."
+  ],
+  "stack": [
+    {
+      "bot": "mlo-toolbox",
+      "name": "MLO Toolbox",
+      "role": "Generates gift letters, letters of explanation and pre-approval documents as signable PDFs on your letterhead.",
+      "creator": "Remy",
+      "tools": [
+        "Grok"
+      ],
+      "url": "https://moneywithai.net/bots/mlo-toolbox/",
+      "official_share_url": "https://x.ai/bot/WjN2P4BH04i5JKuKjXqTA"
+    },
+    {
+      "bot": "form-filler",
+      "name": "Form Filler",
+      "role": "Drafts answers for claims, admin and similar forms, with a source where it can cite one, and holds every submission until you type APPROVE.",
+      "creator": "exzacklyright",
+      "tools": [
+        "Grok"
+      ],
+      "url": "https://moneywithai.net/bots/form-filler/",
+      "official_share_url": "https://x.ai/bot/wPURKNd7W_Fafwz73SP5I"
+    }
+  ],
+  "tools": [
+    "Grok"
+  ],
+  "diagram": {
+    "engine": "Grok Bot",
+    "inputs": [
+      {
+        "label": "File facts for each letter",
+        "tool": null
+      },
+      {
+        "label": "Claims, admin or similar form",
+        "tool": null
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "by": "mlo-toolbox",
+        "name": "MLO Toolbox",
+        "does": "Generates the signable letter PDF",
+        "tools": [
+          "Grok"
+        ]
+      },
+      {
+        "order": 2,
+        "by": "form-filler",
+        "name": "Form Filler",
+        "does": "Drafts answers, with a source where it can cite one",
+        "tools": [
+          "Grok"
+        ]
+      },
+      {
+        "order": 3,
+        "by": "you",
+        "name": "You",
+        "does": "Checks the file and the rules, then signs and sends",
+        "tools": []
+      }
+    ],
+    "outputs": [
+      "Letter drafts on your letterhead",
+      "Draft form with answers and sources where available"
+    ]
+  },
+  "steps": [
+    "Enter the file facts for each letter: names, amounts, dates and source.",
+    "Check the draft letter against the loan file and your lender rules.",
+    "Check the form type first; Form Filler is built for those forms. Draft it, then check each answer it cites.",
+    "Sign and send each letter yourself after review."
+  ],
+  "guardrails": [
+    "You check every letter and form against the file and the lender rules before anything is signed.",
+    "The bots make no lending decision, sign nothing and submit nothing; form-filler waits for APPROVE."
+  ],
+  "claims": [],
+  "latest_bot_added_at": "2026-11-07T10:00:00.000Z",
+  "featured": {
+    "rank": 103,
+    "score": 79,
+    "money": 27,
+    "profile": 26,
+    "visuals": 20,
+    "difficulty": 6,
+    "override": null,
+    "rules": "https://moneywithai.net/llms.txt"
+  },
+  "url": "https://moneywithai.net/use-cases/draft-loan-officer-letters-for-review/",
+  "json_url": "https://moneywithai.net/api/v1/use-cases/draft-loan-officer-letters-for-review.json"
+}

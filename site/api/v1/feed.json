@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-02T04:47:29.000Z",
+  "generated_at": "2026-12-02T11:08:37.000Z",
   "api_version": "v1",
   "schema_revision": 2,
   "status_url": "https://moneywithai.net/api/v1/status.json",
-  "count": 947,
+  "count": 952,
   "items": [
     {
       "type": "bot",
@@ -9896,6 +9896,20 @@
     },
     {
       "type": "use-case",
+      "slug": "check-insurance-cover-before-renewal",
+      "title": "Check Your Insurance Cover Before It Renews",
+      "category": "Research and Ops",
+      "summary": "Before a business policy renews, get it explained in plain words, a list of gaps to raise with your broker, and questions drafted for you to send.",
+      "bots": [
+        "small-biz-bop-shield",
+        "coverage-desk"
+      ],
+      "url": "https://moneywithai.net/use-cases/check-insurance-cover-before-renewal/",
+      "detail_url": "https://moneywithai.net/api/v1/use-cases/check-insurance-cover-before-renewal.json",
+      "added_at": "2026-10-24T00:00:00.000Z"
+    },
+    {
+      "type": "use-case",
       "slug": "check-invoices-before-payment",
       "title": "Check Supplier Invoices Before They Are Paid",
       "category": "Finance",
@@ -10203,6 +10217,20 @@
       ],
       "url": "https://moneywithai.net/use-cases/document-code-upgrades-for-insurance-supplements/",
       "detail_url": "https://moneywithai.net/api/v1/use-cases/document-code-upgrades-for-insurance-supplements.json",
+      "added_at": "2026-10-24T00:00:00.000Z"
+    },
+    {
+      "type": "use-case",
+      "slug": "draft-loan-officer-letters-for-review",
+      "title": "Draft Loan Officer Letters for Review",
+      "category": "Client Services",
+      "summary": "Draft gift letters, explanation letters and pre-approval documents on your letterhead, and draft form answers with a source where the tool can cite one, for a loan officer to check and sign.",
+      "bots": [
+        "mlo-toolbox",
+        "form-filler"
+      ],
+      "url": "https://moneywithai.net/use-cases/draft-loan-officer-letters-for-review/",
+      "detail_url": "https://moneywithai.net/api/v1/use-cases/draft-loan-officer-letters-for-review.json",
       "added_at": "2026-10-24T00:00:00.000Z"
     },
     {
@@ -11289,6 +11317,20 @@
     },
     {
       "type": "use-case",
+      "slug": "plan-a-market-stall-pack-and-sales-log",
+      "title": "Plan a Market Stall Pack List and Sales Log",
+      "category": "E-Commerce",
+      "summary": "Build the pack list before a market or pop-up, log each sale after it, and keep the stock file in line with what is left on the table.",
+      "bots": [
+        "events",
+        "selling-vigilance"
+      ],
+      "url": "https://moneywithai.net/use-cases/plan-a-market-stall-pack-and-sales-log/",
+      "detail_url": "https://moneywithai.net/api/v1/use-cases/plan-a-market-stall-pack-and-sales-log.json",
+      "added_at": "2026-10-24T00:00:00.000Z"
+    },
+    {
+      "type": "use-case",
       "slug": "plan-an-online-business-with-a-helper-crew",
       "title": "Plan an Online Business with a Helper Crew",
       "category": "Content and Marketing",
@@ -11720,6 +11762,19 @@
       ],
       "url": "https://moneywithai.net/use-cases/run-a-repair-and-parts-shop/",
       "detail_url": "https://moneywithai.net/api/v1/use-cases/run-a-repair-and-parts-shop.json",
+      "added_at": "2026-10-24T00:00:00.000Z"
+    },
+    {
+      "type": "use-case",
+      "slug": "run-a-tour-agency-desk",
+      "title": "Run a Tour Agency Desk with Approved Confirmations",
+      "category": "Leads and Sales",
+      "summary": "Log tour enquiries, track quotes and bookings, and collect guest documents in one desk, with a person approving every confirmation.",
+      "bots": [
+        "routebook"
+      ],
+      "url": "https://moneywithai.net/use-cases/run-a-tour-agency-desk/",
+      "detail_url": "https://moneywithai.net/api/v1/use-cases/run-a-tour-agency-desk.json",
       "added_at": "2026-10-24T00:00:00.000Z"
     },
     {
@@ -12714,6 +12769,20 @@
       ],
       "url": "https://moneywithai.net/use-cases/win-public-tenders/",
       "detail_url": "https://moneywithai.net/api/v1/use-cases/win-public-tenders.json",
+      "added_at": "2026-10-24T00:00:00.000Z"
+    },
+    {
+      "type": "use-case",
+      "slug": "write-a-case-study-from-a-customer-call",
+      "title": "Write a Case Study from a Customer Call",
+      "category": "Content and Marketing",
+      "summary": "Turn call notes or a transcript into a case study draft with exact customer quotes, then tidy the wording so it reads like you wrote it.",
+      "bots": [
+        "customer-proof-desk",
+        "copy-humanizer"
+      ],
+      "url": "https://moneywithai.net/use-cases/write-a-case-study-from-a-customer-call/",
+      "detail_url": "https://moneywithai.net/api/v1/use-cases/write-a-case-study-from-a-customer-call.json",
       "added_at": "2026-10-24T00:00:00.000Z"
     },
     {
