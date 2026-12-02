@@ -1,0 +1,39 @@
+{
+  "type": "bot",
+  "slug": "paste-ready",
+  "name": "Paste Ready",
+  "category": "Content and Marketing",
+  "sub_use_case": "Copy and creative",
+  "summary": "Turns one messy idea into a Grok Bot name, title and description, ready to paste into create, built around one job.",
+  "tools": [
+    "Grok"
+  ],
+  "creator": {
+    "handle": "Phantom Builds",
+    "url": "https://x.ai/bot/LrW8NQ19WViRSie4gj9hb"
+  },
+  "scouted_by": null,
+  "source": {
+    "kind": "web",
+    "url": "https://x.ai/bot/LrW8NQ19WViRSie4gj9hb"
+  },
+  "official_share_url": "https://x.ai/bot/LrW8NQ19WViRSie4gj9hb",
+  "found_via": "https://x.ai/bot/LrW8NQ19WViRSie4gj9hb",
+  "prompt_included": false,
+  "proof_level": "source_verified",
+  "last_checked": "2026-12-02",
+  "url": "https://moneywithai.net/bots/paste-ready/",
+  "json_url": "https://moneywithai.net/api/v1/bots/paste-ready.json",
+  "use_cases": [],
+  "added_at": "2026-12-02T14:30:00.000Z",
+  "featured": {
+    "rank": 594,
+    "score": 40,
+    "money": 0,
+    "profile": 30,
+    "visuals": 10,
+    "difficulty": 0,
+    "override": null,
+    "rules": "https://moneywithai.net/llms.txt"
+  }
+}

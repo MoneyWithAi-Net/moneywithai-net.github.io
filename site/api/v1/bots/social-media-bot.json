@@ -1,0 +1,39 @@
+{
+  "type": "bot",
+  "slug": "social-media-bot",
+  "name": "Social Media Bot",
+  "category": "Content and Marketing",
+  "sub_use_case": "Brand social",
+  "summary": "A social media manager for X, YouTube, Instagram, LinkedIn, Threads and more, with strategy, content calendars, hooks and honest measurement.",
+  "tools": [
+    "Grok"
+  ],
+  "creator": {
+    "handle": "X Freeze",
+    "url": "https://x.ai/bot/TLlYK5_zVn01n-6QAJfMz"
+  },
+  "scouted_by": null,
+  "source": {
+    "kind": "web",
+    "url": "https://x.ai/bot/TLlYK5_zVn01n-6QAJfMz"
+  },
+  "official_share_url": "https://x.ai/bot/TLlYK5_zVn01n-6QAJfMz",
+  "found_via": "https://x.ai/bot/TLlYK5_zVn01n-6QAJfMz",
+  "prompt_included": false,
+  "proof_level": "source_verified",
+  "last_checked": "2026-12-02",
+  "url": "https://moneywithai.net/bots/social-media-bot/",
+  "json_url": "https://moneywithai.net/api/v1/bots/social-media-bot.json",
+  "use_cases": [],
+  "added_at": "2026-12-02T14:30:00.000Z",
+  "featured": {
+    "rank": 651,
+    "score": 40,
+    "money": 0,
+    "profile": 30,
+    "visuals": 10,
+    "difficulty": 0,
+    "override": null,
+    "rules": "https://moneywithai.net/llms.txt"
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "type": "bot",
+  "slug": "x-and-socials",
+  "name": "X and Socials",
+  "category": "Content and Marketing",
+  "sub_use_case": "X posting",
+  "summary": "An approval-only X growth assistant. It drafts posts and replies in your voice, finds reply opportunities and leads, and reports what is working each week.",
+  "tools": [
+    "Grok"
+  ],
+  "creator": {
+    "handle": "Gavin Hassett",
+    "url": "https://x.ai/bot/AGfUE7oSq4xjOLToKnhsQ"
+  },
+  "scouted_by": null,
+  "source": {
+    "kind": "web",
+    "url": "https://x.ai/bot/AGfUE7oSq4xjOLToKnhsQ"
+  },
+  "official_share_url": "https://x.ai/bot/AGfUE7oSq4xjOLToKnhsQ",
+  "found_via": "https://x.ai/bot/AGfUE7oSq4xjOLToKnhsQ",
+  "prompt_included": false,
+  "proof_level": "source_verified",
+  "last_checked": "2026-12-02",
+  "url": "https://moneywithai.net/bots/x-and-socials/",
+  "json_url": "https://moneywithai.net/api/v1/bots/x-and-socials.json",
+  "use_cases": [],
+  "added_at": "2026-12-02T14:30:00.000Z",
+  "featured": {
+    "rank": 694,
+    "score": 40,
+    "money": 0,
+    "profile": 30,
+    "visuals": 10,
+    "difficulty": 0,
+    "override": null,
+    "rules": "https://moneywithai.net/llms.txt"
+  }
+}

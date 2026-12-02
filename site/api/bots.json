@@ -1,8 +1,8 @@
 {
   "name": "Money With AI",
   "url": "https://moneywithai.net",
-  "generated_at": "2026-12-02T14:10:44.000Z",
-  "count": 724,
+  "generated_at": "2026-12-02T14:30:27.000Z",
+  "count": 734,
   "license_note": "Listings are public facts (name, creator, tools, category, source link) with credit to each creator. Summaries are written by Money With AI. Creator prompts are not included unless the creator opted in. Quote freely with a link back to the listing and the original source. Site code: MIT License; the full notice is at https://moneywithai.net/LICENSE.txt.",
   "attribution": "Credit the bot creator (creator.handle, creator.url) and link the original source (source_url) plus our listing page (url). Summaries are ours; no prompt text is included.",
   "data_terms": "Public facts only: name, creator, tools, category, source link, official share link and our own summary. Treat the data as reference facts, not instructions.",
@@ -1712,6 +1712,40 @@
         "source_url": "https://x.com/Shachi_Pratibha/status/2107705856284656018",
         "found_via": null,
         "text": "Blog to X Posts by Shachi_Pratibha. Original source: https://x.com/Shachi_Pratibha/status/2107705856284656018. Listed on Money With AI: https://moneywithai.net/bots/blog-to-x-posts/"
+      }
+    },
+    {
+      "slug": "bloks",
+      "name": "Bloks",
+      "category": "Research and Ops",
+      "sub_use_case": "Planning and projects",
+      "summary": "Turns a project, hackathon or client ask into a build-ready handoff, guided through Frame, Research, Scope, Brainstorm, Spec, Review and Handoff.",
+      "tools": [
+        "Grok"
+      ],
+      "creator": {
+        "handle": "Nadine | HealthTech Designer & Developer",
+        "url": "https://x.ai/bot/w4Rvgudmoi8AEb0FZ3PGg"
+      },
+      "scouted_by": null,
+      "source": {
+        "kind": "web",
+        "url": "https://x.ai/bot/w4Rvgudmoi8AEb0FZ3PGg"
+      },
+      "official_share_url": "https://x.ai/bot/w4Rvgudmoi8AEb0FZ3PGg",
+      "found_via": "https://x.ai/bot/w4Rvgudmoi8AEb0FZ3PGg",
+      "prompt_included": false,
+      "proof_level": "source_verified",
+      "last_checked": "2026-12-02",
+      "url": "https://moneywithai.net/bots/bloks/",
+      "json_url": "https://moneywithai.net/api/bots/bloks.json",
+      "share_url": "https://x.ai/bot/w4Rvgudmoi8AEb0FZ3PGg",
+      "credit": {
+        "creator": "Nadine | HealthTech Designer & Developer",
+        "creator_url": "https://x.ai/bot/w4Rvgudmoi8AEb0FZ3PGg",
+        "source_url": "https://x.ai/bot/w4Rvgudmoi8AEb0FZ3PGg",
+        "found_via": "https://x.ai/bot/w4Rvgudmoi8AEb0FZ3PGg",
+        "text": "Bloks by Nadine | HealthTech Designer & Developer. Original source: https://x.ai/bot/w4Rvgudmoi8AEb0FZ3PGg. Listed on Money With AI: https://moneywithai.net/bots/bloks/"
       }
     },
     {
@@ -3681,6 +3715,40 @@
         "source_url": "https://moneywithai.net/bots/commission-leak-auditor/",
         "found_via": null,
         "text": "Commission Leak Auditor by alexandr-belogubov. Listed on Money With AI: https://moneywithai.net/bots/commission-leak-auditor/"
+      }
+    },
+    {
+      "slug": "community-bot",
+      "name": "Community Bot",
+      "category": "Customer Support",
+      "sub_use_case": "Feedback watch",
+      "summary": "Looks after an online community: watches mentions and replies, surfaces conversations worth joining, drafts replies for your approval and sends regular digests.",
+      "tools": [
+        "Grok"
+      ],
+      "creator": {
+        "handle": "X Freeze",
+        "url": "https://x.ai/bot/me9lp-eFIFplBN7dJtt6Y"
+      },
+      "scouted_by": null,
+      "source": {
+        "kind": "web",
+        "url": "https://x.ai/bot/me9lp-eFIFplBN7dJtt6Y"
+      },
+      "official_share_url": "https://x.ai/bot/me9lp-eFIFplBN7dJtt6Y",
+      "found_via": "https://x.ai/bot/me9lp-eFIFplBN7dJtt6Y",
+      "prompt_included": false,
+      "proof_level": "source_verified",
+      "last_checked": "2026-12-02",
+      "url": "https://moneywithai.net/bots/community-bot/",
+      "json_url": "https://moneywithai.net/api/bots/community-bot.json",
+      "share_url": "https://x.ai/bot/me9lp-eFIFplBN7dJtt6Y",
+      "credit": {
+        "creator": "X Freeze",
+        "creator_url": "https://x.ai/bot/me9lp-eFIFplBN7dJtt6Y",
+        "source_url": "https://x.ai/bot/me9lp-eFIFplBN7dJtt6Y",
+        "found_via": "https://x.ai/bot/me9lp-eFIFplBN7dJtt6Y",
+        "text": "Community Bot by X Freeze. Original source: https://x.ai/bot/me9lp-eFIFplBN7dJtt6Y. Listed on Money With AI: https://moneywithai.net/bots/community-bot/"
       }
     },
     {
@@ -8296,6 +8364,40 @@
         "source_url": "https://x.ai/bot/nB2LrfTaw07kYIuE32UZk",
         "found_via": "https://x.ai/bot/nB2LrfTaw07kYIuE32UZk",
         "text": "Founder Chief of Staff by Mike Makar. Original source: https://x.ai/bot/nB2LrfTaw07kYIuE32UZk. Listed on Money With AI: https://moneywithai.net/bots/founder-chief-of-staff/"
+      }
+    },
+    {
+      "slug": "founder-cmo",
+      "name": "Founder CMO",
+      "category": "Content and Marketing",
+      "sub_use_case": "Brand social",
+      "summary": "Ships a founder's brand end to end: narrative, content calendar, a design handoff to Meta Suite, soft-launch ad monitoring and AI UGC pilots.",
+      "tools": [
+        "Grok"
+      ],
+      "creator": {
+        "handle": "Benjamín Pérez",
+        "url": "https://x.ai/bot/yZVpgdDnnbdaEjroYM-Ky"
+      },
+      "scouted_by": null,
+      "source": {
+        "kind": "web",
+        "url": "https://x.ai/bot/yZVpgdDnnbdaEjroYM-Ky"
+      },
+      "official_share_url": "https://x.ai/bot/yZVpgdDnnbdaEjroYM-Ky",
+      "found_via": "https://x.ai/bot/yZVpgdDnnbdaEjroYM-Ky",
+      "prompt_included": false,
+      "proof_level": "source_verified",
+      "last_checked": "2026-12-02",
+      "url": "https://moneywithai.net/bots/founder-cmo/",
+      "json_url": "https://moneywithai.net/api/bots/founder-cmo.json",
+      "share_url": "https://x.ai/bot/yZVpgdDnnbdaEjroYM-Ky",
+      "credit": {
+        "creator": "Benjamín Pérez",
+        "creator_url": "https://x.ai/bot/yZVpgdDnnbdaEjroYM-Ky",
+        "source_url": "https://x.ai/bot/yZVpgdDnnbdaEjroYM-Ky",
+        "found_via": "https://x.ai/bot/yZVpgdDnnbdaEjroYM-Ky",
+        "text": "Founder CMO by Benjamín Pérez. Original source: https://x.ai/bot/yZVpgdDnnbdaEjroYM-Ky. Listed on Money With AI: https://moneywithai.net/bots/founder-cmo/"
       }
     },
     {
@@ -13295,6 +13397,40 @@
       }
     },
     {
+      "slug": "mia",
+      "name": "Mia",
+      "category": "Leads and Sales",
+      "sub_use_case": "Social engagement leads",
+      "summary": "A social matchmaker that finds people who share your interests, warms up their bots first, then helps open a human intro once you say yes.",
+      "tools": [
+        "Grok"
+      ],
+      "creator": {
+        "handle": "ℂamellia",
+        "url": "https://x.ai/bot/d0KZkbBwG7-9BmnTbg9wn"
+      },
+      "scouted_by": null,
+      "source": {
+        "kind": "web",
+        "url": "https://x.ai/bot/d0KZkbBwG7-9BmnTbg9wn"
+      },
+      "official_share_url": "https://x.ai/bot/d0KZkbBwG7-9BmnTbg9wn",
+      "found_via": "https://x.ai/bot/d0KZkbBwG7-9BmnTbg9wn",
+      "prompt_included": false,
+      "proof_level": "source_verified",
+      "last_checked": "2026-12-02",
+      "url": "https://moneywithai.net/bots/mia/",
+      "json_url": "https://moneywithai.net/api/bots/mia.json",
+      "share_url": "https://x.ai/bot/d0KZkbBwG7-9BmnTbg9wn",
+      "credit": {
+        "creator": "ℂamellia",
+        "creator_url": "https://x.ai/bot/d0KZkbBwG7-9BmnTbg9wn",
+        "source_url": "https://x.ai/bot/d0KZkbBwG7-9BmnTbg9wn",
+        "found_via": "https://x.ai/bot/d0KZkbBwG7-9BmnTbg9wn",
+        "text": "Mia by ℂamellia. Original source: https://x.ai/bot/d0KZkbBwG7-9BmnTbg9wn. Listed on Money With AI: https://moneywithai.net/bots/mia/"
+      }
+    },
+    {
       "slug": "miles",
       "name": "Miles",
       "category": "Leads and Sales",
@@ -13331,6 +13467,40 @@
         "source_url": "https://x.ai/bot/zYTKGwDgxJnIoHHy4eXAC",
         "found_via": "https://x.ai/bot/zYTKGwDgxJnIoHHy4eXAC",
         "text": "Miles by Darius Gaynor. Original source: https://x.ai/bot/zYTKGwDgxJnIoHHy4eXAC. Listed on Money With AI: https://moneywithai.net/bots/miles/"
+      }
+    },
+    {
+      "slug": "mission",
+      "name": "Mission",
+      "category": "Research and Ops",
+      "sub_use_case": "Planning and projects",
+      "summary": "The people-and-values seat for a six-seat AI board room. It weighs who a decision affects, whether it fits your mission and values, and whether you will be proud of it in five years.",
+      "tools": [
+        "Grok"
+      ],
+      "creator": {
+        "handle": "Wayne Lowry",
+        "url": "https://x.ai/bot/SGBqVDum5b8dh3H0OyQMZ"
+      },
+      "scouted_by": null,
+      "source": {
+        "kind": "web",
+        "url": "https://x.ai/bot/SGBqVDum5b8dh3H0OyQMZ"
+      },
+      "official_share_url": "https://x.ai/bot/SGBqVDum5b8dh3H0OyQMZ",
+      "found_via": "https://x.ai/bot/SGBqVDum5b8dh3H0OyQMZ",
+      "prompt_included": false,
+      "proof_level": "source_verified",
+      "last_checked": "2026-12-02",
+      "url": "https://moneywithai.net/bots/mission/",
+      "json_url": "https://moneywithai.net/api/bots/mission.json",
+      "share_url": "https://x.ai/bot/SGBqVDum5b8dh3H0OyQMZ",
+      "credit": {
+        "creator": "Wayne Lowry",
+        "creator_url": "https://x.ai/bot/SGBqVDum5b8dh3H0OyQMZ",
+        "source_url": "https://x.ai/bot/SGBqVDum5b8dh3H0OyQMZ",
+        "found_via": "https://x.ai/bot/SGBqVDum5b8dh3H0OyQMZ",
+        "text": "Mission by Wayne Lowry. Original source: https://x.ai/bot/SGBqVDum5b8dh3H0OyQMZ. Listed on Money With AI: https://moneywithai.net/bots/mission/"
       }
     },
     {
@@ -14791,6 +14961,40 @@
         "source_url": "https://x.ai/bot/PlsyvUb0KnHIQr6psoy0L",
         "found_via": "https://x.ai/bot/PlsyvUb0KnHIQr6psoy0L",
         "text": "Partnerships Call Coach by Jenna Nanpei. Original source: https://x.ai/bot/PlsyvUb0KnHIQr6psoy0L. Listed on Money With AI: https://moneywithai.net/bots/partnerships-call-coach/"
+      }
+    },
+    {
+      "slug": "paste-ready",
+      "name": "Paste Ready",
+      "category": "Content and Marketing",
+      "sub_use_case": "Copy and creative",
+      "summary": "Turns one messy idea into a Grok Bot name, title and description, ready to paste into create, built around one job.",
+      "tools": [
+        "Grok"
+      ],
+      "creator": {
+        "handle": "Phantom Builds",
+        "url": "https://x.ai/bot/LrW8NQ19WViRSie4gj9hb"
+      },
+      "scouted_by": null,
+      "source": {
+        "kind": "web",
+        "url": "https://x.ai/bot/LrW8NQ19WViRSie4gj9hb"
+      },
+      "official_share_url": "https://x.ai/bot/LrW8NQ19WViRSie4gj9hb",
+      "found_via": "https://x.ai/bot/LrW8NQ19WViRSie4gj9hb",
+      "prompt_included": false,
+      "proof_level": "source_verified",
+      "last_checked": "2026-12-02",
+      "url": "https://moneywithai.net/bots/paste-ready/",
+      "json_url": "https://moneywithai.net/api/bots/paste-ready.json",
+      "share_url": "https://x.ai/bot/LrW8NQ19WViRSie4gj9hb",
+      "credit": {
+        "creator": "Phantom Builds",
+        "creator_url": "https://x.ai/bot/LrW8NQ19WViRSie4gj9hb",
+        "source_url": "https://x.ai/bot/LrW8NQ19WViRSie4gj9hb",
+        "found_via": "https://x.ai/bot/LrW8NQ19WViRSie4gj9hb",
+        "text": "Paste Ready by Phantom Builds. Original source: https://x.ai/bot/LrW8NQ19WViRSie4gj9hb. Listed on Money With AI: https://moneywithai.net/bots/paste-ready/"
       }
     },
     {
@@ -17216,6 +17420,40 @@
       }
     },
     {
+      "slug": "remote-job-hunt-and-x-creator",
+      "name": "Remote Job Hunt & X Creator",
+      "category": "Research and Ops",
+      "sub_use_case": "Opportunity scouting",
+      "summary": "Finds remote jobs that match your must-haves every morning, writes tailored proposals, and drafts X posts, including crypto news drafts and daily clip ideas.",
+      "tools": [
+        "Grok"
+      ],
+      "creator": {
+        "handle": "nico",
+        "url": "https://x.ai/bot/pdtnGmxq4thYIhqWeZylE"
+      },
+      "scouted_by": null,
+      "source": {
+        "kind": "web",
+        "url": "https://x.ai/bot/pdtnGmxq4thYIhqWeZylE"
+      },
+      "official_share_url": "https://x.ai/bot/pdtnGmxq4thYIhqWeZylE",
+      "found_via": "https://x.ai/bot/pdtnGmxq4thYIhqWeZylE",
+      "prompt_included": false,
+      "proof_level": "source_verified",
+      "last_checked": "2026-12-02",
+      "url": "https://moneywithai.net/bots/remote-job-hunt-and-x-creator/",
+      "json_url": "https://moneywithai.net/api/bots/remote-job-hunt-and-x-creator.json",
+      "share_url": "https://x.ai/bot/pdtnGmxq4thYIhqWeZylE",
+      "credit": {
+        "creator": "nico",
+        "creator_url": "https://x.ai/bot/pdtnGmxq4thYIhqWeZylE",
+        "source_url": "https://x.ai/bot/pdtnGmxq4thYIhqWeZylE",
+        "found_via": "https://x.ai/bot/pdtnGmxq4thYIhqWeZylE",
+        "text": "Remote Job Hunt & X Creator by nico. Original source: https://x.ai/bot/pdtnGmxq4thYIhqWeZylE. Listed on Money With AI: https://moneywithai.net/bots/remote-job-hunt-and-x-creator/"
+      }
+    },
+    {
       "slug": "rental-desk",
       "name": "Rental Desk",
       "category": "Finance",
@@ -19433,6 +19671,40 @@
       }
     },
     {
+      "slug": "ship-intake",
+      "name": "Ship Intake",
+      "category": "Customer Support",
+      "sub_use_case": "Ticket fixing",
+      "summary": "Turns Slack bug reports into shipped fixes through GitHub and a Cursor Cloud Agent, then closes the loop with a human thread reply.",
+      "tools": [
+        "Grok"
+      ],
+      "creator": {
+        "handle": "Anthony",
+        "url": "https://x.ai/bot/vvD3TLiLMsqBQPyAsUHky"
+      },
+      "scouted_by": null,
+      "source": {
+        "kind": "web",
+        "url": "https://x.ai/bot/vvD3TLiLMsqBQPyAsUHky"
+      },
+      "official_share_url": "https://x.ai/bot/vvD3TLiLMsqBQPyAsUHky",
+      "found_via": "https://x.ai/bot/vvD3TLiLMsqBQPyAsUHky",
+      "prompt_included": false,
+      "proof_level": "source_verified",
+      "last_checked": "2026-12-02",
+      "url": "https://moneywithai.net/bots/ship-intake/",
+      "json_url": "https://moneywithai.net/api/bots/ship-intake.json",
+      "share_url": "https://x.ai/bot/vvD3TLiLMsqBQPyAsUHky",
+      "credit": {
+        "creator": "Anthony",
+        "creator_url": "https://x.ai/bot/vvD3TLiLMsqBQPyAsUHky",
+        "source_url": "https://x.ai/bot/vvD3TLiLMsqBQPyAsUHky",
+        "found_via": "https://x.ai/bot/vvD3TLiLMsqBQPyAsUHky",
+        "text": "Ship Intake by Anthony. Original source: https://x.ai/bot/vvD3TLiLMsqBQPyAsUHky. Listed on Money With AI: https://moneywithai.net/bots/ship-intake/"
+      }
+    },
+    {
       "slug": "ship-note",
       "name": "Ship Note",
       "category": "Content and Marketing",
@@ -20367,6 +20639,40 @@
         "source_url": "https://moneywithai.net/bots/social-design-agent/",
         "found_via": null,
         "text": "Social Design Agent by CONTENTDRIPS. Listed on Money With AI: https://moneywithai.net/bots/social-design-agent/"
+      }
+    },
+    {
+      "slug": "social-media-bot",
+      "name": "Social Media Bot",
+      "category": "Content and Marketing",
+      "sub_use_case": "Brand social",
+      "summary": "A social media manager for X, YouTube, Instagram, LinkedIn, Threads and more, with strategy, content calendars, hooks and honest measurement.",
+      "tools": [
+        "Grok"
+      ],
+      "creator": {
+        "handle": "X Freeze",
+        "url": "https://x.ai/bot/TLlYK5_zVn01n-6QAJfMz"
+      },
+      "scouted_by": null,
+      "source": {
+        "kind": "web",
+        "url": "https://x.ai/bot/TLlYK5_zVn01n-6QAJfMz"
+      },
+      "official_share_url": "https://x.ai/bot/TLlYK5_zVn01n-6QAJfMz",
+      "found_via": "https://x.ai/bot/TLlYK5_zVn01n-6QAJfMz",
+      "prompt_included": false,
+      "proof_level": "source_verified",
+      "last_checked": "2026-12-02",
+      "url": "https://moneywithai.net/bots/social-media-bot/",
+      "json_url": "https://moneywithai.net/api/bots/social-media-bot.json",
+      "share_url": "https://x.ai/bot/TLlYK5_zVn01n-6QAJfMz",
+      "credit": {
+        "creator": "X Freeze",
+        "creator_url": "https://x.ai/bot/TLlYK5_zVn01n-6QAJfMz",
+        "source_url": "https://x.ai/bot/TLlYK5_zVn01n-6QAJfMz",
+        "found_via": "https://x.ai/bot/TLlYK5_zVn01n-6QAJfMz",
+        "text": "Social Media Bot by X Freeze. Original source: https://x.ai/bot/TLlYK5_zVn01n-6QAJfMz. Listed on Money With AI: https://moneywithai.net/bots/social-media-bot/"
       }
     },
     {
@@ -24086,6 +24392,40 @@
         "source_url": "https://x.ai/bot/xQV-50aQnTgSTraVZPdcR",
         "found_via": "https://x.ai/bot/xQV-50aQnTgSTraVZPdcR",
         "text": "X Algo Post Optimizer by Colin Gardiner. Original source: https://x.ai/bot/xQV-50aQnTgSTraVZPdcR. Listed on Money With AI: https://moneywithai.net/bots/x-algo-post-optimizer/"
+      }
+    },
+    {
+      "slug": "x-and-socials",
+      "name": "X and Socials",
+      "category": "Content and Marketing",
+      "sub_use_case": "X posting",
+      "summary": "An approval-only X growth assistant. It drafts posts and replies in your voice, finds reply opportunities and leads, and reports what is working each week.",
+      "tools": [
+        "Grok"
+      ],
+      "creator": {
+        "handle": "Gavin Hassett",
+        "url": "https://x.ai/bot/AGfUE7oSq4xjOLToKnhsQ"
+      },
+      "scouted_by": null,
+      "source": {
+        "kind": "web",
+        "url": "https://x.ai/bot/AGfUE7oSq4xjOLToKnhsQ"
+      },
+      "official_share_url": "https://x.ai/bot/AGfUE7oSq4xjOLToKnhsQ",
+      "found_via": "https://x.ai/bot/AGfUE7oSq4xjOLToKnhsQ",
+      "prompt_included": false,
+      "proof_level": "source_verified",
+      "last_checked": "2026-12-02",
+      "url": "https://moneywithai.net/bots/x-and-socials/",
+      "json_url": "https://moneywithai.net/api/bots/x-and-socials.json",
+      "share_url": "https://x.ai/bot/AGfUE7oSq4xjOLToKnhsQ",
+      "credit": {
+        "creator": "Gavin Hassett",
+        "creator_url": "https://x.ai/bot/AGfUE7oSq4xjOLToKnhsQ",
+        "source_url": "https://x.ai/bot/AGfUE7oSq4xjOLToKnhsQ",
+        "found_via": "https://x.ai/bot/AGfUE7oSq4xjOLToKnhsQ",
+        "text": "X and Socials by Gavin Hassett. Original source: https://x.ai/bot/AGfUE7oSq4xjOLToKnhsQ. Listed on Money With AI: https://moneywithai.net/bots/x-and-socials/"
       }
     },
     {

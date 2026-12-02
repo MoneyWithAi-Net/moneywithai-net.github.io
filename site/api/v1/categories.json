@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T14:10:44.000Z",
+  "generated_at": "2026-12-02T14:30:27.000Z",
   "api_version": "v1",
   "schema_revision": 2,
   "status_url": "https://moneywithai.net/api/v1/status.json",
@@ -8,7 +8,7 @@
     {
       "slug": "leads-and-sales",
       "label": "Leads and Sales",
-      "bots": 126,
+      "bots": 127,
       "use_cases": 45,
       "sub_use_cases": [
         {
@@ -24,7 +24,7 @@
         {
           "slug": "social-engagement-leads",
           "label": "Social engagement leads",
-          "bots": 7
+          "bots": 8
         },
         {
           "slug": "linkedin-funnels",
@@ -82,13 +82,13 @@
     {
       "slug": "content-and-marketing",
       "label": "Content and Marketing",
-      "bots": 174,
+      "bots": 178,
       "use_cases": 50,
       "sub_use_cases": [
         {
           "slug": "x-posting",
           "label": "X posting",
-          "bots": 22
+          "bots": 23
         },
         {
           "slug": "threads-and-articles",
@@ -113,7 +113,7 @@
         {
           "slug": "brand-social",
           "label": "Brand social",
-          "bots": 26
+          "bots": 28
         },
         {
           "slug": "compliance-review",
@@ -143,7 +143,7 @@
         {
           "slug": "copy-and-creative",
           "label": "Copy and creative",
-          "bots": 24
+          "bots": 25
         },
         {
           "slug": "video-production",
@@ -278,13 +278,13 @@
     {
       "slug": "customer-support",
       "label": "Customer Support",
-      "bots": 50,
+      "bots": 52,
       "use_cases": 18,
       "sub_use_cases": [
         {
           "slug": "ticket-fixing",
           "label": "Ticket fixing",
-          "bots": 5
+          "bots": 6
         },
         {
           "slug": "help-center",
@@ -294,7 +294,7 @@
         {
           "slug": "feedback-watch",
           "label": "Feedback watch",
-          "bots": 6
+          "bots": 7
         },
         {
           "slug": "review-replies",
@@ -322,7 +322,7 @@
     {
       "slug": "research-and-ops",
       "label": "Research and Ops",
-      "bots": 248,
+      "bots": 251,
       "use_cases": 50,
       "sub_use_cases": [
         {
@@ -338,7 +338,7 @@
         {
           "slug": "opportunity-scouting",
           "label": "Opportunity scouting",
-          "bots": 13
+          "bots": 14
         },
         {
           "slug": "inbox-triage",
@@ -373,7 +373,7 @@
         {
           "slug": "planning-and-projects",
           "label": "Planning and projects",
-          "bots": 38
+          "bots": 40
         },
         {
           "slug": "product-and-engineering",

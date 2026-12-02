@@ -1,0 +1,39 @@
+{
+  "type": "bot",
+  "slug": "ship-intake",
+  "name": "Ship Intake",
+  "category": "Customer Support",
+  "sub_use_case": "Ticket fixing",
+  "summary": "Turns Slack bug reports into shipped fixes through GitHub and a Cursor Cloud Agent, then closes the loop with a human thread reply.",
+  "tools": [
+    "Grok"
+  ],
+  "creator": {
+    "handle": "Anthony",
+    "url": "https://x.ai/bot/vvD3TLiLMsqBQPyAsUHky"
+  },
+  "scouted_by": null,
+  "source": {
+    "kind": "web",
+    "url": "https://x.ai/bot/vvD3TLiLMsqBQPyAsUHky"
+  },
+  "official_share_url": "https://x.ai/bot/vvD3TLiLMsqBQPyAsUHky",
+  "found_via": "https://x.ai/bot/vvD3TLiLMsqBQPyAsUHky",
+  "prompt_included": false,
+  "proof_level": "source_verified",
+  "last_checked": "2026-12-02",
+  "url": "https://moneywithai.net/bots/ship-intake/",
+  "json_url": "https://moneywithai.net/api/v1/bots/ship-intake.json",
+  "use_cases": [],
+  "added_at": "2026-12-02T14:30:00.000Z",
+  "featured": {
+    "rank": 644,
+    "score": 40,
+    "money": 0,
+    "profile": 30,
+    "visuals": 10,
+    "difficulty": 0,
+    "override": null,
+    "rules": "https://moneywithai.net/llms.txt"
+  }
+}

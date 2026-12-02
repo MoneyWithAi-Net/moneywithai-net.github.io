@@ -1,0 +1,39 @@
+{
+  "type": "bot",
+  "slug": "community-bot",
+  "name": "Community Bot",
+  "category": "Customer Support",
+  "sub_use_case": "Feedback watch",
+  "summary": "Looks after an online community: watches mentions and replies, surfaces conversations worth joining, drafts replies for your approval and sends regular digests.",
+  "tools": [
+    "Grok"
+  ],
+  "creator": {
+    "handle": "X Freeze",
+    "url": "https://x.ai/bot/me9lp-eFIFplBN7dJtt6Y"
+  },
+  "scouted_by": null,
+  "source": {
+    "kind": "web",
+    "url": "https://x.ai/bot/me9lp-eFIFplBN7dJtt6Y"
+  },
+  "official_share_url": "https://x.ai/bot/me9lp-eFIFplBN7dJtt6Y",
+  "found_via": "https://x.ai/bot/me9lp-eFIFplBN7dJtt6Y",
+  "prompt_included": false,
+  "proof_level": "source_verified",
+  "last_checked": "2026-12-02",
+  "url": "https://moneywithai.net/bots/community-bot/",
+  "json_url": "https://moneywithai.net/api/v1/bots/community-bot.json",
+  "use_cases": [],
+  "added_at": "2026-12-02T14:30:00.000Z",
+  "featured": {
+    "rank": 448,
+    "score": 40,
+    "money": 0,
+    "profile": 30,
+    "visuals": 10,
+    "difficulty": 0,
+    "override": null,
+    "rules": "https://moneywithai.net/llms.txt"
+  }
+}
