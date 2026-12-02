@@ -1,0 +1,116 @@
+{
+  "type": "use-case",
+  "slug": "build-a-business-review-deck-for-each-account",
+  "title": "Build a Business Review Deck for Each Customer Account",
+  "category": "Client Services",
+  "category_slug": "client-services",
+  "money_model": "Grow sales",
+  "difficulty": "Intermediate",
+  "summary": "Turn each account CRM notes, call history and usage data into an editable review deck, so renewal talks start from results the customer already has.",
+  "money_potential": {
+    "tier": 2,
+    "symbol": "$$",
+    "label": "Medium",
+    "basis": "Assumes you already keep CRM notes and usage data for each account; the value is less time on decks and more renewal talks that start from results the customer already has.",
+    "claim_label": "E",
+    "note": "Value tiers are our rough estimates (labeled Estimate) of relative value to the business, each with its assumption. They are not promises, income claims or advice. Results depend on your market, offer and effort."
+  },
+  "how_it_makes_money": [
+    "Renewal and upsell talks start from results the customer already has.",
+    "Account managers spend less time building slides by hand."
+  ],
+  "who_its_for": [
+    "Service firms and software teams with recurring customers.",
+    "Account managers who run quarterly or annual reviews."
+  ],
+  "stack": [
+    {
+      "bot": "ebr-and-value-deck-builder",
+      "name": "EBR & Value Deck Builder",
+      "role": "Builds an executive business review or value deck for one named account from CRM, call and usage data, in your brand.",
+      "creator": "Krista Letz",
+      "tools": [
+        "Grok"
+      ],
+      "url": "https://moneywithai.net/bots/ebr-and-value-deck-builder/",
+      "official_share_url": "https://x.ai/bot/yA2-Ti3sPVNFO-zRzkwuX"
+    }
+  ],
+  "tools": [
+    "Grok"
+  ],
+  "diagram": {
+    "engine": "Grok Bot",
+    "inputs": [
+      {
+        "label": "CRM notes, call history and usage data for one account",
+        "tool": null
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "by": "ebr-and-value-deck-builder",
+        "name": "EBR & Value Deck Builder",
+        "does": "Builds an editable review or value deck in your brand",
+        "tools": [
+          "Grok"
+        ]
+      },
+      {
+        "order": 2,
+        "by": "you",
+        "name": "You",
+        "does": "Checks each figure and approves the deck before the customer sees it",
+        "tools": []
+      }
+    ],
+    "outputs": [
+      "An editable review deck",
+      "A list of figures to check"
+    ]
+  },
+  "steps": [
+    "Pick one account and give the builder its CRM notes, call history and usage data.",
+    "Check every figure against its source before the deck goes further.",
+    "Edit the file in your brand and add your own recommendation.",
+    "Send it to the customer only after your yes."
+  ],
+  "guardrails": [
+    "The share page says it never invents a number and that nothing goes to the customer without your yes.",
+    "Check each figure against your CRM and usage data before the review."
+  ],
+  "claims": [
+    {
+      "text": "The EBR & Value Deck Builder share page says it builds an executive business review or value deck for a named account from CRM, call history and usage data, on your brand, as an editable file.",
+      "label": "V",
+      "source": "https://x.ai/bot/yA2-Ti3sPVNFO-zRzkwuX",
+      "checked": "2026-12-02"
+    },
+    {
+      "text": "The EBR & Value Deck Builder share page says it never invents a number and that nothing goes to the customer without your yes.",
+      "label": "V",
+      "source": "https://x.ai/bot/yA2-Ti3sPVNFO-zRzkwuX",
+      "checked": "2026-12-02"
+    },
+    {
+      "text": "The EBR & Value Deck Builder share page does not show a price.",
+      "label": "V",
+      "source": "https://x.ai/bot/yA2-Ti3sPVNFO-zRzkwuX",
+      "checked": "2026-12-02"
+    }
+  ],
+  "latest_bot_added_at": "2026-10-31T16:00:00.000Z",
+  "featured": {
+    "rank": 153,
+    "score": 77,
+    "money": 27,
+    "profile": 24,
+    "visuals": 20,
+    "difficulty": 6,
+    "override": null,
+    "rules": "https://moneywithai.net/llms.txt"
+  },
+  "url": "https://moneywithai.net/use-cases/build-a-business-review-deck-for-each-account/",
+  "json_url": "https://moneywithai.net/api/v1/use-cases/build-a-business-review-deck-for-each-account.json"
+}

@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-02T11:14:18.000Z",
+  "generated_at": "2026-12-02T11:37:38.000Z",
   "api_version": "v1",
   "schema_revision": 2,
   "status_url": "https://moneywithai.net/api/v1/status.json",
-  "count": 954,
+  "count": 959,
   "items": [
     {
       "type": "bot",
@@ -9780,6 +9780,19 @@
     },
     {
       "type": "use-case",
+      "slug": "build-a-business-review-deck-for-each-account",
+      "title": "Build a Business Review Deck for Each Customer Account",
+      "category": "Client Services",
+      "summary": "Turn each account CRM notes, call history and usage data into an editable review deck, so renewal talks start from results the customer already has.",
+      "bots": [
+        "ebr-and-value-deck-builder"
+      ],
+      "url": "https://moneywithai.net/use-cases/build-a-business-review-deck-for-each-account/",
+      "detail_url": "https://moneywithai.net/api/v1/use-cases/build-a-business-review-deck-for-each-account.json",
+      "added_at": "2026-10-24T00:00:00.000Z"
+    },
+    {
+      "type": "use-case",
       "slug": "build-simple-internal-tools-without-a-developer",
       "title": "Build Simple Internal Tools Without a Developer",
       "category": "Research and Ops",
@@ -9834,6 +9847,19 @@
       ],
       "url": "https://moneywithai.net/use-cases/catch-outages-before-customers-do/",
       "detail_url": "https://moneywithai.net/api/v1/use-cases/catch-outages-before-customers-do.json",
+      "added_at": "2026-10-24T00:00:00.000Z"
+    },
+    {
+      "type": "use-case",
+      "slug": "catch-phishing-emails-before-anyone-clicks-a-login",
+      "title": "Catch Phishing Emails Before Anyone Clicks a Login Link",
+      "category": "Research and Ops",
+      "summary": "Score suspicious emails each morning against current fraud alerts, so the team checks any login request through a known contact before anyone clicks.",
+      "bots": [
+        "email-scam-filter"
+      ],
+      "url": "https://moneywithai.net/use-cases/catch-phishing-emails-before-anyone-clicks-a-login/",
+      "detail_url": "https://moneywithai.net/api/v1/use-cases/catch-phishing-emails-before-anyone-clicks-a-login.json",
       "added_at": "2026-10-24T00:00:00.000Z"
     },
     {
@@ -10216,6 +10242,19 @@
       ],
       "url": "https://moneywithai.net/use-cases/cut-unused-software-and-vendor-spend/",
       "detail_url": "https://moneywithai.net/api/v1/use-cases/cut-unused-software-and-vendor-spend.json",
+      "added_at": "2026-10-24T00:00:00.000Z"
+    },
+    {
+      "type": "use-case",
+      "slug": "daily-report-from-your-newsletters",
+      "title": "Turn the Newsletters You Read into One Daily Report",
+      "category": "Research and Ops",
+      "summary": "Send your newsletters and podcasts to one address and get a daily report with an executive summary, a summary of each item and a 1 to 10 uniqueness rating.",
+      "bots": [
+        "email-newsletter-daily-report"
+      ],
+      "url": "https://moneywithai.net/use-cases/daily-report-from-your-newsletters/",
+      "detail_url": "https://moneywithai.net/api/v1/use-cases/daily-report-from-your-newsletters.json",
       "added_at": "2026-10-24T00:00:00.000Z"
     },
     {
@@ -11436,6 +11475,19 @@
     },
     {
       "type": "use-case",
+      "slug": "prep-legal-questions-with-cited-sources",
+      "title": "Prep Legal Questions with Cited Sources Before You Call a Lawyer",
+      "category": "Research and Ops",
+      "summary": "Turn a business legal question into a cited research brief and a list of open questions for your lawyer, so the call starts with the facts straight.",
+      "bots": [
+        "ai-legal-prep-desk"
+      ],
+      "url": "https://moneywithai.net/use-cases/prep-legal-questions-with-cited-sources/",
+      "detail_url": "https://moneywithai.net/api/v1/use-cases/prep-legal-questions-with-cited-sources.json",
+      "added_at": "2026-10-24T00:00:00.000Z"
+    },
+    {
+      "type": "use-case",
       "slug": "price-brand-deals",
       "title": "Price Brand Deals from Real View Counts",
       "category": "Content and Marketing",
@@ -11596,6 +11648,19 @@
       ],
       "url": "https://moneywithai.net/use-cases/quickbooks-migration-service/",
       "detail_url": "https://moneywithai.net/api/v1/use-cases/quickbooks-migration-service.json",
+      "added_at": "2026-10-24T00:00:00.000Z"
+    },
+    {
+      "type": "use-case",
+      "slug": "rank-landing-page-fixes-before-launch",
+      "title": "Rank the Fixes for a Landing Page Before You Launch",
+      "category": "Content and Marketing",
+      "summary": "Send a screenshot or live URL of a landing page and get a ranked critique of where visitors will get stuck, with fixes ordered by cost, before you spend on traffic.",
+      "bots": [
+        "critique"
+      ],
+      "url": "https://moneywithai.net/use-cases/rank-landing-page-fixes-before-launch/",
+      "detail_url": "https://moneywithai.net/api/v1/use-cases/rank-landing-page-fixes-before-launch.json",
       "added_at": "2026-10-24T00:00:00.000Z"
     },
     {

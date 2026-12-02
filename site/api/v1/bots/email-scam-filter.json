@@ -25,15 +25,17 @@
   "last_checked": "2026-10-31",
   "url": "https://moneywithai.net/bots/email-scam-filter/",
   "json_url": "https://moneywithai.net/api/v1/bots/email-scam-filter.json",
-  "use_cases": [],
+  "use_cases": [
+    "https://moneywithai.net/use-cases/catch-phishing-emails-before-anyone-clicks-a-login/"
+  ],
   "added_at": "2026-10-31T16:00:00.000Z",
   "featured": {
-    "rank": 478,
-    "score": 40,
-    "money": 0,
+    "rank": 321,
+    "score": 73,
+    "money": 13,
     "profile": 30,
-    "visuals": 10,
-    "difficulty": 0,
+    "visuals": 20,
+    "difficulty": 10,
     "override": null,
     "rules": "https://moneywithai.net/llms.txt"
   }

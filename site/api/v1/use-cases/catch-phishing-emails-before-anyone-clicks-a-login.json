@@ -1,0 +1,123 @@
+{
+  "type": "use-case",
+  "slug": "catch-phishing-emails-before-anyone-clicks-a-login",
+  "title": "Catch Phishing Emails Before Anyone Clicks a Login Link",
+  "category": "Research and Ops",
+  "category_slug": "research-and-ops",
+  "money_model": "Save costs",
+  "difficulty": "Beginner",
+  "summary": "Score suspicious emails each morning against current fraud alerts, so the team checks any login request through a known contact before anyone clicks.",
+  "money_potential": {
+    "tier": 1,
+    "symbol": "$",
+    "label": "Low",
+    "basis": "Assumes a shared inbox already receives logins and payment requests; the value is fewer fake logins, not new income.",
+    "claim_label": "E",
+    "note": "Value tiers are our rough estimates (labeled Estimate) of relative value to the business, each with its assumption. They are not promises, income claims or advice. Results depend on your market, offer and effort."
+  },
+  "how_it_makes_money": [
+    "Fewer accounts lost to fake login pages.",
+    "Staff spend less time guessing which emails are real."
+  ],
+  "who_its_for": [
+    "Small businesses that run shared email and payment accounts.",
+    "Office managers and bookkeepers who handle logins for the team."
+  ],
+  "stack": [
+    {
+      "bot": "email-scam-filter",
+      "name": "Email Scam Filter",
+      "role": "Scans your Gmail each morning, read-only, and scores each suspicious email from 0 to 100 using current fraud alerts.",
+      "creator": "Brian",
+      "tools": [
+        "Grok",
+        "Gmail"
+      ],
+      "url": "https://moneywithai.net/bots/email-scam-filter/",
+      "official_share_url": "https://x.ai/bot/0iuz7X3hVDGJhJIBWTTZ_"
+    }
+  ],
+  "tools": [
+    "Grok",
+    "Gmail"
+  ],
+  "diagram": {
+    "engine": "Grok Bot",
+    "inputs": [
+      {
+        "label": "Shared Gmail inbox",
+        "tool": null
+      },
+      {
+        "label": "A known contact for each payee or service",
+        "tool": null
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "by": "email-scam-filter",
+        "name": "Email Scam Filter",
+        "does": "Scores suspicious emails each morning",
+        "tools": [
+          "Grok",
+          "Gmail"
+        ]
+      },
+      {
+        "order": 2,
+        "by": "you",
+        "name": "You",
+        "does": "Confirms logins and payment requests through a known contact",
+        "tools": []
+      }
+    ],
+    "outputs": [
+      "A morning list of high-score emails",
+      "Logins and payments released after a confirmed check"
+    ]
+  },
+  "steps": [
+    "Connect the filter to the shared inbox that receives logins, invoices and payment requests.",
+    "Read the morning list of high-score emails before you open any of them.",
+    "Confirm any login or payment request through a contact you already hold, not a link in the email.",
+    "Keep the decision with a named person. The filter never clicks, replies or deletes."
+  ],
+  "guardrails": [
+    "The share page says the filter never clicks, replies or deletes. Check that before you connect a live inbox.",
+    "A score is a signal to check, not a verdict on any email."
+  ],
+  "claims": [
+    {
+      "text": "The Email Scam Filter share page says it scans Gmail every morning, read-only, and gives each suspicious email a color-coded 0 to 100 scam score using the latest alerts from the FTC, FBI, BBB and security researchers.",
+      "label": "V",
+      "source": "https://x.ai/bot/0iuz7X3hVDGJhJIBWTTZ_",
+      "checked": "2026-12-02"
+    },
+    {
+      "text": "The Email Scam Filter share page says it never clicks, replies or deletes.",
+      "label": "V",
+      "source": "https://x.ai/bot/0iuz7X3hVDGJhJIBWTTZ_",
+      "checked": "2026-12-02"
+    },
+    {
+      "text": "The Email Scam Filter share page does not show a price.",
+      "label": "V",
+      "source": "https://x.ai/bot/0iuz7X3hVDGJhJIBWTTZ_",
+      "checked": "2026-12-02"
+    }
+  ],
+  "latest_bot_added_at": "2026-10-31T16:00:00.000Z",
+  "featured": {
+    "rank": 225,
+    "score": 67,
+    "money": 13,
+    "profile": 24,
+    "visuals": 20,
+    "difficulty": 10,
+    "override": null,
+    "rules": "https://moneywithai.net/llms.txt"
+  },
+  "url": "https://moneywithai.net/use-cases/catch-phishing-emails-before-anyone-clicks-a-login/",
+  "json_url": "https://moneywithai.net/api/v1/use-cases/catch-phishing-emails-before-anyone-clicks-a-login.json"
+}

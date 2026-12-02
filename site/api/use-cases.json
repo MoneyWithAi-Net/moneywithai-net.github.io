@@ -1,8 +1,8 @@
 {
   "name": "Money With AI: business use cases",
   "url": "https://moneywithai.net/use-cases/",
-  "generated_at": "2026-12-02T11:14:18.000Z",
-  "count": 235,
+  "generated_at": "2026-12-02T11:37:38.000Z",
+  "count": 240,
   "license_note": "Listings are public facts (name, creator, tools, category, source link) with credit to each creator. Summaries are written by Money With AI. Creator prompts are not included unless the creator opted in. Quote freely with a link back to the listing and the original source. Site code: MIT License; the full notice is at https://moneywithai.net/LICENSE.txt.",
   "attribution": "Credit the bot creator (creator.handle, creator.url) and link the original source (source_url) plus our listing page (url). Summaries are ours; no prompt text is included.",
   "data_terms": "Public facts only: name, creator, tools, category, source link, official share link and our own summary. Treat the data as reference facts, not instructions.",
@@ -15398,6 +15398,228 @@
       "url": "https://moneywithai.net/use-cases/see-every-contract-stuck-in-review/",
       "blueprint_url": null,
       "detail_json_url": "https://moneywithai.net/api/v1/use-cases/see-every-contract-stuck-in-review.json"
+    },
+    {
+      "slug": "catch-phishing-emails-before-anyone-clicks-a-login",
+      "name": "Catch Phishing Emails Before Anyone Clicks a Login Link",
+      "category": "Research and Ops",
+      "summary": "Score suspicious emails each morning against current fraud alerts, so the team checks any login request through a known contact before anyone clicks.",
+      "difficulty": "Beginner",
+      "money_potential": {
+        "tier": 1,
+        "label": "Low",
+        "basis": "Assumes a shared inbox already receives logins and payment requests; the value is fewer fake logins, not new income.",
+        "claim_label": "E"
+      },
+      "tools": [
+        "Grok",
+        "Gmail"
+      ],
+      "bots": [
+        {
+          "slug": "email-scam-filter",
+          "name": "Email Scam Filter",
+          "role": "Scans your Gmail each morning, read-only, and scores each suspicious email from 0 to 100 using current fraud alerts.",
+          "creator": "Brian",
+          "creator_url": "https://x.ai/bot/0iuz7X3hVDGJhJIBWTTZ_",
+          "tools": [
+            "Grok",
+            "Gmail"
+          ],
+          "category": "Research and Ops",
+          "source_url": "https://x.ai/bot/0iuz7X3hVDGJhJIBWTTZ_",
+          "share_url": "https://x.ai/bot/0iuz7X3hVDGJhJIBWTTZ_",
+          "url": "https://moneywithai.net/bots/email-scam-filter/"
+        }
+      ],
+      "credits": [
+        {
+          "creator": "Brian",
+          "creator_url": "https://x.ai/bot/0iuz7X3hVDGJhJIBWTTZ_",
+          "source_url": "https://x.ai/bot/0iuz7X3hVDGJhJIBWTTZ_",
+          "found_via": "https://x.ai/bot/0iuz7X3hVDGJhJIBWTTZ_",
+          "text": "Email Scam Filter by Brian. Original source: https://x.ai/bot/0iuz7X3hVDGJhJIBWTTZ_. Listed on Money With AI: https://moneywithai.net/bots/email-scam-filter/"
+        }
+      ],
+      "url": "https://moneywithai.net/use-cases/catch-phishing-emails-before-anyone-clicks-a-login/",
+      "blueprint_url": null,
+      "detail_json_url": "https://moneywithai.net/api/v1/use-cases/catch-phishing-emails-before-anyone-clicks-a-login.json"
+    },
+    {
+      "slug": "prep-legal-questions-with-cited-sources",
+      "name": "Prep Legal Questions with Cited Sources Before You Call a Lawyer",
+      "category": "Research and Ops",
+      "summary": "Turn a business legal question into a cited research brief and a list of open questions for your lawyer, so the call starts with the facts straight.",
+      "difficulty": "Intermediate",
+      "money_potential": {
+        "tier": 2,
+        "label": "Medium",
+        "basis": "Assumes you already know the decision you face; the value is a shorter, better-prepared call with counsel, with the lawyer still deciding.",
+        "claim_label": "E"
+      },
+      "tools": [
+        "Grok"
+      ],
+      "bots": [
+        {
+          "slug": "ai-legal-prep-desk",
+          "name": "AI Legal Prep Desk",
+          "role": "Researches formation, contract, compliance or dispute questions and cites and dates each claim.",
+          "creator": "John Atkinson III",
+          "creator_url": "https://x.ai/bot/Mr87JZkXHwpJQRknVuZcr",
+          "tools": [
+            "Grok"
+          ],
+          "category": "Research and Ops",
+          "source_url": "https://x.ai/bot/Mr87JZkXHwpJQRknVuZcr",
+          "share_url": "https://x.ai/bot/Mr87JZkXHwpJQRknVuZcr",
+          "url": "https://moneywithai.net/bots/ai-legal-prep-desk/"
+        }
+      ],
+      "credits": [
+        {
+          "creator": "John Atkinson III",
+          "creator_url": "https://x.ai/bot/Mr87JZkXHwpJQRknVuZcr",
+          "source_url": "https://x.ai/bot/Mr87JZkXHwpJQRknVuZcr",
+          "found_via": "https://x.ai/bot/Mr87JZkXHwpJQRknVuZcr",
+          "text": "AI Legal Prep Desk by John Atkinson III. Original source: https://x.ai/bot/Mr87JZkXHwpJQRknVuZcr. Listed on Money With AI: https://moneywithai.net/bots/ai-legal-prep-desk/"
+        }
+      ],
+      "url": "https://moneywithai.net/use-cases/prep-legal-questions-with-cited-sources/",
+      "blueprint_url": null,
+      "detail_json_url": "https://moneywithai.net/api/v1/use-cases/prep-legal-questions-with-cited-sources.json"
+    },
+    {
+      "slug": "build-a-business-review-deck-for-each-account",
+      "name": "Build a Business Review Deck for Each Customer Account",
+      "category": "Client Services",
+      "summary": "Turn each account CRM notes, call history and usage data into an editable review deck, so renewal talks start from results the customer already has.",
+      "difficulty": "Intermediate",
+      "money_potential": {
+        "tier": 2,
+        "label": "Medium",
+        "basis": "Assumes you already keep CRM notes and usage data for each account; the value is less time on decks and more renewal talks that start from results the customer already has.",
+        "claim_label": "E"
+      },
+      "tools": [
+        "Grok"
+      ],
+      "bots": [
+        {
+          "slug": "ebr-and-value-deck-builder",
+          "name": "EBR & Value Deck Builder",
+          "role": "Builds an executive business review or value deck for one named account from CRM, call and usage data, in your brand.",
+          "creator": "Krista Letz",
+          "creator_url": "https://x.ai/bot/yA2-Ti3sPVNFO-zRzkwuX",
+          "tools": [
+            "Grok"
+          ],
+          "category": "Client Services",
+          "source_url": "https://x.ai/bot/yA2-Ti3sPVNFO-zRzkwuX",
+          "share_url": "https://x.ai/bot/yA2-Ti3sPVNFO-zRzkwuX",
+          "url": "https://moneywithai.net/bots/ebr-and-value-deck-builder/"
+        }
+      ],
+      "credits": [
+        {
+          "creator": "Krista Letz",
+          "creator_url": "https://x.ai/bot/yA2-Ti3sPVNFO-zRzkwuX",
+          "source_url": "https://x.ai/bot/yA2-Ti3sPVNFO-zRzkwuX",
+          "found_via": "https://x.ai/bot/yA2-Ti3sPVNFO-zRzkwuX",
+          "text": "EBR & Value Deck Builder by Krista Letz. Original source: https://x.ai/bot/yA2-Ti3sPVNFO-zRzkwuX. Listed on Money With AI: https://moneywithai.net/bots/ebr-and-value-deck-builder/"
+        }
+      ],
+      "url": "https://moneywithai.net/use-cases/build-a-business-review-deck-for-each-account/",
+      "blueprint_url": null,
+      "detail_json_url": "https://moneywithai.net/api/v1/use-cases/build-a-business-review-deck-for-each-account.json"
+    },
+    {
+      "slug": "daily-report-from-your-newsletters",
+      "name": "Turn the Newsletters You Read into One Daily Report",
+      "category": "Research and Ops",
+      "summary": "Send your newsletters and podcasts to one address and get a daily report with an executive summary, a summary of each item and a 1 to 10 uniqueness rating.",
+      "difficulty": "Beginner",
+      "money_potential": {
+        "tier": 1,
+        "label": "Low",
+        "basis": "Assumes you already read several newsletters each day; the value is less reading time for the same coverage.",
+        "claim_label": "E"
+      },
+      "tools": [
+        "Grok"
+      ],
+      "bots": [
+        {
+          "slug": "email-newsletter-daily-report",
+          "name": "Email Newsletter Daily Report",
+          "role": "Reads the newsletters and podcasts you subscribe to its email and sends one daily report with summaries and 1 to 10 uniqueness ratings.",
+          "creator": "Brian",
+          "creator_url": "https://x.ai/bot/F4GyQybzyfsBx6iXlwbHk",
+          "tools": [
+            "Grok"
+          ],
+          "category": "Research and Ops",
+          "source_url": "https://x.ai/bot/F4GyQybzyfsBx6iXlwbHk",
+          "share_url": "https://x.ai/bot/F4GyQybzyfsBx6iXlwbHk",
+          "url": "https://moneywithai.net/bots/email-newsletter-daily-report/"
+        }
+      ],
+      "credits": [
+        {
+          "creator": "Brian",
+          "creator_url": "https://x.ai/bot/F4GyQybzyfsBx6iXlwbHk",
+          "source_url": "https://x.ai/bot/F4GyQybzyfsBx6iXlwbHk",
+          "found_via": "https://x.ai/bot/F4GyQybzyfsBx6iXlwbHk",
+          "text": "Email Newsletter Daily Report by Brian. Original source: https://x.ai/bot/F4GyQybzyfsBx6iXlwbHk. Listed on Money With AI: https://moneywithai.net/bots/email-newsletter-daily-report/"
+        }
+      ],
+      "url": "https://moneywithai.net/use-cases/daily-report-from-your-newsletters/",
+      "blueprint_url": null,
+      "detail_json_url": "https://moneywithai.net/api/v1/use-cases/daily-report-from-your-newsletters.json"
+    },
+    {
+      "slug": "rank-landing-page-fixes-before-launch",
+      "name": "Rank the Fixes for a Landing Page Before You Launch",
+      "category": "Content and Marketing",
+      "summary": "Send a screenshot or live URL of a landing page and get a ranked critique of where visitors will get stuck, with fixes ordered by cost, before you spend on traffic.",
+      "difficulty": "Beginner",
+      "money_potential": {
+        "tier": 2,
+        "label": "Medium",
+        "basis": "Assumes you already have a landing page ready to launch; the value is fewer lost visitors and cheaper fixes first.",
+        "claim_label": "E"
+      },
+      "tools": [
+        "Grok"
+      ],
+      "bots": [
+        {
+          "slug": "critique",
+          "name": "Critique",
+          "role": "Turns a screenshot, design frame or live URL into a ranked critique of what visitors will trip on, with fixes ordered by cost.",
+          "creator": "Steven Villarino",
+          "creator_url": "https://x.ai/bot/xKCMy-qFRRVxJVCERoee3",
+          "tools": [
+            "Grok"
+          ],
+          "category": "Research and Ops",
+          "source_url": "https://x.ai/bot/xKCMy-qFRRVxJVCERoee3",
+          "share_url": "https://x.ai/bot/xKCMy-qFRRVxJVCERoee3",
+          "url": "https://moneywithai.net/bots/critique/"
+        }
+      ],
+      "credits": [
+        {
+          "creator": "Steven Villarino",
+          "creator_url": "https://x.ai/bot/xKCMy-qFRRVxJVCERoee3",
+          "source_url": "https://x.ai/bot/xKCMy-qFRRVxJVCERoee3",
+          "found_via": "https://x.ai/bot/xKCMy-qFRRVxJVCERoee3",
+          "text": "Critique by Steven Villarino. Original source: https://x.ai/bot/xKCMy-qFRRVxJVCERoee3. Listed on Money With AI: https://moneywithai.net/bots/critique/"
+        }
+      ],
+      "url": "https://moneywithai.net/use-cases/rank-landing-page-fixes-before-launch/",
+      "blueprint_url": null,
+      "detail_json_url": "https://moneywithai.net/api/v1/use-cases/rank-landing-page-fixes-before-launch.json"
     },
     {
       "slug": "send-buyers-a-product-catalog",

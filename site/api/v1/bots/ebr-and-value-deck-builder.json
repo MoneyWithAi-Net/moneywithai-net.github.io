@@ -24,15 +24,17 @@
   "last_checked": "2026-10-31",
   "url": "https://moneywithai.net/bots/ebr-and-value-deck-builder/",
   "json_url": "https://moneywithai.net/api/v1/bots/ebr-and-value-deck-builder.json",
-  "use_cases": [],
+  "use_cases": [
+    "https://moneywithai.net/use-cases/build-a-business-review-deck-for-each-account/"
+  ],
   "added_at": "2026-10-31T16:00:00.000Z",
   "featured": {
-    "rank": 471,
-    "score": 40,
-    "money": 0,
+    "rank": 214,
+    "score": 83,
+    "money": 27,
     "profile": 30,
-    "visuals": 10,
-    "difficulty": 0,
+    "visuals": 20,
+    "difficulty": 6,
     "override": null,
     "rules": "https://moneywithai.net/llms.txt"
   }
