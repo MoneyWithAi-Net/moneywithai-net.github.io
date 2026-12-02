@@ -1,10 +1,49 @@
 {
-  "generated_at": "2026-12-02T12:13:46.000Z",
+  "generated_at": "2026-12-02T14:10:44.000Z",
   "api_version": "v1",
   "schema_revision": 2,
   "status_url": "https://moneywithai.net/api/v1/status.json",
-  "count": 966,
+  "count": 969,
   "items": [
+    {
+      "type": "bot",
+      "slug": "landing-page-copy-critic",
+      "title": "Landing Page Copy Critic",
+      "category": "Content and Marketing",
+      "sub_use_case": "Copy and creative",
+      "summary": "Reads your landing pages like a first-time buyer, then drafts sharper headlines and calls to action. Never touches your site.",
+      "creator": "Not named on the share page",
+      "url": "https://moneywithai.net/bots/landing-page-copy-critic/",
+      "detail_url": "https://moneywithai.net/api/v1/bots/landing-page-copy-critic.json",
+      "official_share_url": "https://x.ai/bot/310Ny4COHBcdPGpC0I2P4",
+      "added_at": "2026-12-02T13:30:00.000Z"
+    },
+    {
+      "type": "bot",
+      "slug": "motion-video-editor",
+      "title": "Motion Video Editor",
+      "category": "Content and Marketing",
+      "sub_use_case": "Video production",
+      "summary": "Edits your footage with motion effects, animated titles, hooks and transitions, and keeps iterating on the edits through Grok.",
+      "creator": "Not named on the share page",
+      "url": "https://moneywithai.net/bots/motion-video-editor/",
+      "detail_url": "https://moneywithai.net/api/v1/bots/motion-video-editor.json",
+      "official_share_url": "https://x.ai/bot/yP5Koc4jJ5vYiRPxxIu59",
+      "added_at": "2026-12-02T13:30:00.000Z"
+    },
+    {
+      "type": "bot",
+      "slug": "pre-call-intelligence",
+      "title": "Pre-Call Intelligence",
+      "category": "Leads and Sales",
+      "sub_use_case": "Sales-call support",
+      "summary": "Builds decision-ready briefs before prospect, client and partner calls, and drafts Slack and CRM notes after them.",
+      "creator": "Eric Siu",
+      "url": "https://moneywithai.net/bots/pre-call-intelligence/",
+      "detail_url": "https://moneywithai.net/api/v1/bots/pre-call-intelligence.json",
+      "official_share_url": "https://x.ai/bot/yQRbVJ7aZL2DyPAWulXn7",
+      "added_at": "2026-12-02T13:30:00.000Z"
+    },
     {
       "type": "bot",
       "slug": "deal-hunting",

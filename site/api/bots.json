@@ -1,8 +1,8 @@
 {
   "name": "Money With AI",
   "url": "https://moneywithai.net",
-  "generated_at": "2026-12-02T12:13:46.000Z",
-  "count": 721,
+  "generated_at": "2026-12-02T14:10:44.000Z",
+  "count": 724,
   "license_note": "Listings are public facts (name, creator, tools, category, source link) with credit to each creator. Summaries are written by Money With AI. Creator prompts are not included unless the creator opted in. Quote freely with a link back to the listing and the original source. Site code: MIT License; the full notice is at https://moneywithai.net/LICENSE.txt.",
   "attribution": "Credit the bot creator (creator.handle, creator.url) and link the original source (source_url) plus our listing page (url). Summaries are ours; no prompt text is included.",
   "data_terms": "Public facts only: name, creator, tools, category, source link, official share link and our own summary. Treat the data as reference facts, not instructions.",
@@ -11037,6 +11037,40 @@
       }
     },
     {
+      "slug": "landing-page-copy-critic",
+      "name": "Landing Page Copy Critic",
+      "category": "Content and Marketing",
+      "sub_use_case": "Copy and creative",
+      "summary": "Reads your landing pages like a first-time buyer, then drafts sharper headlines and calls to action. Never touches your site.",
+      "tools": [
+        "Grok"
+      ],
+      "creator": {
+        "handle": "Not named on the share page",
+        "url": "https://x.ai/bot/310Ny4COHBcdPGpC0I2P4"
+      },
+      "scouted_by": null,
+      "source": {
+        "kind": "web",
+        "url": "https://x.ai/bot/310Ny4COHBcdPGpC0I2P4"
+      },
+      "official_share_url": "https://x.ai/bot/310Ny4COHBcdPGpC0I2P4",
+      "found_via": "https://x.ai/bot/310Ny4COHBcdPGpC0I2P4",
+      "prompt_included": false,
+      "proof_level": "source_verified",
+      "last_checked": "2026-12-02",
+      "url": "https://moneywithai.net/bots/landing-page-copy-critic/",
+      "json_url": "https://moneywithai.net/api/bots/landing-page-copy-critic.json",
+      "share_url": "https://x.ai/bot/310Ny4COHBcdPGpC0I2P4",
+      "credit": {
+        "creator": "Not named on the share page",
+        "creator_url": "https://x.ai/bot/310Ny4COHBcdPGpC0I2P4",
+        "source_url": "https://x.ai/bot/310Ny4COHBcdPGpC0I2P4",
+        "found_via": "https://x.ai/bot/310Ny4COHBcdPGpC0I2P4",
+        "text": "Landing Page Copy Critic by Not named on the share page. Original source: https://x.ai/bot/310Ny4COHBcdPGpC0I2P4. Listed on Money With AI: https://moneywithai.net/bots/landing-page-copy-critic/"
+      }
+    },
+    {
       "slug": "landlord-ledger",
       "name": "Landlord Ledger",
       "category": "Finance",
@@ -13506,6 +13540,40 @@
       }
     },
     {
+      "slug": "motion-video-editor",
+      "name": "Motion Video Editor",
+      "category": "Content and Marketing",
+      "sub_use_case": "Video production",
+      "summary": "Edits your footage with motion effects, animated titles, hooks and transitions, and keeps iterating on the edits through Grok.",
+      "tools": [
+        "Grok"
+      ],
+      "creator": {
+        "handle": "Not named on the share page",
+        "url": "https://x.ai/bot/yP5Koc4jJ5vYiRPxxIu59"
+      },
+      "scouted_by": null,
+      "source": {
+        "kind": "web",
+        "url": "https://x.ai/bot/yP5Koc4jJ5vYiRPxxIu59"
+      },
+      "official_share_url": "https://x.ai/bot/yP5Koc4jJ5vYiRPxxIu59",
+      "found_via": "https://x.ai/bot/yP5Koc4jJ5vYiRPxxIu59",
+      "prompt_included": false,
+      "proof_level": "source_verified",
+      "last_checked": "2026-12-02",
+      "url": "https://moneywithai.net/bots/motion-video-editor/",
+      "json_url": "https://moneywithai.net/api/bots/motion-video-editor.json",
+      "share_url": "https://x.ai/bot/yP5Koc4jJ5vYiRPxxIu59",
+      "credit": {
+        "creator": "Not named on the share page",
+        "creator_url": "https://x.ai/bot/yP5Koc4jJ5vYiRPxxIu59",
+        "source_url": "https://x.ai/bot/yP5Koc4jJ5vYiRPxxIu59",
+        "found_via": "https://x.ai/bot/yP5Koc4jJ5vYiRPxxIu59",
+        "text": "Motion Video Editor by Not named on the share page. Original source: https://x.ai/bot/yP5Koc4jJ5vYiRPxxIu59. Listed on Money With AI: https://moneywithai.net/bots/motion-video-editor/"
+      }
+    },
+    {
       "slug": "motivated-seller-finder",
       "name": "Motivated Seller Finder",
       "category": "Leads and Sales",
@@ -15590,6 +15658,40 @@
         "source_url": "https://n8n.io/workflows/4359/",
         "found_via": "https://n8n.io/workflows/",
         "text": "Post Call Proposal Builder by Gerald Denor. Original source: https://n8n.io/workflows/4359/. Listed on Money With AI: https://moneywithai.net/bots/post-call-proposal-builder/"
+      }
+    },
+    {
+      "slug": "pre-call-intelligence",
+      "name": "Pre-Call Intelligence",
+      "category": "Leads and Sales",
+      "sub_use_case": "Sales-call support",
+      "summary": "Builds decision-ready briefs before prospect, client and partner calls, and drafts Slack and CRM notes after them.",
+      "tools": [
+        "Grok"
+      ],
+      "creator": {
+        "handle": "Eric Siu",
+        "url": "https://x.ai/bot/yQRbVJ7aZL2DyPAWulXn7"
+      },
+      "scouted_by": null,
+      "source": {
+        "kind": "web",
+        "url": "https://x.ai/bot/yQRbVJ7aZL2DyPAWulXn7"
+      },
+      "official_share_url": "https://x.ai/bot/yQRbVJ7aZL2DyPAWulXn7",
+      "found_via": "https://x.ai/bot/yQRbVJ7aZL2DyPAWulXn7",
+      "prompt_included": false,
+      "proof_level": "source_verified",
+      "last_checked": "2026-12-02",
+      "url": "https://moneywithai.net/bots/pre-call-intelligence/",
+      "json_url": "https://moneywithai.net/api/bots/pre-call-intelligence.json",
+      "share_url": "https://x.ai/bot/yQRbVJ7aZL2DyPAWulXn7",
+      "credit": {
+        "creator": "Eric Siu",
+        "creator_url": "https://x.ai/bot/yQRbVJ7aZL2DyPAWulXn7",
+        "source_url": "https://x.ai/bot/yQRbVJ7aZL2DyPAWulXn7",
+        "found_via": "https://x.ai/bot/yQRbVJ7aZL2DyPAWulXn7",
+        "text": "Pre-Call Intelligence by Eric Siu. Original source: https://x.ai/bot/yQRbVJ7aZL2DyPAWulXn7. Listed on Money With AI: https://moneywithai.net/bots/pre-call-intelligence/"
       }
     },
     {

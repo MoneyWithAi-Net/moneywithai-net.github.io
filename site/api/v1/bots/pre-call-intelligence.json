@@ -1,0 +1,39 @@
+{
+  "type": "bot",
+  "slug": "pre-call-intelligence",
+  "name": "Pre-Call Intelligence",
+  "category": "Leads and Sales",
+  "sub_use_case": "Sales-call support",
+  "summary": "Builds decision-ready briefs before prospect, client and partner calls, and drafts Slack and CRM notes after them.",
+  "tools": [
+    "Grok"
+  ],
+  "creator": {
+    "handle": "Eric Siu",
+    "url": "https://x.ai/bot/yQRbVJ7aZL2DyPAWulXn7"
+  },
+  "scouted_by": null,
+  "source": {
+    "kind": "web",
+    "url": "https://x.ai/bot/yQRbVJ7aZL2DyPAWulXn7"
+  },
+  "official_share_url": "https://x.ai/bot/yQRbVJ7aZL2DyPAWulXn7",
+  "found_via": "https://x.ai/bot/yQRbVJ7aZL2DyPAWulXn7",
+  "prompt_included": false,
+  "proof_level": "source_verified",
+  "last_checked": "2026-12-02",
+  "url": "https://moneywithai.net/bots/pre-call-intelligence/",
+  "json_url": "https://moneywithai.net/api/v1/bots/pre-call-intelligence.json",
+  "use_cases": [],
+  "added_at": "2026-12-02T13:30:00.000Z",
+  "featured": {
+    "rank": 597,
+    "score": 40,
+    "money": 0,
+    "profile": 30,
+    "visuals": 10,
+    "difficulty": 0,
+    "override": null,
+    "rules": "https://moneywithai.net/llms.txt"
+  }
+}
