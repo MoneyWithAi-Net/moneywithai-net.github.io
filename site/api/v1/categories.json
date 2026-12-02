@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T11:37:38.000Z",
+  "generated_at": "2026-12-02T11:39:46.000Z",
   "api_version": "v1",
   "schema_revision": 2,
   "status_url": "https://moneywithai.net/api/v1/status.json",
@@ -201,7 +201,7 @@
       "slug": "client-services",
       "label": "Client Services",
       "bots": 42,
-      "use_cases": 29,
+      "use_cases": 30,
       "sub_use_cases": [
         {
           "slug": "client-confirmations",
@@ -323,7 +323,7 @@
       "slug": "research-and-ops",
       "label": "Research and Ops",
       "bots": 247,
-      "use_cases": 46,
+      "use_cases": 50,
       "sub_use_cases": [
         {
           "slug": "competitor-intel",

@@ -1,0 +1,116 @@
+{
+  "type": "use-case",
+  "slug": "screen-email-for-hidden-instructions-before-ai-reads-it",
+  "title": "Screen Email for Hidden Instructions Before Your AI Reads It",
+  "category": "Research and Ops",
+  "category_slug": "research-and-ops",
+  "money_model": "Save costs",
+  "difficulty": "Intermediate",
+  "summary": "Check incoming email for hidden text and instructions aimed at AI assistants before any bot reads the inbox, with the hidden text quoted in each verdict.",
+  "money_potential": {
+    "tier": 2,
+    "symbol": "$$",
+    "label": "Medium",
+    "basis": "Assumes an AI assistant already reads your inbox; the value is fewer actions taken on planted text.",
+    "claim_label": "E",
+    "note": "Value tiers are our rough estimates (labeled Estimate) of relative value to the business, each with its assumption. They are not promises, income claims or advice. Results depend on your market, offer and effort."
+  },
+  "how_it_makes_money": [
+    "Fewer AI assistant actions taken on planted text.",
+    "A quoted record of what was hidden, for review."
+  ],
+  "who_its_for": [
+    "Owners who let an AI assistant read their inbox.",
+    "Teams that run bots on shared customer email."
+  ],
+  "stack": [
+    {
+      "bot": "inbox-injection-guard",
+      "name": "Inbox Injection Guard",
+      "role": "Screens your email for hidden instructions aimed at AI assistants and gives a verdict with the hidden text quoted.",
+      "creator": "Thuong P. Nguyen",
+      "tools": [
+        "Grok"
+      ],
+      "url": "https://moneywithai.net/bots/inbox-injection-guard/",
+      "official_share_url": "https://x.ai/bot/lsXZ6NdEqAdCHe8z88QAl"
+    }
+  ],
+  "tools": [
+    "Grok"
+  ],
+  "diagram": {
+    "engine": "Grok Bot",
+    "inputs": [
+      {
+        "label": "The inbox your AI assistant will read",
+        "tool": null
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "by": "inbox-injection-guard",
+        "name": "Inbox Injection Guard",
+        "does": "Checks each email for hidden instructions and quotes any hidden text",
+        "tools": [
+          "Grok"
+        ]
+      },
+      {
+        "order": 2,
+        "by": "you",
+        "name": "You",
+        "does": "Reviews each flagged email before an assistant reads it",
+        "tools": []
+      }
+    ],
+    "outputs": [
+      "A verdict per email with the hidden text quoted",
+      "Only reviewed mail reaches the assistant"
+    ]
+  },
+  "steps": [
+    "Point the guard at the inbox your AI assistant will read.",
+    "Read the verdict and the quoted hidden text for each flagged email.",
+    "Keep flagged emails away from the assistant until a person has reviewed them.",
+    "Keep the assistant to draft-only actions until you trust the checks."
+  ],
+  "guardrails": [
+    "The share page says the guard is read-only.",
+    "A clean verdict is not a guarantee. Keep the assistant limited to drafts until you have tested the checks on your own mail."
+  ],
+  "claims": [
+    {
+      "text": "The Inbox Injection Guard share page says it screens your email for hidden instructions aimed at AI assistants, such as white text, zero-width characters and \"ignore previous instructions\" lines.",
+      "label": "V",
+      "source": "https://x.ai/bot/lsXZ6NdEqAdCHe8z88QAl",
+      "checked": "2026-12-02"
+    },
+    {
+      "text": "The share page says it gives a verdict with the hidden text quoted, and that it is read-only.",
+      "label": "V",
+      "source": "https://x.ai/bot/lsXZ6NdEqAdCHe8z88QAl",
+      "checked": "2026-12-02"
+    },
+    {
+      "text": "The share page is for anyone who lets an AI read their inbox. It does not show a price.",
+      "label": "V",
+      "source": "https://x.ai/bot/lsXZ6NdEqAdCHe8z88QAl",
+      "checked": "2026-12-02"
+    }
+  ],
+  "latest_bot_added_at": "2026-10-31T16:00:00.000Z",
+  "featured": {
+    "rank": 156,
+    "score": 77,
+    "money": 27,
+    "profile": 24,
+    "visuals": 20,
+    "difficulty": 6,
+    "override": null,
+    "rules": "https://moneywithai.net/llms.txt"
+  },
+  "url": "https://moneywithai.net/use-cases/screen-email-for-hidden-instructions-before-ai-reads-it/",
+  "json_url": "https://moneywithai.net/api/v1/use-cases/screen-email-for-hidden-instructions-before-ai-reads-it.json"
+}

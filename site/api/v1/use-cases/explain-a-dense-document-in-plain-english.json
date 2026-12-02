@@ -1,0 +1,116 @@
+{
+  "type": "use-case",
+  "slug": "explain-a-dense-document-in-plain-english",
+  "title": "Explain a Dense Document in Plain English Before Your Team Reads It",
+  "category": "Research and Ops",
+  "category_slug": "research-and-ops",
+  "money_model": "Save costs",
+  "difficulty": "Beginner",
+  "summary": "Turn a contract, policy or technical document into plain English first, then a diagram, so staff know what they are signing off before they read every page.",
+  "money_potential": {
+    "tier": 1,
+    "symbol": "$",
+    "label": "Low",
+    "basis": "Assumes staff must act on a document they do not specialize in; the value is faster, shared understanding.",
+    "claim_label": "E",
+    "note": "Value tiers are our rough estimates (labeled Estimate) of relative value to the business, each with its assumption. They are not promises, income claims or advice. Results depend on your market, offer and effort."
+  },
+  "how_it_makes_money": [
+    "Fewer questions that stall a decision.",
+    "Staff reach a shared understanding faster."
+  ],
+  "who_its_for": [
+    "Owners and managers who pass dense documents to non-specialist staff.",
+    "Teams that review policies, vendor terms or technical specs."
+  ],
+  "stack": [
+    {
+      "bot": "explainer-bot-farzad",
+      "name": "Explainer bot",
+      "role": "Turns any topic, document or AI output into plain English first, then a diagram and an interactive page.",
+      "creator": "Farzad",
+      "tools": [
+        "Grok"
+      ],
+      "url": "https://moneywithai.net/bots/explainer-bot-farzad/",
+      "official_share_url": "https://x.ai/bot/1yHtUns0ArP0-pWh909yc"
+    }
+  ],
+  "tools": [
+    "Grok"
+  ],
+  "diagram": {
+    "engine": "Grok Bot",
+    "inputs": [
+      {
+        "label": "A document or topic",
+        "tool": null
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "by": "explainer-bot-farzad",
+        "name": "Explainer bot",
+        "does": "Explains it in plain English, then adds a diagram and an interactive page",
+        "tools": [
+          "Grok"
+        ]
+      },
+      {
+        "order": 2,
+        "by": "you",
+        "name": "You",
+        "does": "Checks key terms against the source and briefs the team",
+        "tools": []
+      }
+    ],
+    "outputs": [
+      "A plain-English explainer with a diagram",
+      "A team briefed from the source document"
+    ]
+  },
+  "steps": [
+    "Give the explainer the full document or the topic.",
+    "Read the plain-English version first.",
+    "Check the diagram against the source wording.",
+    "Take any question the summary cannot answer to the document owner."
+  ],
+  "guardrails": [
+    "Check each term and figure against the source document before you act on it.",
+    "The share page describes plain English, a diagram, an interactive page and a narrated video. It does not describe review by a professional."
+  ],
+  "claims": [
+    {
+      "text": "The share page says it makes any topic, document or AI output easy to understand: plain English first, then a diagram, an interactive page and a narrated explainer video.",
+      "label": "V",
+      "source": "https://x.ai/bot/1yHtUns0ArP0-pWh909yc",
+      "checked": "2026-12-02"
+    },
+    {
+      "text": "The share page says it is built for people who are not technical.",
+      "label": "V",
+      "source": "https://x.ai/bot/1yHtUns0ArP0-pWh909yc",
+      "checked": "2026-12-02"
+    },
+    {
+      "text": "The share page does not show a price.",
+      "label": "V",
+      "source": "https://x.ai/bot/1yHtUns0ArP0-pWh909yc",
+      "checked": "2026-12-02"
+    }
+  ],
+  "latest_bot_added_at": "2026-10-31T16:00:00.000Z",
+  "featured": {
+    "rank": 229,
+    "score": 67,
+    "money": 13,
+    "profile": 24,
+    "visuals": 20,
+    "difficulty": 10,
+    "override": null,
+    "rules": "https://moneywithai.net/llms.txt"
+  },
+  "url": "https://moneywithai.net/use-cases/explain-a-dense-document-in-plain-english/",
+  "json_url": "https://moneywithai.net/api/v1/use-cases/explain-a-dense-document-in-plain-english.json"
+}

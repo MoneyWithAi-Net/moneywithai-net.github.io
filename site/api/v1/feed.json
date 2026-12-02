@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-02T11:37:38.000Z",
+  "generated_at": "2026-12-02T11:39:46.000Z",
   "api_version": "v1",
   "schema_revision": 2,
   "status_url": "https://moneywithai.net/api/v1/status.json",
-  "count": 959,
+  "count": 964,
   "items": [
     {
       "type": "bot",
@@ -9544,6 +9544,19 @@
     },
     {
       "type": "use-case",
+      "slug": "answer-calendar-invites-with-your-yes",
+      "title": "Answer Calendar Invites with a Yes You Approve",
+      "category": "Research and Ops",
+      "summary": "Each weekday, draft accept, decline, tentative or new-time replies to pending calendar invites, so you approve or change each one before anything is sent.",
+      "bots": [
+        "invite-rsvp-desk"
+      ],
+      "url": "https://moneywithai.net/use-cases/answer-calendar-invites-with-your-yes/",
+      "detail_url": "https://moneywithai.net/api/v1/use-cases/answer-calendar-invites-with-your-yes.json",
+      "added_at": "2026-10-24T00:00:00.000Z"
+    },
+    {
+      "type": "use-case",
       "slug": "answer-data-questions-without-an-analyst",
       "title": "Answer Data Questions Without Waiting for an Analyst",
       "category": "Research and Ops",
@@ -10350,6 +10363,19 @@
     },
     {
       "type": "use-case",
+      "slug": "explain-a-dense-document-in-plain-english",
+      "title": "Explain a Dense Document in Plain English Before Your Team Reads It",
+      "category": "Research and Ops",
+      "summary": "Turn a contract, policy or technical document into plain English first, then a diagram, so staff know what they are signing off before they read every page.",
+      "bots": [
+        "explainer-bot-farzad"
+      ],
+      "url": "https://moneywithai.net/use-cases/explain-a-dense-document-in-plain-english/",
+      "detail_url": "https://moneywithai.net/api/v1/use-cases/explain-a-dense-document-in-plain-english.json",
+      "added_at": "2026-10-24T00:00:00.000Z"
+    },
+    {
+      "type": "use-case",
       "slug": "explain-your-product-with-short-videos",
       "title": "Explain Your Product with Short Videos",
       "category": "Content and Marketing",
@@ -10437,6 +10463,19 @@
       ],
       "url": "https://moneywithai.net/use-cases/find-buyers-asking-for-your-service/",
       "detail_url": "https://moneywithai.net/api/v1/use-cases/find-buyers-asking-for-your-service.json",
+      "added_at": "2026-10-24T00:00:00.000Z"
+    },
+    {
+      "type": "use-case",
+      "slug": "find-email-promises-nobody-closed",
+      "title": "Find the Promises in Your Email That Nobody Closed",
+      "category": "Research and Ops",
+      "summary": "Scan older email threads for promises and open loops nobody closed, rank them by deadline and stakes, and draft a short follow-up for each one you approve.",
+      "bots": [
+        "don-t-leave-me-hanging"
+      ],
+      "url": "https://moneywithai.net/use-cases/find-email-promises-nobody-closed/",
+      "detail_url": "https://moneywithai.net/api/v1/use-cases/find-email-promises-nobody-closed.json",
       "added_at": "2026-10-24T00:00:00.000Z"
     },
     {
@@ -10633,6 +10672,19 @@
       ],
       "url": "https://moneywithai.net/use-cases/grant-writing-service/",
       "detail_url": "https://moneywithai.net/api/v1/use-cases/grant-writing-service.json",
+      "added_at": "2026-10-24T00:00:00.000Z"
+    },
+    {
+      "type": "use-case",
+      "slug": "hand-a-client-one-indexed-file-of-project-documents",
+      "title": "Hand a Client One Indexed File of All Project Documents",
+      "category": "Client Services",
+      "summary": "Merge a scattered pile of project documents into one master file with an ordered table of contents and a check that every file made it in, ready to hand over at close.",
+      "bots": [
+        "doc-merger"
+      ],
+      "url": "https://moneywithai.net/use-cases/hand-a-client-one-indexed-file-of-project-documents/",
+      "detail_url": "https://moneywithai.net/api/v1/use-cases/hand-a-client-one-indexed-file-of-project-documents.json",
       "added_at": "2026-10-24T00:00:00.000Z"
     },
     {
@@ -11977,6 +12029,19 @@
       ],
       "url": "https://moneywithai.net/use-cases/screen-applicants-for-one-role/",
       "detail_url": "https://moneywithai.net/api/v1/use-cases/screen-applicants-for-one-role.json",
+      "added_at": "2026-10-24T00:00:00.000Z"
+    },
+    {
+      "type": "use-case",
+      "slug": "screen-email-for-hidden-instructions-before-ai-reads-it",
+      "title": "Screen Email for Hidden Instructions Before Your AI Reads It",
+      "category": "Research and Ops",
+      "summary": "Check incoming email for hidden text and instructions aimed at AI assistants before any bot reads the inbox, with the hidden text quoted in each verdict.",
+      "bots": [
+        "inbox-injection-guard"
+      ],
+      "url": "https://moneywithai.net/use-cases/screen-email-for-hidden-instructions-before-ai-reads-it/",
+      "detail_url": "https://moneywithai.net/api/v1/use-cases/screen-email-for-hidden-instructions-before-ai-reads-it.json",
       "added_at": "2026-10-24T00:00:00.000Z"
     },
     {
