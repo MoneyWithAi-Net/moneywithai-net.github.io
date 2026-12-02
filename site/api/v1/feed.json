@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-02T11:11:14.000Z",
+  "generated_at": "2026-12-02T11:14:18.000Z",
   "api_version": "v1",
   "schema_revision": 2,
   "status_url": "https://moneywithai.net/api/v1/status.json",
-  "count": 952,
+  "count": 954,
   "items": [
     {
       "type": "bot",
@@ -9923,6 +9923,20 @@
     },
     {
       "type": "use-case",
+      "slug": "check-permits-and-plans-before-a-crew-starts",
+      "title": "Check Permits and Plans Before a Crew Starts a Job",
+      "category": "Research and Ops",
+      "summary": "Look up the permits, inspections and zoning rules for a job, then run the plan set through a first-pass check before a licensed reviewer sees it.",
+      "bots": [
+        "city-hall",
+        "plan-precheck-bot"
+      ],
+      "url": "https://moneywithai.net/use-cases/check-permits-and-plans-before-a-crew-starts/",
+      "detail_url": "https://moneywithai.net/api/v1/use-cases/check-permits-and-plans-before-a-crew-starts.json",
+      "added_at": "2026-10-24T00:00:00.000Z"
+    },
+    {
+      "type": "use-case",
       "slug": "check-the-workbook-before-it-goes-out",
       "title": "Check a Workbook Before It Goes Out",
       "category": "Research and Ops",
@@ -11928,6 +11942,19 @@
       ],
       "url": "https://moneywithai.net/use-cases/security-review-deal-acceleration/",
       "detail_url": "https://moneywithai.net/api/v1/use-cases/security-review-deal-acceleration.json",
+      "added_at": "2026-10-24T00:00:00.000Z"
+    },
+    {
+      "type": "use-case",
+      "slug": "see-every-contract-stuck-in-review",
+      "title": "See Every Contract That Is Stuck in Review",
+      "category": "Research and Ops",
+      "summary": "Get a weekly view of each contract by stage and owner, with its key terms pulled out and every stalled review flagged for a push.",
+      "bots": [
+        "contract-desk"
+      ],
+      "url": "https://moneywithai.net/use-cases/see-every-contract-stuck-in-review/",
+      "detail_url": "https://moneywithai.net/api/v1/use-cases/see-every-contract-stuck-in-review.json",
       "added_at": "2026-10-24T00:00:00.000Z"
     },
     {

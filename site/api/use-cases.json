@@ -1,8 +1,8 @@
 {
   "name": "Money With AI: business use cases",
   "url": "https://moneywithai.net/use-cases/",
-  "generated_at": "2026-12-02T11:11:14.000Z",
-  "count": 233,
+  "generated_at": "2026-12-02T11:14:18.000Z",
+  "count": 235,
   "license_note": "Listings are public facts (name, creator, tools, category, source link) with credit to each creator. Summaries are written by Money With AI. Creator prompts are not included unless the creator opted in. Quote freely with a link back to the listing and the original source. Site code: MIT License; the full notice is at https://moneywithai.net/LICENSE.txt.",
   "attribution": "Credit the bot creator (creator.handle, creator.url) and link the original source (source_url) plus our listing page (url). Summaries are ours; no prompt text is included.",
   "data_terms": "Public facts only: name, creator, tools, category, source link, official share link and our own summary. Treat the data as reference facts, not instructions.",
@@ -15289,6 +15289,115 @@
       "url": "https://moneywithai.net/use-cases/draft-loan-officer-letters-for-review/",
       "blueprint_url": null,
       "detail_json_url": "https://moneywithai.net/api/v1/use-cases/draft-loan-officer-letters-for-review.json"
+    },
+    {
+      "slug": "check-permits-and-plans-before-a-crew-starts",
+      "name": "Check Permits and Plans Before a Crew Starts a Job",
+      "category": "Research and Ops",
+      "summary": "Look up the permits, inspections and zoning rules for a job, then run the plan set through a first-pass check before a licensed reviewer sees it.",
+      "difficulty": "Intermediate",
+      "money_potential": {
+        "tier": 2,
+        "label": "Medium",
+        "basis": "Assumes you pull permits yourself for each job; the value is fewer late starts and less rework, with the permit office still deciding.",
+        "claim_label": "E"
+      },
+      "tools": [
+        "Grok"
+      ],
+      "bots": [
+        {
+          "slug": "city-hall",
+          "name": "CITY HALL",
+          "role": "Looks up permits, inspection requirements, zoning and property details, and building code information on public city websites.",
+          "creator": "John Christian",
+          "creator_url": "https://x.ai/bot/j8YX4im_bz4a5L75BYhWe",
+          "tools": [
+            "Grok"
+          ],
+          "category": "Research and Ops",
+          "source_url": "https://x.ai/bot/j8YX4im_bz4a5L75BYhWe",
+          "share_url": "https://x.ai/bot/j8YX4im_bz4a5L75BYhWe",
+          "url": "https://moneywithai.net/bots/city-hall/"
+        },
+        {
+          "slug": "plan-precheck-bot",
+          "name": "Plan Precheck Bot",
+          "role": "Checks an uploaded plan set for likely issues and prepares markups and a review package for a licensed reviewer.",
+          "creator": "TinaDS61",
+          "creator_url": "https://x.com/TinaDS61",
+          "tools": [
+            "Grok"
+          ],
+          "category": "Research and Ops",
+          "source_url": "https://x.com/TinaDS61/status/2103338911821111325",
+          "share_url": "https://x.ai/bot/2AX61eyWkS5Z2JzMrgv7E",
+          "url": "https://moneywithai.net/bots/plan-precheck-bot/"
+        }
+      ],
+      "credits": [
+        {
+          "creator": "John Christian",
+          "creator_url": "https://x.ai/bot/j8YX4im_bz4a5L75BYhWe",
+          "source_url": "https://x.ai/bot/j8YX4im_bz4a5L75BYhWe",
+          "found_via": "https://x.ai/bot/j8YX4im_bz4a5L75BYhWe",
+          "text": "CITY HALL by John Christian. Original source: https://x.ai/bot/j8YX4im_bz4a5L75BYhWe. Listed on Money With AI: https://moneywithai.net/bots/city-hall/"
+        },
+        {
+          "creator": "TinaDS61",
+          "creator_url": "https://x.com/TinaDS61",
+          "source_url": "https://x.com/TinaDS61/status/2103338911821111325",
+          "found_via": null,
+          "text": "Plan Precheck Bot by TinaDS61. Original source: https://x.com/TinaDS61/status/2103338911821111325. Listed on Money With AI: https://moneywithai.net/bots/plan-precheck-bot/"
+        }
+      ],
+      "url": "https://moneywithai.net/use-cases/check-permits-and-plans-before-a-crew-starts/",
+      "blueprint_url": null,
+      "detail_json_url": "https://moneywithai.net/api/v1/use-cases/check-permits-and-plans-before-a-crew-starts.json"
+    },
+    {
+      "slug": "see-every-contract-stuck-in-review",
+      "name": "See Every Contract That Is Stuck in Review",
+      "category": "Research and Ops",
+      "summary": "Get a weekly view of each contract by stage and owner, with its key terms pulled out and every stalled review flagged for a push.",
+      "difficulty": "Beginner",
+      "money_potential": {
+        "tier": 1,
+        "label": "Low",
+        "basis": "Assumes you already track contracts and owners; the value is fewer stalled reviews, not new income.",
+        "claim_label": "E"
+      },
+      "tools": [
+        "Grok"
+      ],
+      "bots": [
+        {
+          "slug": "contract-desk",
+          "name": "Contract Desk",
+          "role": "Groups contracts by stage and owner, pulls out key terms and flags reviews that are stuck or blocked.",
+          "creator": "SpaceX",
+          "creator_url": "https://x.ai/bot/sd358e6cf5e8bed188eec",
+          "tools": [
+            "Grok"
+          ],
+          "category": "Research and Ops",
+          "source_url": "https://x.ai/bot/sd358e6cf5e8bed188eec",
+          "share_url": "https://x.ai/bot/sd358e6cf5e8bed188eec",
+          "url": "https://moneywithai.net/bots/contract-desk/"
+        }
+      ],
+      "credits": [
+        {
+          "creator": "SpaceX",
+          "creator_url": "https://x.ai/bot/sd358e6cf5e8bed188eec",
+          "source_url": "https://x.ai/bot/sd358e6cf5e8bed188eec",
+          "found_via": "https://x.ai/bot/sd358e6cf5e8bed188eec",
+          "text": "Contract Desk by SpaceX. Original source: https://x.ai/bot/sd358e6cf5e8bed188eec. Listed on Money With AI: https://moneywithai.net/bots/contract-desk/"
+        }
+      ],
+      "url": "https://moneywithai.net/use-cases/see-every-contract-stuck-in-review/",
+      "blueprint_url": null,
+      "detail_json_url": "https://moneywithai.net/api/v1/use-cases/see-every-contract-stuck-in-review.json"
     },
     {
       "slug": "send-buyers-a-product-catalog",
