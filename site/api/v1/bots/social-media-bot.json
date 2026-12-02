@@ -24,15 +24,17 @@
   "last_checked": "2026-12-02",
   "url": "https://moneywithai.net/bots/social-media-bot/",
   "json_url": "https://moneywithai.net/api/v1/bots/social-media-bot.json",
-  "use_cases": [],
+  "use_cases": [
+    "https://moneywithai.net/use-cases/plan-one-month-of-posts-across-your-platforms-from-one-brief/"
+  ],
   "added_at": "2026-12-02T14:30:00.000Z",
   "featured": {
-    "rank": 651,
-    "score": 40,
-    "money": 0,
+    "rank": 147,
+    "score": 87,
+    "money": 27,
     "profile": 30,
-    "visuals": 10,
-    "difficulty": 0,
+    "visuals": 20,
+    "difficulty": 10,
     "override": null,
     "rules": "https://moneywithai.net/llms.txt"
   }

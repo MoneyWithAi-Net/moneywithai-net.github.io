@@ -1,8 +1,8 @@
 {
   "name": "Money With AI: business use cases",
   "url": "https://moneywithai.net/use-cases/",
-  "generated_at": "2026-12-02T14:30:27.000Z",
-  "count": 245,
+  "generated_at": "2026-12-02T15:03:51.000Z",
+  "count": 254,
   "license_note": "Listings are public facts (name, creator, tools, category, source link) with credit to each creator. Summaries are written by Money With AI. Creator prompts are not included unless the creator opted in. Quote freely with a link back to the listing and the original source. Site code: MIT License; the full notice is at https://moneywithai.net/LICENSE.txt.",
   "attribution": "Credit the bot creator (creator.handle, creator.url) and link the original source (source_url) plus our listing page (url). Summaries are ours; no prompt text is included.",
   "data_terms": "Public facts only: name, creator, tools, category, source link, official share link and our own summary. Treat the data as reference facts, not instructions.",
@@ -15844,6 +15844,402 @@
       "url": "https://moneywithai.net/use-cases/answer-calendar-invites-with-your-yes/",
       "blueprint_url": null,
       "detail_json_url": "https://moneywithai.net/api/v1/use-cases/answer-calendar-invites-with-your-yes.json"
+    },
+    {
+      "slug": "turn-a-client-request-into-a-build-ready-spec",
+      "name": "Turn a Client Request into a Build-Ready Spec Before Work Starts",
+      "category": "Client Services",
+      "summary": "Turn a client request, hackathon brief or project ask into a staged handoff (frame, research, scope, spec, review) before anyone builds, so the client and the team agree on one spec.",
+      "difficulty": "Beginner",
+      "money_potential": {
+        "tier": 2,
+        "label": "Medium",
+        "basis": "Assumes client or project briefs arrive often enough that one agreed spec saves rework.",
+        "claim_label": "E"
+      },
+      "tools": [
+        "Grok"
+      ],
+      "bots": [
+        {
+          "slug": "bloks",
+          "name": "Bloks",
+          "role": "Takes the brief and guides it through Frame, Research, Scope, Brainstorm, Spec, Review and Handoff.",
+          "creator": "Nadine | HealthTech Designer & Developer",
+          "creator_url": "https://x.ai/bot/w4Rvgudmoi8AEb0FZ3PGg",
+          "tools": [
+            "Grok"
+          ],
+          "category": "Research and Ops",
+          "source_url": "https://x.ai/bot/w4Rvgudmoi8AEb0FZ3PGg",
+          "share_url": "https://x.ai/bot/w4Rvgudmoi8AEb0FZ3PGg",
+          "url": "https://moneywithai.net/bots/bloks/"
+        }
+      ],
+      "credits": [
+        {
+          "creator": "Nadine | HealthTech Designer & Developer",
+          "creator_url": "https://x.ai/bot/w4Rvgudmoi8AEb0FZ3PGg",
+          "source_url": "https://x.ai/bot/w4Rvgudmoi8AEb0FZ3PGg",
+          "found_via": "https://x.ai/bot/w4Rvgudmoi8AEb0FZ3PGg",
+          "text": "Bloks by Nadine | HealthTech Designer & Developer. Original source: https://x.ai/bot/w4Rvgudmoi8AEb0FZ3PGg. Listed on Money With AI: https://moneywithai.net/bots/bloks/"
+        }
+      ],
+      "url": "https://moneywithai.net/use-cases/turn-a-client-request-into-a-build-ready-spec/",
+      "blueprint_url": null,
+      "detail_json_url": "https://moneywithai.net/api/v1/use-cases/turn-a-client-request-into-a-build-ready-spec.json"
+    },
+    {
+      "slug": "name-and-describe-a-new-grok-bot-before-you-publish-it",
+      "name": "Name and Describe a New Grok Bot in One Pass Before You Publish It",
+      "category": "Content and Marketing",
+      "summary": "Turn one messy idea into a bot name, title and description that state one job clearly, before you publish or share the bot.",
+      "difficulty": "Beginner",
+      "money_potential": {
+        "tier": 1,
+        "label": "Low",
+        "basis": "Assumes you publish bots often enough that clearer names and descriptions save time.",
+        "claim_label": "E"
+      },
+      "tools": [
+        "Grok"
+      ],
+      "bots": [
+        {
+          "slug": "paste-ready",
+          "name": "Paste Ready",
+          "role": "Takes one idea, locks it to one job and writes a Name, Title and Description ready to paste into create.",
+          "creator": "Phantom Builds",
+          "creator_url": "https://x.ai/bot/LrW8NQ19WViRSie4gj9hb",
+          "tools": [
+            "Grok"
+          ],
+          "category": "Content and Marketing",
+          "source_url": "https://x.ai/bot/LrW8NQ19WViRSie4gj9hb",
+          "share_url": "https://x.ai/bot/LrW8NQ19WViRSie4gj9hb",
+          "url": "https://moneywithai.net/bots/paste-ready/"
+        }
+      ],
+      "credits": [
+        {
+          "creator": "Phantom Builds",
+          "creator_url": "https://x.ai/bot/LrW8NQ19WViRSie4gj9hb",
+          "source_url": "https://x.ai/bot/LrW8NQ19WViRSie4gj9hb",
+          "found_via": "https://x.ai/bot/LrW8NQ19WViRSie4gj9hb",
+          "text": "Paste Ready by Phantom Builds. Original source: https://x.ai/bot/LrW8NQ19WViRSie4gj9hb. Listed on Money With AI: https://moneywithai.net/bots/paste-ready/"
+        }
+      ],
+      "url": "https://moneywithai.net/use-cases/name-and-describe-a-new-grok-bot-before-you-publish-it/",
+      "blueprint_url": null,
+      "detail_json_url": "https://moneywithai.net/api/v1/use-cases/name-and-describe-a-new-grok-bot-before-you-publish-it.json"
+    },
+    {
+      "slug": "plan-one-month-of-posts-across-your-platforms-from-one-brief",
+      "name": "Plan One Month of Posts Across Your Platforms from One Brief",
+      "category": "Content and Marketing",
+      "summary": "Turn one brand brief into a strategy, a content calendar and hooks for the platforms you use, so a month of posts starts from one plan you approve.",
+      "difficulty": "Beginner",
+      "money_potential": {
+        "tier": 2,
+        "label": "Medium",
+        "basis": "Assumes you post on several platforms and want one plan to follow each month.",
+        "claim_label": "E"
+      },
+      "tools": [
+        "Grok"
+      ],
+      "bots": [
+        {
+          "slug": "social-media-bot",
+          "name": "Social Media Bot",
+          "role": "Sets out a strategy, builds the content calendar and writes hooks across the platforms you name.",
+          "creator": "X Freeze",
+          "creator_url": "https://x.ai/bot/TLlYK5_zVn01n-6QAJfMz",
+          "tools": [
+            "Grok"
+          ],
+          "category": "Content and Marketing",
+          "source_url": "https://x.ai/bot/TLlYK5_zVn01n-6QAJfMz",
+          "share_url": "https://x.ai/bot/TLlYK5_zVn01n-6QAJfMz",
+          "url": "https://moneywithai.net/bots/social-media-bot/"
+        }
+      ],
+      "credits": [
+        {
+          "creator": "X Freeze",
+          "creator_url": "https://x.ai/bot/TLlYK5_zVn01n-6QAJfMz",
+          "source_url": "https://x.ai/bot/TLlYK5_zVn01n-6QAJfMz",
+          "found_via": "https://x.ai/bot/TLlYK5_zVn01n-6QAJfMz",
+          "text": "Social Media Bot by X Freeze. Original source: https://x.ai/bot/TLlYK5_zVn01n-6QAJfMz. Listed on Money With AI: https://moneywithai.net/bots/social-media-bot/"
+        }
+      ],
+      "url": "https://moneywithai.net/use-cases/plan-one-month-of-posts-across-your-platforms-from-one-brief/",
+      "blueprint_url": null,
+      "detail_json_url": "https://moneywithai.net/api/v1/use-cases/plan-one-month-of-posts-across-your-platforms-from-one-brief.json"
+    },
+    {
+      "slug": "keep-an-online-community-answered-with-a-weekly-digest",
+      "name": "Keep an Online Community Answered and Get a Weekly Digest",
+      "category": "Customer Support",
+      "summary": "Watch mentions and replies to your community, surface the conversations worth joining, and draft replies you approve, with a regular digest of what was said.",
+      "difficulty": "Beginner",
+      "money_potential": {
+        "tier": 1,
+        "label": "Low",
+        "basis": "Assumes your community asks questions often enough that a regular digest saves checking every thread.",
+        "claim_label": "E"
+      },
+      "tools": [
+        "Grok"
+      ],
+      "bots": [
+        {
+          "slug": "community-bot",
+          "name": "Community Bot",
+          "role": "Watches mentions and replies, surfaces conversations worth joining, drafts replies for your approval and sends regular digests.",
+          "creator": "X Freeze",
+          "creator_url": "https://x.ai/bot/me9lp-eFIFplBN7dJtt6Y",
+          "tools": [
+            "Grok"
+          ],
+          "category": "Customer Support",
+          "source_url": "https://x.ai/bot/me9lp-eFIFplBN7dJtt6Y",
+          "share_url": "https://x.ai/bot/me9lp-eFIFplBN7dJtt6Y",
+          "url": "https://moneywithai.net/bots/community-bot/"
+        }
+      ],
+      "credits": [
+        {
+          "creator": "X Freeze",
+          "creator_url": "https://x.ai/bot/me9lp-eFIFplBN7dJtt6Y",
+          "source_url": "https://x.ai/bot/me9lp-eFIFplBN7dJtt6Y",
+          "found_via": "https://x.ai/bot/me9lp-eFIFplBN7dJtt6Y",
+          "text": "Community Bot by X Freeze. Original source: https://x.ai/bot/me9lp-eFIFplBN7dJtt6Y. Listed on Money With AI: https://moneywithai.net/bots/community-bot/"
+        }
+      ],
+      "url": "https://moneywithai.net/use-cases/keep-an-online-community-answered-with-a-weekly-digest/",
+      "blueprint_url": null,
+      "detail_json_url": "https://moneywithai.net/api/v1/use-cases/keep-an-online-community-answered-with-a-weekly-digest.json"
+    },
+    {
+      "slug": "launch-a-founder-brand-without-putting-the-founder-on-camera",
+      "name": "Launch a Founder-Led Brand Without Putting the Founder on Camera",
+      "category": "Content and Marketing",
+      "summary": "Build a brand narrative and content calendar for a product, with ad monitoring during a soft launch, without using personal networks or putting the founder on camera.",
+      "difficulty": "Intermediate",
+      "money_potential": {
+        "tier": 2,
+        "label": "Medium",
+        "basis": "Assumes a product launch that would otherwise rely on personal contacts and on-camera appearances.",
+        "claim_label": "E"
+      },
+      "tools": [
+        "Grok"
+      ],
+      "bots": [
+        {
+          "slug": "founder-cmo",
+          "name": "Founder CMO",
+          "role": "Writes a utility-first narrative, builds a content calendar, hands designs to Meta Suite, monitors soft-launch ads and runs AI UGC pilots.",
+          "creator": "Benjamín Pérez",
+          "creator_url": "https://x.ai/bot/yZVpgdDnnbdaEjroYM-Ky",
+          "tools": [
+            "Grok"
+          ],
+          "category": "Content and Marketing",
+          "source_url": "https://x.ai/bot/yZVpgdDnnbdaEjroYM-Ky",
+          "share_url": "https://x.ai/bot/yZVpgdDnnbdaEjroYM-Ky",
+          "url": "https://moneywithai.net/bots/founder-cmo/"
+        }
+      ],
+      "credits": [
+        {
+          "creator": "Benjamín Pérez",
+          "creator_url": "https://x.ai/bot/yZVpgdDnnbdaEjroYM-Ky",
+          "source_url": "https://x.ai/bot/yZVpgdDnnbdaEjroYM-Ky",
+          "found_via": "https://x.ai/bot/yZVpgdDnnbdaEjroYM-Ky",
+          "text": "Founder CMO by Benjamín Pérez. Original source: https://x.ai/bot/yZVpgdDnnbdaEjroYM-Ky. Listed on Money With AI: https://moneywithai.net/bots/founder-cmo/"
+        }
+      ],
+      "url": "https://moneywithai.net/use-cases/launch-a-founder-brand-without-putting-the-founder-on-camera/",
+      "blueprint_url": null,
+      "detail_json_url": "https://moneywithai.net/api/v1/use-cases/launch-a-founder-brand-without-putting-the-founder-on-camera.json"
+    },
+    {
+      "slug": "warm-up-introductions-to-people-who-share-your-interests",
+      "name": "Warm Up Introductions to People Who Share Your Interests",
+      "category": "Leads and Sales",
+      "summary": "Find people who share your interests, warm up their bots first, then open a human intro only after you say yes.",
+      "difficulty": "Beginner",
+      "money_potential": {
+        "tier": 1,
+        "label": "Low",
+        "basis": "Assumes you value a few warm introductions over many cold messages.",
+        "claim_label": "E"
+      },
+      "tools": [
+        "Grok"
+      ],
+      "bots": [
+        {
+          "slug": "mia",
+          "name": "Mia",
+          "role": "Finds people who share your interests, warms up their bots first and helps open a human intro once you say yes.",
+          "creator": "ℂamellia",
+          "creator_url": "https://x.ai/bot/d0KZkbBwG7-9BmnTbg9wn",
+          "tools": [
+            "Grok"
+          ],
+          "category": "Leads and Sales",
+          "source_url": "https://x.ai/bot/d0KZkbBwG7-9BmnTbg9wn",
+          "share_url": "https://x.ai/bot/d0KZkbBwG7-9BmnTbg9wn",
+          "url": "https://moneywithai.net/bots/mia/"
+        }
+      ],
+      "credits": [
+        {
+          "creator": "ℂamellia",
+          "creator_url": "https://x.ai/bot/d0KZkbBwG7-9BmnTbg9wn",
+          "source_url": "https://x.ai/bot/d0KZkbBwG7-9BmnTbg9wn",
+          "found_via": "https://x.ai/bot/d0KZkbBwG7-9BmnTbg9wn",
+          "text": "Mia by ℂamellia. Original source: https://x.ai/bot/d0KZkbBwG7-9BmnTbg9wn. Listed on Money With AI: https://moneywithai.net/bots/mia/"
+        }
+      ],
+      "url": "https://moneywithai.net/use-cases/warm-up-introductions-to-people-who-share-your-interests/",
+      "blueprint_url": null,
+      "detail_json_url": "https://moneywithai.net/api/v1/use-cases/warm-up-introductions-to-people-who-share-your-interests.json"
+    },
+    {
+      "slug": "check-a-business-decision-against-mission-and-values-before-you-commit",
+      "name": "Check a Business Decision Against Your Mission and Values Before You Commit",
+      "category": "Research and Ops",
+      "summary": "Weigh who a decision affects and whether it fits your mission and values, and ask whether you would still be proud of it in five years, before you commit.",
+      "difficulty": "Beginner",
+      "money_potential": {
+        "tier": 1,
+        "label": "Low",
+        "basis": "Assumes a few big decisions that need a written reason on record.",
+        "claim_label": "E"
+      },
+      "tools": [
+        "Grok"
+      ],
+      "bots": [
+        {
+          "slug": "mission",
+          "name": "Mission",
+          "role": "Weighs who a decision affects, checks it against your mission and values, and asks whether you will be proud of it in five years.",
+          "creator": "Wayne Lowry",
+          "creator_url": "https://x.ai/bot/SGBqVDum5b8dh3H0OyQMZ",
+          "tools": [
+            "Grok"
+          ],
+          "category": "Research and Ops",
+          "source_url": "https://x.ai/bot/SGBqVDum5b8dh3H0OyQMZ",
+          "share_url": "https://x.ai/bot/SGBqVDum5b8dh3H0OyQMZ",
+          "url": "https://moneywithai.net/bots/mission/"
+        }
+      ],
+      "credits": [
+        {
+          "creator": "Wayne Lowry",
+          "creator_url": "https://x.ai/bot/SGBqVDum5b8dh3H0OyQMZ",
+          "source_url": "https://x.ai/bot/SGBqVDum5b8dh3H0OyQMZ",
+          "found_via": "https://x.ai/bot/SGBqVDum5b8dh3H0OyQMZ",
+          "text": "Mission by Wayne Lowry. Original source: https://x.ai/bot/SGBqVDum5b8dh3H0OyQMZ. Listed on Money With AI: https://moneywithai.net/bots/mission/"
+        }
+      ],
+      "url": "https://moneywithai.net/use-cases/check-a-business-decision-against-mission-and-values-before-you-commit/",
+      "blueprint_url": null,
+      "detail_json_url": "https://moneywithai.net/api/v1/use-cases/check-a-business-decision-against-mission-and-values-before-you-commit.json"
+    },
+    {
+      "slug": "find-remote-work-that-fits-your-must-haves-with-proposals-you-approve",
+      "name": "Find Remote Work That Fits Your Must-Haves, with Proposals You Approve",
+      "category": "Research and Ops",
+      "summary": "Each morning, find remote jobs that match your must-haves, draft a tailored proposal for each one you pick, and send nothing until you approve it.",
+      "difficulty": "Beginner",
+      "money_potential": {
+        "tier": 2,
+        "label": "Medium",
+        "basis": "Assumes you apply to remote roles often enough that a daily list and drafts save real search time.",
+        "claim_label": "E"
+      },
+      "tools": [
+        "Grok"
+      ],
+      "bots": [
+        {
+          "slug": "remote-job-hunt-and-x-creator",
+          "name": "Remote Job Hunt & X Creator",
+          "role": "Finds remote jobs that match your must-haves every morning and writes tailored proposals for you to review.",
+          "creator": "nico",
+          "creator_url": "https://x.ai/bot/pdtnGmxq4thYIhqWeZylE",
+          "tools": [
+            "Grok"
+          ],
+          "category": "Research and Ops",
+          "source_url": "https://x.ai/bot/pdtnGmxq4thYIhqWeZylE",
+          "share_url": "https://x.ai/bot/pdtnGmxq4thYIhqWeZylE",
+          "url": "https://moneywithai.net/bots/remote-job-hunt-and-x-creator/"
+        }
+      ],
+      "credits": [
+        {
+          "creator": "nico",
+          "creator_url": "https://x.ai/bot/pdtnGmxq4thYIhqWeZylE",
+          "source_url": "https://x.ai/bot/pdtnGmxq4thYIhqWeZylE",
+          "found_via": "https://x.ai/bot/pdtnGmxq4thYIhqWeZylE",
+          "text": "Remote Job Hunt & X Creator by nico. Original source: https://x.ai/bot/pdtnGmxq4thYIhqWeZylE. Listed on Money With AI: https://moneywithai.net/bots/remote-job-hunt-and-x-creator/"
+        }
+      ],
+      "url": "https://moneywithai.net/use-cases/find-remote-work-that-fits-your-must-haves-with-proposals-you-approve/",
+      "blueprint_url": null,
+      "detail_json_url": "https://moneywithai.net/api/v1/use-cases/find-remote-work-that-fits-your-must-haves-with-proposals-you-approve.json"
+    },
+    {
+      "slug": "turn-each-blog-post-into-a-voice-memo-your-readers-can-hear",
+      "name": "Turn Each Blog Post into a Voice Memo Your Readers Can Hear",
+      "category": "Content and Marketing",
+      "summary": "Paste a blog post or article link and get a voice memo that reads the whole piece aloud, split into parts that stay under about five minutes each.",
+      "difficulty": "Beginner",
+      "money_potential": {
+        "tier": 1,
+        "label": "Low",
+        "basis": "Assumes you publish posts that some readers would rather hear than read.",
+        "claim_label": "E"
+      },
+      "tools": [
+        "Grok"
+      ],
+      "bots": [
+        {
+          "slug": "lectern",
+          "name": "Lectern",
+          "role": "Turns X posts and blog links into voice memos, reading the whole piece aloud in parts.",
+          "creator": "Sam",
+          "creator_url": "https://x.ai/bot/jBMaK3Bh6U-FrXGDSNHJU",
+          "tools": [
+            "Grok"
+          ],
+          "category": "Content and Marketing",
+          "source_url": "https://x.ai/bot/jBMaK3Bh6U-FrXGDSNHJU",
+          "share_url": "https://x.ai/bot/jBMaK3Bh6U-FrXGDSNHJU",
+          "url": "https://moneywithai.net/bots/lectern/"
+        }
+      ],
+      "credits": [
+        {
+          "creator": "Sam",
+          "creator_url": "https://x.ai/bot/jBMaK3Bh6U-FrXGDSNHJU",
+          "source_url": "https://x.ai/bot/jBMaK3Bh6U-FrXGDSNHJU",
+          "found_via": "https://x.ai/bot/jBMaK3Bh6U-FrXGDSNHJU",
+          "text": "Lectern by Sam. Original source: https://x.ai/bot/jBMaK3Bh6U-FrXGDSNHJU. Listed on Money With AI: https://moneywithai.net/bots/lectern/"
+        }
+      ],
+      "url": "https://moneywithai.net/use-cases/turn-each-blog-post-into-a-voice-memo-your-readers-can-hear/",
+      "blueprint_url": null,
+      "detail_json_url": "https://moneywithai.net/api/v1/use-cases/turn-each-blog-post-into-a-voice-memo-your-readers-can-hear.json"
     },
     {
       "slug": "send-buyers-a-product-catalog",

@@ -1,0 +1,116 @@
+{
+  "type": "use-case",
+  "slug": "name-and-describe-a-new-grok-bot-before-you-publish-it",
+  "title": "Name and Describe a New Grok Bot in One Pass Before You Publish It",
+  "category": "Content and Marketing",
+  "category_slug": "content-and-marketing",
+  "money_model": "Grow sales",
+  "difficulty": "Beginner",
+  "summary": "Turn one messy idea into a bot name, title and description that state one job clearly, before you publish or share the bot.",
+  "money_potential": {
+    "tier": 1,
+    "symbol": "$",
+    "label": "Low",
+    "basis": "Assumes you publish bots often enough that clearer names and descriptions save time.",
+    "claim_label": "E",
+    "note": "Value tiers are our rough estimates (labeled Estimate) of relative value to the business, each with its assumption. They are not promises, income claims or advice. Results depend on your market, offer and effort."
+  },
+  "how_it_makes_money": [
+    "A clearer listing that people understand at first glance.",
+    "Fewer bots published with unclear jobs."
+  ],
+  "who_its_for": [
+    "Creators and small businesses publishing a first Grok Bot.",
+    "Teams that share bots with colleagues or customers."
+  ],
+  "stack": [
+    {
+      "bot": "paste-ready",
+      "name": "Paste Ready",
+      "role": "Takes one idea, locks it to one job and writes a Name, Title and Description ready to paste into create.",
+      "creator": "Phantom Builds",
+      "tools": [
+        "Grok"
+      ],
+      "url": "https://moneywithai.net/bots/paste-ready/",
+      "official_share_url": "https://x.ai/bot/LrW8NQ19WViRSie4gj9hb"
+    }
+  ],
+  "tools": [
+    "Grok"
+  ],
+  "diagram": {
+    "engine": "Grok Bot",
+    "inputs": [
+      {
+        "label": "One idea for a bot",
+        "tool": null
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "by": "paste-ready",
+        "name": "Paste Ready",
+        "does": "Locks the idea to one job and writes the wording",
+        "tools": [
+          "Grok"
+        ]
+      },
+      {
+        "order": 2,
+        "by": "you",
+        "name": "You",
+        "does": "Reads, edits and tests the bot",
+        "tools": []
+      }
+    ],
+    "outputs": [
+      "A Name, Title and Description",
+      "A bot with one clear job"
+    ]
+  },
+  "steps": [
+    "Describe the idea in one or two sentences.",
+    "Read the Name, Title and Description the bot returns.",
+    "Cut any part that describes more than one job.",
+    "Paste the wording into create and test the bot on one real task."
+  ],
+  "guardrails": [
+    "Read every line before you paste it. The wording is yours to publish.",
+    "Check that the bot does what the description says before you share it."
+  ],
+  "claims": [
+    {
+      "text": "The share page says it turns one messy idea into a Grok Bot with a Name, Title and Description, ready to paste into create.",
+      "label": "V",
+      "source": "https://x.ai/bot/LrW8NQ19WViRSie4gj9hb",
+      "checked": "2026-12-02"
+    },
+    {
+      "text": "The share page says it cuts a bot down to one job.",
+      "label": "V",
+      "source": "https://x.ai/bot/LrW8NQ19WViRSie4gj9hb",
+      "checked": "2026-12-02"
+    },
+    {
+      "text": "The share page does not show a price.",
+      "label": "V",
+      "source": "https://x.ai/bot/LrW8NQ19WViRSie4gj9hb",
+      "checked": "2026-12-02"
+    }
+  ],
+  "latest_bot_added_at": "2026-12-02T14:30:00.000Z",
+  "featured": {
+    "rank": 237,
+    "score": 67,
+    "money": 13,
+    "profile": 24,
+    "visuals": 20,
+    "difficulty": 10,
+    "override": null,
+    "rules": "https://moneywithai.net/llms.txt"
+  },
+  "url": "https://moneywithai.net/use-cases/name-and-describe-a-new-grok-bot-before-you-publish-it/",
+  "json_url": "https://moneywithai.net/api/v1/use-cases/name-and-describe-a-new-grok-bot-before-you-publish-it.json"
+}

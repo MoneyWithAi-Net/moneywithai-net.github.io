@@ -1,0 +1,116 @@
+{
+  "type": "use-case",
+  "slug": "check-a-business-decision-against-mission-and-values-before-you-commit",
+  "title": "Check a Business Decision Against Your Mission and Values Before You Commit",
+  "category": "Research and Ops",
+  "category_slug": "research-and-ops",
+  "money_model": "Save costs",
+  "difficulty": "Beginner",
+  "summary": "Weigh who a decision affects and whether it fits your mission and values, and ask whether you would still be proud of it in five years, before you commit.",
+  "money_potential": {
+    "tier": 1,
+    "symbol": "$",
+    "label": "Low",
+    "basis": "Assumes a few big decisions that need a written reason on record.",
+    "claim_label": "E",
+    "note": "Value tiers are our rough estimates (labeled Estimate) of relative value to the business, each with its assumption. They are not promises, income claims or advice. Results depend on your market, offer and effort."
+  },
+  "how_it_makes_money": [
+    "Fewer decisions reversed after the team has moved on.",
+    "A written values check on each big choice."
+  ],
+  "who_its_for": [
+    "Owners and leaders who make the big calls.",
+    "Small teams weighing a decision that affects people."
+  ],
+  "stack": [
+    {
+      "bot": "mission",
+      "name": "Mission",
+      "role": "Weighs who a decision affects, checks it against your mission and values, and asks whether you will be proud of it in five years.",
+      "creator": "Wayne Lowry",
+      "tools": [
+        "Grok"
+      ],
+      "url": "https://moneywithai.net/bots/mission/",
+      "official_share_url": "https://x.ai/bot/SGBqVDum5b8dh3H0OyQMZ"
+    }
+  ],
+  "tools": [
+    "Grok"
+  ],
+  "diagram": {
+    "engine": "Grok Bot",
+    "inputs": [
+      {
+        "label": "A decision in a few sentences",
+        "tool": null
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "by": "mission",
+        "name": "Mission",
+        "does": "Weighs who it affects and checks fit with mission and values",
+        "tools": [
+          "Grok"
+        ]
+      },
+      {
+        "order": 2,
+        "by": "you",
+        "name": "You",
+        "does": "Makes the final call and records the reason",
+        "tools": []
+      }
+    ],
+    "outputs": [
+      "A values check",
+      "A recorded decision"
+    ]
+  },
+  "steps": [
+    "Describe the decision in a few sentences.",
+    "Read the values check: who it affects, and whether it fits.",
+    "Decide whether to go ahead, and record the reason.",
+    "Make the final call yourself."
+  ],
+  "guardrails": [
+    "The share page describes this bot as one seat in a six-seat AI board room. Test it on one decision first.",
+    "Make the final call yourself."
+  ],
+  "claims": [
+    {
+      "text": "The share page says it weighs who a decision affects, whether it fits your mission and values, and whether you will be proud of it in five years.",
+      "label": "V",
+      "source": "https://x.ai/bot/SGBqVDum5b8dh3H0OyQMZ",
+      "checked": "2026-12-02"
+    },
+    {
+      "text": "The share page describes it as the people-and-values seat for a six-seat AI board room.",
+      "label": "V",
+      "source": "https://x.ai/bot/SGBqVDum5b8dh3H0OyQMZ",
+      "checked": "2026-12-02"
+    },
+    {
+      "text": "The share page does not show a price.",
+      "label": "V",
+      "source": "https://x.ai/bot/SGBqVDum5b8dh3H0OyQMZ",
+      "checked": "2026-12-02"
+    }
+  ],
+  "latest_bot_added_at": "2026-12-02T14:30:00.000Z",
+  "featured": {
+    "rank": 233,
+    "score": 67,
+    "money": 13,
+    "profile": 24,
+    "visuals": 20,
+    "difficulty": 10,
+    "override": null,
+    "rules": "https://moneywithai.net/llms.txt"
+  },
+  "url": "https://moneywithai.net/use-cases/check-a-business-decision-against-mission-and-values-before-you-commit/",
+  "json_url": "https://moneywithai.net/api/v1/use-cases/check-a-business-decision-against-mission-and-values-before-you-commit.json"
+}

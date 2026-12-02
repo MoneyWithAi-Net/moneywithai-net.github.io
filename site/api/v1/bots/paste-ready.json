@@ -24,15 +24,17 @@
   "last_checked": "2026-12-02",
   "url": "https://moneywithai.net/bots/paste-ready/",
   "json_url": "https://moneywithai.net/api/v1/bots/paste-ready.json",
-  "use_cases": [],
+  "use_cases": [
+    "https://moneywithai.net/use-cases/name-and-describe-a-new-grok-bot-before-you-publish-it/"
+  ],
   "added_at": "2026-12-02T14:30:00.000Z",
   "featured": {
-    "rank": 594,
-    "score": 40,
-    "money": 0,
+    "rank": 352,
+    "score": 73,
+    "money": 13,
     "profile": 30,
-    "visuals": 10,
-    "difficulty": 0,
+    "visuals": 20,
+    "difficulty": 10,
     "override": null,
     "rules": "https://moneywithai.net/llms.txt"
   }

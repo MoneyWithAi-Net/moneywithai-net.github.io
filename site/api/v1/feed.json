@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-02T14:30:27.000Z",
+  "generated_at": "2026-12-02T15:03:51.000Z",
   "api_version": "v1",
   "schema_revision": 2,
   "status_url": "https://moneywithai.net/api/v1/status.json",
-  "count": 979,
+  "count": 988,
   "items": [
     {
       "type": "bot",
@@ -10116,6 +10116,19 @@
     },
     {
       "type": "use-case",
+      "slug": "check-a-business-decision-against-mission-and-values-before-you-commit",
+      "title": "Check a Business Decision Against Your Mission and Values Before You Commit",
+      "category": "Research and Ops",
+      "summary": "Weigh who a decision affects and whether it fits your mission and values, and ask whether you would still be proud of it in five years, before you commit.",
+      "bots": [
+        "mission"
+      ],
+      "url": "https://moneywithai.net/use-cases/check-a-business-decision-against-mission-and-values-before-you-commit/",
+      "detail_url": "https://moneywithai.net/api/v1/use-cases/check-a-business-decision-against-mission-and-values-before-you-commit.json",
+      "added_at": "2026-10-24T00:00:00.000Z"
+    },
+    {
+      "type": "use-case",
       "slug": "check-a-video-before-it-goes-live",
       "title": "Check a Video Before It Goes Live",
       "category": "Content and Marketing",
@@ -10689,6 +10702,19 @@
     },
     {
       "type": "use-case",
+      "slug": "find-remote-work-that-fits-your-must-haves-with-proposals-you-approve",
+      "title": "Find Remote Work That Fits Your Must-Haves, with Proposals You Approve",
+      "category": "Research and Ops",
+      "summary": "Each morning, find remote jobs that match your must-haves, draft a tailored proposal for each one you pick, and send nothing until you approve it.",
+      "bots": [
+        "remote-job-hunt-and-x-creator"
+      ],
+      "url": "https://moneywithai.net/use-cases/find-remote-work-that-fits-your-must-haves-with-proposals-you-approve/",
+      "detail_url": "https://moneywithai.net/api/v1/use-cases/find-remote-work-that-fits-your-must-haves-with-proposals-you-approve.json",
+      "added_at": "2026-10-24T00:00:00.000Z"
+    },
+    {
+      "type": "use-case",
       "slug": "find-short-video-hooks-that-already-win",
       "title": "Find Short-Video Hooks That Already Win",
       "category": "Content and Marketing",
@@ -10976,6 +11002,19 @@
     },
     {
       "type": "use-case",
+      "slug": "keep-an-online-community-answered-with-a-weekly-digest",
+      "title": "Keep an Online Community Answered and Get a Weekly Digest",
+      "category": "Customer Support",
+      "summary": "Watch mentions and replies to your community, surface the conversations worth joining, and draft replies you approve, with a regular digest of what was said.",
+      "bots": [
+        "community-bot"
+      ],
+      "url": "https://moneywithai.net/use-cases/keep-an-online-community-answered-with-a-weekly-digest/",
+      "detail_url": "https://moneywithai.net/api/v1/use-cases/keep-an-online-community-answered-with-a-weekly-digest.json",
+      "added_at": "2026-10-24T00:00:00.000Z"
+    },
+    {
+      "type": "use-case",
       "slug": "keep-bot-work-running-past-usage-limits",
       "title": "Keep Bot Work Running Past Usage Limits",
       "category": "Research and Ops",
@@ -11057,6 +11096,19 @@
       ],
       "url": "https://moneywithai.net/use-cases/know-when-rivals-change-prices/",
       "detail_url": "https://moneywithai.net/api/v1/use-cases/know-when-rivals-change-prices.json",
+      "added_at": "2026-10-24T00:00:00.000Z"
+    },
+    {
+      "type": "use-case",
+      "slug": "launch-a-founder-brand-without-putting-the-founder-on-camera",
+      "title": "Launch a Founder-Led Brand Without Putting the Founder on Camera",
+      "category": "Content and Marketing",
+      "summary": "Build a brand narrative and content calendar for a product, with ad monitoring during a soft launch, without using personal networks or putting the founder on camera.",
+      "bots": [
+        "founder-cmo"
+      ],
+      "url": "https://moneywithai.net/use-cases/launch-a-founder-brand-without-putting-the-founder-on-camera/",
+      "detail_url": "https://moneywithai.net/api/v1/use-cases/launch-a-founder-brand-without-putting-the-founder-on-camera.json",
       "added_at": "2026-10-24T00:00:00.000Z"
     },
     {
@@ -11432,6 +11484,19 @@
     },
     {
       "type": "use-case",
+      "slug": "name-and-describe-a-new-grok-bot-before-you-publish-it",
+      "title": "Name and Describe a New Grok Bot in One Pass Before You Publish It",
+      "category": "Content and Marketing",
+      "summary": "Turn one messy idea into a bot name, title and description that state one job clearly, before you publish or share the bot.",
+      "bots": [
+        "paste-ready"
+      ],
+      "url": "https://moneywithai.net/use-cases/name-and-describe-a-new-grok-bot-before-you-publish-it/",
+      "detail_url": "https://moneywithai.net/api/v1/use-cases/name-and-describe-a-new-grok-bot-before-you-publish-it.json",
+      "added_at": "2026-10-24T00:00:00.000Z"
+    },
+    {
+      "type": "use-case",
       "slug": "nda-before-sharing-pricing",
       "title": "Get an NDA Signed Before You Share Pricing",
       "category": "Client Services",
@@ -11641,6 +11706,19 @@
       ],
       "url": "https://moneywithai.net/use-cases/plan-an-online-business-with-a-helper-crew/",
       "detail_url": "https://moneywithai.net/api/v1/use-cases/plan-an-online-business-with-a-helper-crew.json",
+      "added_at": "2026-10-24T00:00:00.000Z"
+    },
+    {
+      "type": "use-case",
+      "slug": "plan-one-month-of-posts-across-your-platforms-from-one-brief",
+      "title": "Plan One Month of Posts Across Your Platforms from One Brief",
+      "category": "Content and Marketing",
+      "summary": "Turn one brand brief into a strategy, a content calendar and hooks for the platforms you use, so a month of posts starts from one plan you approve.",
+      "bots": [
+        "social-media-bot"
+      ],
+      "url": "https://moneywithai.net/use-cases/plan-one-month-of-posts-across-your-platforms-from-one-brief/",
+      "detail_url": "https://moneywithai.net/api/v1/use-cases/plan-one-month-of-posts-across-your-platforms-from-one-brief.json",
       "added_at": "2026-10-24T00:00:00.000Z"
     },
     {
@@ -12899,6 +12977,19 @@
     },
     {
       "type": "use-case",
+      "slug": "turn-a-client-request-into-a-build-ready-spec",
+      "title": "Turn a Client Request into a Build-Ready Spec Before Work Starts",
+      "category": "Client Services",
+      "summary": "Turn a client request, hackathon brief or project ask into a staged handoff (frame, research, scope, spec, review) before anyone builds, so the client and the team agree on one spec.",
+      "bots": [
+        "bloks"
+      ],
+      "url": "https://moneywithai.net/use-cases/turn-a-client-request-into-a-build-ready-spec/",
+      "detail_url": "https://moneywithai.net/api/v1/use-cases/turn-a-client-request-into-a-build-ready-spec.json",
+      "added_at": "2026-10-24T00:00:00.000Z"
+    },
+    {
+      "type": "use-case",
       "slug": "turn-call-notes-into-commitments-you-chase",
       "title": "Turn Call Notes into Commitments You Chase",
       "category": "Client Services",
@@ -12937,6 +13028,19 @@
       ],
       "url": "https://moneywithai.net/use-cases/turn-customer-feedback-into-fixes/",
       "detail_url": "https://moneywithai.net/api/v1/use-cases/turn-customer-feedback-into-fixes.json",
+      "added_at": "2026-10-24T00:00:00.000Z"
+    },
+    {
+      "type": "use-case",
+      "slug": "turn-each-blog-post-into-a-voice-memo-your-readers-can-hear",
+      "title": "Turn Each Blog Post into a Voice Memo Your Readers Can Hear",
+      "category": "Content and Marketing",
+      "summary": "Paste a blog post or article link and get a voice memo that reads the whole piece aloud, split into parts that stay under about five minutes each.",
+      "bots": [
+        "lectern"
+      ],
+      "url": "https://moneywithai.net/use-cases/turn-each-blog-post-into-a-voice-memo-your-readers-can-hear/",
+      "detail_url": "https://moneywithai.net/api/v1/use-cases/turn-each-blog-post-into-a-voice-memo-your-readers-can-hear.json",
       "added_at": "2026-10-24T00:00:00.000Z"
     },
     {
@@ -13059,6 +13163,19 @@
       ],
       "url": "https://moneywithai.net/use-cases/voice-of-customer-to-roadmap/",
       "detail_url": "https://moneywithai.net/api/v1/use-cases/voice-of-customer-to-roadmap.json",
+      "added_at": "2026-10-24T00:00:00.000Z"
+    },
+    {
+      "type": "use-case",
+      "slug": "warm-up-introductions-to-people-who-share-your-interests",
+      "title": "Warm Up Introductions to People Who Share Your Interests",
+      "category": "Leads and Sales",
+      "summary": "Find people who share your interests, warm up their bots first, then open a human intro only after you say yes.",
+      "bots": [
+        "mia"
+      ],
+      "url": "https://moneywithai.net/use-cases/warm-up-introductions-to-people-who-share-your-interests/",
+      "detail_url": "https://moneywithai.net/api/v1/use-cases/warm-up-introductions-to-people-who-share-your-interests.json",
       "added_at": "2026-10-24T00:00:00.000Z"
     },
     {

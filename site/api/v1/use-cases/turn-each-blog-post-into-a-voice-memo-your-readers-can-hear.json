@@ -1,0 +1,116 @@
+{
+  "type": "use-case",
+  "slug": "turn-each-blog-post-into-a-voice-memo-your-readers-can-hear",
+  "title": "Turn Each Blog Post into a Voice Memo Your Readers Can Hear",
+  "category": "Content and Marketing",
+  "category_slug": "content-and-marketing",
+  "money_model": "Grow sales",
+  "difficulty": "Beginner",
+  "summary": "Paste a blog post or article link and get a voice memo that reads the whole piece aloud, split into parts that stay under about five minutes each.",
+  "money_potential": {
+    "tier": 1,
+    "symbol": "$",
+    "label": "Low",
+    "basis": "Assumes you publish posts that some readers would rather hear than read.",
+    "claim_label": "E",
+    "note": "Value tiers are our rough estimates (labeled Estimate) of relative value to the business, each with its assumption. They are not promises, income claims or advice. Results depend on your market, offer and effort."
+  },
+  "how_it_makes_money": [
+    "Another way for readers to take in each post.",
+    "One piece of writing reused as audio without re-recording."
+  ],
+  "who_its_for": [
+    "Bloggers and newsletter writers with an audience that listens.",
+    "Small businesses that publish articles for customers."
+  ],
+  "stack": [
+    {
+      "bot": "lectern",
+      "name": "Lectern",
+      "role": "Turns X posts and blog links into voice memos, reading the whole piece aloud in parts.",
+      "creator": "Sam",
+      "tools": [
+        "Grok"
+      ],
+      "url": "https://moneywithai.net/bots/lectern/",
+      "official_share_url": "https://x.ai/bot/jBMaK3Bh6U-FrXGDSNHJU"
+    }
+  ],
+  "tools": [
+    "Grok"
+  ],
+  "diagram": {
+    "engine": "Grok Bot",
+    "inputs": [
+      {
+        "label": "A blog post or article link",
+        "tool": null
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "by": "lectern",
+        "name": "Lectern",
+        "does": "Reads the piece aloud in parts",
+        "tools": [
+          "Grok"
+        ]
+      },
+      {
+        "order": 2,
+        "by": "you",
+        "name": "You",
+        "does": "Listens, fixes wording and publishes",
+        "tools": []
+      }
+    ],
+    "outputs": [
+      "A voice memo in parts",
+      "A listenable version of each post"
+    ]
+  },
+  "steps": [
+    "Paste the link to the post.",
+    "Listen to the first part before you publish it.",
+    "Fix any wording that reads badly aloud.",
+    "Publish the voice memo next to the post."
+  ],
+  "guardrails": [
+    "Check each part before you publish it.",
+    "Check that you have the right to publish the text as audio."
+  ],
+  "claims": [
+    {
+      "text": "The share page says it turns X posts and blog links into voice memos.",
+      "label": "V",
+      "source": "https://x.ai/bot/jBMaK3Bh6U-FrXGDSNHJU",
+      "checked": "2026-12-02"
+    },
+    {
+      "text": "The share page says you paste a URL and it reads the whole piece aloud, in parts that stay under about five minutes each.",
+      "label": "V",
+      "source": "https://x.ai/bot/jBMaK3Bh6U-FrXGDSNHJU",
+      "checked": "2026-12-02"
+    },
+    {
+      "text": "The share page does not show a price.",
+      "label": "V",
+      "source": "https://x.ai/bot/jBMaK3Bh6U-FrXGDSNHJU",
+      "checked": "2026-12-02"
+    }
+  ],
+  "latest_bot_added_at": "2026-12-02T12:30:00.000Z",
+  "featured": {
+    "rank": 239,
+    "score": 67,
+    "money": 13,
+    "profile": 24,
+    "visuals": 20,
+    "difficulty": 10,
+    "override": null,
+    "rules": "https://moneywithai.net/llms.txt"
+  },
+  "url": "https://moneywithai.net/use-cases/turn-each-blog-post-into-a-voice-memo-your-readers-can-hear/",
+  "json_url": "https://moneywithai.net/api/v1/use-cases/turn-each-blog-post-into-a-voice-memo-your-readers-can-hear.json"
+}

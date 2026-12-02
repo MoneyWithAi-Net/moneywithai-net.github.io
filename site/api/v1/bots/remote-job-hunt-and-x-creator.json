@@ -24,15 +24,17 @@
   "last_checked": "2026-12-02",
   "url": "https://moneywithai.net/bots/remote-job-hunt-and-x-creator/",
   "json_url": "https://moneywithai.net/api/v1/bots/remote-job-hunt-and-x-creator.json",
-  "use_cases": [],
+  "use_cases": [
+    "https://moneywithai.net/use-cases/find-remote-work-that-fits-your-must-haves-with-proposals-you-approve/"
+  ],
   "added_at": "2026-12-02T14:30:00.000Z",
   "featured": {
-    "rank": 621,
-    "score": 40,
-    "money": 0,
+    "rank": 135,
+    "score": 87,
+    "money": 27,
     "profile": 30,
-    "visuals": 10,
-    "difficulty": 0,
+    "visuals": 20,
+    "difficulty": 10,
     "override": null,
     "rules": "https://moneywithai.net/llms.txt"
   }
