@@ -1,10 +1,36 @@
 {
-  "generated_at": "2026-12-02T12:10:58.000Z",
+  "generated_at": "2026-12-02T12:13:46.000Z",
   "api_version": "v1",
   "schema_revision": 2,
   "status_url": "https://moneywithai.net/api/v1/status.json",
-  "count": 964,
+  "count": 966,
   "items": [
+    {
+      "type": "bot",
+      "slug": "deal-hunting",
+      "title": "Deal Hunting",
+      "category": "Research and Ops",
+      "sub_use_case": "Market notes",
+      "summary": "Finds the landed cost of an item, with real prices, shipping and tax from your preferred retailers. Never buys unless asked.",
+      "creator": "Not named on the share page",
+      "url": "https://moneywithai.net/bots/deal-hunting/",
+      "detail_url": "https://moneywithai.net/api/v1/bots/deal-hunting.json",
+      "official_share_url": "https://x.ai/bot/yTeKCLayahHnMdHFG9GJg",
+      "added_at": "2026-12-02T12:30:00.000Z"
+    },
+    {
+      "type": "bot",
+      "slug": "lectern",
+      "title": "Lectern",
+      "category": "Content and Marketing",
+      "sub_use_case": "Podcasts",
+      "summary": "Turns X posts and blog links into voice memos, read aloud in parts of about five minutes each.",
+      "creator": "Sam",
+      "url": "https://moneywithai.net/bots/lectern/",
+      "detail_url": "https://moneywithai.net/api/v1/bots/lectern.json",
+      "official_share_url": "https://x.ai/bot/jBMaK3Bh6U-FrXGDSNHJU",
+      "added_at": "2026-12-02T12:30:00.000Z"
+    },
     {
       "type": "bot",
       "slug": "bfcm-email-planner",

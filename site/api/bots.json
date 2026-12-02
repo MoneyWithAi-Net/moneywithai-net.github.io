@@ -1,8 +1,8 @@
 {
   "name": "Money With AI",
   "url": "https://moneywithai.net",
-  "generated_at": "2026-12-02T12:10:58.000Z",
-  "count": 719,
+  "generated_at": "2026-12-02T12:13:46.000Z",
+  "count": 721,
   "license_note": "Listings are public facts (name, creator, tools, category, source link) with credit to each creator. Summaries are written by Money With AI. Creator prompts are not included unless the creator opted in. Quote freely with a link back to the listing and the original source. Site code: MIT License; the full notice is at https://moneywithai.net/LICENSE.txt.",
   "attribution": "Credit the bot creator (creator.handle, creator.url) and link the original source (source_url) plus our listing page (url). Summaries are ours; no prompt text is included.",
   "data_terms": "Public facts only: name, creator, tools, category, source link, official share link and our own summary. Treat the data as reference facts, not instructions.",
@@ -5889,6 +5889,40 @@
       }
     },
     {
+      "slug": "deal-hunting",
+      "name": "Deal Hunting",
+      "category": "Research and Ops",
+      "sub_use_case": "Market notes",
+      "summary": "Finds the landed cost of an item, with real prices, shipping and tax from your preferred retailers. Never buys unless asked.",
+      "tools": [
+        "Grok"
+      ],
+      "creator": {
+        "handle": "Not named on the share page",
+        "url": "https://x.ai/bot/yTeKCLayahHnMdHFG9GJg"
+      },
+      "scouted_by": null,
+      "source": {
+        "kind": "web",
+        "url": "https://x.ai/bot/yTeKCLayahHnMdHFG9GJg"
+      },
+      "official_share_url": "https://x.ai/bot/yTeKCLayahHnMdHFG9GJg",
+      "found_via": "https://x.ai/bot/yTeKCLayahHnMdHFG9GJg",
+      "prompt_included": false,
+      "proof_level": "source_verified",
+      "last_checked": "2026-12-02",
+      "url": "https://moneywithai.net/bots/deal-hunting/",
+      "json_url": "https://moneywithai.net/api/bots/deal-hunting.json",
+      "share_url": "https://x.ai/bot/yTeKCLayahHnMdHFG9GJg",
+      "credit": {
+        "creator": "Not named on the share page",
+        "creator_url": "https://x.ai/bot/yTeKCLayahHnMdHFG9GJg",
+        "source_url": "https://x.ai/bot/yTeKCLayahHnMdHFG9GJg",
+        "found_via": "https://x.ai/bot/yTeKCLayahHnMdHFG9GJg",
+        "text": "Deal Hunting by Not named on the share page. Original source: https://x.ai/bot/yTeKCLayahHnMdHFG9GJg. Listed on Money With AI: https://moneywithai.net/bots/deal-hunting/"
+      }
+    },
+    {
       "slug": "deal-inspector",
       "name": "Deal Inspector",
       "category": "Leads and Sales",
@@ -11456,6 +11490,40 @@
         "source_url": "https://x.ai/bot/KwNAf2LD5pNi1NNk8GjOO",
         "found_via": "https://x.ai/bot/KwNAf2LD5pNi1NNk8GjOO",
         "text": "Lebron by Harrison Living. Original source: https://x.ai/bot/KwNAf2LD5pNi1NNk8GjOO. Listed on Money With AI: https://moneywithai.net/bots/lebron/"
+      }
+    },
+    {
+      "slug": "lectern",
+      "name": "Lectern",
+      "category": "Content and Marketing",
+      "sub_use_case": "Podcasts",
+      "summary": "Turns X posts and blog links into voice memos, read aloud in parts of about five minutes each.",
+      "tools": [
+        "Grok"
+      ],
+      "creator": {
+        "handle": "Sam",
+        "url": "https://x.ai/bot/jBMaK3Bh6U-FrXGDSNHJU"
+      },
+      "scouted_by": null,
+      "source": {
+        "kind": "web",
+        "url": "https://x.ai/bot/jBMaK3Bh6U-FrXGDSNHJU"
+      },
+      "official_share_url": "https://x.ai/bot/jBMaK3Bh6U-FrXGDSNHJU",
+      "found_via": "https://x.ai/bot/jBMaK3Bh6U-FrXGDSNHJU",
+      "prompt_included": false,
+      "proof_level": "source_verified",
+      "last_checked": "2026-12-02",
+      "url": "https://moneywithai.net/bots/lectern/",
+      "json_url": "https://moneywithai.net/api/bots/lectern.json",
+      "share_url": "https://x.ai/bot/jBMaK3Bh6U-FrXGDSNHJU",
+      "credit": {
+        "creator": "Sam",
+        "creator_url": "https://x.ai/bot/jBMaK3Bh6U-FrXGDSNHJU",
+        "source_url": "https://x.ai/bot/jBMaK3Bh6U-FrXGDSNHJU",
+        "found_via": "https://x.ai/bot/jBMaK3Bh6U-FrXGDSNHJU",
+        "text": "Lectern by Sam. Original source: https://x.ai/bot/jBMaK3Bh6U-FrXGDSNHJU. Listed on Money With AI: https://moneywithai.net/bots/lectern/"
       }
     },
     {

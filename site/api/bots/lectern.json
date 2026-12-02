@@ -1,0 +1,29 @@
+{
+  "license_note": "Listings are public facts (name, creator, tools, category, source link) with credit to each creator. Summaries are written by Money With AI. Creator prompts are not included unless the creator opted in. Quote freely with a link back to the listing and the original source. Site code: MIT License; the full notice is at https://moneywithai.net/LICENSE.txt.",
+  "bot": {
+    "slug": "lectern",
+    "name": "Lectern",
+    "category": "Content and Marketing",
+    "sub_use_case": "Podcasts",
+    "summary": "Turns X posts and blog links into voice memos, read aloud in parts of about five minutes each.",
+    "tools": [
+      "Grok"
+    ],
+    "creator": {
+      "handle": "Sam",
+      "url": "https://x.ai/bot/jBMaK3Bh6U-FrXGDSNHJU"
+    },
+    "scouted_by": null,
+    "source": {
+      "kind": "web",
+      "url": "https://x.ai/bot/jBMaK3Bh6U-FrXGDSNHJU"
+    },
+    "official_share_url": "https://x.ai/bot/jBMaK3Bh6U-FrXGDSNHJU",
+    "found_via": "https://x.ai/bot/jBMaK3Bh6U-FrXGDSNHJU",
+    "prompt_included": false,
+    "proof_level": "source_verified",
+    "last_checked": "2026-12-02",
+    "url": "https://moneywithai.net/bots/lectern/",
+    "json_url": "https://moneywithai.net/api/bots/lectern.json"
+  }
+}

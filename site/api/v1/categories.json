@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T12:10:58.000Z",
+  "generated_at": "2026-12-02T12:13:46.000Z",
   "api_version": "v1",
   "schema_revision": 2,
   "status_url": "https://moneywithai.net/api/v1/status.json",
@@ -82,7 +82,7 @@
     {
       "slug": "content-and-marketing",
       "label": "Content and Marketing",
-      "bots": 171,
+      "bots": 172,
       "use_cases": 50,
       "sub_use_cases": [
         {
@@ -153,7 +153,7 @@
         {
           "slug": "podcasts",
           "label": "Podcasts",
-          "bots": 5
+          "bots": 6
         },
         {
           "slug": "analytics-and-monitoring",
@@ -322,7 +322,7 @@
     {
       "slug": "research-and-ops",
       "label": "Research and Ops",
-      "bots": 247,
+      "bots": 248,
       "use_cases": 50,
       "sub_use_cases": [
         {
@@ -333,7 +333,7 @@
         {
           "slug": "market-notes",
           "label": "Market notes",
-          "bots": 25
+          "bots": 26
         },
         {
           "slug": "opportunity-scouting",

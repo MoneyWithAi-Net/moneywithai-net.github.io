@@ -1,0 +1,39 @@
+{
+  "type": "bot",
+  "slug": "deal-hunting",
+  "name": "Deal Hunting",
+  "category": "Research and Ops",
+  "sub_use_case": "Market notes",
+  "summary": "Finds the landed cost of an item, with real prices, shipping and tax from your preferred retailers. Never buys unless asked.",
+  "tools": [
+    "Grok"
+  ],
+  "creator": {
+    "handle": "Not named on the share page",
+    "url": "https://x.ai/bot/yTeKCLayahHnMdHFG9GJg"
+  },
+  "scouted_by": null,
+  "source": {
+    "kind": "web",
+    "url": "https://x.ai/bot/yTeKCLayahHnMdHFG9GJg"
+  },
+  "official_share_url": "https://x.ai/bot/yTeKCLayahHnMdHFG9GJg",
+  "found_via": "https://x.ai/bot/yTeKCLayahHnMdHFG9GJg",
+  "prompt_included": false,
+  "proof_level": "source_verified",
+  "last_checked": "2026-12-02",
+  "url": "https://moneywithai.net/bots/deal-hunting/",
+  "json_url": "https://moneywithai.net/api/v1/bots/deal-hunting.json",
+  "use_cases": [],
+  "added_at": "2026-12-02T12:30:00.000Z",
+  "featured": {
+    "rank": 463,
+    "score": 40,
+    "money": 0,
+    "profile": 30,
+    "visuals": 10,
+    "difficulty": 0,
+    "override": null,
+    "rules": "https://moneywithai.net/llms.txt"
+  }
+}

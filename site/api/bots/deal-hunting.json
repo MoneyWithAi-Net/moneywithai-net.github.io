@@ -1,0 +1,29 @@
+{
+  "license_note": "Listings are public facts (name, creator, tools, category, source link) with credit to each creator. Summaries are written by Money With AI. Creator prompts are not included unless the creator opted in. Quote freely with a link back to the listing and the original source. Site code: MIT License; the full notice is at https://moneywithai.net/LICENSE.txt.",
+  "bot": {
+    "slug": "deal-hunting",
+    "name": "Deal Hunting",
+    "category": "Research and Ops",
+    "sub_use_case": "Market notes",
+    "summary": "Finds the landed cost of an item, with real prices, shipping and tax from your preferred retailers. Never buys unless asked.",
+    "tools": [
+      "Grok"
+    ],
+    "creator": {
+      "handle": "Not named on the share page",
+      "url": "https://x.ai/bot/yTeKCLayahHnMdHFG9GJg"
+    },
+    "scouted_by": null,
+    "source": {
+      "kind": "web",
+      "url": "https://x.ai/bot/yTeKCLayahHnMdHFG9GJg"
+    },
+    "official_share_url": "https://x.ai/bot/yTeKCLayahHnMdHFG9GJg",
+    "found_via": "https://x.ai/bot/yTeKCLayahHnMdHFG9GJg",
+    "prompt_included": false,
+    "proof_level": "source_verified",
+    "last_checked": "2026-12-02",
+    "url": "https://moneywithai.net/bots/deal-hunting/",
+    "json_url": "https://moneywithai.net/api/bots/deal-hunting.json"
+  }
+}
