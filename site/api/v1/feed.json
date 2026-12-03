@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T10:00:46.000Z",
+  "generated_at": "2026-12-03T10:30:52.000Z",
   "api_version": "v1",
   "schema_revision": 2,
   "status_url": "https://moneywithai.net/api/v1/status.json",
@@ -9643,7 +9643,7 @@
       "slug": "answer-refunds-and-disputes-against-your-policy",
       "title": "Answer Refunds and Disputes Against Your Policy",
       "category": "Customer Support",
-      "summary": "Apply your written refund and dispute policy to each case, with drafts that wait for your approval and a weekly view of the rates.",
+      "summary": "Apply your written refund and dispute policy to each case, with drafts that wait for your approval and the refund and dispute rates.",
       "bots": [
         "customer-care",
         "refund-resolution-desk"
