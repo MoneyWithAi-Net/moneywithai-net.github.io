@@ -30,8 +30,7 @@
       "role": "Reads the business mailbox without write access and adds a row for each money movement to a Google Sheets ledger.",
       "creator": "johnboyle",
       "tools": [
-        "Grok",
-        "Google Sheets"
+        "Grok"
       ],
       "url": "https://moneywithai.net/bots/finance-bot/",
       "official_share_url": "https://x.ai/bot/n-LVavRHTPJnFnBS50XTk"
@@ -49,8 +48,7 @@
     }
   ],
   "tools": [
-    "Grok",
-    "Google Sheets"
+    "Grok"
   ],
   "diagram": {
     "engine": "Grok Bot",
@@ -67,8 +65,7 @@
         "name": "Finance Bot",
         "does": "Adds a ledger row for each money movement",
         "tools": [
-          "Grok",
-          "Google Sheets"
+          "Grok"
         ]
       },
       {

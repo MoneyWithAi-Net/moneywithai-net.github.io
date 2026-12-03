@@ -5,10 +5,9 @@
     "name": "Finance Bot",
     "category": "Finance",
     "sub_use_case": "Bookkeeping and reporting",
-    "summary": "Reads a business mailbox without write access, logs money in and out as rows in a Google Sheets ledger, and builds a month-end profit and loss statement from those rows.",
+    "summary": "Reads a business mailbox without write access, logs money in and out as rows in a ledger, and builds a month-end profit and loss statement from those rows.",
     "tools": [
-      "Grok",
-      "Google Sheets"
+      "Grok"
     ],
     "creator": {
       "handle": "johnboyle",

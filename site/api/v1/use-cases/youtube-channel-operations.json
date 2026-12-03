@@ -29,9 +29,7 @@
       "role": "Handles after-upload work with the YouTube Data API, AssemblyAI and Figma.",
       "creator": "mattyp",
       "tools": [
-        "YouTube",
-        "AssemblyAI",
-        "Figma"
+        "YouTube"
       ],
       "url": "https://moneywithai.net/bots/media-manager/",
       "official_share_url": "https://x.ai/bot/qG_ZROllzSSRGKx_iIbsQ"
@@ -50,8 +48,6 @@
   ],
   "tools": [
     "YouTube",
-    "AssemblyAI",
-    "Figma",
     "X"
   ],
   "diagram": {
@@ -73,9 +69,7 @@
         "name": "Media Manager",
         "does": "Writes chapters, titles and thumbnails",
         "tools": [
-          "YouTube",
-          "AssemblyAI",
-          "Figma"
+          "YouTube"
         ]
       },
       {

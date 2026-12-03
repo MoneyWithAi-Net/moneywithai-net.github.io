@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T09:40:55.000Z",
+  "generated_at": "2026-12-03T09:56:01.000Z",
   "api_version": "v1",
   "schema_revision": 2,
   "status_url": "https://moneywithai.net/api/v1/status.json",
@@ -1101,9 +1101,7 @@
           "role": "Handles after-upload work with the YouTube Data API, AssemblyAI and Figma.",
           "creator": "mattyp",
           "tools": [
-            "YouTube",
-            "AssemblyAI",
-            "Figma"
+            "YouTube"
           ],
           "url": "https://moneywithai.net/bots/media-manager/",
           "official_share_url": "https://x.ai/bot/qG_ZROllzSSRGKx_iIbsQ"
@@ -1122,8 +1120,6 @@
       ],
       "tools": [
         "YouTube",
-        "AssemblyAI",
-        "Figma",
         "X"
       ],
       "diagram": {
@@ -1145,9 +1141,7 @@
             "name": "Media Manager",
             "does": "Writes chapters, titles and thumbnails",
             "tools": [
-              "YouTube",
-              "AssemblyAI",
-              "Figma"
+              "YouTube"
             ]
           },
           {
@@ -3681,8 +3675,7 @@
           "role": "Reads mail and calendar and routes work.",
           "creator": "RoggyRyan",
           "tools": [
-            "Email",
-            "Google Calendar"
+            "Email"
           ],
           "url": "https://moneywithai.net/bots/construction-chief-of-staff/",
           "official_share_url": "https://x.ai/bot/dZfz-QuarMKqQo_mdPhbb"
@@ -3715,7 +3708,6 @@
       ],
       "tools": [
         "Email",
-        "Google Calendar",
         "Facebook",
         "X",
         "LinkedIn",
@@ -3741,8 +3733,7 @@
             "name": "Construction Chief of Staff",
             "does": "Reads mail and routes the work",
             "tools": [
-              "Email",
-              "Google Calendar"
+              "Email"
             ]
           },
           {
@@ -19905,8 +19896,7 @@
           "role": "Coordinates the office.",
           "creator": "RoggyRyan",
           "tools": [
-            "Email",
-            "Google Calendar"
+            "Email"
           ],
           "url": "https://moneywithai.net/bots/construction-chief-of-staff/",
           "official_share_url": "https://x.ai/bot/dZfz-QuarMKqQo_mdPhbb"
@@ -19914,8 +19904,7 @@
       ],
       "tools": [
         "Grok",
-        "Email",
-        "Google Calendar"
+        "Email"
       ],
       "diagram": {
         "engine": "Grok Bot",
@@ -19972,8 +19961,7 @@
             "name": "Construction Chief of Staff",
             "does": "Coordinates office",
             "tools": [
-              "Email",
-              "Google Calendar"
+              "Email"
             ]
           },
           {
@@ -20452,7 +20440,7 @@
             "Asana"
           ],
           "url": "https://moneywithai.net/bots/inbox-to-asana/",
-          "official_share_url": "https://x.ai/bot/Ka18PTTKUNtDDPg0HpYva"
+          "official_share_url": null
         },
         {
           "bot": "meeting-notes-assistant",
@@ -21490,7 +21478,7 @@
             "Asana"
           ],
           "url": "https://moneywithai.net/bots/inbox-to-asana/",
-          "official_share_url": "https://x.ai/bot/Ka18PTTKUNtDDPg0HpYva"
+          "official_share_url": null
         },
         {
           "bot": "projects-manager",
@@ -27295,9 +27283,7 @@
           "role": "Reads your website, finds likely customers in the new segment and drafts email, X and LinkedIn messages in one shared sheet.",
           "creator": "monokern",
           "tools": [
-            "Google Sheets",
             "X",
-            "LinkedIn",
             "Grok"
           ],
           "url": "https://moneywithai.net/bots/outbound-desk/",
@@ -27316,9 +27302,7 @@
         }
       ],
       "tools": [
-        "Google Sheets",
         "X",
-        "LinkedIn",
         "Grok",
         "Treg"
       ],
@@ -27350,9 +27334,7 @@
             "name": "Outbound Desk",
             "does": "Researches leads and drafts outreach",
             "tools": [
-              "Google Sheets",
               "X",
-              "LinkedIn",
               "Grok"
             ]
           },
@@ -36981,8 +36963,7 @@
           "role": "Reads the business mailbox without write access and adds a row for each money movement to a Google Sheets ledger.",
           "creator": "johnboyle",
           "tools": [
-            "Grok",
-            "Google Sheets"
+            "Grok"
           ],
           "url": "https://moneywithai.net/bots/finance-bot/",
           "official_share_url": "https://x.ai/bot/n-LVavRHTPJnFnBS50XTk"
@@ -37000,8 +36981,7 @@
         }
       ],
       "tools": [
-        "Grok",
-        "Google Sheets"
+        "Grok"
       ],
       "diagram": {
         "engine": "Grok Bot",
@@ -37018,8 +36998,7 @@
             "name": "Finance Bot",
             "does": "Adds a ledger row for each money movement",
             "tools": [
-              "Grok",
-              "Google Sheets"
+              "Grok"
             ]
           },
           {
@@ -37819,16 +37798,14 @@
           "role": "Keeps the money in and out tidy for the review.",
           "creator": "johnboyle",
           "tools": [
-            "Grok",
-            "Google Sheets"
+            "Grok"
           ],
           "url": "https://moneywithai.net/bots/finance-bot/",
           "official_share_url": "https://x.ai/bot/n-LVavRHTPJnFnBS50XTk"
         }
       ],
       "tools": [
-        "Grok",
-        "Google Sheets"
+        "Grok"
       ],
       "diagram": {
         "engine": "Grok Bot",
@@ -37854,8 +37831,7 @@
             "name": "Finance Bot",
             "does": "Keeps the ledger current",
             "tools": [
-              "Grok",
-              "Google Sheets"
+              "Grok"
             ]
           },
           {

@@ -7,8 +7,7 @@
   "summary": "Keeps a running spending ledger for write-offs: it reads receipts from your email into a Google Sheet every day and sends a Monday summary.",
   "tools": [
     "Grok",
-    "Gmail",
-    "Google Sheets"
+    "Gmail"
   ],
   "creator": {
     "handle": "ecoay",

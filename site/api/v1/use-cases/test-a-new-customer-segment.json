@@ -30,9 +30,7 @@
       "role": "Reads your website, finds likely customers in the new segment and drafts email, X and LinkedIn messages in one shared sheet.",
       "creator": "monokern",
       "tools": [
-        "Google Sheets",
         "X",
-        "LinkedIn",
         "Grok"
       ],
       "url": "https://moneywithai.net/bots/outbound-desk/",
@@ -51,9 +49,7 @@
     }
   ],
   "tools": [
-    "Google Sheets",
     "X",
-    "LinkedIn",
     "Grok",
     "Treg"
   ],
@@ -85,9 +81,7 @@
         "name": "Outbound Desk",
         "does": "Researches leads and drafts outreach",
         "tools": [
-          "Google Sheets",
           "X",
-          "LinkedIn",
           "Grok"
         ]
       },

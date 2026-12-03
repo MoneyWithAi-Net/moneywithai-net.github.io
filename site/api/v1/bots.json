@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T09:40:55.000Z",
+  "generated_at": "2026-12-03T09:56:01.000Z",
   "api_version": "v1",
   "schema_revision": 2,
   "status_url": "https://moneywithai.net/api/v1/status.json",
@@ -159,7 +159,7 @@
       ],
       "added_at": "2026-12-02T14:30:00.000Z",
       "featured": {
-        "rank": 347,
+        "rank": 346,
         "score": 73,
         "money": 13,
         "profile": 30,
@@ -200,7 +200,7 @@
       ],
       "added_at": "2026-12-02T14:30:00.000Z",
       "featured": {
-        "rank": 348,
+        "rank": 347,
         "score": 73,
         "money": 13,
         "profile": 30,
@@ -241,7 +241,7 @@
       ],
       "added_at": "2026-12-02T14:30:00.000Z",
       "featured": {
-        "rank": 352,
+        "rank": 351,
         "score": 73,
         "money": 13,
         "profile": 30,
@@ -598,7 +598,7 @@
       ],
       "added_at": "2026-12-02T12:30:00.000Z",
       "featured": {
-        "rank": 343,
+        "rank": 342,
         "score": 73,
         "money": 13,
         "profile": 30,
@@ -762,7 +762,7 @@
       ],
       "added_at": "2026-11-29T10:00:00.000Z",
       "featured": {
-        "rank": 357,
+        "rank": 356,
         "score": 73,
         "money": 13,
         "profile": 30,
@@ -803,7 +803,7 @@
       ],
       "added_at": "2026-11-29T10:00:00.000Z",
       "featured": {
-        "rank": 369,
+        "rank": 368,
         "score": 73,
         "money": 13,
         "profile": 30,
@@ -860,10 +860,9 @@
       "name": "Finance Bot",
       "category": "Finance",
       "sub_use_case": "Bookkeeping and reporting",
-      "summary": "Reads a business mailbox without write access, logs money in and out as rows in a Google Sheets ledger, and builds a month-end profit and loss statement from those rows.",
+      "summary": "Reads a business mailbox without write access, logs money in and out as rows in a ledger, and builds a month-end profit and loss statement from those rows.",
       "tools": [
-        "Grok",
-        "Google Sheets"
+        "Grok"
       ],
       "creator": {
         "handle": "johnboyle",
@@ -969,7 +968,7 @@
       ],
       "added_at": "2026-11-28T10:00:00.000Z",
       "featured": {
-        "rank": 351,
+        "rank": 350,
         "score": 73,
         "money": 13,
         "profile": 30,
@@ -1174,7 +1173,7 @@
       ],
       "added_at": "2026-11-27T04:00:00.000Z",
       "featured": {
-        "rank": 346,
+        "rank": 345,
         "score": 73,
         "money": 13,
         "profile": 30,
@@ -1338,7 +1337,7 @@
       ],
       "added_at": "2026-11-26T10:00:00.000Z",
       "featured": {
-        "rank": 349,
+        "rank": 348,
         "score": 73,
         "money": 13,
         "profile": 30,
@@ -1988,7 +1987,7 @@
       ],
       "added_at": "2026-11-23T07:00:00.000Z",
       "featured": {
-        "rank": 353,
+        "rank": 352,
         "score": 73,
         "money": 13,
         "profile": 30,
@@ -2713,8 +2712,7 @@
       "summary": "Keeps a running spending ledger for write-offs: it reads receipts from your email into a Google Sheet every day and sends a Monday summary.",
       "tools": [
         "Grok",
-        "Gmail",
-        "Google Sheets"
+        "Gmail"
       ],
       "creator": {
         "handle": "ecoay",
@@ -2816,7 +2814,7 @@
       ],
       "added_at": "2026-11-08T10:00:00.000Z",
       "featured": {
-        "rank": 364,
+        "rank": 363,
         "score": 73,
         "money": 13,
         "profile": 30,
@@ -2858,7 +2856,7 @@
       ],
       "added_at": "2026-11-08T10:00:00.000Z",
       "featured": {
-        "rank": 368,
+        "rank": 367,
         "score": 73,
         "money": 13,
         "profile": 30,
@@ -2899,7 +2897,7 @@
       ],
       "added_at": "2026-11-08T10:00:00.000Z",
       "featured": {
-        "rank": 371,
+        "rank": 370,
         "score": 73,
         "money": 13,
         "profile": 30,
@@ -3065,7 +3063,7 @@
       ],
       "added_at": "2026-11-07T10:00:00.000Z",
       "featured": {
-        "rank": 356,
+        "rank": 355,
         "score": 73,
         "money": 13,
         "profile": 30,
@@ -3511,7 +3509,7 @@
       ],
       "added_at": "2026-11-01T10:00:00.000Z",
       "featured": {
-        "rank": 370,
+        "rank": 369,
         "score": 73,
         "money": 13,
         "profile": 30,
@@ -5428,7 +5426,7 @@
       "name": "Executive Assistant",
       "category": "Research and Ops",
       "sub_use_case": "Inbox triage",
-      "summary": "Sends a morning briefing and a catch-up summary whenever you join a new Slack room, so you do not have to read every thread.",
+      "summary": "Sends a morning briefing and a catch-up summary whenever you join a new room, so you do not have to read every thread.",
       "tools": [
         "Grok"
       ],
@@ -6006,7 +6004,7 @@
       ],
       "added_at": "2026-10-31T17:00:00.000Z",
       "featured": {
-        "rank": 340,
+        "rank": 339,
         "score": 73,
         "money": 13,
         "profile": 30,
@@ -7474,7 +7472,7 @@
       ],
       "added_at": "2026-10-31T17:00:00.000Z",
       "featured": {
-        "rank": 361,
+        "rank": 360,
         "score": 73,
         "money": 13,
         "profile": 30,
@@ -9626,7 +9624,7 @@
       "name": "Chief of Staff: Launch Ops",
       "category": "Content and Marketing",
       "sub_use_case": "Brand social",
-      "summary": "Coordinates a launch and marketing bot team for strategy, publishing, community replies and weekday digests using Google Workspace.",
+      "summary": "Coordinates a launch and marketing bot team for strategy, publishing, community replies and weekday digests.",
       "tools": [
         "Grok",
         "Gmail"
@@ -13685,7 +13683,7 @@
       ],
       "added_at": "2026-10-31T16:00:00.000Z",
       "featured": {
-        "rank": 358,
+        "rank": 357,
         "score": 73,
         "money": 13,
         "profile": 30,
@@ -14282,7 +14280,7 @@
       ],
       "added_at": "2026-10-31T16:00:00.000Z",
       "featured": {
-        "rank": 359,
+        "rank": 358,
         "score": 73,
         "money": 13,
         "profile": 30,
@@ -14480,7 +14478,7 @@
       ],
       "added_at": "2026-10-31T16:00:00.000Z",
       "featured": {
-        "rank": 362,
+        "rank": 361,
         "score": 73,
         "money": 13,
         "profile": 30,
@@ -16266,9 +16264,7 @@
       "sub_use_case": "Outbound prospecting",
       "summary": "Fills your pipeline with researched prospects and ready-to-edit outreach drafts from just your website and a target audience, all in one shared sheet you approve from.",
       "tools": [
-        "Google Sheets",
         "X",
-        "LinkedIn",
         "Grok"
       ],
       "creator": {
@@ -16375,7 +16371,7 @@
       ],
       "added_at": "2026-10-30T10:00:00.000Z",
       "featured": {
-        "rank": 366,
+        "rank": 365,
         "score": 73,
         "money": 13,
         "profile": 30,
@@ -16417,7 +16413,7 @@
       ],
       "added_at": "2026-10-30T10:00:00.000Z",
       "featured": {
-        "rank": 373,
+        "rank": 372,
         "score": 73,
         "money": 13,
         "profile": 30,
@@ -16847,7 +16843,7 @@
       ],
       "added_at": "2026-10-25T06:00:00.000Z",
       "featured": {
-        "rank": 375,
+        "rank": 374,
         "score": 73,
         "money": 27,
         "profile": 20,
@@ -17361,7 +17357,7 @@
       ],
       "added_at": "2026-10-25T06:00:00.000Z",
       "featured": {
-        "rank": 385,
+        "rank": 384,
         "score": 69,
         "money": 13,
         "profile": 26,
@@ -17446,7 +17442,7 @@
       ],
       "added_at": "2026-10-25T06:00:00.000Z",
       "featured": {
-        "rank": 376,
+        "rank": 375,
         "score": 73,
         "money": 27,
         "profile": 20,
@@ -18386,7 +18382,7 @@
       ],
       "added_at": "2026-10-25T06:00:00.000Z",
       "featured": {
-        "rank": 377,
+        "rank": 376,
         "score": 73,
         "money": 27,
         "profile": 20,
@@ -18896,7 +18892,7 @@
       ],
       "added_at": "2026-10-25T06:00:00.000Z",
       "featured": {
-        "rank": 378,
+        "rank": 377,
         "score": 73,
         "money": 27,
         "profile": 20,
@@ -18938,7 +18934,7 @@
       ],
       "added_at": "2026-10-25T06:00:00.000Z",
       "featured": {
-        "rank": 379,
+        "rank": 378,
         "score": 73,
         "money": 27,
         "profile": 20,
@@ -19103,7 +19099,7 @@
       ],
       "added_at": "2026-10-25T06:00:00.000Z",
       "featured": {
-        "rank": 383,
+        "rank": 382,
         "score": 70,
         "money": 27,
         "profile": 20,
@@ -19494,7 +19490,7 @@
       ],
       "added_at": "2026-10-25T06:00:00.000Z",
       "featured": {
-        "rank": 386,
+        "rank": 385,
         "score": 69,
         "money": 13,
         "profile": 26,
@@ -19622,7 +19618,7 @@
       ],
       "added_at": "2026-10-25T06:00:00.000Z",
       "featured": {
-        "rank": 387,
+        "rank": 386,
         "score": 69,
         "money": 13,
         "profile": 26,
@@ -19882,7 +19878,7 @@
       ],
       "added_at": "2026-10-25T06:00:00.000Z",
       "featured": {
-        "rank": 380,
+        "rank": 379,
         "score": 73,
         "money": 27,
         "profile": 20,
@@ -20347,7 +20343,7 @@
       ],
       "added_at": "2026-10-25T06:00:00.000Z",
       "featured": {
-        "rank": 388,
+        "rank": 387,
         "score": 69,
         "money": 13,
         "profile": 26,
@@ -20377,7 +20373,7 @@
         "kind": "x",
         "url": "https://x.com/lennysan/status/2095975395602710779"
       },
-      "official_share_url": "https://x.ai/bot/Ka18PTTKUNtDDPg0HpYva",
+      "official_share_url": null,
       "found_via": null,
       "prompt_included": false,
       "proof_level": "source_verified",
@@ -20390,10 +20386,10 @@
       ],
       "added_at": "2026-10-25T06:00:00.000Z",
       "featured": {
-        "rank": 339,
-        "score": 73,
+        "rank": 388,
+        "score": 69,
         "money": 13,
-        "profile": 30,
+        "profile": 26,
         "visuals": 20,
         "difficulty": 10,
         "override": null,
@@ -20730,7 +20726,7 @@
       ],
       "added_at": "2026-10-25T06:00:00.000Z",
       "featured": {
-        "rank": 341,
+        "rank": 340,
         "score": 73,
         "money": 13,
         "profile": 30,
@@ -20938,7 +20934,7 @@
       ],
       "added_at": "2026-10-25T06:00:00.000Z",
       "featured": {
-        "rank": 342,
+        "rank": 341,
         "score": 73,
         "money": 13,
         "profile": 30,
@@ -21400,7 +21396,7 @@
       ],
       "added_at": "2026-10-25T06:00:00.000Z",
       "featured": {
-        "rank": 344,
+        "rank": 343,
         "score": 73,
         "money": 13,
         "profile": 30,
@@ -22043,7 +22039,7 @@
       ],
       "added_at": "2026-10-25T06:00:00.000Z",
       "featured": {
-        "rank": 384,
+        "rank": 383,
         "score": 70,
         "money": 27,
         "profile": 20,
@@ -22127,7 +22123,7 @@
       ],
       "added_at": "2026-10-25T06:00:00.000Z",
       "featured": {
-        "rank": 350,
+        "rank": 349,
         "score": 73,
         "money": 13,
         "profile": 30,
@@ -22268,12 +22264,10 @@
       "name": "Paid Ads and SEO Manager",
       "category": "Content and Marketing",
       "sub_use_case": "Paid ads",
-      "summary": "Manages Google and Meta ad accounts plus Search Console data from one chat and proposes budget and keyword changes.",
+      "summary": "Manages Google and Meta ad accounts from one chat and proposes budget and keyword changes.",
       "tools": [
         "Google Ads",
-        "Meta Ads",
-        "Google Analytics",
-        "Google Search Console"
+        "Meta Ads"
       ],
       "creator": {
         "handle": "irinabuht12-oss",
@@ -22351,7 +22345,7 @@
       "name": "GTM Outbound by Brandon",
       "category": "Leads and Sales",
       "sub_use_case": "Outbound prospecting",
-      "summary": "Runs outbound with the tools you already use: lists, email, LinkedIn, replies and meetings.",
+      "summary": "Runs outbound with the tools you already use: lists, email, replies and meetings.",
       "tools": [
         "Grok"
       ],
@@ -22541,7 +22535,7 @@
       ],
       "added_at": "2026-10-25T06:00:00.000Z",
       "featured": {
-        "rank": 354,
+        "rank": 353,
         "score": 73,
         "money": 13,
         "profile": 30,
@@ -24245,7 +24239,7 @@
       ],
       "added_at": "2026-10-25T06:00:00.000Z",
       "featured": {
-        "rank": 360,
+        "rank": 359,
         "score": 73,
         "money": 13,
         "profile": 30,
@@ -24287,7 +24281,7 @@
       ],
       "added_at": "2026-10-25T06:00:00.000Z",
       "featured": {
-        "rank": 381,
+        "rank": 380,
         "score": 73,
         "money": 27,
         "profile": 20,
@@ -24625,7 +24619,7 @@
       ],
       "added_at": "2026-10-25T06:00:00.000Z",
       "featured": {
-        "rank": 363,
+        "rank": 362,
         "score": 73,
         "money": 13,
         "profile": 30,
@@ -25289,7 +25283,7 @@
       "name": "Socials (Short-Form Scout)",
       "category": "Content and Marketing",
       "sub_use_case": "Video production",
-      "summary": "Scouts X and Reddit hourly for AI and tech stories worth filming for TikTok, Reels and Shorts.",
+      "summary": "Scouts X hourly for AI and tech stories worth filming for TikTok, Reels and Shorts.",
       "tools": [
         "Grok"
       ],
@@ -25570,7 +25564,7 @@
       ],
       "added_at": "2026-10-25T06:00:00.000Z",
       "featured": {
-        "rank": 365,
+        "rank": 364,
         "score": 73,
         "money": 13,
         "profile": 30,
@@ -27159,7 +27153,7 @@
       ],
       "added_at": "2026-10-25T06:00:00.000Z",
       "featured": {
-        "rank": 372,
+        "rank": 371,
         "score": 73,
         "money": 13,
         "profile": 30,
@@ -27370,7 +27364,7 @@
       ],
       "added_at": "2026-10-25T06:00:00.000Z",
       "featured": {
-        "rank": 382,
+        "rank": 381,
         "score": 73,
         "money": 27,
         "profile": 20,
@@ -27636,8 +27630,7 @@
       "sub_use_case": "Construction office",
       "summary": "Reads mail and calendar for a construction team, routes work to specialist bots and never sends or buys alone.",
       "tools": [
-        "Email",
-        "Google Calendar"
+        "Email"
       ],
       "creator": {
         "handle": "RoggyRyan",
@@ -28345,7 +28338,7 @@
       ],
       "added_at": "2026-10-24T09:30:00.000Z",
       "featured": {
-        "rank": 345,
+        "rank": 344,
         "score": 73,
         "money": 13,
         "profile": 30,
@@ -28363,9 +28356,7 @@
       "sub_use_case": "YouTube operations",
       "summary": "Handles a YouTube channel's after-upload work: transcripts, chapters, titles, descriptions and thumbnails.",
       "tools": [
-        "YouTube",
-        "AssemblyAI",
-        "Figma"
+        "YouTube"
       ],
       "creator": {
         "handle": "mattyp",
@@ -28519,7 +28510,7 @@
       ],
       "added_at": "2026-10-24T09:30:00.000Z",
       "featured": {
-        "rank": 355,
+        "rank": 354,
         "score": 73,
         "money": 13,
         "profile": 30,
@@ -28910,7 +28901,7 @@
       ],
       "added_at": "2026-10-24T09:30:00.000Z",
       "featured": {
-        "rank": 367,
+        "rank": 366,
         "score": 73,
         "money": 13,
         "profile": 30,
@@ -28995,7 +28986,7 @@
       ],
       "added_at": "2026-10-24T09:30:00.000Z",
       "featured": {
-        "rank": 374,
+        "rank": 373,
         "score": 73,
         "money": 13,
         "profile": 30,

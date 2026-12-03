@@ -1,7 +1,7 @@
 {
   "name": "Money With AI",
   "url": "https://moneywithai.net",
-  "generated_at": "2026-12-03T09:40:55.000Z",
+  "generated_at": "2026-12-03T09:56:01.000Z",
   "count": 720,
   "license_note": "Listings are public facts (name, creator, tools, category, source link) with credit to each creator. Summaries are written by Money With AI. Creator prompts are not included unless the creator opted in. Quote freely with a link back to the listing and the original source. Site code: MIT License; the full notice is at https://moneywithai.net/LICENSE.txt.",
   "attribution": "Credit the bot creator (creator.handle, creator.url) and link the original source (source_url) plus our listing page (url). Summaries are ours; no prompt text is included.",
@@ -3066,7 +3066,7 @@
       "name": "Chief of Staff: Launch Ops",
       "category": "Content and Marketing",
       "sub_use_case": "Brand social",
-      "summary": "Coordinates a launch and marketing bot team for strategy, publishing, community replies and weekday digests using Google Workspace.",
+      "summary": "Coordinates a launch and marketing bot team for strategy, publishing, community replies and weekday digests.",
       "tools": [
         "Grok",
         "Gmail"
@@ -4064,8 +4064,7 @@
       "sub_use_case": "Construction office",
       "summary": "Reads mail and calendar for a construction team, routes work to specialist bots and never sends or buys alone.",
       "tools": [
-        "Email",
-        "Google Calendar"
+        "Email"
       ],
       "creator": {
         "handle": "RoggyRyan",
@@ -7570,7 +7569,7 @@
       "name": "Executive Assistant",
       "category": "Research and Ops",
       "sub_use_case": "Inbox triage",
-      "summary": "Sends a morning briefing and a catch-up summary whenever you join a new Slack room, so you do not have to read every thread.",
+      "summary": "Sends a morning briefing and a catch-up summary whenever you join a new room, so you do not have to read every thread.",
       "tools": [
         "Grok"
       ],
@@ -7845,10 +7844,9 @@
       "name": "Finance Bot",
       "category": "Finance",
       "sub_use_case": "Bookkeeping and reporting",
-      "summary": "Reads a business mailbox without write access, logs money in and out as rows in a Google Sheets ledger, and builds a month-end profit and loss statement from those rows.",
+      "summary": "Reads a business mailbox without write access, logs money in and out as rows in a ledger, and builds a month-end profit and loss statement from those rows.",
       "tools": [
-        "Grok",
-        "Google Sheets"
+        "Grok"
       ],
       "creator": {
         "handle": "johnboyle",
@@ -9293,7 +9291,7 @@
       "name": "GTM Outbound by Brandon",
       "category": "Leads and Sales",
       "sub_use_case": "Outbound prospecting",
-      "summary": "Runs outbound with the tools you already use: lists, email, LinkedIn, replies and meetings.",
+      "summary": "Runs outbound with the tools you already use: lists, email, replies and meetings.",
       "tools": [
         "Grok"
       ],
@@ -10133,14 +10131,14 @@
         "kind": "x",
         "url": "https://x.com/lennysan/status/2095975395602710779"
       },
-      "official_share_url": "https://x.ai/bot/Ka18PTTKUNtDDPg0HpYva",
+      "official_share_url": null,
       "found_via": null,
       "prompt_included": false,
       "proof_level": "source_verified",
       "last_checked": "2026-12-03",
       "url": "https://moneywithai.net/bots/inbox-to-asana/",
       "json_url": "https://moneywithai.net/api/bots/inbox-to-asana.json",
-      "share_url": "https://x.ai/bot/Ka18PTTKUNtDDPg0HpYva",
+      "share_url": null,
       "credit": {
         "creator": "lennysan",
         "creator_url": "https://x.com/lennysan",
@@ -12735,9 +12733,7 @@
       "sub_use_case": "YouTube operations",
       "summary": "Handles a YouTube channel's after-upload work: transcripts, chapters, titles, descriptions and thumbnails.",
       "tools": [
-        "YouTube",
-        "AssemblyAI",
-        "Figma"
+        "YouTube"
       ],
       "creator": {
         "handle": "mattyp",
@@ -14257,9 +14253,7 @@
       "sub_use_case": "Outbound prospecting",
       "summary": "Fills your pipeline with researched prospects and ready-to-edit outreach drafts from just your website and a target audience, all in one shared sheet you approve from.",
       "tools": [
-        "Google Sheets",
         "X",
-        "LinkedIn",
         "Grok"
       ],
       "creator": {
@@ -14469,12 +14463,10 @@
       "name": "Paid Ads and SEO Manager",
       "category": "Content and Marketing",
       "sub_use_case": "Paid ads",
-      "summary": "Manages Google and Meta ad accounts plus Search Console data from one chat and proposes budget and keyword changes.",
+      "summary": "Manages Google and Meta ad accounts from one chat and proposes budget and keyword changes.",
       "tools": [
         "Google Ads",
-        "Meta Ads",
-        "Google Analytics",
-        "Google Search Console"
+        "Meta Ads"
       ],
       "creator": {
         "handle": "irinabuht12-oss",
@@ -16758,8 +16750,7 @@
       "summary": "Keeps a running spending ledger for write-offs: it reads receipts from your email into a Google Sheet every day and sends a Monday summary.",
       "tools": [
         "Grok",
-        "Gmail",
-        "Google Sheets"
+        "Gmail"
       ],
       "creator": {
         "handle": "ecoay",
@@ -20425,7 +20416,7 @@
       "name": "Socials (Short-Form Scout)",
       "category": "Content and Marketing",
       "sub_use_case": "Video production",
-      "summary": "Scouts X and Reddit hourly for AI and tech stories worth filming for TikTok, Reels and Shorts.",
+      "summary": "Scouts X hourly for AI and tech stories worth filming for TikTok, Reels and Shorts.",
       "tools": [
         "Grok"
       ],

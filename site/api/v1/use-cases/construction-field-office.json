@@ -73,8 +73,7 @@
       "role": "Coordinates the office.",
       "creator": "RoggyRyan",
       "tools": [
-        "Email",
-        "Google Calendar"
+        "Email"
       ],
       "url": "https://moneywithai.net/bots/construction-chief-of-staff/",
       "official_share_url": "https://x.ai/bot/dZfz-QuarMKqQo_mdPhbb"
@@ -82,8 +81,7 @@
   ],
   "tools": [
     "Grok",
-    "Email",
-    "Google Calendar"
+    "Email"
   ],
   "diagram": {
     "engine": "Grok Bot",
@@ -140,8 +138,7 @@
         "name": "Construction Chief of Staff",
         "does": "Coordinates office",
         "tools": [
-          "Email",
-          "Google Calendar"
+          "Email"
         ]
       },
       {
