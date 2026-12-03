@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-02T15:03:51.000Z",
+  "generated_at": "2026-12-03T03:11:08.000Z",
   "api_version": "v1",
   "schema_revision": 2,
   "status_url": "https://moneywithai.net/api/v1/status.json",
-  "count": 988,
+  "count": 989,
   "items": [
     {
       "type": "bot",
@@ -10166,6 +10166,19 @@
       ],
       "url": "https://moneywithai.net/use-cases/check-invoices-before-payment/",
       "detail_url": "https://moneywithai.net/api/v1/use-cases/check-invoices-before-payment.json",
+      "added_at": "2026-10-24T00:00:00.000Z"
+    },
+    {
+      "type": "use-case",
+      "slug": "check-land-before-a-site-visit",
+      "title": "Check a Plot of Land Before You Walk It",
+      "category": "Research and Ops",
+      "summary": "Before you visit a plot, get its soils, flood zones, slope and parcel map in one land pack, with a window of workable days and a checklist for the visit.",
+      "bots": [
+        "property-visit"
+      ],
+      "url": "https://moneywithai.net/use-cases/check-land-before-a-site-visit/",
+      "detail_url": "https://moneywithai.net/api/v1/use-cases/check-land-before-a-site-visit.json",
       "added_at": "2026-10-24T00:00:00.000Z"
     },
     {

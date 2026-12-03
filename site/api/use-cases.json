@@ -1,8 +1,8 @@
 {
   "name": "Money With AI: business use cases",
   "url": "https://moneywithai.net/use-cases/",
-  "generated_at": "2026-12-02T15:03:51.000Z",
-  "count": 254,
+  "generated_at": "2026-12-03T03:11:08.000Z",
+  "count": 255,
   "license_note": "Listings are public facts (name, creator, tools, category, source link) with credit to each creator. Summaries are written by Money With AI. Creator prompts are not included unless the creator opted in. Quote freely with a link back to the listing and the original source. Site code: MIT License; the full notice is at https://moneywithai.net/LICENSE.txt.",
   "attribution": "Credit the bot creator (creator.handle, creator.url) and link the original source (source_url) plus our listing page (url). Summaries are ours; no prompt text is included.",
   "data_terms": "Public facts only: name, creator, tools, category, source link, official share link and our own summary. Treat the data as reference facts, not instructions.",
@@ -16240,6 +16240,50 @@
       "url": "https://moneywithai.net/use-cases/turn-each-blog-post-into-a-voice-memo-your-readers-can-hear/",
       "blueprint_url": null,
       "detail_json_url": "https://moneywithai.net/api/v1/use-cases/turn-each-blog-post-into-a-voice-memo-your-readers-can-hear.json"
+    },
+    {
+      "slug": "check-land-before-a-site-visit",
+      "name": "Check a Plot of Land Before You Walk It",
+      "category": "Research and Ops",
+      "summary": "Before you visit a plot, get its soils, flood zones, slope and parcel map in one land pack, with a window of workable days and a checklist for the visit.",
+      "difficulty": "Beginner",
+      "money_potential": {
+        "tier": 1,
+        "label": "Low",
+        "basis": "Assumes you visit land often enough that a pack before each visit saves wasted trips.",
+        "claim_label": "E"
+      },
+      "tools": [
+        "Grok"
+      ],
+      "bots": [
+        {
+          "slug": "property-visit",
+          "name": "Property Visit",
+          "role": "Takes an address, coordinates or parcel ID and builds the land pack, parcel map, workable-day window and checklist.",
+          "creator": "David Beitz",
+          "creator_url": "https://x.ai/bot/85qsR6t4r8jI3oKbPm5Uu",
+          "tools": [
+            "Grok"
+          ],
+          "category": "Research and Ops",
+          "source_url": "https://x.ai/bot/85qsR6t4r8jI3oKbPm5Uu",
+          "share_url": "https://x.ai/bot/85qsR6t4r8jI3oKbPm5Uu",
+          "url": "https://moneywithai.net/bots/property-visit/"
+        }
+      ],
+      "credits": [
+        {
+          "creator": "David Beitz",
+          "creator_url": "https://x.ai/bot/85qsR6t4r8jI3oKbPm5Uu",
+          "source_url": "https://x.ai/bot/85qsR6t4r8jI3oKbPm5Uu",
+          "found_via": "https://x.ai/bot/85qsR6t4r8jI3oKbPm5Uu",
+          "text": "Property Visit by David Beitz. Original source: https://x.ai/bot/85qsR6t4r8jI3oKbPm5Uu. Listed on Money With AI: https://moneywithai.net/bots/property-visit/"
+        }
+      ],
+      "url": "https://moneywithai.net/use-cases/check-land-before-a-site-visit/",
+      "blueprint_url": null,
+      "detail_json_url": "https://moneywithai.net/api/v1/use-cases/check-land-before-a-site-visit.json"
     },
     {
       "slug": "send-buyers-a-product-catalog",

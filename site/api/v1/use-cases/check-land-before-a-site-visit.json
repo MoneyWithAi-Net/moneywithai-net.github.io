@@ -1,0 +1,111 @@
+{
+  "type": "use-case",
+  "slug": "check-land-before-a-site-visit",
+  "title": "Check a Plot of Land Before You Walk It",
+  "category": "Research and Ops",
+  "category_slug": "research-and-ops",
+  "money_model": "Save costs",
+  "difficulty": "Beginner",
+  "summary": "Before you visit a plot, get its soils, flood zones, slope and parcel map in one land pack, with a window of workable days and a checklist for the visit.",
+  "money_potential": {
+    "tier": 1,
+    "symbol": "$",
+    "label": "Low",
+    "basis": "Assumes you visit land often enough that a pack before each visit saves wasted trips.",
+    "claim_label": "E",
+    "note": "Value tiers are our rough estimates (labeled Estimate) of relative value to the business, each with its assumption. They are not promises, income claims or advice. Results depend on your market, offer and effort."
+  },
+  "how_it_makes_money": [
+    "Fewer wasted trips to land that fails on soils, flood or slope.",
+    "A checklist that keeps each visit short and useful."
+  ],
+  "who_its_for": [
+    "Land buyers and rural real estate agents.",
+    "Surveyors and builders who visit a site before they quote."
+  ],
+  "stack": [
+    {
+      "bot": "property-visit",
+      "name": "Property Visit",
+      "role": "Takes an address, coordinates or parcel ID and builds the land pack, parcel map, workable-day window and checklist.",
+      "creator": "David Beitz",
+      "tools": [
+        "Grok"
+      ],
+      "url": "https://moneywithai.net/bots/property-visit/",
+      "official_share_url": "https://x.ai/bot/85qsR6t4r8jI3oKbPm5Uu"
+    }
+  ],
+  "tools": [
+    "Grok"
+  ],
+  "diagram": {
+    "engine": "Grok Bot",
+    "inputs": [
+      {
+        "label": "An address, coordinates or parcel ID",
+        "tool": null
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "by": "property-visit",
+        "name": "Property Visit",
+        "does": "Builds the land pack with soils, flood, slope, a parcel map, a workable-day window and a checklist",
+        "tools": [
+          "Grok"
+        ]
+      },
+      {
+        "order": 2,
+        "by": "you",
+        "name": "You",
+        "does": "Confirms boundaries with a survey, checks flood status on official maps and picks the visit day",
+        "tools": []
+      }
+    ],
+    "outputs": [
+      "A land pack and parcel map",
+      "A workable-day window and a visit checklist"
+    ]
+  },
+  "steps": [
+    "Add Property Visit from the official share link in Grok Bot.",
+    "Enter the address, coordinates or parcel ID of the plot.",
+    "Read the soils, flood, slope and parcel map before you go.",
+    "Pick a workable day from the window and take the checklist with you.",
+    "Confirm boundaries with a survey and check flood status on official maps."
+  ],
+  "guardrails": [
+    "Public map data can be imprecise, so treat the land pack as a starting point.",
+    "Confirm boundaries with a survey and flood status with official maps."
+  ],
+  "claims": [
+    {
+      "text": "The share page says you can drop an address, lat/lon or parcel ID and get a visit-ready land pack with soils, flood, slope and a parcel map.",
+      "label": "V",
+      "source": "https://x.ai/bot/85qsR6t4r8jI3oKbPm5Uu",
+      "checked": "2026-12-03"
+    },
+    {
+      "text": "The share page says the land pack adds a 15-day workability window and a checklist.",
+      "label": "V",
+      "source": "https://x.ai/bot/85qsR6t4r8jI3oKbPm5Uu",
+      "checked": "2026-12-03"
+    }
+  ],
+  "latest_bot_added_at": "2026-10-31T16:00:00.000Z",
+  "featured": {
+    "rank": 234,
+    "score": 67,
+    "money": 13,
+    "profile": 24,
+    "visuals": 20,
+    "difficulty": 10,
+    "override": null,
+    "rules": "https://moneywithai.net/llms.txt"
+  },
+  "url": "https://moneywithai.net/use-cases/check-land-before-a-site-visit/",
+  "json_url": "https://moneywithai.net/api/v1/use-cases/check-land-before-a-site-visit.json"
+}
