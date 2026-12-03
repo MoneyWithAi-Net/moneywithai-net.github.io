@@ -33,17 +33,6 @@
       ],
       "url": "https://moneywithai.net/bots/urgenta/",
       "official_share_url": "https://x.ai/bot/y7DRih96Sk_Y6qHddWfID"
-    },
-    {
-      "bot": "bot-ops-monitor",
-      "name": "Bot Ops Monitor",
-      "role": "Watches your bots and scheduled jobs and nudges any that stall or fail.",
-      "creator": "Right Wing Inkorporated",
-      "tools": [
-        "Grok"
-      ],
-      "url": "https://moneywithai.net/bots/bot-ops-monitor/",
-      "official_share_url": "https://x.ai/bot/kd0J340FaLqQLq81oTYnd"
     }
   ],
   "tools": [
@@ -69,15 +58,6 @@
       },
       {
         "order": 2,
-        "by": "bot-ops-monitor",
-        "name": "Bot Ops Monitor",
-        "does": "Flags stalled jobs",
-        "tools": [
-          "Grok"
-        ]
-      },
-      {
-        "order": 3,
         "by": "you",
         "name": "You",
         "does": "Approves each result",
@@ -91,7 +71,6 @@
   "steps": [
     "List who is on call for each area.",
     "Connect Urgenta to the channels and mail it should watch.",
-    "Add Bot Ops Monitor to your scheduled jobs.",
     "Review the first week of pages and adjust the on-call list."
   ],
   "guardrails": [
@@ -101,10 +80,10 @@
   "claims": [],
   "latest_bot_added_at": "2026-11-26T10:00:00.000Z",
   "featured": {
-    "rank": 35,
-    "score": 83,
+    "rank": 154,
+    "score": 77,
     "money": 27,
-    "profile": 26,
+    "profile": 20,
     "visuals": 20,
     "difficulty": 10,
     "override": null,

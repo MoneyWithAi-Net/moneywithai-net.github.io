@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T08:40:01.000Z",
+  "generated_at": "2026-12-03T09:32:21.000Z",
   "api_version": "v1",
   "schema_revision": 2,
   "status_url": "https://moneywithai.net/api/v1/status.json",
@@ -367,7 +367,7 @@
       "claims": [],
       "latest_bot_added_at": "2026-10-24T09:30:00.000Z",
       "featured": {
-        "rank": 128,
+        "rank": 126,
         "score": 79,
         "money": 27,
         "profile": 26,
@@ -933,7 +933,7 @@
       "claims": [],
       "latest_bot_added_at": "2026-10-24T09:30:00.000Z",
       "featured": {
-        "rank": 62,
+        "rank": 60,
         "score": 83,
         "money": 27,
         "profile": 26,
@@ -1188,7 +1188,7 @@
       "claims": [],
       "latest_bot_added_at": "2026-10-24T09:30:00.000Z",
       "featured": {
-        "rank": 136,
+        "rank": 134,
         "score": 79,
         "money": 27,
         "profile": 26,
@@ -1670,7 +1670,7 @@
       "claims": [],
       "latest_bot_added_at": "2026-10-24T09:30:00.000Z",
       "featured": {
-        "rank": 257,
+        "rank": 256,
         "score": 63,
         "money": 13,
         "profile": 20,
@@ -1792,7 +1792,7 @@
       "claims": [],
       "latest_bot_added_at": "2026-10-24T09:30:00.000Z",
       "featured": {
-        "rank": 232,
+        "rank": 231,
         "score": 69,
         "money": 13,
         "profile": 26,
@@ -1934,7 +1934,7 @@
       "claims": [],
       "latest_bot_added_at": "2026-10-24T09:30:00.000Z",
       "featured": {
-        "rank": 210,
+        "rank": 209,
         "score": 69,
         "money": 13,
         "profile": 26,
@@ -2053,7 +2053,7 @@
       "claims": [],
       "latest_bot_added_at": "2026-10-24T09:30:00.000Z",
       "featured": {
-        "rank": 63,
+        "rank": 61,
         "score": 83,
         "money": 27,
         "profile": 26,
@@ -2214,15 +2214,15 @@
           "official_share_url": null
         },
         {
-          "bot": "competitor-intel",
-          "name": "Competitor Intel",
-          "role": "Files a weekly report on local competitors.",
-          "creator": "TheReal_BCM",
+          "bot": "scout-competitive-intelligence",
+          "name": "Scout (Competitive Intelligence)",
+          "role": "Adds a weekly brief on rival sites and search rankings.",
+          "creator": "adamta",
           "tools": [
             "Grok"
           ],
-          "url": "https://moneywithai.net/bots/competitor-intel/",
-          "official_share_url": "https://x.ai/bot/PIBCWeB59T-UhxyBNLowR"
+          "url": "https://moneywithai.net/bots/scout-competitive-intelligence/",
+          "official_share_url": "https://x.ai/bot/rthl9MdskO2f-JCzmyINP"
         }
       ],
       "tools": [
@@ -2263,9 +2263,9 @@
           },
           {
             "order": 3,
-            "by": "competitor-intel",
-            "name": "Competitor Intel",
-            "does": "Reports on local competitors",
+            "by": "scout-competitive-intelligence",
+            "name": "Scout (Competitive Intelligence)",
+            "does": "Adds a weekly brief on rival sites and search rankings",
             "tools": [
               "Grok"
             ]
@@ -2294,7 +2294,7 @@
         "Nothing publishes without approval."
       ],
       "claims": [],
-      "latest_bot_added_at": "2026-10-24T09:30:00.000Z",
+      "latest_bot_added_at": "2026-10-24T08:00:00.000Z",
       "featured": {
         "rank": 8,
         "score": 92,
@@ -2759,7 +2759,7 @@
       "claims": [],
       "latest_bot_added_at": "2026-10-24T09:30:00.000Z",
       "featured": {
-        "rank": 255,
+        "rank": 254,
         "score": 63,
         "money": 13,
         "profile": 20,
@@ -2885,7 +2885,7 @@
       "claims": [],
       "latest_bot_added_at": "2026-10-24T08:00:00.000Z",
       "featured": {
-        "rank": 254,
+        "rank": 253,
         "score": 65,
         "money": 13,
         "profile": 26,
@@ -3015,7 +3015,7 @@
       "claims": [],
       "latest_bot_added_at": "2026-10-24T09:30:00.000Z",
       "featured": {
-        "rank": 131,
+        "rank": 129,
         "score": 79,
         "money": 27,
         "profile": 26,
@@ -3422,7 +3422,7 @@
       "claims": [],
       "latest_bot_added_at": "2026-10-24T09:30:00.000Z",
       "featured": {
-        "rank": 224,
+        "rank": 223,
         "score": 69,
         "money": 13,
         "profile": 26,
@@ -3460,17 +3460,6 @@
       ],
       "stack": [
         {
-          "bot": "competitor-intel",
-          "name": "Competitor Intel",
-          "role": "Files a weekly report on local competitors.",
-          "creator": "TheReal_BCM",
-          "tools": [
-            "Grok"
-          ],
-          "url": "https://moneywithai.net/bots/competitor-intel/",
-          "official_share_url": "https://x.ai/bot/PIBCWeB59T-UhxyBNLowR"
-        },
-        {
           "bot": "scout-competitive-intelligence",
           "name": "Scout (Competitive Intelligence)",
           "role": "Tracks competitor sites and search rankings.",
@@ -3501,15 +3490,6 @@
         "steps": [
           {
             "order": 1,
-            "by": "competitor-intel",
-            "name": "Competitor Intel",
-            "does": "Files a cited weekly report",
-            "tools": [
-              "Grok"
-            ]
-          },
-          {
-            "order": 2,
             "by": "scout-competitive-intelligence",
             "name": "Scout (Competitive Intelligence)",
             "does": "Alerts on site and ranking changes",
@@ -3518,7 +3498,7 @@
             ]
           },
           {
-            "order": 3,
+            "order": 2,
             "by": "you",
             "name": "You",
             "does": "Decide one action per report",
@@ -3539,12 +3519,12 @@
         "Research only; no outreach or posting."
       ],
       "claims": [],
-      "latest_bot_added_at": "2026-10-24T09:30:00.000Z",
+      "latest_bot_added_at": "2026-10-24T08:00:00.000Z",
       "featured": {
-        "rank": 197,
-        "score": 69,
+        "rank": 257,
+        "score": 63,
         "money": 13,
-        "profile": 26,
+        "profile": 20,
         "visuals": 20,
         "difficulty": 10,
         "override": null,
@@ -3813,7 +3793,7 @@
       "claims": [],
       "latest_bot_added_at": "2026-10-24T09:30:00.000Z",
       "featured": {
-        "rank": 112,
+        "rank": 110,
         "score": 79,
         "money": 27,
         "profile": 26,
@@ -4306,7 +4286,7 @@
       "claims": [],
       "latest_bot_added_at": "2026-10-25T06:00:00.000Z",
       "featured": {
-        "rank": 87,
+        "rank": 85,
         "score": 83,
         "money": 27,
         "profile": 26,
@@ -4656,7 +4636,7 @@
       "claims": [],
       "latest_bot_added_at": "2026-10-25T06:00:00.000Z",
       "featured": {
-        "rank": 135,
+        "rank": 133,
         "score": 79,
         "money": 27,
         "profile": 26,
@@ -4837,7 +4817,7 @@
       "claims": [],
       "latest_bot_added_at": "2026-10-25T06:00:00.000Z",
       "featured": {
-        "rank": 154,
+        "rank": 152,
         "score": 79,
         "money": 27,
         "profile": 26,
@@ -5003,7 +4983,7 @@
       "claims": [],
       "latest_bot_added_at": "2026-10-25T06:00:00.000Z",
       "featured": {
-        "rank": 67,
+        "rank": 65,
         "score": 83,
         "money": 27,
         "profile": 26,
@@ -5202,7 +5182,7 @@
       "claims": [],
       "latest_bot_added_at": "2026-10-25T06:00:00.000Z",
       "featured": {
-        "rank": 52,
+        "rank": 50,
         "score": 83,
         "money": 27,
         "profile": 26,
@@ -5567,7 +5547,7 @@
       "claims": [],
       "latest_bot_added_at": "2026-10-25T06:00:00.000Z",
       "featured": {
-        "rank": 111,
+        "rank": 109,
         "score": 79,
         "money": 27,
         "profile": 26,
@@ -6082,7 +6062,7 @@
       "claims": [],
       "latest_bot_added_at": "2026-10-25T06:00:00.000Z",
       "featured": {
-        "rank": 127,
+        "rank": 125,
         "score": 79,
         "money": 27,
         "profile": 26,
@@ -6261,7 +6241,7 @@
       "claims": [],
       "latest_bot_added_at": "2026-10-25T06:00:00.000Z",
       "featured": {
-        "rank": 123,
+        "rank": 121,
         "score": 79,
         "money": 27,
         "profile": 26,
@@ -6594,7 +6574,7 @@
       "claims": [],
       "latest_bot_added_at": "2026-10-25T06:00:00.000Z",
       "featured": {
-        "rank": 215,
+        "rank": 214,
         "score": 69,
         "money": 13,
         "profile": 26,
@@ -6948,7 +6928,7 @@
       "claims": [],
       "latest_bot_added_at": "2026-10-25T06:00:00.000Z",
       "featured": {
-        "rank": 122,
+        "rank": 120,
         "score": 79,
         "money": 27,
         "profile": 26,
@@ -7314,7 +7294,7 @@
       "claims": [],
       "latest_bot_added_at": "2026-10-25T06:00:00.000Z",
       "featured": {
-        "rank": 151,
+        "rank": 149,
         "score": 79,
         "money": 27,
         "profile": 26,
@@ -7480,7 +7460,7 @@
       "claims": [],
       "latest_bot_added_at": "2026-10-25T06:00:00.000Z",
       "featured": {
-        "rank": 72,
+        "rank": 70,
         "score": 83,
         "money": 27,
         "profile": 26,
@@ -7648,7 +7628,7 @@
       "claims": [],
       "latest_bot_added_at": "2026-10-25T06:00:00.000Z",
       "featured": {
-        "rank": 216,
+        "rank": 215,
         "score": 69,
         "money": 13,
         "profile": 26,
@@ -8060,7 +8040,7 @@
       "claims": [],
       "latest_bot_added_at": "2026-10-25T06:00:00.000Z",
       "featured": {
-        "rank": 103,
+        "rank": 101,
         "score": 79,
         "money": 27,
         "profile": 26,
@@ -8248,7 +8228,7 @@
       "claims": [],
       "latest_bot_added_at": "2026-10-25T06:00:00.000Z",
       "featured": {
-        "rank": 150,
+        "rank": 148,
         "score": 79,
         "money": 27,
         "profile": 26,
@@ -8607,7 +8587,7 @@
       "claims": [],
       "latest_bot_added_at": "2026-10-25T06:00:00.000Z",
       "featured": {
-        "rank": 155,
+        "rank": 153,
         "score": 79,
         "money": 27,
         "profile": 26,
@@ -8808,7 +8788,7 @@
       "claims": [],
       "latest_bot_added_at": "2026-10-25T06:00:00.000Z",
       "featured": {
-        "rank": 121,
+        "rank": 119,
         "score": 79,
         "money": 27,
         "profile": 26,
@@ -9178,7 +9158,7 @@
       "claims": [],
       "latest_bot_added_at": "2026-10-25T06:00:00.000Z",
       "featured": {
-        "rank": 129,
+        "rank": 127,
         "score": 79,
         "money": 27,
         "profile": 26,
@@ -9372,7 +9352,7 @@
       "claims": [],
       "latest_bot_added_at": "2026-10-25T06:00:00.000Z",
       "featured": {
-        "rank": 54,
+        "rank": 52,
         "score": 83,
         "money": 27,
         "profile": 26,
@@ -9758,7 +9738,7 @@
       "claims": [],
       "latest_bot_added_at": "2026-10-25T06:00:00.000Z",
       "featured": {
-        "rank": 250,
+        "rank": 249,
         "score": 65,
         "money": 13,
         "profile": 26,
@@ -9943,7 +9923,7 @@
       "claims": [],
       "latest_bot_added_at": "2026-10-25T06:00:00.000Z",
       "featured": {
-        "rank": 71,
+        "rank": 69,
         "score": 83,
         "money": 27,
         "profile": 26,
@@ -10124,7 +10104,7 @@
       "claims": [],
       "latest_bot_added_at": "2026-10-25T06:00:00.000Z",
       "featured": {
-        "rank": 149,
+        "rank": 147,
         "score": 79,
         "money": 27,
         "profile": 26,
@@ -10323,7 +10303,7 @@
       "claims": [],
       "latest_bot_added_at": "2026-10-25T06:00:00.000Z",
       "featured": {
-        "rank": 207,
+        "rank": 206,
         "score": 69,
         "money": 13,
         "profile": 26,
@@ -10663,7 +10643,7 @@
       "claims": [],
       "latest_bot_added_at": "2026-10-25T06:00:00.000Z",
       "featured": {
-        "rank": 116,
+        "rank": 114,
         "score": 79,
         "money": 27,
         "profile": 26,
@@ -10845,7 +10825,7 @@
       "claims": [],
       "latest_bot_added_at": "2026-10-25T06:00:00.000Z",
       "featured": {
-        "rank": 81,
+        "rank": 79,
         "score": 83,
         "money": 27,
         "profile": 26,
@@ -11033,7 +11013,7 @@
       "claims": [],
       "latest_bot_added_at": "2026-10-25T06:00:00.000Z",
       "featured": {
-        "rank": 102,
+        "rank": 100,
         "score": 79,
         "money": 27,
         "profile": 26,
@@ -11425,7 +11405,7 @@
       "claims": [],
       "latest_bot_added_at": "2026-10-25T06:00:00.000Z",
       "featured": {
-        "rank": 139,
+        "rank": 137,
         "score": 79,
         "money": 27,
         "profile": 26,
@@ -11749,7 +11729,7 @@
       "claims": [],
       "latest_bot_added_at": "2026-10-25T06:00:00.000Z",
       "featured": {
-        "rank": 209,
+        "rank": 208,
         "score": 69,
         "money": 13,
         "profile": 26,
@@ -11953,7 +11933,7 @@
       "claims": [],
       "latest_bot_added_at": "2026-10-25T06:00:00.000Z",
       "featured": {
-        "rank": 130,
+        "rank": 128,
         "score": 79,
         "money": 27,
         "profile": 26,
@@ -12322,7 +12302,7 @@
       "claims": [],
       "latest_bot_added_at": "2026-10-25T06:00:00.000Z",
       "featured": {
-        "rank": 140,
+        "rank": 138,
         "score": 79,
         "money": 27,
         "profile": 26,
@@ -12500,7 +12480,7 @@
       "claims": [],
       "latest_bot_added_at": "2026-10-25T06:00:00.000Z",
       "featured": {
-        "rank": 85,
+        "rank": 83,
         "score": 83,
         "money": 27,
         "profile": 26,
@@ -12688,7 +12668,7 @@
       "claims": [],
       "latest_bot_added_at": "2026-10-25T06:00:00.000Z",
       "featured": {
-        "rank": 152,
+        "rank": 150,
         "score": 79,
         "money": 27,
         "profile": 26,
@@ -12857,7 +12837,7 @@
       "claims": [],
       "latest_bot_added_at": "2026-10-25T06:00:00.000Z",
       "featured": {
-        "rank": 208,
+        "rank": 207,
         "score": 69,
         "money": 13,
         "profile": 26,
@@ -13050,7 +13030,7 @@
       "claims": [],
       "latest_bot_added_at": "2026-10-25T06:00:00.000Z",
       "featured": {
-        "rank": 126,
+        "rank": 124,
         "score": 79,
         "money": 27,
         "profile": 26,
@@ -13223,7 +13203,7 @@
       "claims": [],
       "latest_bot_added_at": "2026-10-25T06:00:00.000Z",
       "featured": {
-        "rank": 143,
+        "rank": 141,
         "score": 79,
         "money": 27,
         "profile": 26,
@@ -13573,7 +13553,7 @@
       "claims": [],
       "latest_bot_added_at": "2026-10-25T06:00:00.000Z",
       "featured": {
-        "rank": 55,
+        "rank": 53,
         "score": 83,
         "money": 27,
         "profile": 26,
@@ -13746,7 +13726,7 @@
       "claims": [],
       "latest_bot_added_at": "2026-10-25T06:00:00.000Z",
       "featured": {
-        "rank": 212,
+        "rank": 211,
         "score": 69,
         "money": 13,
         "profile": 26,
@@ -13936,7 +13916,7 @@
       "claims": [],
       "latest_bot_added_at": "2026-10-25T06:00:00.000Z",
       "featured": {
-        "rank": 120,
+        "rank": 118,
         "score": 79,
         "money": 27,
         "profile": 26,
@@ -14339,7 +14319,7 @@
       "claims": [],
       "latest_bot_added_at": "2026-10-25T06:00:00.000Z",
       "featured": {
-        "rank": 104,
+        "rank": 102,
         "score": 79,
         "money": 27,
         "profile": 26,
@@ -14529,7 +14509,7 @@
       "claims": [],
       "latest_bot_added_at": "2026-10-25T06:00:00.000Z",
       "featured": {
-        "rank": 68,
+        "rank": 66,
         "score": 83,
         "money": 27,
         "profile": 26,
@@ -14734,7 +14714,7 @@
       "claims": [],
       "latest_bot_added_at": "2026-10-25T06:00:00.000Z",
       "featured": {
-        "rank": 53,
+        "rank": 51,
         "score": 83,
         "money": 27,
         "profile": 26,
@@ -15088,7 +15068,7 @@
       "claims": [],
       "latest_bot_added_at": "2026-10-25T06:00:00.000Z",
       "featured": {
-        "rank": 141,
+        "rank": 139,
         "score": 79,
         "money": 27,
         "profile": 26,
@@ -15427,7 +15407,7 @@
       "claims": [],
       "latest_bot_added_at": "2026-10-25T06:00:00.000Z",
       "featured": {
-        "rank": 132,
+        "rank": 130,
         "score": 79,
         "money": 27,
         "profile": 26,
@@ -15592,7 +15572,7 @@
       "claims": [],
       "latest_bot_added_at": "2026-10-25T06:00:00.000Z",
       "featured": {
-        "rank": 199,
+        "rank": 198,
         "score": 69,
         "money": 13,
         "profile": 26,
@@ -15791,7 +15771,7 @@
       "claims": [],
       "latest_bot_added_at": "2026-10-25T06:00:00.000Z",
       "featured": {
-        "rank": 108,
+        "rank": 106,
         "score": 79,
         "money": 27,
         "profile": 26,
@@ -16167,7 +16147,7 @@
       "claims": [],
       "latest_bot_added_at": "2026-10-25T06:00:00.000Z",
       "featured": {
-        "rank": 65,
+        "rank": 63,
         "score": 83,
         "money": 27,
         "profile": 26,
@@ -16543,7 +16523,7 @@
       "claims": [],
       "latest_bot_added_at": "2026-10-25T06:00:00.000Z",
       "featured": {
-        "rank": 100,
+        "rank": 98,
         "score": 79,
         "money": 27,
         "profile": 26,
@@ -16714,7 +16694,7 @@
       "claims": [],
       "latest_bot_added_at": "2026-10-25T06:00:00.000Z",
       "featured": {
-        "rank": 39,
+        "rank": 38,
         "score": 83,
         "money": 27,
         "profile": 26,
@@ -16917,7 +16897,7 @@
       "claims": [],
       "latest_bot_added_at": "2026-10-25T06:00:00.000Z",
       "featured": {
-        "rank": 43,
+        "rank": 41,
         "score": 83,
         "money": 27,
         "profile": 26,
@@ -17087,7 +17067,7 @@
       "claims": [],
       "latest_bot_added_at": "2026-10-25T06:00:00.000Z",
       "featured": {
-        "rank": 118,
+        "rank": 116,
         "score": 79,
         "money": 27,
         "profile": 26,
@@ -17595,7 +17575,7 @@
       "claims": [],
       "latest_bot_added_at": "2026-10-25T06:00:00.000Z",
       "featured": {
-        "rank": 134,
+        "rank": 132,
         "score": 79,
         "money": 27,
         "profile": 26,
@@ -17770,7 +17750,7 @@
       "claims": [],
       "latest_bot_added_at": "2026-10-25T06:00:00.000Z",
       "featured": {
-        "rank": 206,
+        "rank": 205,
         "score": 69,
         "money": 13,
         "profile": 26,
@@ -17936,7 +17916,7 @@
       "claims": [],
       "latest_bot_added_at": "2026-10-25T06:00:00.000Z",
       "featured": {
-        "rank": 225,
+        "rank": 224,
         "score": 69,
         "money": 13,
         "profile": 26,
@@ -18107,7 +18087,7 @@
       "claims": [],
       "latest_bot_added_at": "2026-10-25T06:00:00.000Z",
       "featured": {
-        "rank": 133,
+        "rank": 131,
         "score": 79,
         "money": 27,
         "profile": 26,
@@ -18279,7 +18259,7 @@
       "claims": [],
       "latest_bot_added_at": "2026-10-25T06:00:00.000Z",
       "featured": {
-        "rank": 106,
+        "rank": 104,
         "score": 79,
         "money": 27,
         "profile": 26,
@@ -18628,7 +18608,7 @@
       "claims": [],
       "latest_bot_added_at": "2026-10-25T06:00:00.000Z",
       "featured": {
-        "rank": 147,
+        "rank": 145,
         "score": 79,
         "money": 27,
         "profile": 26,
@@ -18813,7 +18793,7 @@
       "claims": [],
       "latest_bot_added_at": "2026-10-25T06:00:00.000Z",
       "featured": {
-        "rank": 119,
+        "rank": 117,
         "score": 79,
         "money": 27,
         "profile": 26,
@@ -18975,7 +18955,7 @@
       "claims": [],
       "latest_bot_added_at": "2026-10-25T06:00:00.000Z",
       "featured": {
-        "rank": 70,
+        "rank": 68,
         "score": 83,
         "money": 27,
         "profile": 26,
@@ -19162,7 +19142,7 @@
       "claims": [],
       "latest_bot_added_at": "2026-10-25T06:00:00.000Z",
       "featured": {
-        "rank": 107,
+        "rank": 105,
         "score": 79,
         "money": 27,
         "profile": 26,
@@ -19339,7 +19319,7 @@
       "claims": [],
       "latest_bot_added_at": "2026-10-25T06:00:00.000Z",
       "featured": {
-        "rank": 211,
+        "rank": 210,
         "score": 69,
         "money": 13,
         "profile": 26,
@@ -19521,7 +19501,7 @@
       "claims": [],
       "latest_bot_added_at": "2026-10-25T06:00:00.000Z",
       "featured": {
-        "rank": 231,
+        "rank": 230,
         "score": 69,
         "money": 13,
         "profile": 26,
@@ -19710,7 +19690,7 @@
       "claims": [],
       "latest_bot_added_at": "2026-10-25T06:00:00.000Z",
       "featured": {
-        "rank": 138,
+        "rank": 136,
         "score": 79,
         "money": 27,
         "profile": 26,
@@ -20104,7 +20084,7 @@
       "claims": [],
       "latest_bot_added_at": "2026-10-25T06:00:00.000Z",
       "featured": {
-        "rank": 125,
+        "rank": 123,
         "score": 79,
         "money": 27,
         "profile": 26,
@@ -20484,7 +20464,7 @@
       "claims": [],
       "latest_bot_added_at": "2026-10-25T06:00:00.000Z",
       "featured": {
-        "rank": 113,
+        "rank": 111,
         "score": 79,
         "money": 27,
         "profile": 26,
@@ -20653,7 +20633,7 @@
       "claims": [],
       "latest_bot_added_at": "2026-10-25T06:00:00.000Z",
       "featured": {
-        "rank": 220,
+        "rank": 219,
         "score": 69,
         "money": 13,
         "profile": 26,
@@ -20983,7 +20963,7 @@
       "claims": [],
       "latest_bot_added_at": "2026-10-25T06:00:00.000Z",
       "featured": {
-        "rank": 253,
+        "rank": 252,
         "score": 65,
         "money": 13,
         "profile": 26,
@@ -21536,7 +21516,7 @@
       "claims": [],
       "latest_bot_added_at": "2026-10-25T06:00:00.000Z",
       "featured": {
-        "rank": 251,
+        "rank": 250,
         "score": 65,
         "money": 13,
         "profile": 26,
@@ -21702,7 +21682,7 @@
       "claims": [],
       "latest_bot_added_at": "2026-10-25T06:00:00.000Z",
       "featured": {
-        "rank": 228,
+        "rank": 227,
         "score": 69,
         "money": 13,
         "profile": 26,
@@ -21897,7 +21877,7 @@
       "claims": [],
       "latest_bot_added_at": "2026-10-25T06:00:00.000Z",
       "featured": {
-        "rank": 117,
+        "rank": 115,
         "score": 79,
         "money": 27,
         "profile": 26,
@@ -22073,7 +22053,7 @@
       "claims": [],
       "latest_bot_added_at": "2026-10-25T06:00:00.000Z",
       "featured": {
-        "rank": 153,
+        "rank": 151,
         "score": 79,
         "money": 27,
         "profile": 26,
@@ -22463,7 +22443,7 @@
       "claims": [],
       "latest_bot_added_at": "2026-10-25T06:00:00.000Z",
       "featured": {
-        "rank": 137,
+        "rank": 135,
         "score": 79,
         "money": 27,
         "profile": 26,
@@ -22679,7 +22659,7 @@
       "claims": [],
       "latest_bot_added_at": "2026-10-25T06:00:00.000Z",
       "featured": {
-        "rank": 256,
+        "rank": 255,
         "score": 63,
         "money": 13,
         "profile": 20,
@@ -22799,7 +22779,7 @@
       "claims": [],
       "latest_bot_added_at": "2026-10-31T17:00:00.000Z",
       "featured": {
-        "rank": 213,
+        "rank": 212,
         "score": 69,
         "money": 13,
         "profile": 26,
@@ -22819,7 +22799,7 @@
       "category_slug": "research-and-ops",
       "money_model": "Save costs",
       "difficulty": "Beginner",
-      "summary": "Before a business policy renews, get it explained in plain words, a list of gaps to raise with your broker, and questions drafted for you to send.",
+      "summary": "Before a business policy renews, get the declarations page explained in plain English, with any remaining questions routed to the licensed agent named on it.",
       "money_potential": {
         "tier": 2,
         "symbol": "$$",
@@ -22829,7 +22809,7 @@
         "note": "Value tiers are our rough estimates (labeled Estimate) of relative value to the business, each with its assumption. They are not promises, income claims or advice. Results depend on your market, offer and effort."
       },
       "how_it_makes_money": [
-        "Your broker gets specific questions before renewal, not a rushed call after it.",
+        "Your licensed agent gets specific questions before renewal, not a rushed call after it.",
         "You read what the policy covers before you sign the renewal."
       ],
       "who_its_for": [
@@ -22837,17 +22817,6 @@
         "Owners who have not reread their declarations page since they first bought cover."
       ],
       "stack": [
-        {
-          "bot": "small-biz-bop-shield",
-          "name": "Small Biz BOP Shield",
-          "role": "Explains the Business Owners Policy in plain words and flags coverage gaps to discuss with a broker.",
-          "creator": "LisaMAUSA",
-          "tools": [
-            "Grok"
-          ],
-          "url": "https://moneywithai.net/bots/small-biz-bop-shield/",
-          "official_share_url": "https://x.ai/bot/cTAWdbLtxrrrq1wZG4toH"
-        },
         {
           "bot": "coverage-desk",
           "name": "Coverage Desk",
@@ -22874,15 +22843,6 @@
         "steps": [
           {
             "order": 1,
-            "by": "small-biz-bop-shield",
-            "name": "Small Biz BOP Shield",
-            "does": "Explains each coverage and flags gaps",
-            "tools": [
-              "Grok"
-            ]
-          },
-          {
-            "order": 2,
             "by": "coverage-desk",
             "name": "Coverage Desk",
             "does": "Explains the page and sends open questions to the agent named on it",
@@ -22891,7 +22851,7 @@
             ]
           },
           {
-            "order": 3,
+            "order": 2,
             "by": "you",
             "name": "You",
             "does": "Checks the questions sent and compares the answers",
@@ -22899,27 +22859,27 @@
           }
         ],
         "outputs": [
-          "Plain-English notes and a gap list",
-          "Questions for your broker"
+          "Plain-English notes on each coverage",
+          "Questions for the licensed agent named on the page"
         ]
       },
       "steps": [
-        "Give both bots your declarations page and policy summary.",
-        "Read the plain-English explanation and the list of gaps.",
+        "Give the bot your declarations page and policy summary.",
+        "Read the plain-English explanation of each coverage.",
         "Check the questions the bot sends to your agent, and add any you want to ask yourself.",
         "Compare the answers with the policy before you sign the renewal."
       ],
       "guardrails": [
-        "Not insurance advice: the bots explain and list questions, and your licensed broker decides coverage.",
+        "Not insurance advice: the bot explains the page and lists questions for the licensed agent named on it.",
         "You review each answer, and nothing is bought or changed by the bots."
       ],
       "claims": [],
-      "latest_bot_added_at": "2026-11-07T10:00:00.000Z",
+      "latest_bot_added_at": "2026-10-31T16:00:00.000Z",
       "featured": {
-        "rank": 42,
-        "score": 83,
+        "rank": 155,
+        "score": 77,
         "money": 27,
-        "profile": 26,
+        "profile": 20,
         "visuals": 20,
         "difficulty": 10,
         "override": null,
@@ -23033,7 +22993,7 @@
       "claims": [],
       "latest_bot_added_at": "2026-10-31T17:00:00.000Z",
       "featured": {
-        "rank": 202,
+        "rank": 201,
         "score": 69,
         "money": 13,
         "profile": 26,
@@ -23150,7 +23110,7 @@
       "claims": [],
       "latest_bot_added_at": "2026-10-31T16:00:00.000Z",
       "featured": {
-        "rank": 88,
+        "rank": 86,
         "score": 83,
         "money": 27,
         "profile": 26,
@@ -23368,7 +23328,7 @@
       "claims": [],
       "latest_bot_added_at": "2026-11-07T10:00:00.000Z",
       "featured": {
-        "rank": 110,
+        "rank": 108,
         "score": 79,
         "money": 27,
         "profile": 26,
@@ -23514,7 +23474,7 @@
       ],
       "latest_bot_added_at": "2026-10-31T16:00:00.000Z",
       "featured": {
-        "rank": 89,
+        "rank": 87,
         "score": 83,
         "money": 27,
         "profile": 30,
@@ -23628,7 +23588,7 @@
       ],
       "latest_bot_added_at": "2026-10-31T16:00:00.000Z",
       "featured": {
-        "rank": 242,
+        "rank": 241,
         "score": 67,
         "money": 13,
         "profile": 24,
@@ -23751,7 +23711,7 @@
       ],
       "latest_bot_added_at": "2026-10-31T16:00:00.000Z",
       "featured": {
-        "rank": 235,
+        "rank": 234,
         "score": 67,
         "money": 13,
         "profile": 24,
@@ -24105,7 +24065,7 @@
       ],
       "latest_bot_added_at": "2026-10-31T16:00:00.000Z",
       "featured": {
-        "rank": 245,
+        "rank": 244,
         "score": 67,
         "money": 13,
         "profile": 24,
@@ -24227,7 +24187,7 @@
       ],
       "latest_bot_added_at": "2026-10-31T17:00:00.000Z",
       "featured": {
-        "rank": 94,
+        "rank": 92,
         "score": 81,
         "money": 27,
         "profile": 24,
@@ -24349,7 +24309,7 @@
       ],
       "latest_bot_added_at": "2026-10-31T16:00:00.000Z",
       "featured": {
-        "rank": 239,
+        "rank": 238,
         "score": 67,
         "money": 13,
         "profile": 24,
@@ -24465,7 +24425,7 @@
       ],
       "latest_bot_added_at": "2026-10-31T16:00:00.000Z",
       "featured": {
-        "rank": 238,
+        "rank": 237,
         "score": 67,
         "money": 13,
         "profile": 24,
@@ -24581,7 +24541,7 @@
       ],
       "latest_bot_added_at": "2026-10-31T16:00:00.000Z",
       "featured": {
-        "rank": 92,
+        "rank": 90,
         "score": 81,
         "money": 27,
         "profile": 24,
@@ -24813,7 +24773,7 @@
       ],
       "latest_bot_added_at": "2026-10-31T17:00:00.000Z",
       "featured": {
-        "rank": 233,
+        "rank": 232,
         "score": 67,
         "money": 13,
         "profile": 24,
@@ -24929,7 +24889,7 @@
       ],
       "latest_bot_added_at": "2026-12-02T14:30:00.000Z",
       "featured": {
-        "rank": 95,
+        "rank": 93,
         "score": 81,
         "money": 27,
         "profile": 24,
@@ -25045,7 +25005,7 @@
       ],
       "latest_bot_added_at": "2026-12-02T14:30:00.000Z",
       "featured": {
-        "rank": 241,
+        "rank": 240,
         "score": 67,
         "money": 13,
         "profile": 24,
@@ -25161,7 +25121,7 @@
       ],
       "latest_bot_added_at": "2026-12-02T14:30:00.000Z",
       "featured": {
-        "rank": 93,
+        "rank": 91,
         "score": 81,
         "money": 27,
         "profile": 24,
@@ -25271,7 +25231,7 @@
       ],
       "latest_bot_added_at": "2026-12-02T14:30:00.000Z",
       "featured": {
-        "rank": 240,
+        "rank": 239,
         "score": 67,
         "money": 13,
         "profile": 24,
@@ -25497,7 +25457,7 @@
       ],
       "latest_bot_added_at": "2026-12-02T14:30:00.000Z",
       "featured": {
-        "rank": 246,
+        "rank": 245,
         "score": 67,
         "money": 13,
         "profile": 24,
@@ -25613,7 +25573,7 @@
       ],
       "latest_bot_added_at": "2026-12-02T14:30:00.000Z",
       "featured": {
-        "rank": 236,
+        "rank": 235,
         "score": 67,
         "money": 13,
         "profile": 24,
@@ -25729,7 +25689,7 @@
       ],
       "latest_bot_added_at": "2026-12-02T14:30:00.000Z",
       "featured": {
-        "rank": 91,
+        "rank": 89,
         "score": 81,
         "money": 27,
         "profile": 24,
@@ -25845,7 +25805,7 @@
       ],
       "latest_bot_added_at": "2026-12-02T12:30:00.000Z",
       "featured": {
-        "rank": 244,
+        "rank": 243,
         "score": 67,
         "money": 13,
         "profile": 24,
@@ -25956,7 +25916,7 @@
       ],
       "latest_bot_added_at": "2026-10-31T16:00:00.000Z",
       "featured": {
-        "rank": 237,
+        "rank": 236,
         "score": 67,
         "money": 13,
         "profile": 24,
@@ -26190,7 +26150,7 @@
       ],
       "latest_bot_added_at": "2026-10-31T16:00:00.000Z",
       "featured": {
-        "rank": 234,
+        "rank": 233,
         "score": 67,
         "money": 13,
         "profile": 24,
@@ -26336,7 +26296,7 @@
       ],
       "latest_bot_added_at": "2026-10-31T17:00:00.000Z",
       "featured": {
-        "rank": 90,
+        "rank": 88,
         "score": 83,
         "money": 27,
         "profile": 30,
@@ -26452,7 +26412,7 @@
       ],
       "latest_bot_added_at": "2026-10-31T16:00:00.000Z",
       "featured": {
-        "rank": 243,
+        "rank": 242,
         "score": 67,
         "money": 13,
         "profile": 24,
@@ -26694,7 +26654,7 @@
       "claims": [],
       "latest_bot_added_at": "2026-10-29T10:00:00.000Z",
       "featured": {
-        "rank": 74,
+        "rank": 72,
         "score": 83,
         "money": 27,
         "profile": 26,
@@ -26835,7 +26795,7 @@
       "claims": [],
       "latest_bot_added_at": "2026-10-29T10:00:00.000Z",
       "featured": {
-        "rank": 101,
+        "rank": 99,
         "score": 79,
         "money": 27,
         "profile": 26,
@@ -26985,7 +26945,7 @@
       "claims": [],
       "latest_bot_added_at": "2026-10-29T10:00:00.000Z",
       "featured": {
-        "rank": 252,
+        "rank": 251,
         "score": 65,
         "money": 13,
         "profile": 26,
@@ -27116,7 +27076,7 @@
       "claims": [],
       "latest_bot_added_at": "2026-10-25T06:00:00.000Z",
       "featured": {
-        "rank": 38,
+        "rank": 37,
         "score": 83,
         "money": 27,
         "profile": 26,
@@ -27241,7 +27201,7 @@
       "claims": [],
       "latest_bot_added_at": "2026-10-29T10:00:00.000Z",
       "featured": {
-        "rank": 60,
+        "rank": 58,
         "score": 83,
         "money": 27,
         "profile": 26,
@@ -27509,7 +27469,7 @@
       "claims": [],
       "latest_bot_added_at": "2026-10-30T10:00:00.000Z",
       "featured": {
-        "rank": 144,
+        "rank": 142,
         "score": 79,
         "money": 27,
         "profile": 26,
@@ -27646,7 +27606,7 @@
       "claims": [],
       "latest_bot_added_at": "2026-10-30T10:00:00.000Z",
       "featured": {
-        "rank": 45,
+        "rank": 43,
         "score": 83,
         "money": 27,
         "profile": 26,
@@ -27767,7 +27727,7 @@
       "claims": [],
       "latest_bot_added_at": "2026-10-30T10:00:00.000Z",
       "featured": {
-        "rank": 249,
+        "rank": 248,
         "score": 65,
         "money": 13,
         "profile": 26,
@@ -27916,7 +27876,7 @@
       "claims": [],
       "latest_bot_added_at": "2026-10-30T10:00:00.000Z",
       "featured": {
-        "rank": 198,
+        "rank": 197,
         "score": 69,
         "money": 13,
         "profile": 26,
@@ -28200,7 +28160,7 @@
       "claims": [],
       "latest_bot_added_at": "2026-10-31T10:00:00.000Z",
       "featured": {
-        "rank": 75,
+        "rank": 73,
         "score": 83,
         "money": 27,
         "profile": 26,
@@ -28351,7 +28311,7 @@
       "claims": [],
       "latest_bot_added_at": "2026-10-31T10:00:00.000Z",
       "featured": {
-        "rank": 66,
+        "rank": 64,
         "score": 83,
         "money": 27,
         "profile": 26,
@@ -28498,7 +28458,7 @@
       "claims": [],
       "latest_bot_added_at": "2026-10-31T10:00:00.000Z",
       "featured": {
-        "rank": 248,
+        "rank": 247,
         "score": 65,
         "money": 13,
         "profile": 26,
@@ -28635,7 +28595,7 @@
       "claims": [],
       "latest_bot_added_at": "2026-10-31T10:00:00.000Z",
       "featured": {
-        "rank": 84,
+        "rank": 82,
         "score": 83,
         "money": 27,
         "profile": 26,
@@ -29012,7 +28972,7 @@
       "claims": [],
       "latest_bot_added_at": "2026-10-31T15:00:00.000Z",
       "featured": {
-        "rank": 59,
+        "rank": 57,
         "score": 83,
         "money": 27,
         "profile": 26,
@@ -29136,7 +29096,7 @@
       "claims": [],
       "latest_bot_added_at": "2026-10-31T15:00:00.000Z",
       "featured": {
-        "rank": 58,
+        "rank": 56,
         "score": 83,
         "money": 27,
         "profile": 26,
@@ -29253,7 +29213,7 @@
       "claims": [],
       "latest_bot_added_at": "2026-10-31T15:00:00.000Z",
       "featured": {
-        "rank": 77,
+        "rank": 75,
         "score": 83,
         "money": 27,
         "profile": 26,
@@ -29537,7 +29497,7 @@
       "claims": [],
       "latest_bot_added_at": "2026-11-01T10:00:00.000Z",
       "featured": {
-        "rank": 61,
+        "rank": 59,
         "score": 83,
         "money": 27,
         "profile": 26,
@@ -29658,7 +29618,7 @@
       "claims": [],
       "latest_bot_added_at": "2026-11-01T10:00:00.000Z",
       "featured": {
-        "rank": 56,
+        "rank": 54,
         "score": 83,
         "money": 27,
         "profile": 26,
@@ -29697,17 +29657,6 @@
       ],
       "stack": [
         {
-          "bot": "research-andrewkittridge",
-          "name": "Research",
-          "role": "Finds primary sources and keeps facts apart from interpretation.",
-          "creator": "andrewkittridge",
-          "tools": [
-            "Grok"
-          ],
-          "url": "https://moneywithai.net/bots/research-andrewkittridge/",
-          "official_share_url": "https://x.ai/bot/Q6NiveEqmhIiYir_ZQG-4"
-        },
-        {
           "bot": "researchy",
           "name": "Researchy",
           "role": "Fact-checks claims with live web search and dated sources.",
@@ -29744,15 +29693,6 @@
         "steps": [
           {
             "order": 1,
-            "by": "research-andrewkittridge",
-            "name": "Research",
-            "does": "Finds primary sources",
-            "tools": [
-              "Grok"
-            ]
-          },
-          {
-            "order": 2,
             "by": "researchy",
             "name": "Researchy",
             "does": "Fact-checks claims with dates",
@@ -29761,7 +29701,7 @@
             ]
           },
           {
-            "order": 3,
+            "order": 2,
             "by": "text-cleanup",
             "name": "Text-cleanup",
             "does": "Writes one clean section",
@@ -29770,7 +29710,7 @@
             ]
           },
           {
-            "order": 4,
+            "order": 3,
             "by": "you",
             "name": "You",
             "does": "Check sources and send",
@@ -29937,7 +29877,7 @@
       "claims": [],
       "latest_bot_added_at": "2026-11-01T10:00:00.000Z",
       "featured": {
-        "rank": 221,
+        "rank": 220,
         "score": 69,
         "money": 13,
         "profile": 26,
@@ -30074,7 +30014,7 @@
       "claims": [],
       "latest_bot_added_at": "2026-11-01T10:00:00.000Z",
       "featured": {
-        "rank": 247,
+        "rank": 246,
         "score": 65,
         "money": 13,
         "profile": 26,
@@ -30221,7 +30161,7 @@
       "claims": [],
       "latest_bot_added_at": "2026-11-07T10:00:00.000Z",
       "featured": {
-        "rank": 99,
+        "rank": 97,
         "score": 79,
         "money": 27,
         "profile": 26,
@@ -30260,18 +30200,6 @@
       ],
       "stack": [
         {
-          "bot": "email",
-          "name": "Email",
-          "role": "Triages the inbox and drafts the few replies that matter; never sends without your yes.",
-          "creator": "andrewkittridge",
-          "tools": [
-            "Grok",
-            "Email"
-          ],
-          "url": "https://moneywithai.net/bots/email/",
-          "official_share_url": "https://x.ai/bot/BFjaZlR93AzcnDagMhktC"
-        },
-        {
           "bot": "text-cleanup",
           "name": "Text-cleanup",
           "role": "Turns rough drafts into one clean version in your saved tone.",
@@ -30299,7 +30227,6 @@
       ],
       "tools": [
         "Grok",
-        "Email",
         "Facebook",
         "X",
         "LinkedIn",
@@ -30320,16 +30247,6 @@
         "steps": [
           {
             "order": 1,
-            "by": "email",
-            "name": "Email",
-            "does": "Triages and drafts key replies",
-            "tools": [
-              "Grok",
-              "Email"
-            ]
-          },
-          {
-            "order": 2,
             "by": "text-cleanup",
             "name": "Text-cleanup",
             "does": "Cleans drafts in your tone",
@@ -30338,7 +30255,7 @@
             ]
           },
           {
-            "order": 3,
+            "order": 2,
             "by": "inbox-triage",
             "name": "Inbox Triage",
             "does": "Keeps important mail visible",
@@ -30350,7 +30267,7 @@
             ]
           },
           {
-            "order": 4,
+            "order": 3,
             "by": "you",
             "name": "You",
             "does": "Edit and send",
@@ -30373,9 +30290,9 @@
         "Name the senders that always matter."
       ],
       "claims": [],
-      "latest_bot_added_at": "2026-11-07T10:00:00.000Z",
+      "latest_bot_added_at": "2026-11-01T10:00:00.000Z",
       "featured": {
-        "rank": 226,
+        "rank": 225,
         "score": 69,
         "money": 13,
         "profile": 26,
@@ -30523,7 +30440,7 @@
       "claims": [],
       "latest_bot_added_at": "2026-11-07T10:00:00.000Z",
       "featured": {
-        "rank": 46,
+        "rank": 44,
         "score": 83,
         "money": 27,
         "profile": 26,
@@ -30665,7 +30582,7 @@
       "claims": [],
       "latest_bot_added_at": "2026-11-07T10:00:00.000Z",
       "featured": {
-        "rank": 37,
+        "rank": 36,
         "score": 83,
         "money": 27,
         "profile": 26,
@@ -30818,7 +30735,7 @@
       "claims": [],
       "latest_bot_added_at": "2026-11-07T10:00:00.000Z",
       "featured": {
-        "rank": 205,
+        "rank": 204,
         "score": 69,
         "money": 13,
         "profile": 26,
@@ -31118,7 +31035,7 @@
       "claims": [],
       "latest_bot_added_at": "2026-11-08T10:00:00.000Z",
       "featured": {
-        "rank": 36,
+        "rank": 35,
         "score": 83,
         "money": 27,
         "profile": 26,
@@ -31259,7 +31176,7 @@
       "claims": [],
       "latest_bot_added_at": "2026-11-08T10:00:00.000Z",
       "featured": {
-        "rank": 109,
+        "rank": 107,
         "score": 79,
         "money": 27,
         "profile": 26,
@@ -31410,7 +31327,7 @@
       "claims": [],
       "latest_bot_added_at": "2026-11-08T10:00:00.000Z",
       "featured": {
-        "rank": 200,
+        "rank": 199,
         "score": 69,
         "money": 13,
         "profile": 26,
@@ -31677,7 +31594,7 @@
       "claims": [],
       "latest_bot_added_at": "2026-11-11T08:07:15.000Z",
       "featured": {
-        "rank": 40,
+        "rank": 39,
         "score": 83,
         "money": 27,
         "profile": 26,
@@ -31929,7 +31846,7 @@
       "claims": [],
       "latest_bot_added_at": "2026-11-11T08:07:15.000Z",
       "featured": {
-        "rank": 57,
+        "rank": 55,
         "score": 83,
         "money": 27,
         "profile": 26,
@@ -32074,7 +31991,7 @@
       "claims": [],
       "latest_bot_added_at": "2026-11-11T08:07:15.000Z",
       "featured": {
-        "rank": 145,
+        "rank": 143,
         "score": 79,
         "money": 27,
         "profile": 26,
@@ -32339,7 +32256,7 @@
       "claims": [],
       "latest_bot_added_at": "2026-11-13T10:00:00.000Z",
       "featured": {
-        "rank": 47,
+        "rank": 45,
         "score": 83,
         "money": 27,
         "profile": 26,
@@ -32460,7 +32377,7 @@
       "claims": [],
       "latest_bot_added_at": "2026-11-13T10:00:00.000Z",
       "featured": {
-        "rank": 222,
+        "rank": 221,
         "score": 69,
         "money": 13,
         "profile": 26,
@@ -32589,7 +32506,7 @@
       "claims": [],
       "latest_bot_added_at": "2026-10-25T06:00:00.000Z",
       "featured": {
-        "rank": 96,
+        "rank": 94,
         "score": 79,
         "money": 27,
         "profile": 26,
@@ -32723,7 +32640,7 @@
       "claims": [],
       "latest_bot_added_at": "2026-10-25T06:00:00.000Z",
       "featured": {
-        "rank": 115,
+        "rank": 113,
         "score": 79,
         "money": 27,
         "profile": 26,
@@ -32979,7 +32896,7 @@
       "claims": [],
       "latest_bot_added_at": "2026-11-15T10:00:00.000Z",
       "featured": {
-        "rank": 73,
+        "rank": 71,
         "score": 83,
         "money": 27,
         "profile": 26,
@@ -33104,7 +33021,7 @@
       "claims": [],
       "latest_bot_added_at": "2026-11-15T10:00:00.000Z",
       "featured": {
-        "rank": 51,
+        "rank": 49,
         "score": 83,
         "money": 27,
         "profile": 26,
@@ -33235,7 +33152,7 @@
       "claims": [],
       "latest_bot_added_at": "2026-11-15T10:00:00.000Z",
       "featured": {
-        "rank": 105,
+        "rank": 103,
         "score": 79,
         "money": 27,
         "profile": 26,
@@ -33361,7 +33278,7 @@
       "claims": [],
       "latest_bot_added_at": "2026-11-15T10:00:00.000Z",
       "featured": {
-        "rank": 142,
+        "rank": 140,
         "score": 79,
         "money": 27,
         "profile": 26,
@@ -33487,7 +33404,7 @@
       "claims": [],
       "latest_bot_added_at": "2026-11-15T10:00:00.000Z",
       "featured": {
-        "rank": 146,
+        "rank": 144,
         "score": 79,
         "money": 27,
         "profile": 26,
@@ -33723,7 +33640,7 @@
       "claims": [],
       "latest_bot_added_at": "2026-11-19T06:00:00.000Z",
       "featured": {
-        "rank": 69,
+        "rank": 67,
         "score": 83,
         "money": 27,
         "profile": 26,
@@ -34076,7 +33993,7 @@
       "claims": [],
       "latest_bot_added_at": "2026-10-24T08:00:00.000Z",
       "featured": {
-        "rank": 148,
+        "rank": 146,
         "score": 79,
         "money": 27,
         "profile": 26,
@@ -34198,7 +34115,7 @@
       "claims": [],
       "latest_bot_added_at": "2026-11-23T07:00:00.000Z",
       "featured": {
-        "rank": 223,
+        "rank": 222,
         "score": 69,
         "money": 13,
         "profile": 26,
@@ -34325,7 +34242,7 @@
       "claims": [],
       "latest_bot_added_at": "2026-10-31T16:00:00.000Z",
       "featured": {
-        "rank": 217,
+        "rank": 216,
         "score": 69,
         "money": 13,
         "profile": 26,
@@ -34441,7 +34358,7 @@
       "claims": [],
       "latest_bot_added_at": "2026-10-31T16:00:00.000Z",
       "featured": {
-        "rank": 230,
+        "rank": 229,
         "score": 69,
         "money": 13,
         "profile": 26,
@@ -34559,7 +34476,7 @@
       "claims": [],
       "latest_bot_added_at": "2026-10-25T06:00:00.000Z",
       "featured": {
-        "rank": 219,
+        "rank": 218,
         "score": 69,
         "money": 13,
         "profile": 26,
@@ -34684,7 +34601,7 @@
       "claims": [],
       "latest_bot_added_at": "2026-10-24T08:00:00.000Z",
       "featured": {
-        "rank": 227,
+        "rank": 226,
         "score": 69,
         "money": 13,
         "profile": 26,
@@ -34798,7 +34715,7 @@
       "claims": [],
       "latest_bot_added_at": "2026-11-24T03:30:00.000Z",
       "featured": {
-        "rank": 80,
+        "rank": 78,
         "score": 83,
         "money": 27,
         "profile": 26,
@@ -34915,7 +34832,7 @@
       "claims": [],
       "latest_bot_added_at": "2026-11-24T03:30:00.000Z",
       "featured": {
-        "rank": 78,
+        "rank": 76,
         "score": 83,
         "money": 27,
         "profile": 26,
@@ -35033,7 +34950,7 @@
       "claims": [],
       "latest_bot_added_at": "2026-11-24T03:30:00.000Z",
       "featured": {
-        "rank": 50,
+        "rank": 48,
         "score": 83,
         "money": 27,
         "profile": 26,
@@ -35154,7 +35071,7 @@
       "claims": [],
       "latest_bot_added_at": "2026-11-24T03:30:00.000Z",
       "featured": {
-        "rank": 82,
+        "rank": 80,
         "score": 83,
         "money": 27,
         "profile": 26,
@@ -35268,7 +35185,7 @@
       "claims": [],
       "latest_bot_added_at": "2026-11-24T03:30:00.000Z",
       "featured": {
-        "rank": 76,
+        "rank": 74,
         "score": 83,
         "money": 27,
         "profile": 26,
@@ -35505,7 +35422,7 @@
       "claims": [],
       "latest_bot_added_at": "2026-11-25T10:00:00.000Z",
       "featured": {
-        "rank": 86,
+        "rank": 84,
         "score": 83,
         "money": 27,
         "profile": 26,
@@ -35624,7 +35541,7 @@
       "claims": [],
       "latest_bot_added_at": "2026-11-25T10:00:00.000Z",
       "featured": {
-        "rank": 41,
+        "rank": 40,
         "score": 83,
         "money": 27,
         "profile": 26,
@@ -35740,7 +35657,7 @@
       "claims": [],
       "latest_bot_added_at": "2026-11-25T10:00:00.000Z",
       "featured": {
-        "rank": 49,
+        "rank": 47,
         "score": 83,
         "money": 27,
         "profile": 26,
@@ -35859,7 +35776,7 @@
       "claims": [],
       "latest_bot_added_at": "2026-11-25T10:00:00.000Z",
       "featured": {
-        "rank": 83,
+        "rank": 81,
         "score": 83,
         "money": 27,
         "profile": 26,
@@ -35906,17 +35823,6 @@
           ],
           "url": "https://moneywithai.net/bots/urgenta/",
           "official_share_url": "https://x.ai/bot/y7DRih96Sk_Y6qHddWfID"
-        },
-        {
-          "bot": "bot-ops-monitor",
-          "name": "Bot Ops Monitor",
-          "role": "Watches your bots and scheduled jobs and nudges any that stall or fail.",
-          "creator": "Right Wing Inkorporated",
-          "tools": [
-            "Grok"
-          ],
-          "url": "https://moneywithai.net/bots/bot-ops-monitor/",
-          "official_share_url": "https://x.ai/bot/kd0J340FaLqQLq81oTYnd"
         }
       ],
       "tools": [
@@ -35942,15 +35848,6 @@
           },
           {
             "order": 2,
-            "by": "bot-ops-monitor",
-            "name": "Bot Ops Monitor",
-            "does": "Flags stalled jobs",
-            "tools": [
-              "Grok"
-            ]
-          },
-          {
-            "order": 3,
             "by": "you",
             "name": "You",
             "does": "Approves each result",
@@ -35964,7 +35861,6 @@
       "steps": [
         "List who is on call for each area.",
         "Connect Urgenta to the channels and mail it should watch.",
-        "Add Bot Ops Monitor to your scheduled jobs.",
         "Review the first week of pages and adjust the on-call list."
       ],
       "guardrails": [
@@ -35974,10 +35870,10 @@
       "claims": [],
       "latest_bot_added_at": "2026-11-26T10:00:00.000Z",
       "featured": {
-        "rank": 35,
-        "score": 83,
+        "rank": 154,
+        "score": 77,
         "money": 27,
-        "profile": 26,
+        "profile": 20,
         "visuals": 20,
         "difficulty": 10,
         "override": null,
@@ -36208,7 +36104,7 @@
       "claims": [],
       "latest_bot_added_at": "2026-11-26T10:00:00.000Z",
       "featured": {
-        "rank": 79,
+        "rank": 77,
         "score": 83,
         "money": 27,
         "profile": 26,
@@ -36323,7 +36219,7 @@
       "claims": [],
       "latest_bot_added_at": "2026-11-26T10:00:00.000Z",
       "featured": {
-        "rank": 97,
+        "rank": 95,
         "score": 79,
         "money": 27,
         "profile": 26,
@@ -36559,7 +36455,7 @@
       "claims": [],
       "latest_bot_added_at": "2026-11-27T04:00:00.000Z",
       "featured": {
-        "rank": 44,
+        "rank": 42,
         "score": 83,
         "money": 27,
         "profile": 26,
@@ -36791,7 +36687,7 @@
       "claims": [],
       "latest_bot_added_at": "2026-11-27T04:00:00.000Z",
       "featured": {
-        "rank": 64,
+        "rank": 62,
         "score": 83,
         "money": 27,
         "profile": 26,
@@ -36907,7 +36803,7 @@
       "claims": [],
       "latest_bot_added_at": "2026-11-27T04:00:00.000Z",
       "featured": {
-        "rank": 203,
+        "rank": 202,
         "score": 69,
         "money": 13,
         "profile": 26,
@@ -37143,7 +37039,7 @@
       "claims": [],
       "latest_bot_added_at": "2026-11-28T10:00:00.000Z",
       "featured": {
-        "rank": 48,
+        "rank": 46,
         "score": 83,
         "money": 27,
         "profile": 26,
@@ -37262,7 +37158,7 @@
       "claims": [],
       "latest_bot_added_at": "2026-11-28T10:00:00.000Z",
       "featured": {
-        "rank": 114,
+        "rank": 112,
         "score": 79,
         "money": 27,
         "profile": 26,
@@ -37382,7 +37278,7 @@
       "claims": [],
       "latest_bot_added_at": "2026-11-28T10:00:00.000Z",
       "featured": {
-        "rank": 218,
+        "rank": 217,
         "score": 69,
         "money": 13,
         "profile": 26,
@@ -37499,7 +37395,7 @@
       "claims": [],
       "latest_bot_added_at": "2026-11-28T10:00:00.000Z",
       "featured": {
-        "rank": 98,
+        "rank": 96,
         "score": 79,
         "money": 27,
         "profile": 26,
@@ -37736,7 +37632,7 @@
       "claims": [],
       "latest_bot_added_at": "2026-11-29T10:00:00.000Z",
       "featured": {
-        "rank": 214,
+        "rank": 213,
         "score": 69,
         "money": 13,
         "profile": 26,
@@ -37853,7 +37749,7 @@
       "claims": [],
       "latest_bot_added_at": "2026-11-29T10:00:00.000Z",
       "featured": {
-        "rank": 204,
+        "rank": 203,
         "score": 69,
         "money": 13,
         "profile": 26,
@@ -37970,7 +37866,7 @@
       "claims": [],
       "latest_bot_added_at": "2026-11-29T10:00:00.000Z",
       "featured": {
-        "rank": 201,
+        "rank": 200,
         "score": 69,
         "money": 13,
         "profile": 26,
@@ -38090,7 +37986,7 @@
       "claims": [],
       "latest_bot_added_at": "2026-11-29T10:00:00.000Z",
       "featured": {
-        "rank": 124,
+        "rank": 122,
         "score": 79,
         "money": 27,
         "profile": 26,
@@ -38210,7 +38106,7 @@
       "claims": [],
       "latest_bot_added_at": "2026-11-29T10:00:00.000Z",
       "featured": {
-        "rank": 229,
+        "rank": 228,
         "score": 69,
         "money": 13,
         "profile": 26,

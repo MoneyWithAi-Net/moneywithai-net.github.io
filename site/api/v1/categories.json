@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T08:40:01.000Z",
+  "generated_at": "2026-12-03T09:32:21.000Z",
   "api_version": "v1",
   "schema_revision": 2,
   "status_url": "https://moneywithai.net/api/v1/status.json",
@@ -200,7 +200,7 @@
     {
       "slug": "client-services",
       "label": "Client Services",
-      "bots": 42,
+      "bots": 41,
       "use_cases": 31,
       "sub_use_cases": [
         {
@@ -226,7 +226,7 @@
         {
           "slug": "meetings-and-follow-up",
           "label": "Meetings and follow-up",
-          "bots": 9
+          "bots": 8
         }
       ],
       "url": "https://moneywithai.net/?category=client-services"
@@ -322,18 +322,18 @@
     {
       "slug": "research-and-ops",
       "label": "Research and Ops",
-      "bots": 251,
+      "bots": 238,
       "use_cases": 54,
       "sub_use_cases": [
         {
           "slug": "competitor-intel",
           "label": "Competitor intel",
-          "bots": 11
+          "bots": 10
         },
         {
           "slug": "market-notes",
           "label": "Market notes",
-          "bots": 26
+          "bots": 24
         },
         {
           "slug": "opportunity-scouting",
@@ -343,12 +343,12 @@
         {
           "slug": "inbox-triage",
           "label": "Inbox triage",
-          "bots": 35
+          "bots": 33
         },
         {
           "slug": "team-memory",
           "label": "Team memory",
-          "bots": 23
+          "bots": 19
         },
         {
           "slug": "property-maintenance",
@@ -378,12 +378,12 @@
         {
           "slug": "product-and-engineering",
           "label": "Product and engineering",
-          "bots": 55
+          "bots": 52
         },
         {
           "slug": "compliance-and-admin",
           "label": "Compliance and admin",
-          "bots": 17
+          "bots": 16
         },
         {
           "slug": "real-estate-analysis",

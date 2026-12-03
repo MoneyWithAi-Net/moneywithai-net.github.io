@@ -24,17 +24,6 @@
   ],
   "stack": [
     {
-      "bot": "competitor-intel",
-      "name": "Competitor Intel",
-      "role": "Files a weekly report on local competitors.",
-      "creator": "TheReal_BCM",
-      "tools": [
-        "Grok"
-      ],
-      "url": "https://moneywithai.net/bots/competitor-intel/",
-      "official_share_url": "https://x.ai/bot/PIBCWeB59T-UhxyBNLowR"
-    },
-    {
       "bot": "scout-competitive-intelligence",
       "name": "Scout (Competitive Intelligence)",
       "role": "Tracks competitor sites and search rankings.",
@@ -65,15 +54,6 @@
     "steps": [
       {
         "order": 1,
-        "by": "competitor-intel",
-        "name": "Competitor Intel",
-        "does": "Files a cited weekly report",
-        "tools": [
-          "Grok"
-        ]
-      },
-      {
-        "order": 2,
         "by": "scout-competitive-intelligence",
         "name": "Scout (Competitive Intelligence)",
         "does": "Alerts on site and ranking changes",
@@ -82,7 +62,7 @@
         ]
       },
       {
-        "order": 3,
+        "order": 2,
         "by": "you",
         "name": "You",
         "does": "Decide one action per report",
@@ -103,12 +83,12 @@
     "Research only; no outreach or posting."
   ],
   "claims": [],
-  "latest_bot_added_at": "2026-10-24T09:30:00.000Z",
+  "latest_bot_added_at": "2026-10-24T08:00:00.000Z",
   "featured": {
-    "rank": 197,
-    "score": 69,
+    "rank": 257,
+    "score": 63,
     "money": 13,
-    "profile": 26,
+    "profile": 20,
     "visuals": 20,
     "difficulty": 10,
     "override": null,

@@ -25,18 +25,6 @@
   ],
   "stack": [
     {
-      "bot": "email",
-      "name": "Email",
-      "role": "Triages the inbox and drafts the few replies that matter; never sends without your yes.",
-      "creator": "andrewkittridge",
-      "tools": [
-        "Grok",
-        "Email"
-      ],
-      "url": "https://moneywithai.net/bots/email/",
-      "official_share_url": "https://x.ai/bot/BFjaZlR93AzcnDagMhktC"
-    },
-    {
       "bot": "text-cleanup",
       "name": "Text-cleanup",
       "role": "Turns rough drafts into one clean version in your saved tone.",
@@ -64,7 +52,6 @@
   ],
   "tools": [
     "Grok",
-    "Email",
     "Facebook",
     "X",
     "LinkedIn",
@@ -85,16 +72,6 @@
     "steps": [
       {
         "order": 1,
-        "by": "email",
-        "name": "Email",
-        "does": "Triages and drafts key replies",
-        "tools": [
-          "Grok",
-          "Email"
-        ]
-      },
-      {
-        "order": 2,
         "by": "text-cleanup",
         "name": "Text-cleanup",
         "does": "Cleans drafts in your tone",
@@ -103,7 +80,7 @@
         ]
       },
       {
-        "order": 3,
+        "order": 2,
         "by": "inbox-triage",
         "name": "Inbox Triage",
         "does": "Keeps important mail visible",
@@ -115,7 +92,7 @@
         ]
       },
       {
-        "order": 4,
+        "order": 3,
         "by": "you",
         "name": "You",
         "does": "Edit and send",
@@ -138,9 +115,9 @@
     "Name the senders that always matter."
   ],
   "claims": [],
-  "latest_bot_added_at": "2026-11-07T10:00:00.000Z",
+  "latest_bot_added_at": "2026-11-01T10:00:00.000Z",
   "featured": {
-    "rank": 226,
+    "rank": 225,
     "score": 69,
     "money": 13,
     "profile": 26,

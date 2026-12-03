@@ -1,7 +1,7 @@
 {
   "name": "Money With AI: business use cases",
   "url": "https://moneywithai.net/use-cases/",
-  "generated_at": "2026-12-03T08:40:01.000Z",
+  "generated_at": "2026-12-03T09:32:21.000Z",
   "count": 260,
   "license_note": "Listings are public facts (name, creator, tools, category, source link) with credit to each creator. Summaries are written by Money With AI. Creator prompts are not included unless the creator opted in. Quote freely with a link back to the listing and the original source. Site code: MIT License; the full notice is at https://moneywithai.net/LICENSE.txt.",
   "attribution": "Credit the bot creator (creator.handle, creator.url) and link the original source (source_url) plus our listing page (url). Summaries are ours; no prompt text is included.",
@@ -1266,18 +1266,18 @@
           "url": "https://moneywithai.net/bots/geo-targeted-seo-publisher/"
         },
         {
-          "slug": "competitor-intel",
-          "name": "Competitor Intel",
-          "role": "Files a weekly report on local competitors.",
-          "creator": "TheReal_BCM",
-          "creator_url": "https://x.com/TheReal_BCM",
+          "slug": "scout-competitive-intelligence",
+          "name": "Scout (Competitive Intelligence)",
+          "role": "Adds a weekly brief on rival sites and search rankings.",
+          "creator": "adamta",
+          "creator_url": "https://x.com/adamta",
           "tools": [
             "Grok"
           ],
           "category": "Research and Ops",
-          "source_url": "https://x.com/TheReal_BCM/status/2106677552559366225",
-          "share_url": "https://x.ai/bot/PIBCWeB59T-UhxyBNLowR",
-          "url": "https://moneywithai.net/bots/competitor-intel/"
+          "source_url": "https://x.com/adamta/status/2093388517044830237",
+          "share_url": "https://x.ai/bot/rthl9MdskO2f-JCzmyINP",
+          "url": "https://moneywithai.net/bots/scout-competitive-intelligence/"
         }
       ],
       "credits": [
@@ -1296,11 +1296,11 @@
           "text": "Geo-Targeted SEO Publisher by coreyganim. Original source: https://x.com/coreyganim/status/2092284619991482842. Listed on Money With AI: https://moneywithai.net/bots/geo-targeted-seo-publisher/"
         },
         {
-          "creator": "TheReal_BCM",
-          "creator_url": "https://x.com/TheReal_BCM",
-          "source_url": "https://x.com/TheReal_BCM/status/2106677552559366225",
+          "creator": "adamta",
+          "creator_url": "https://x.com/adamta",
+          "source_url": "https://x.com/adamta/status/2093388517044830237",
           "found_via": null,
-          "text": "Competitor Intel by TheReal_BCM. Original source: https://x.com/TheReal_BCM/status/2106677552559366225. Listed on Money With AI: https://moneywithai.net/bots/competitor-intel/"
+          "text": "Scout (Competitive Intelligence) by adamta. Original source: https://x.com/adamta/status/2093388517044830237. Listed on Money With AI: https://moneywithai.net/bots/scout-competitive-intelligence/"
         }
       ],
       "url": "https://moneywithai.net/use-cases/local-seo-content-engine/",
@@ -1945,20 +1945,6 @@
       ],
       "bots": [
         {
-          "slug": "competitor-intel",
-          "name": "Competitor Intel",
-          "role": "Files a weekly report on local competitors.",
-          "creator": "TheReal_BCM",
-          "creator_url": "https://x.com/TheReal_BCM",
-          "tools": [
-            "Grok"
-          ],
-          "category": "Research and Ops",
-          "source_url": "https://x.com/TheReal_BCM/status/2106677552559366225",
-          "share_url": "https://x.ai/bot/PIBCWeB59T-UhxyBNLowR",
-          "url": "https://moneywithai.net/bots/competitor-intel/"
-        },
-        {
           "slug": "scout-competitive-intelligence",
           "name": "Scout (Competitive Intelligence)",
           "role": "Tracks competitor sites and search rankings.",
@@ -1974,13 +1960,6 @@
         }
       ],
       "credits": [
-        {
-          "creator": "TheReal_BCM",
-          "creator_url": "https://x.com/TheReal_BCM",
-          "source_url": "https://x.com/TheReal_BCM/status/2106677552559366225",
-          "found_via": null,
-          "text": "Competitor Intel by TheReal_BCM. Original source: https://x.com/TheReal_BCM/status/2106677552559366225. Listed on Money With AI: https://moneywithai.net/bots/competitor-intel/"
-        },
         {
           "creator": "adamta",
           "creator_url": "https://x.com/adamta",
@@ -14987,7 +14966,7 @@
       "slug": "check-insurance-cover-before-renewal",
       "name": "Check Your Insurance Cover Before It Renews",
       "category": "Research and Ops",
-      "summary": "Before a business policy renews, get it explained in plain words, a list of gaps to raise with your broker, and questions drafted for you to send.",
+      "summary": "Before a business policy renews, get the declarations page explained in plain English, with any remaining questions routed to the licensed agent named on it.",
       "difficulty": "Beginner",
       "money_potential": {
         "tier": 2,
@@ -14999,20 +14978,6 @@
         "Grok"
       ],
       "bots": [
-        {
-          "slug": "small-biz-bop-shield",
-          "name": "Small Biz BOP Shield",
-          "role": "Explains the Business Owners Policy in plain words and flags coverage gaps to discuss with a broker.",
-          "creator": "LisaMAUSA",
-          "creator_url": "https://x.com/LisaMAUSA",
-          "tools": [
-            "Grok"
-          ],
-          "category": "Research and Ops",
-          "source_url": "https://x.ai/bot/cTAWdbLtxrrrq1wZG4toH",
-          "share_url": "https://x.ai/bot/cTAWdbLtxrrrq1wZG4toH",
-          "url": "https://moneywithai.net/bots/small-biz-bop-shield/"
-        },
         {
           "slug": "coverage-desk",
           "name": "Coverage Desk",
@@ -15029,13 +14994,6 @@
         }
       ],
       "credits": [
-        {
-          "creator": "LisaMAUSA",
-          "creator_url": "https://x.com/LisaMAUSA",
-          "source_url": "https://x.ai/bot/cTAWdbLtxrrrq1wZG4toH",
-          "found_via": null,
-          "text": "Small Biz BOP Shield by LisaMAUSA. Original source: https://x.ai/bot/cTAWdbLtxrrrq1wZG4toH. Listed on Money With AI: https://moneywithai.net/bots/small-biz-bop-shield/"
-        },
         {
           "creator": "Brian M.",
           "creator_url": "https://x.ai/bot/Xf744EvEIun3bzP0zdp0u",
@@ -18346,20 +18304,6 @@
       ],
       "bots": [
         {
-          "slug": "research-andrewkittridge",
-          "name": "Research",
-          "role": "Finds primary sources and keeps facts apart from interpretation.",
-          "creator": "andrewkittridge",
-          "creator_url": "https://x.com/andrewkittridge",
-          "tools": [
-            "Grok"
-          ],
-          "category": "Research and Ops",
-          "source_url": "https://x.ai/bot/Q6NiveEqmhIiYir_ZQG-4",
-          "share_url": "https://x.ai/bot/Q6NiveEqmhIiYir_ZQG-4",
-          "url": "https://moneywithai.net/bots/research-andrewkittridge/"
-        },
-        {
           "slug": "researchy",
           "name": "Researchy",
           "role": "Fact-checks claims with live web search and dated sources.",
@@ -18389,13 +18333,6 @@
         }
       ],
       "credits": [
-        {
-          "creator": "andrewkittridge",
-          "creator_url": "https://x.com/andrewkittridge",
-          "source_url": "https://x.ai/bot/Q6NiveEqmhIiYir_ZQG-4",
-          "found_via": null,
-          "text": "Research by andrewkittridge. Original source: https://x.ai/bot/Q6NiveEqmhIiYir_ZQG-4. Listed on Money With AI: https://moneywithai.net/bots/research-andrewkittridge/"
-        },
         {
           "creator": "Farzad",
           "creator_url": "https://x.ai/bot/i2hvaEONDg6_gEF5C9RlK",
@@ -18692,28 +18629,12 @@
       },
       "tools": [
         "Grok",
-        "Email",
         "Facebook",
         "X",
         "LinkedIn",
         "Trello"
       ],
       "bots": [
-        {
-          "slug": "email",
-          "name": "Email",
-          "role": "Triages the inbox and drafts the few replies that matter; never sends without your yes.",
-          "creator": "andrewkittridge",
-          "creator_url": "https://x.com/andrewkittridge",
-          "tools": [
-            "Grok",
-            "Email"
-          ],
-          "category": "Research and Ops",
-          "source_url": "https://x.ai/bot/BFjaZlR93AzcnDagMhktC",
-          "share_url": "https://x.ai/bot/BFjaZlR93AzcnDagMhktC",
-          "url": "https://moneywithai.net/bots/email/"
-        },
         {
           "slug": "text-cleanup",
           "name": "Text-cleanup",
@@ -18747,13 +18668,6 @@
         }
       ],
       "credits": [
-        {
-          "creator": "andrewkittridge",
-          "creator_url": "https://x.com/andrewkittridge",
-          "source_url": "https://x.ai/bot/BFjaZlR93AzcnDagMhktC",
-          "found_via": null,
-          "text": "Email by andrewkittridge. Original source: https://x.ai/bot/BFjaZlR93AzcnDagMhktC. Listed on Money With AI: https://moneywithai.net/bots/email/"
-        },
         {
           "creator": "GrokBotGod",
           "creator_url": "https://x.com/GrokBotGod",
@@ -21938,20 +21852,6 @@
           "source_url": "https://x.ai/bot/y7DRih96Sk_Y6qHddWfID",
           "share_url": "https://x.ai/bot/y7DRih96Sk_Y6qHddWfID",
           "url": "https://moneywithai.net/bots/urgenta/"
-        },
-        {
-          "slug": "bot-ops-monitor",
-          "name": "Bot Ops Monitor",
-          "role": "Watches your bots and scheduled jobs and nudges any that stall or fail.",
-          "creator": "Right Wing Inkorporated",
-          "creator_url": "https://x.ai/bot/kd0J340FaLqQLq81oTYnd",
-          "tools": [
-            "Grok"
-          ],
-          "category": "Research and Ops",
-          "source_url": "https://x.ai/bot/kd0J340FaLqQLq81oTYnd",
-          "share_url": "https://x.ai/bot/kd0J340FaLqQLq81oTYnd",
-          "url": "https://moneywithai.net/bots/bot-ops-monitor/"
         }
       ],
       "credits": [
@@ -21961,13 +21861,6 @@
           "source_url": "https://x.ai/bot/y7DRih96Sk_Y6qHddWfID",
           "found_via": null,
           "text": "Urgenta by 0xarthurzs. Original source: https://x.ai/bot/y7DRih96Sk_Y6qHddWfID. Listed on Money With AI: https://moneywithai.net/bots/urgenta/"
-        },
-        {
-          "creator": "Right Wing Inkorporated",
-          "creator_url": "https://x.ai/bot/kd0J340FaLqQLq81oTYnd",
-          "source_url": "https://x.ai/bot/kd0J340FaLqQLq81oTYnd",
-          "found_via": "https://x.ai/bot/kd0J340FaLqQLq81oTYnd",
-          "text": "Bot Ops Monitor by Right Wing Inkorporated. Original source: https://x.ai/bot/kd0J340FaLqQLq81oTYnd. Listed on Money With AI: https://moneywithai.net/bots/bot-ops-monitor/"
         }
       ],
       "url": "https://moneywithai.net/use-cases/catch-outages-before-customers-do/",

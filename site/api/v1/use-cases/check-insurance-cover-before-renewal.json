@@ -6,7 +6,7 @@
   "category_slug": "research-and-ops",
   "money_model": "Save costs",
   "difficulty": "Beginner",
-  "summary": "Before a business policy renews, get it explained in plain words, a list of gaps to raise with your broker, and questions drafted for you to send.",
+  "summary": "Before a business policy renews, get the declarations page explained in plain English, with any remaining questions routed to the licensed agent named on it.",
   "money_potential": {
     "tier": 2,
     "symbol": "$$",
@@ -16,7 +16,7 @@
     "note": "Value tiers are our rough estimates (labeled Estimate) of relative value to the business, each with its assumption. They are not promises, income claims or advice. Results depend on your market, offer and effort."
   },
   "how_it_makes_money": [
-    "Your broker gets specific questions before renewal, not a rushed call after it.",
+    "Your licensed agent gets specific questions before renewal, not a rushed call after it.",
     "You read what the policy covers before you sign the renewal."
   ],
   "who_its_for": [
@@ -24,17 +24,6 @@
     "Owners who have not reread their declarations page since they first bought cover."
   ],
   "stack": [
-    {
-      "bot": "small-biz-bop-shield",
-      "name": "Small Biz BOP Shield",
-      "role": "Explains the Business Owners Policy in plain words and flags coverage gaps to discuss with a broker.",
-      "creator": "LisaMAUSA",
-      "tools": [
-        "Grok"
-      ],
-      "url": "https://moneywithai.net/bots/small-biz-bop-shield/",
-      "official_share_url": "https://x.ai/bot/cTAWdbLtxrrrq1wZG4toH"
-    },
     {
       "bot": "coverage-desk",
       "name": "Coverage Desk",
@@ -61,15 +50,6 @@
     "steps": [
       {
         "order": 1,
-        "by": "small-biz-bop-shield",
-        "name": "Small Biz BOP Shield",
-        "does": "Explains each coverage and flags gaps",
-        "tools": [
-          "Grok"
-        ]
-      },
-      {
-        "order": 2,
         "by": "coverage-desk",
         "name": "Coverage Desk",
         "does": "Explains the page and sends open questions to the agent named on it",
@@ -78,7 +58,7 @@
         ]
       },
       {
-        "order": 3,
+        "order": 2,
         "by": "you",
         "name": "You",
         "does": "Checks the questions sent and compares the answers",
@@ -86,27 +66,27 @@
       }
     ],
     "outputs": [
-      "Plain-English notes and a gap list",
-      "Questions for your broker"
+      "Plain-English notes on each coverage",
+      "Questions for the licensed agent named on the page"
     ]
   },
   "steps": [
-    "Give both bots your declarations page and policy summary.",
-    "Read the plain-English explanation and the list of gaps.",
+    "Give the bot your declarations page and policy summary.",
+    "Read the plain-English explanation of each coverage.",
     "Check the questions the bot sends to your agent, and add any you want to ask yourself.",
     "Compare the answers with the policy before you sign the renewal."
   ],
   "guardrails": [
-    "Not insurance advice: the bots explain and list questions, and your licensed broker decides coverage.",
+    "Not insurance advice: the bot explains the page and lists questions for the licensed agent named on it.",
     "You review each answer, and nothing is bought or changed by the bots."
   ],
   "claims": [],
-  "latest_bot_added_at": "2026-11-07T10:00:00.000Z",
+  "latest_bot_added_at": "2026-10-31T16:00:00.000Z",
   "featured": {
-    "rank": 42,
-    "score": 83,
+    "rank": 155,
+    "score": 77,
     "money": 27,
-    "profile": 26,
+    "profile": 20,
     "visuals": 20,
     "difficulty": 10,
     "override": null,

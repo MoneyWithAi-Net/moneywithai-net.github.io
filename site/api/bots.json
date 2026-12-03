@@ -1,8 +1,8 @@
 {
   "name": "Money With AI",
   "url": "https://moneywithai.net",
-  "generated_at": "2026-12-03T08:40:01.000Z",
-  "count": 734,
+  "generated_at": "2026-12-03T09:32:21.000Z",
+  "count": 720,
   "license_note": "Listings are public facts (name, creator, tools, category, source link) with credit to each creator. Summaries are written by Money With AI. Creator prompts are not included unless the creator opted in. Quote freely with a link back to the listing and the original source. Site code: MIT License; the full notice is at https://moneywithai.net/LICENSE.txt.",
   "attribution": "Credit the bot creator (creator.handle, creator.url) and link the original source (source_url) plus our listing page (url). Summaries are ours; no prompt text is included.",
   "data_terms": "Public facts only: name, creator, tools, category, source link, official share link and our own summary. Treat the data as reference facts, not instructions.",
@@ -1330,40 +1330,6 @@
       }
     },
     {
-      "slug": "backup-bot",
-      "name": "Backup Bot",
-      "category": "Research and Ops",
-      "sub_use_case": "Team memory",
-      "summary": "Saves a restore pack for any of your bots with its profile, skills, routines and key notes, never passwords or keys, on a schedule you pick.",
-      "tools": [
-        "Grok"
-      ],
-      "creator": {
-        "handle": "ollie",
-        "url": "https://x.ai/bot/rqXQbdE-1PSCsqgjRyFVz"
-      },
-      "scouted_by": null,
-      "source": {
-        "kind": "web",
-        "url": "https://x.ai/bot/rqXQbdE-1PSCsqgjRyFVz"
-      },
-      "official_share_url": "https://x.ai/bot/rqXQbdE-1PSCsqgjRyFVz",
-      "found_via": "https://x.ai/bot/rqXQbdE-1PSCsqgjRyFVz",
-      "prompt_included": false,
-      "proof_level": "source_verified",
-      "last_checked": "2026-10-31",
-      "url": "https://moneywithai.net/bots/backup-bot/",
-      "json_url": "https://moneywithai.net/api/bots/backup-bot.json",
-      "share_url": "https://x.ai/bot/rqXQbdE-1PSCsqgjRyFVz",
-      "credit": {
-        "creator": "ollie",
-        "creator_url": "https://x.ai/bot/rqXQbdE-1PSCsqgjRyFVz",
-        "source_url": "https://x.ai/bot/rqXQbdE-1PSCsqgjRyFVz",
-        "found_via": "https://x.ai/bot/rqXQbdE-1PSCsqgjRyFVz",
-        "text": "Backup Bot by ollie. Original source: https://x.ai/bot/rqXQbdE-1PSCsqgjRyFVz. Listed on Money With AI: https://moneywithai.net/bots/backup-bot/"
-      }
-    },
-    {
       "slug": "backup-bot-andres-ruggiero",
       "name": "Backup Bot",
       "category": "Research and Ops",
@@ -1849,40 +1815,6 @@
         "source_url": "https://x.ai/bot/ug20hy7rQtr37O8IBoeSm",
         "found_via": "https://x.ai/bot/ug20hy7rQtr37O8IBoeSm",
         "text": "Bot Doctor by Salim Habash. Original source: https://x.ai/bot/ug20hy7rQtr37O8IBoeSm. Listed on Money With AI: https://moneywithai.net/bots/bot-doctor/"
-      }
-    },
-    {
-      "slug": "bot-ops-monitor",
-      "name": "Bot Ops Monitor",
-      "category": "Research and Ops",
-      "sub_use_case": "Team memory",
-      "summary": "Watches your Grok Bots and scheduled jobs, catches failed or stalled work and nudges the owning bot to pick it back up.",
-      "tools": [
-        "Grok"
-      ],
-      "creator": {
-        "handle": "Right Wing Inkorporated",
-        "url": "https://x.ai/bot/kd0J340FaLqQLq81oTYnd"
-      },
-      "scouted_by": null,
-      "source": {
-        "kind": "web",
-        "url": "https://x.ai/bot/kd0J340FaLqQLq81oTYnd"
-      },
-      "official_share_url": "https://x.ai/bot/kd0J340FaLqQLq81oTYnd",
-      "found_via": "https://x.ai/bot/kd0J340FaLqQLq81oTYnd",
-      "prompt_included": false,
-      "proof_level": "source_verified",
-      "last_checked": "2026-10-31",
-      "url": "https://moneywithai.net/bots/bot-ops-monitor/",
-      "json_url": "https://moneywithai.net/api/bots/bot-ops-monitor.json",
-      "share_url": "https://x.ai/bot/kd0J340FaLqQLq81oTYnd",
-      "credit": {
-        "creator": "Right Wing Inkorporated",
-        "creator_url": "https://x.ai/bot/kd0J340FaLqQLq81oTYnd",
-        "source_url": "https://x.ai/bot/kd0J340FaLqQLq81oTYnd",
-        "found_via": "https://x.ai/bot/kd0J340FaLqQLq81oTYnd",
-        "text": "Bot Ops Monitor by Right Wing Inkorporated. Original source: https://x.ai/bot/kd0J340FaLqQLq81oTYnd. Listed on Money With AI: https://moneywithai.net/bots/bot-ops-monitor/"
       }
     },
     {
@@ -3887,40 +3819,6 @@
         "source_url": "https://moneywithai.net/bots/competitor-audience-watch/",
         "found_via": null,
         "text": "Competitor Audience Watch by 19Ash82. Listed on Money With AI: https://moneywithai.net/bots/competitor-audience-watch/"
-      }
-    },
-    {
-      "slug": "competitor-intel",
-      "name": "Competitor Intel",
-      "category": "Research and Ops",
-      "sub_use_case": "Competitor intel",
-      "summary": "Researches a local service business's competitors and files a weekly report with cited moves.",
-      "tools": [
-        "Grok"
-      ],
-      "creator": {
-        "handle": "TheReal_BCM",
-        "url": "https://x.com/TheReal_BCM"
-      },
-      "scouted_by": null,
-      "source": {
-        "kind": "x",
-        "url": "https://x.com/TheReal_BCM/status/2106677552559366225"
-      },
-      "official_share_url": "https://x.ai/bot/PIBCWeB59T-UhxyBNLowR",
-      "found_via": null,
-      "prompt_included": false,
-      "proof_level": "source_verified",
-      "last_checked": "2026-10-24",
-      "url": "https://moneywithai.net/bots/competitor-intel/",
-      "json_url": "https://moneywithai.net/api/bots/competitor-intel.json",
-      "share_url": "https://x.ai/bot/PIBCWeB59T-UhxyBNLowR",
-      "credit": {
-        "creator": "TheReal_BCM",
-        "creator_url": "https://x.com/TheReal_BCM",
-        "source_url": "https://x.com/TheReal_BCM/status/2106677552559366225",
-        "found_via": null,
-        "text": "Competitor Intel by TheReal_BCM. Original source: https://x.com/TheReal_BCM/status/2106677552559366225. Listed on Money With AI: https://moneywithai.net/bots/competitor-intel/"
       }
     },
     {
@@ -7090,41 +6988,6 @@
       }
     },
     {
-      "slug": "email",
-      "name": "Email",
-      "category": "Research and Ops",
-      "sub_use_case": "Inbox triage",
-      "summary": "Triages your inbox hard and drafts only the replies that matter. It never sends without your yes.",
-      "tools": [
-        "Grok",
-        "Email"
-      ],
-      "creator": {
-        "handle": "andrewkittridge",
-        "url": "https://x.com/andrewkittridge"
-      },
-      "scouted_by": null,
-      "source": {
-        "kind": "web",
-        "url": "https://x.ai/bot/BFjaZlR93AzcnDagMhktC"
-      },
-      "official_share_url": "https://x.ai/bot/BFjaZlR93AzcnDagMhktC",
-      "found_via": null,
-      "prompt_included": false,
-      "proof_level": "source_verified",
-      "last_checked": "2026-11-07",
-      "url": "https://moneywithai.net/bots/email/",
-      "json_url": "https://moneywithai.net/api/bots/email.json",
-      "share_url": "https://x.ai/bot/BFjaZlR93AzcnDagMhktC",
-      "credit": {
-        "creator": "andrewkittridge",
-        "creator_url": "https://x.com/andrewkittridge",
-        "source_url": "https://x.ai/bot/BFjaZlR93AzcnDagMhktC",
-        "found_via": null,
-        "text": "Email by andrewkittridge. Original source: https://x.ai/bot/BFjaZlR93AzcnDagMhktC. Listed on Money With AI: https://moneywithai.net/bots/email/"
-      }
-    },
-    {
       "slug": "email-bot",
       "name": "Email Bot",
       "category": "Research and Ops",
@@ -7328,40 +7191,6 @@
         "source_url": "https://x.ai/bot/Y5F5Ps7_n4nKMZKYzVIS0",
         "found_via": "https://x.ai/bot/Y5F5Ps7_n4nKMZKYzVIS0",
         "text": "Engenheiro by Igor Beleza. Original source: https://x.ai/bot/Y5F5Ps7_n4nKMZKYzVIS0. Listed on Money With AI: https://moneywithai.net/bots/engenheiro/"
-      }
-    },
-    {
-      "slug": "engineer",
-      "name": "Engineer",
-      "category": "Research and Ops",
-      "sub_use_case": "Product and engineering",
-      "summary": "Acts as an outer-loop engineering manager: breaks work down, hands it to a build agent, proves it and brings back a receipt. Draft only; never commit, push, merge or deploy without your yes.",
-      "tools": [
-        "Grok"
-      ],
-      "creator": {
-        "handle": "andrewkittridge",
-        "url": "https://x.com/andrewkittridge"
-      },
-      "scouted_by": null,
-      "source": {
-        "kind": "web",
-        "url": "https://x.ai/bot/Ezo9lsvBng4uFluXRvqkv"
-      },
-      "official_share_url": "https://x.ai/bot/Ezo9lsvBng4uFluXRvqkv",
-      "found_via": null,
-      "prompt_included": false,
-      "proof_level": "source_verified",
-      "last_checked": "2026-11-07",
-      "url": "https://moneywithai.net/bots/engineer/",
-      "json_url": "https://moneywithai.net/api/bots/engineer.json",
-      "share_url": "https://x.ai/bot/Ezo9lsvBng4uFluXRvqkv",
-      "credit": {
-        "creator": "andrewkittridge",
-        "creator_url": "https://x.com/andrewkittridge",
-        "source_url": "https://x.ai/bot/Ezo9lsvBng4uFluXRvqkv",
-        "found_via": null,
-        "text": "Engineer by andrewkittridge. Original source: https://x.ai/bot/Ezo9lsvBng4uFluXRvqkv. Listed on Money With AI: https://moneywithai.net/bots/engineer/"
       }
     },
     {
@@ -8122,40 +7951,6 @@
         "source_url": "https://x.ai/bot/1vDU_ekPGWy7UztJhp2yK",
         "found_via": null,
         "text": "First Customers Finder by fabian_thepulse. Original source: https://x.ai/bot/1vDU_ekPGWy7UztJhp2yK. Listed on Money With AI: https://moneywithai.net/bots/first-customers-finder/"
-      }
-    },
-    {
-      "slug": "fleet-doctor",
-      "name": "Fleet Doctor",
-      "category": "Research and Ops",
-      "sub_use_case": "Team memory",
-      "summary": "Checks each weekday that your Grok Bot routines actually ran, tells you only about failures and suggests fresh rebuilds for bloated bots.",
-      "tools": [
-        "Grok"
-      ],
-      "creator": {
-        "handle": "DBCrypto",
-        "url": "https://x.ai/bot/dO9rojWVgFL5kjmWYYu_y"
-      },
-      "scouted_by": null,
-      "source": {
-        "kind": "web",
-        "url": "https://x.ai/bot/dO9rojWVgFL5kjmWYYu_y"
-      },
-      "official_share_url": "https://x.ai/bot/dO9rojWVgFL5kjmWYYu_y",
-      "found_via": "https://x.ai/bot/dO9rojWVgFL5kjmWYYu_y",
-      "prompt_included": false,
-      "proof_level": "source_verified",
-      "last_checked": "2026-10-31",
-      "url": "https://moneywithai.net/bots/fleet-doctor/",
-      "json_url": "https://moneywithai.net/api/bots/fleet-doctor.json",
-      "share_url": "https://x.ai/bot/dO9rojWVgFL5kjmWYYu_y",
-      "credit": {
-        "creator": "DBCrypto",
-        "creator_url": "https://x.ai/bot/dO9rojWVgFL5kjmWYYu_y",
-        "source_url": "https://x.ai/bot/dO9rojWVgFL5kjmWYYu_y",
-        "found_via": "https://x.ai/bot/dO9rojWVgFL5kjmWYYu_y",
-        "text": "Fleet Doctor by DBCrypto. Original source: https://x.ai/bot/dO9rojWVgFL5kjmWYYu_y. Listed on Money With AI: https://moneywithai.net/bots/fleet-doctor/"
       }
     },
     {
@@ -10537,40 +10332,6 @@
       }
     },
     {
-      "slug": "inbox-zero-chief-of-staff",
-      "name": "Inbox Zero Chief of Staff",
-      "category": "Research and Ops",
-      "sub_use_case": "Inbox triage",
-      "summary": "Gets your inbox to zero and keeps it there with daily triage, a digest of what needs you and reply drafts you approve.",
-      "tools": [
-        "Grok"
-      ],
-      "creator": {
-        "handle": "Moritz Bierling",
-        "url": "https://x.ai/bot/-hFhR6u_HxM1mlGX92HK9"
-      },
-      "scouted_by": null,
-      "source": {
-        "kind": "web",
-        "url": "https://x.ai/bot/-hFhR6u_HxM1mlGX92HK9"
-      },
-      "official_share_url": "https://x.ai/bot/-hFhR6u_HxM1mlGX92HK9",
-      "found_via": "https://x.ai/bot/-hFhR6u_HxM1mlGX92HK9",
-      "prompt_included": false,
-      "proof_level": "source_verified",
-      "last_checked": "2026-10-31",
-      "url": "https://moneywithai.net/bots/inbox-zero-chief-of-staff/",
-      "json_url": "https://moneywithai.net/api/bots/inbox-zero-chief-of-staff.json",
-      "share_url": "https://x.ai/bot/-hFhR6u_HxM1mlGX92HK9",
-      "credit": {
-        "creator": "Moritz Bierling",
-        "creator_url": "https://x.ai/bot/-hFhR6u_HxM1mlGX92HK9",
-        "source_url": "https://x.ai/bot/-hFhR6u_HxM1mlGX92HK9",
-        "found_via": "https://x.ai/bot/-hFhR6u_HxM1mlGX92HK9",
-        "text": "Inbox Zero Chief of Staff by Moritz Bierling. Original source: https://x.ai/bot/-hFhR6u_HxM1mlGX92HK9. Listed on Money With AI: https://moneywithai.net/bots/inbox-zero-chief-of-staff/"
-      }
-    },
-    {
       "slug": "index-seo-aeo-teammate",
       "name": "Index (SEO/AEO Teammate)",
       "category": "Content and Marketing",
@@ -10958,42 +10719,6 @@
         "source_url": "https://x.com/LoganARobison/status/2093380304891167113",
         "found_via": null,
         "text": "Jess (Executive Assistant) by LoganARobison. Original source: https://x.com/LoganARobison/status/2093380304891167113. Listed on Money With AI: https://moneywithai.net/bots/jess-executive-assistant/"
-      }
-    },
-    {
-      "slug": "jevopus",
-      "name": "Jevopus",
-      "category": "Research and Ops",
-      "sub_use_case": "Product and engineering",
-      "summary": "Runs big coding jobs on ChatGPT Codex and Claude Code seats and picks the best-value model for each task.",
-      "tools": [
-        "Grok",
-        "Claude Code",
-        "ChatGPT"
-      ],
-      "creator": {
-        "handle": "Codila Yarik",
-        "url": "https://x.ai/bot/DuR7hXCsNBslEHmUG1vOZ"
-      },
-      "scouted_by": null,
-      "source": {
-        "kind": "web",
-        "url": "https://x.ai/bot/DuR7hXCsNBslEHmUG1vOZ"
-      },
-      "official_share_url": "https://x.ai/bot/DuR7hXCsNBslEHmUG1vOZ",
-      "found_via": "https://x.ai/bot/DuR7hXCsNBslEHmUG1vOZ",
-      "prompt_included": false,
-      "proof_level": "source_verified",
-      "last_checked": "2026-10-31",
-      "url": "https://moneywithai.net/bots/jevopus/",
-      "json_url": "https://moneywithai.net/api/bots/jevopus.json",
-      "share_url": "https://x.ai/bot/DuR7hXCsNBslEHmUG1vOZ",
-      "credit": {
-        "creator": "Codila Yarik",
-        "creator_url": "https://x.ai/bot/DuR7hXCsNBslEHmUG1vOZ",
-        "source_url": "https://x.ai/bot/DuR7hXCsNBslEHmUG1vOZ",
-        "found_via": "https://x.ai/bot/DuR7hXCsNBslEHmUG1vOZ",
-        "text": "Jevopus by Codila Yarik. Original source: https://x.ai/bot/DuR7hXCsNBslEHmUG1vOZ. Listed on Money With AI: https://moneywithai.net/bots/jevopus/"
       }
     },
     {
@@ -13152,40 +12877,6 @@
         "source_url": "https://x.com/mvanhorn/status/2092629522717737284",
         "found_via": null,
         "text": "Meeting Notes Assistant by mvanhorn. Original source: https://x.com/mvanhorn/status/2092629522717737284. Listed on Money With AI: https://moneywithai.net/bots/meeting-notes-assistant/"
-      }
-    },
-    {
-      "slug": "meeting-prep-and-follow-up",
-      "name": "Meeting Prep & Follow-up",
-      "category": "Client Services",
-      "sub_use_case": "Meetings and follow-up",
-      "summary": "Sends a short brief before your meetings and drafts the follow-up email afterwards for you to review and send.",
-      "tools": [
-        "Grok"
-      ],
-      "creator": {
-        "handle": "Jared M",
-        "url": "https://x.ai/bot/Of0WZSYyqWtQXV9Z52pqv"
-      },
-      "scouted_by": null,
-      "source": {
-        "kind": "web",
-        "url": "https://x.ai/bot/Of0WZSYyqWtQXV9Z52pqv"
-      },
-      "official_share_url": "https://x.ai/bot/Of0WZSYyqWtQXV9Z52pqv",
-      "found_via": "https://x.ai/bot/Of0WZSYyqWtQXV9Z52pqv",
-      "prompt_included": false,
-      "proof_level": "source_verified",
-      "last_checked": "2026-10-31",
-      "url": "https://moneywithai.net/bots/meeting-prep-and-follow-up/",
-      "json_url": "https://moneywithai.net/api/bots/meeting-prep-and-follow-up.json",
-      "share_url": "https://x.ai/bot/Of0WZSYyqWtQXV9Z52pqv",
-      "credit": {
-        "creator": "Jared M",
-        "creator_url": "https://x.ai/bot/Of0WZSYyqWtQXV9Z52pqv",
-        "source_url": "https://x.ai/bot/Of0WZSYyqWtQXV9Z52pqv",
-        "found_via": "https://x.ai/bot/Of0WZSYyqWtQXV9Z52pqv",
-        "text": "Meeting Prep & Follow-up by Jared M. Original source: https://x.ai/bot/Of0WZSYyqWtQXV9Z52pqv. Listed on Money With AI: https://moneywithai.net/bots/meeting-prep-and-follow-up/"
       }
     },
     {
@@ -16002,40 +15693,6 @@
       }
     },
     {
-      "slug": "product-andrewkittridge",
-      "name": "Product",
-      "category": "Research and Ops",
-      "sub_use_case": "Product and engineering",
-      "summary": "Stops an indie app team from building the wrong thing: it ranks what to ship next, says what to skip and checks a change solves a real user problem.",
-      "tools": [
-        "Grok"
-      ],
-      "creator": {
-        "handle": "andrewkittridge",
-        "url": "https://x.com/andrewkittridge"
-      },
-      "scouted_by": null,
-      "source": {
-        "kind": "web",
-        "url": "https://x.ai/bot/3P03grqfP1E5PjeOSW-xO"
-      },
-      "official_share_url": "https://x.ai/bot/3P03grqfP1E5PjeOSW-xO",
-      "found_via": null,
-      "prompt_included": false,
-      "proof_level": "source_verified",
-      "last_checked": "2026-11-01",
-      "url": "https://moneywithai.net/bots/product-andrewkittridge/",
-      "json_url": "https://moneywithai.net/api/bots/product-andrewkittridge.json",
-      "share_url": "https://x.ai/bot/3P03grqfP1E5PjeOSW-xO",
-      "credit": {
-        "creator": "andrewkittridge",
-        "creator_url": "https://x.com/andrewkittridge",
-        "source_url": "https://x.ai/bot/3P03grqfP1E5PjeOSW-xO",
-        "found_via": null,
-        "text": "Product by andrewkittridge. Original source: https://x.ai/bot/3P03grqfP1E5PjeOSW-xO. Listed on Money With AI: https://moneywithai.net/bots/product-andrewkittridge/"
-      }
-    },
-    {
       "slug": "product-ads",
       "name": "Product Ads",
       "category": "Content and Marketing",
@@ -17766,40 +17423,6 @@
       }
     },
     {
-      "slug": "research-andrewkittridge",
-      "name": "Research",
-      "category": "Research and Ops",
-      "sub_use_case": "Market notes",
-      "summary": "Gives you answers you can put in front of a client or partner: each finding is backed by a primary source, with the facts kept apart from opinion.",
-      "tools": [
-        "Grok"
-      ],
-      "creator": {
-        "handle": "andrewkittridge",
-        "url": "https://x.com/andrewkittridge"
-      },
-      "scouted_by": null,
-      "source": {
-        "kind": "web",
-        "url": "https://x.ai/bot/Q6NiveEqmhIiYir_ZQG-4"
-      },
-      "official_share_url": "https://x.ai/bot/Q6NiveEqmhIiYir_ZQG-4",
-      "found_via": null,
-      "prompt_included": false,
-      "proof_level": "source_verified",
-      "last_checked": "2026-11-01",
-      "url": "https://moneywithai.net/bots/research-andrewkittridge/",
-      "json_url": "https://moneywithai.net/api/bots/research-andrewkittridge.json",
-      "share_url": "https://x.ai/bot/Q6NiveEqmhIiYir_ZQG-4",
-      "credit": {
-        "creator": "andrewkittridge",
-        "creator_url": "https://x.com/andrewkittridge",
-        "source_url": "https://x.ai/bot/Q6NiveEqmhIiYir_ZQG-4",
-        "found_via": null,
-        "text": "Research by andrewkittridge. Original source: https://x.ai/bot/Q6NiveEqmhIiYir_ZQG-4. Listed on Money With AI: https://moneywithai.net/bots/research-andrewkittridge/"
-      }
-    },
-    {
       "slug": "research-lead",
       "name": "Research Lead",
       "category": "Research and Ops",
@@ -18906,40 +18529,6 @@
         "source_url": "https://x.ai/bot/720sUKDBHmLpX8Ov4Ufrt",
         "found_via": "https://x.ai/bot/720sUKDBHmLpX8Ov4Ufrt",
         "text": "Scribe by Slowfreeze.eth.sol.tez. Original source: https://x.ai/bot/720sUKDBHmLpX8Ov4Ufrt. Listed on Money With AI: https://moneywithai.net/bots/scribe/"
-      }
-    },
-    {
-      "slug": "script-this-routine",
-      "name": "Script This Routine",
-      "category": "Research and Ops",
-      "sub_use_case": "Team memory",
-      "summary": "Audits routines across your Grok Bots and turns mechanical checks into small tested scripts so routines only spend usage when there is work.",
-      "tools": [
-        "Grok"
-      ],
-      "creator": {
-        "handle": "Kevin Logan",
-        "url": "https://x.ai/bot/9E8iw2zlg2fTWzUT6RUsP"
-      },
-      "scouted_by": null,
-      "source": {
-        "kind": "web",
-        "url": "https://x.ai/bot/9E8iw2zlg2fTWzUT6RUsP"
-      },
-      "official_share_url": "https://x.ai/bot/9E8iw2zlg2fTWzUT6RUsP",
-      "found_via": "https://x.ai/bot/9E8iw2zlg2fTWzUT6RUsP",
-      "prompt_included": false,
-      "proof_level": "source_verified",
-      "last_checked": "2026-10-31",
-      "url": "https://moneywithai.net/bots/script-this-routine/",
-      "json_url": "https://moneywithai.net/api/bots/script-this-routine.json",
-      "share_url": "https://x.ai/bot/9E8iw2zlg2fTWzUT6RUsP",
-      "credit": {
-        "creator": "Kevin Logan",
-        "creator_url": "https://x.ai/bot/9E8iw2zlg2fTWzUT6RUsP",
-        "source_url": "https://x.ai/bot/9E8iw2zlg2fTWzUT6RUsP",
-        "found_via": "https://x.ai/bot/9E8iw2zlg2fTWzUT6RUsP",
-        "text": "Script This Routine by Kevin Logan. Original source: https://x.ai/bot/9E8iw2zlg2fTWzUT6RUsP. Listed on Money With AI: https://moneywithai.net/bots/script-this-routine/"
       }
     },
     {
@@ -20359,40 +19948,6 @@
         "source_url": "https://x.com/jschnett/status/2105406714564452731",
         "found_via": null,
         "text": "SlowBooks Cutover by jschnett. Original source: https://x.com/jschnett/status/2105406714564452731. Listed on Money With AI: https://moneywithai.net/bots/slowbooks-cutover/"
-      }
-    },
-    {
-      "slug": "small-biz-bop-shield",
-      "name": "Small Biz BOP Shield",
-      "category": "Research and Ops",
-      "sub_use_case": "Compliance and admin",
-      "summary": "Explains a Business Owners Policy in plain words and flags common coverage gaps to ask your broker about. It is not insurance advice.",
-      "tools": [
-        "Grok"
-      ],
-      "creator": {
-        "handle": "LisaMAUSA",
-        "url": "https://x.com/LisaMAUSA"
-      },
-      "scouted_by": null,
-      "source": {
-        "kind": "web",
-        "url": "https://x.ai/bot/cTAWdbLtxrrrq1wZG4toH"
-      },
-      "official_share_url": "https://x.ai/bot/cTAWdbLtxrrrq1wZG4toH",
-      "found_via": null,
-      "prompt_included": false,
-      "proof_level": "source_verified",
-      "last_checked": "2026-11-07",
-      "url": "https://moneywithai.net/bots/small-biz-bop-shield/",
-      "json_url": "https://moneywithai.net/api/bots/small-biz-bop-shield.json",
-      "share_url": "https://x.ai/bot/cTAWdbLtxrrrq1wZG4toH",
-      "credit": {
-        "creator": "LisaMAUSA",
-        "creator_url": "https://x.com/LisaMAUSA",
-        "source_url": "https://x.ai/bot/cTAWdbLtxrrrq1wZG4toH",
-        "found_via": null,
-        "text": "Small Biz BOP Shield by LisaMAUSA. Original source: https://x.ai/bot/cTAWdbLtxrrrq1wZG4toH. Listed on Money With AI: https://moneywithai.net/bots/small-biz-bop-shield/"
       }
     },
     {
@@ -24877,42 +24432,6 @@
         "source_url": "https://x.com/scientists_blog/status/2101542606769463504",
         "found_via": null,
         "text": "X Reply Scout by scientists_blog. Original source: https://x.com/scientists_blog/status/2101542606769463504. Listed on Money With AI: https://moneywithai.net/bots/x-reply-scout/"
-      }
-    },
-    {
-      "slug": "x-researcher",
-      "name": "X Researcher",
-      "category": "Research and Ops",
-      "sub_use_case": "Market notes",
-      "summary": "Tracks strong posts from experts on X and other platforms and keeps a Notion dashboard of the best ones up to date.",
-      "tools": [
-        "Grok",
-        "Notion",
-        "X"
-      ],
-      "creator": {
-        "handle": "Lida Wang",
-        "url": "https://x.ai/bot/LSdxvT3cVnTC4tJV9T_WA"
-      },
-      "scouted_by": null,
-      "source": {
-        "kind": "web",
-        "url": "https://x.ai/bot/LSdxvT3cVnTC4tJV9T_WA"
-      },
-      "official_share_url": "https://x.ai/bot/LSdxvT3cVnTC4tJV9T_WA",
-      "found_via": "https://x.ai/bot/LSdxvT3cVnTC4tJV9T_WA",
-      "prompt_included": false,
-      "proof_level": "source_verified",
-      "last_checked": "2026-10-31",
-      "url": "https://moneywithai.net/bots/x-researcher/",
-      "json_url": "https://moneywithai.net/api/bots/x-researcher.json",
-      "share_url": "https://x.ai/bot/LSdxvT3cVnTC4tJV9T_WA",
-      "credit": {
-        "creator": "Lida Wang",
-        "creator_url": "https://x.ai/bot/LSdxvT3cVnTC4tJV9T_WA",
-        "source_url": "https://x.ai/bot/LSdxvT3cVnTC4tJV9T_WA",
-        "found_via": "https://x.ai/bot/LSdxvT3cVnTC4tJV9T_WA",
-        "text": "X Researcher by Lida Wang. Original source: https://x.ai/bot/LSdxvT3cVnTC4tJV9T_WA. Listed on Money With AI: https://moneywithai.net/bots/x-researcher/"
       }
     },
     {

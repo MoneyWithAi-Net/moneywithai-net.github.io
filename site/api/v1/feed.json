@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-03T08:40:01.000Z",
+  "generated_at": "2026-12-03T09:32:21.000Z",
   "api_version": "v1",
   "schema_revision": 2,
   "status_url": "https://moneywithai.net/api/v1/status.json",
-  "count": 994,
+  "count": 980,
   "items": [
     {
       "type": "bot",
@@ -943,32 +943,6 @@
     },
     {
       "type": "bot",
-      "slug": "email",
-      "title": "Email",
-      "category": "Research and Ops",
-      "sub_use_case": "Inbox triage",
-      "summary": "Triages your inbox hard and drafts only the replies that matter. It never sends without your yes.",
-      "creator": "andrewkittridge",
-      "url": "https://moneywithai.net/bots/email/",
-      "detail_url": "https://moneywithai.net/api/v1/bots/email.json",
-      "official_share_url": "https://x.ai/bot/BFjaZlR93AzcnDagMhktC",
-      "added_at": "2026-11-07T10:00:00.000Z"
-    },
-    {
-      "type": "bot",
-      "slug": "engineer",
-      "title": "Engineer",
-      "category": "Research and Ops",
-      "sub_use_case": "Product and engineering",
-      "summary": "Acts as an outer-loop engineering manager: breaks work down, hands it to a build agent, proves it and brings back a receipt. Draft only; never commit, push, merge or deploy without your yes.",
-      "creator": "andrewkittridge",
-      "url": "https://moneywithai.net/bots/engineer/",
-      "detail_url": "https://moneywithai.net/api/v1/bots/engineer.json",
-      "official_share_url": "https://x.ai/bot/Ezo9lsvBng4uFluXRvqkv",
-      "added_at": "2026-11-07T10:00:00.000Z"
-    },
-    {
-      "type": "bot",
       "slug": "form-filler",
       "title": "Form Filler",
       "category": "Research and Ops",
@@ -1030,19 +1004,6 @@
       "url": "https://moneywithai.net/bots/sceneedit-video-studio/",
       "detail_url": "https://moneywithai.net/api/v1/bots/sceneedit-video-studio.json",
       "official_share_url": "https://x.ai/bot/KwsFpbtWxeYtdkg6F7U-T",
-      "added_at": "2026-11-07T10:00:00.000Z"
-    },
-    {
-      "type": "bot",
-      "slug": "small-biz-bop-shield",
-      "title": "Small Biz BOP Shield",
-      "category": "Research and Ops",
-      "sub_use_case": "Compliance and admin",
-      "summary": "Explains a Business Owners Policy in plain words and flags common coverage gaps to ask your broker about. It is not insurance advice.",
-      "creator": "LisaMAUSA",
-      "url": "https://moneywithai.net/bots/small-biz-bop-shield/",
-      "detail_url": "https://moneywithai.net/api/v1/bots/small-biz-bop-shield.json",
-      "official_share_url": "https://x.ai/bot/cTAWdbLtxrrrq1wZG4toH",
       "added_at": "2026-11-07T10:00:00.000Z"
     },
     {
@@ -1121,32 +1082,6 @@
       "url": "https://moneywithai.net/bots/pattern-of-pain/",
       "detail_url": "https://moneywithai.net/api/v1/bots/pattern-of-pain.json",
       "official_share_url": "https://x.ai/bot/eFfFM4-QmHxxrUlTUqyAo",
-      "added_at": "2026-11-01T10:00:00.000Z"
-    },
-    {
-      "type": "bot",
-      "slug": "product-andrewkittridge",
-      "title": "Product",
-      "category": "Research and Ops",
-      "sub_use_case": "Product and engineering",
-      "summary": "Stops an indie app team from building the wrong thing: it ranks what to ship next, says what to skip and checks a change solves a real user problem.",
-      "creator": "andrewkittridge",
-      "url": "https://moneywithai.net/bots/product-andrewkittridge/",
-      "detail_url": "https://moneywithai.net/api/v1/bots/product-andrewkittridge.json",
-      "official_share_url": "https://x.ai/bot/3P03grqfP1E5PjeOSW-xO",
-      "added_at": "2026-11-01T10:00:00.000Z"
-    },
-    {
-      "type": "bot",
-      "slug": "research-andrewkittridge",
-      "title": "Research",
-      "category": "Research and Ops",
-      "sub_use_case": "Market notes",
-      "summary": "Gives you answers you can put in front of a client or partner: each finding is backed by a primary source, with the facts kept apart from opinion.",
-      "creator": "andrewkittridge",
-      "url": "https://moneywithai.net/bots/research-andrewkittridge/",
-      "detail_url": "https://moneywithai.net/api/v1/bots/research-andrewkittridge.json",
-      "official_share_url": "https://x.ai/bot/Q6NiveEqmhIiYir_ZQG-4",
       "added_at": "2026-11-01T10:00:00.000Z"
     },
     {
@@ -1264,19 +1199,6 @@
       "url": "https://moneywithai.net/bots/ask-avery/",
       "detail_url": "https://moneywithai.net/api/v1/bots/ask-avery.json",
       "official_share_url": "https://x.ai/bot/zLVAUrY3p1C7PIx0aMoeR",
-      "added_at": "2026-10-31T17:00:00.000Z"
-    },
-    {
-      "type": "bot",
-      "slug": "backup-bot",
-      "title": "Backup Bot",
-      "category": "Research and Ops",
-      "sub_use_case": "Team memory",
-      "summary": "Saves a restore pack for any of your bots with its profile, skills, routines and key notes, never passwords or keys, on a schedule you pick.",
-      "creator": "ollie",
-      "url": "https://moneywithai.net/bots/backup-bot/",
-      "detail_url": "https://moneywithai.net/api/v1/bots/backup-bot.json",
-      "official_share_url": "https://x.ai/bot/rqXQbdE-1PSCsqgjRyFVz",
       "added_at": "2026-10-31T17:00:00.000Z"
     },
     {
@@ -1853,19 +1775,6 @@
     },
     {
       "type": "bot",
-      "slug": "fleet-doctor",
-      "title": "Fleet Doctor",
-      "category": "Research and Ops",
-      "sub_use_case": "Team memory",
-      "summary": "Checks each weekday that your Grok Bot routines actually ran, tells you only about failures and suggests fresh rebuilds for bloated bots.",
-      "creator": "DBCrypto",
-      "url": "https://moneywithai.net/bots/fleet-doctor/",
-      "detail_url": "https://moneywithai.net/api/v1/bots/fleet-doctor.json",
-      "official_share_url": "https://x.ai/bot/dO9rojWVgFL5kjmWYYu_y",
-      "added_at": "2026-10-31T17:00:00.000Z"
-    },
-    {
-      "type": "bot",
       "slug": "foreman-american-b",
       "title": "Foreman",
       "category": "Content and Marketing",
@@ -2035,19 +1944,6 @@
     },
     {
       "type": "bot",
-      "slug": "jevopus",
-      "title": "Jevopus",
-      "category": "Research and Ops",
-      "sub_use_case": "Product and engineering",
-      "summary": "Runs big coding jobs on ChatGPT Codex and Claude Code seats and picks the best-value model for each task.",
-      "creator": "Codila Yarik",
-      "url": "https://moneywithai.net/bots/jevopus/",
-      "detail_url": "https://moneywithai.net/api/v1/bots/jevopus.json",
-      "official_share_url": "https://x.ai/bot/DuR7hXCsNBslEHmUG1vOZ",
-      "added_at": "2026-10-31T17:00:00.000Z"
-    },
-    {
-      "type": "bot",
       "slug": "lebron",
       "title": "Lebron",
       "category": "Research and Ops",
@@ -2161,19 +2057,6 @@
       "url": "https://moneywithai.net/bots/meeting-actions/",
       "detail_url": "https://moneywithai.net/api/v1/bots/meeting-actions.json",
       "official_share_url": "https://x.ai/bot/MF5NW2YJoIJywffL3Zi5W",
-      "added_at": "2026-10-31T17:00:00.000Z"
-    },
-    {
-      "type": "bot",
-      "slug": "meeting-prep-and-follow-up",
-      "title": "Meeting Prep & Follow-up",
-      "category": "Client Services",
-      "sub_use_case": "Meetings and follow-up",
-      "summary": "Sends a short brief before your meetings and drafts the follow-up email afterwards for you to review and send.",
-      "creator": "Jared M",
-      "url": "https://moneywithai.net/bots/meeting-prep-and-follow-up/",
-      "detail_url": "https://moneywithai.net/api/v1/bots/meeting-prep-and-follow-up.json",
-      "official_share_url": "https://x.ai/bot/Of0WZSYyqWtQXV9Z52pqv",
       "added_at": "2026-10-31T17:00:00.000Z"
     },
     {
@@ -2486,19 +2369,6 @@
       "url": "https://moneywithai.net/bots/script-it/",
       "detail_url": "https://moneywithai.net/api/v1/bots/script-it.json",
       "official_share_url": "https://x.ai/bot/ySMQW544mSpZFty-DaGml",
-      "added_at": "2026-10-31T17:00:00.000Z"
-    },
-    {
-      "type": "bot",
-      "slug": "script-this-routine",
-      "title": "Script This Routine",
-      "category": "Research and Ops",
-      "sub_use_case": "Team memory",
-      "summary": "Audits routines across your Grok Bots and turns mechanical checks into small tested scripts so routines only spend usage when there is work.",
-      "creator": "Kevin Logan",
-      "url": "https://moneywithai.net/bots/script-this-routine/",
-      "detail_url": "https://moneywithai.net/api/v1/bots/script-this-routine.json",
-      "official_share_url": "https://x.ai/bot/9E8iw2zlg2fTWzUT6RUsP",
       "added_at": "2026-10-31T17:00:00.000Z"
     },
     {
@@ -3097,19 +2967,6 @@
       "url": "https://moneywithai.net/bots/bid-desk/",
       "detail_url": "https://moneywithai.net/api/v1/bots/bid-desk.json",
       "official_share_url": "https://x.ai/bot/FQQtGnBeXfCT9sENlX0Ad",
-      "added_at": "2026-10-31T16:00:00.000Z"
-    },
-    {
-      "type": "bot",
-      "slug": "bot-ops-monitor",
-      "title": "Bot Ops Monitor",
-      "category": "Research and Ops",
-      "sub_use_case": "Team memory",
-      "summary": "Watches your Grok Bots and scheduled jobs, catches failed or stalled work and nudges the owning bot to pick it back up.",
-      "creator": "Right Wing Inkorporated",
-      "url": "https://moneywithai.net/bots/bot-ops-monitor/",
-      "detail_url": "https://moneywithai.net/api/v1/bots/bot-ops-monitor.json",
-      "official_share_url": "https://x.ai/bot/kd0J340FaLqQLq81oTYnd",
       "added_at": "2026-10-31T16:00:00.000Z"
     },
     {
@@ -4098,19 +3955,6 @@
       "url": "https://moneywithai.net/bots/inbox-zero/",
       "detail_url": "https://moneywithai.net/api/v1/bots/inbox-zero.json",
       "official_share_url": "https://x.ai/bot/9UjZlzLTiCHz5iPNilWMd",
-      "added_at": "2026-10-31T16:00:00.000Z"
-    },
-    {
-      "type": "bot",
-      "slug": "inbox-zero-chief-of-staff",
-      "title": "Inbox Zero Chief of Staff",
-      "category": "Research and Ops",
-      "sub_use_case": "Inbox triage",
-      "summary": "Gets your inbox to zero and keeps it there with daily triage, a digest of what needs you and reply drafts you approve.",
-      "creator": "Moritz Bierling",
-      "url": "https://moneywithai.net/bots/inbox-zero-chief-of-staff/",
-      "detail_url": "https://moneywithai.net/api/v1/bots/inbox-zero-chief-of-staff.json",
-      "official_share_url": "https://x.ai/bot/-hFhR6u_HxM1mlGX92HK9",
       "added_at": "2026-10-31T16:00:00.000Z"
     },
     {
@@ -5255,19 +5099,6 @@
       "url": "https://moneywithai.net/bots/x-radar/",
       "detail_url": "https://moneywithai.net/api/v1/bots/x-radar.json",
       "official_share_url": "https://x.ai/bot/dF0wbCNEVHlP0n6l9t5-t",
-      "added_at": "2026-10-31T16:00:00.000Z"
-    },
-    {
-      "type": "bot",
-      "slug": "x-researcher",
-      "title": "X Researcher",
-      "category": "Research and Ops",
-      "sub_use_case": "Market notes",
-      "summary": "Tracks strong posts from experts on X and other platforms and keeps a Notion dashboard of the best ones up to date.",
-      "creator": "Lida Wang",
-      "url": "https://moneywithai.net/bots/x-researcher/",
-      "detail_url": "https://moneywithai.net/api/v1/bots/x-researcher.json",
-      "official_share_url": "https://x.ai/bot/LSdxvT3cVnTC4tJV9T_WA",
       "added_at": "2026-10-31T16:00:00.000Z"
     },
     {
@@ -8912,19 +8743,6 @@
     },
     {
       "type": "bot",
-      "slug": "competitor-intel",
-      "title": "Competitor Intel",
-      "category": "Research and Ops",
-      "sub_use_case": "Competitor intel",
-      "summary": "Researches a local service business's competitors and files a weekly report with cited moves.",
-      "creator": "TheReal_BCM",
-      "url": "https://moneywithai.net/bots/competitor-intel/",
-      "detail_url": "https://moneywithai.net/api/v1/bots/competitor-intel.json",
-      "official_share_url": "https://x.ai/bot/PIBCWeB59T-UhxyBNLowR",
-      "added_at": "2026-10-24T09:30:00.000Z"
-    },
-    {
-      "type": "bot",
       "slug": "consider-it-marketed",
       "title": "Consider It Marketed",
       "category": "Content and Marketing",
@@ -9915,7 +9733,6 @@
       "category": "Client Services",
       "summary": "Put sourced facts behind every proposal and client brief, with the opinion kept apart, so clients trust the numbers and you spend less time digging.",
       "bots": [
-        "research-andrewkittridge",
         "researchy",
         "text-cleanup"
       ],
@@ -10063,8 +9880,7 @@
       "category": "Research and Ops",
       "summary": "Get the right owner paged the moment a system or part fails, then keep the issue in view until it is closed.",
       "bots": [
-        "urgenta",
-        "bot-ops-monitor"
+        "urgenta"
       ],
       "url": "https://moneywithai.net/use-cases/catch-outages-before-customers-do/",
       "detail_url": "https://moneywithai.net/api/v1/use-cases/catch-outages-before-customers-do.json",
@@ -10159,9 +9975,8 @@
       "slug": "check-insurance-cover-before-renewal",
       "title": "Check Your Insurance Cover Before It Renews",
       "category": "Research and Ops",
-      "summary": "Before a business policy renews, get it explained in plain words, a list of gaps to raise with your broker, and questions drafted for you to send.",
+      "summary": "Before a business policy renews, get the declarations page explained in plain English, with any remaining questions routed to the licensed agent named on it.",
       "bots": [
-        "small-biz-bop-shield",
         "coverage-desk"
       ],
       "url": "https://moneywithai.net/use-cases/check-insurance-cover-before-renewal/",
@@ -11310,7 +11125,6 @@
       "category": "Research and Ops",
       "summary": "Weekly cited reports on competitor moves, plus alerts when their sites or rankings change.",
       "bots": [
-        "competitor-intel",
         "scout-competitive-intelligence"
       ],
       "url": "https://moneywithai.net/use-cases/local-competitor-intel/",
@@ -11359,7 +11173,7 @@
       "bots": [
         "content-planner-manager",
         "geo-targeted-seo-publisher",
-        "competitor-intel"
+        "scout-competitive-intelligence"
       ],
       "url": "https://moneywithai.net/use-cases/local-seo-content-engine/",
       "detail_url": "https://moneywithai.net/api/v1/use-cases/local-seo-content-engine.json",
@@ -13032,7 +12846,6 @@
       "category": "Research and Ops",
       "summary": "Sort the inbox hard, draft only the replies that matter, and clean the wording in your tone, with you sending every message yourself.",
       "bots": [
-        "email",
         "text-cleanup",
         "inbox-triage"
       ],

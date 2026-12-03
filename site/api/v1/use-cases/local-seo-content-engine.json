@@ -46,15 +46,15 @@
       "official_share_url": null
     },
     {
-      "bot": "competitor-intel",
-      "name": "Competitor Intel",
-      "role": "Files a weekly report on local competitors.",
-      "creator": "TheReal_BCM",
+      "bot": "scout-competitive-intelligence",
+      "name": "Scout (Competitive Intelligence)",
+      "role": "Adds a weekly brief on rival sites and search rankings.",
+      "creator": "adamta",
       "tools": [
         "Grok"
       ],
-      "url": "https://moneywithai.net/bots/competitor-intel/",
-      "official_share_url": "https://x.ai/bot/PIBCWeB59T-UhxyBNLowR"
+      "url": "https://moneywithai.net/bots/scout-competitive-intelligence/",
+      "official_share_url": "https://x.ai/bot/rthl9MdskO2f-JCzmyINP"
     }
   ],
   "tools": [
@@ -95,9 +95,9 @@
       },
       {
         "order": 3,
-        "by": "competitor-intel",
-        "name": "Competitor Intel",
-        "does": "Reports on local competitors",
+        "by": "scout-competitive-intelligence",
+        "name": "Scout (Competitive Intelligence)",
+        "does": "Adds a weekly brief on rival sites and search rankings",
         "tools": [
           "Grok"
         ]
@@ -126,7 +126,7 @@
     "Nothing publishes without approval."
   ],
   "claims": [],
-  "latest_bot_added_at": "2026-10-24T09:30:00.000Z",
+  "latest_bot_added_at": "2026-10-24T08:00:00.000Z",
   "featured": {
     "rank": 8,
     "score": 92,
