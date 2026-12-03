@@ -449,7 +449,7 @@ License and credit: Listings are public facts (name, creator, tools, category, s
 - URL: https://moneywithai.net/bots/automation-scout/
 - Category: Research and Ops
 - Summary (Money With AI's words): Looks through your Slack, Notion, GitHub and Linear history to find repetitive work worth automating.
-- Tools: Slack, Notion, GitHub, Linear
+- Tools: Notion, GitHub, Linear
 - Creator: @ericzakariasson (https://x.com/ericzakariasson)
 - Original source: https://x.com/ericzakariasson/status/2087258964131979423
 - Proof level: Source verified: the original post exists and is by the named creator.
@@ -546,7 +546,7 @@ License and credit: Listings are public facts (name, creator, tools, category, s
 - URL: https://moneywithai.net/bots/big-order-slack-alert/
 - Category: E-Commerce
 - Summary (Money With AI's words): Sends a Slack alert with an AI summary whenever a big Shopify order comes in.
-- Tools: n8n, OpenAI, Slack
+- Tools: n8n, OpenAI
 - Creator: Yaron Been (https://n8n.io/creators/yaron-nofluff/)
 - Original source: https://n8n.io/workflows/4384/
 - Found via: https://n8n.io/workflows/
@@ -765,7 +765,7 @@ License and credit: Listings are public facts (name, creator, tools, category, s
 - URL: https://moneywithai.net/bots/buyer-intent-reply-queue/
 - Category: Leads and Sales
 - Summary (Money With AI's words): Queues social posts that show buyer intent from HotMention, with draft replies sent to Slack.
-- Tools: HotMention, Slack
+- Tools: HotMention
 - Creator: alexandr-belogubov
 - Proof level: Source verified: the original post exists and is by the named creator.
 - Prompt: not included
@@ -825,7 +825,7 @@ License and credit: Listings are public facts (name, creator, tools, category, s
 - URL: https://moneywithai.net/bots/campaign-autopilot/
 - Category: Content and Marketing
 - Summary (Money With AI's words): Reviews your Google Analytics, Meta Ads and LinkedIn results on a set schedule and posts campaign fixes to Slack for your approval.
-- Tools: Google Analytics, Meta Ads, LinkedIn, Slack
+- Tools: Google Analytics, Meta Ads, LinkedIn
 - Creator: Community submission
 - Proof level: Source verified: the original post exists and is by the named creator.
 - Prompt: not included
@@ -1334,7 +1334,7 @@ License and credit: Listings are public facts (name, creator, tools, category, s
 - URL: https://moneywithai.net/bots/competitor-ad-watch/
 - Category: Research and Ops
 - Summary (Money With AI's words): Watches competitors' ads through Adlicio and posts new creatives and angles to Slack.
-- Tools: Adlicio, Slack
+- Tools: Adlicio
 - Creator: daniel-ddtech
 - Proof level: Source verified: the original post exists and is by the named creator.
 - Prompt: not included
@@ -1403,7 +1403,7 @@ License and credit: Listings are public facts (name, creator, tools, category, s
 - URL: https://moneywithai.net/bots/competitor-website-watch/
 - Category: Research and Ops
 - Summary (Money With AI's words): Screenshots competitor pages on a schedule and alerts Slack when something meaningful changes.
-- Tools: ScreenshotOne, Slack
+- Tools: ScreenshotOne
 - Creator: Community submission
 - Proof level: Source verified: the original post exists and is by the named creator.
 - Prompt: not included
@@ -1584,7 +1584,7 @@ License and credit: Listings are public facts (name, creator, tools, category, s
 - URL: https://moneywithai.net/bots/contract-renewal-reminder/
 - Category: Finance
 - Summary (Money With AI's words): Tracks vendor contract renewal dates and sends Slack and email reminders before they auto-renew.
-- Tools: n8n, Google Sheets, OpenAI, Slack
+- Tools: n8n, Google Sheets, OpenAI
 - Creator: Trung Tran (https://n8n.io/creators/trungtran/)
 - Original source: https://n8n.io/workflows/6935/
 - Found via: https://n8n.io/workflows/
@@ -2587,7 +2587,7 @@ License and credit: Listings are public facts (name, creator, tools, category, s
 - URL: https://moneywithai.net/bots/episode-launch-crew/
 - Category: Content and Marketing
 - Summary (Money With AI's words): Publishes approved podcast episodes to Castos and YouTube and posts launch notes to Slack.
-- Tools: Castos, Google Drive, YouTube, Slack
+- Tools: Castos, Google Drive, YouTube
 - Creator: Community submission
 - Proof level: Source verified: the original post exists and is by the named creator.
 - Prompt: not included
@@ -2675,7 +2675,7 @@ License and credit: Listings are public facts (name, creator, tools, category, s
 - URL: https://moneywithai.net/bots/evergreen-content-flywheel/
 - Category: Content and Marketing
 - Summary (Money With AI's words): Finds strong evergreen posts in FeedHive each week and queues them for reuse.
-- Tools: FeedHive, Notion, Slack
+- Tools: FeedHive, Notion
 - Creator: Community submission
 - Proof level: Source verified: the original post exists and is by the named creator.
 - Prompt: not included
@@ -3939,7 +3939,7 @@ License and credit: Listings are public facts (name, creator, tools, category, s
 - URL: https://moneywithai.net/bots/lead-enricher/
 - Category: Leads and Sales
 - Summary (Money With AI's words): Turns a sheet of LinkedIn profile URLs into emailable leads with verified addresses and a recent-post hook.
-- Tools: Weft, OneShot Agent, Google Sheets, Slack
+- Tools: Weft, OneShot Agent, Google Sheets
 - Creator: Nittarab
 - Proof level: Source verified: the original post exists and is by the named creator.
 - Prompt: not included
@@ -4235,7 +4235,7 @@ License and credit: Listings are public facts (name, creator, tools, category, s
 - URL: https://moneywithai.net/bots/linkedin-profile-audit/
 - Category: Leads and Sales
 - Summary (Money With AI's words): Compares your LinkedIn profile with your current work and drafts updates for your approval.
-- Tools: LinkedIn, Notion, Slack
+- Tools: LinkedIn, Notion
 - Creator: @ericzakariasson (https://x.com/ericzakariasson)
 - Original source: https://x.com/ericzakariasson/status/2087258914060664902
 - Proof level: Source verified: the original post exists and is by the named creator.
@@ -4469,7 +4469,7 @@ License and credit: Listings are public facts (name, creator, tools, category, s
 - URL: https://moneywithai.net/bots/marketing-context-collector/
 - Category: Content and Marketing
 - Summary (Money With AI's words): Builds a current marketing brief from Gmail, Slack, Notion, Analytics and HubSpot before you decide.
-- Tools: Gmail, Slack, Notion, Google Analytics, HubSpot, Google Ads
+- Tools: Gmail, Notion, Google Analytics, HubSpot, Google Ads
 - Creator: @codyschneider (https://x.com/codyschneider)
 - Original source: https://x.com/codyschneider/status/2089759262171967951
 - Proof level: Source verified: the original post exists and is by the named creator.
@@ -4819,7 +4819,7 @@ License and credit: Listings are public facts (name, creator, tools, category, s
 - URL: https://moneywithai.net/bots/multi-source-support-agent/
 - Category: Customer Support
 - Summary (Money With AI's words): A support agent that answers from several knowledge bases and escalates to a human when unsure.
-- Tools: n8n, Gmail, Ollama, Slack, Supabase, Wikipedia
+- Tools: n8n, Gmail, Ollama, Supabase, Wikipedia
 - Creator: Nev (https://n8n.io/creators/nene/)
 - Original source: https://n8n.io/workflows/19217/
 - Found via: https://n8n.io/workflows/
@@ -5768,7 +5768,7 @@ License and credit: Listings are public facts (name, creator, tools, category, s
 - URL: https://moneywithai.net/bots/property-report-and-outreach/
 - Category: Leads and Sales
 - Summary (Money With AI's words): Builds property research reports with Exa and PandaDoc and queues outreach in Instantly.
-- Tools: n8n, Google Sheets, Slack
+- Tools: n8n, Google Sheets
 - Creator: Devon Toh (https://n8n.io/creators/devontoh/)
 - Original source: https://n8n.io/workflows/14053/
 - Found via: https://n8n.io/workflows/
@@ -5893,7 +5893,7 @@ License and credit: Listings are public facts (name, creator, tools, category, s
 - URL: https://moneywithai.net/bots/quote-request-router/
 - Category: Client Services
 - Summary (Money With AI's words): Routes quote requests from a Tally form into Airtable, alerts Slack and emails the client.
-- Tools: n8n, Airtable, Gmail, Slack
+- Tools: n8n, Airtable, Gmail
 - Creator: Baptiste Fort (https://n8n.io/creators/baptistefort/)
 - Original source: https://n8n.io/workflows/5458/
 - Found via: https://n8n.io/workflows/
@@ -6038,7 +6038,7 @@ License and credit: Listings are public facts (name, creator, tools, category, s
 - URL: https://moneywithai.net/bots/release-to-social-campaign/
 - Category: Content and Marketing
 - Summary (Money With AI's words): Turns GitHub product releases into social campaigns in Postiz with approval in Slack.
-- Tools: GitHub, Postiz, Slack
+- Tools: GitHub, Postiz
 - Creator: Community submission
 - Proof level: Source verified: the original post exists and is by the named creator.
 - Prompt: not included
@@ -6926,7 +6926,7 @@ License and credit: Listings are public facts (name, creator, tools, category, s
 - URL: https://moneywithai.net/bots/shopify-whatsapp-support-agent/
 - Category: Customer Support
 - Summary (Money With AI's words): WhatsApp customer support for Shopify brands that answers order questions and escalates to Slack.
-- Tools: n8n, OpenAI, OpenRouter, Slack, WhatsApp
+- Tools: n8n, OpenAI, OpenRouter, WhatsApp
 - Creator: Ruthwik (https://n8n.io/creators/ruthwik/)
 - Original source: https://n8n.io/workflows/8323/
 - Found via: https://n8n.io/workflows/
@@ -7349,7 +7349,7 @@ License and credit: Listings are public facts (name, creator, tools, category, s
 - URL: https://moneywithai.net/bots/startup-qa-bot/
 - Category: Research and Ops
 - Summary (Money With AI's words): Tests each release of your product and files reproducible bug reports to GitHub and Slack before customers hit them.
-- Tools: GitHub, Slack
+- Tools: GitHub
 - Creator: Community submission
 - Proof level: Source verified: the original post exists and is by the named creator.
 - Prompt: not included
@@ -7479,7 +7479,7 @@ License and credit: Listings are public facts (name, creator, tools, category, s
 - URL: https://moneywithai.net/bots/support-queue-pass/
 - Category: Customer Support
 - Summary (Money With AI's words): Passes over the Zendesk queue hourly and drafts replies on the tickets it is confident about.
-- Tools: Zendesk, Slack
+- Tools: Zendesk
 - Creator: @ericzakariasson (https://x.com/ericzakariasson)
 - Original source: https://x.com/ericzakariasson/status/2087258964131979423
 - Proof level: Source verified: the original post exists and is by the named creator.
@@ -7933,7 +7933,7 @@ License and credit: Listings are public facts (name, creator, tools, category, s
 - URL: https://moneywithai.net/bots/trust-center-deal-desk/
 - Category: Leads and Sales
 - Summary (Money With AI's words): Handles security and trust-center requests from prospects with Comp AI and Slack so deals keep moving.
-- Tools: Comp AI, Slack
+- Tools: Comp AI
 - Creator: Community submission
 - Proof level: Source verified: the original post exists and is by the named creator.
 - Prompt: not included

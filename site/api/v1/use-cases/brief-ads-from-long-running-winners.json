@@ -41,8 +41,7 @@
       "role": "Watches competitor ads and posts new creatives and angles to Slack.",
       "creator": "daniel-ddtech",
       "tools": [
-        "Adlicio",
-        "Slack"
+        "Adlicio"
       ],
       "url": "https://moneywithai.net/bots/competitor-ad-watch/",
       "official_share_url": null
@@ -62,7 +61,6 @@
   "tools": [
     "Grok",
     "Adlicio",
-    "Slack",
     "MaxFusion"
   ],
   "diagram": {
@@ -93,8 +91,7 @@
         "name": "Competitor Ad Watch",
         "does": "Posts new competitor angles",
         "tools": [
-          "Adlicio",
-          "Slack"
+          "Adlicio"
         ]
       },
       {

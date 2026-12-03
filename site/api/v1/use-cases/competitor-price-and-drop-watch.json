@@ -54,8 +54,7 @@
       "role": "Posts new rival ads to Slack.",
       "creator": "daniel-ddtech",
       "tools": [
-        "Adlicio",
-        "Slack"
+        "Adlicio"
       ],
       "url": "https://moneywithai.net/bots/competitor-ad-watch/",
       "official_share_url": null
@@ -80,7 +79,6 @@
     "Amazon",
     "TikTok Shop",
     "Adlicio",
-    "Slack",
     "Shopify"
   ],
   "diagram": {
@@ -123,8 +121,7 @@
         "name": "Competitor Ad Watch",
         "does": "Watches ads",
         "tools": [
-          "Adlicio",
-          "Slack"
+          "Adlicio"
         ]
       },
       {

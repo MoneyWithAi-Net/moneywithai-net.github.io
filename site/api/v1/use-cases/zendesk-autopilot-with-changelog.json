@@ -29,8 +29,7 @@
       "role": "Drafts replies on tickets it is sure about.",
       "creator": "ericzakariasson",
       "tools": [
-        "Zendesk",
-        "Slack"
+        "Zendesk"
       ],
       "url": "https://moneywithai.net/bots/support-queue-pass/",
       "official_share_url": null
@@ -73,7 +72,6 @@
   ],
   "tools": [
     "Zendesk",
-    "Slack",
     "n8n",
     "OpenRouter",
     "Notion",
@@ -99,8 +97,7 @@
         "name": "Support Queue Pass",
         "does": "Drafts replies",
         "tools": [
-          "Zendesk",
-          "Slack"
+          "Zendesk"
         ]
       },
       {

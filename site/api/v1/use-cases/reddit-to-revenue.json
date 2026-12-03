@@ -51,8 +51,7 @@
       "role": "Queues buyer-intent posts with draft replies.",
       "creator": "alexandr-belogubov",
       "tools": [
-        "HotMention",
-        "Slack"
+        "HotMention"
       ],
       "url": "https://moneywithai.net/bots/buyer-intent-reply-queue/",
       "official_share_url": null
@@ -72,8 +71,7 @@
   "tools": [
     "Reddit",
     "Grok",
-    "HotMention",
-    "Slack"
+    "HotMention"
   ],
   "diagram": {
     "engine": "Grok Bot",
@@ -112,8 +110,7 @@
         "name": "Buyer Intent Reply Queue",
         "does": "Queues intent posts",
         "tools": [
-          "HotMention",
-          "Slack"
+          "HotMention"
         ]
       },
       {

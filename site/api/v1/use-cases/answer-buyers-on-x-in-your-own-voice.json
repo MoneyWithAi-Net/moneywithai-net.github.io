@@ -30,8 +30,7 @@
       "role": "Queues social posts that show buyer intent, with draft replies sent to Slack.",
       "creator": "alexandr-belogubov",
       "tools": [
-        "HotMention",
-        "Slack"
+        "HotMention"
       ],
       "url": "https://moneywithai.net/bots/buyer-intent-reply-queue/",
       "official_share_url": null
@@ -50,7 +49,6 @@
   ],
   "tools": [
     "HotMention",
-    "Slack",
     "X"
   ],
   "diagram": {
@@ -76,8 +74,7 @@
         "name": "Buyer Intent Reply Queue",
         "does": "Queues posts that show buying intent",
         "tools": [
-          "HotMention",
-          "Slack"
+          "HotMention"
         ]
       },
       {

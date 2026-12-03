@@ -6,8 +6,7 @@
   "sub_use_case": "Outbound prospecting",
   "summary": "Queues social posts that show buyer intent from HotMention, with draft replies sent to Slack.",
   "tools": [
-    "HotMention",
-    "Slack"
+    "HotMention"
   ],
   "creator": {
     "handle": "alexandr-belogubov",

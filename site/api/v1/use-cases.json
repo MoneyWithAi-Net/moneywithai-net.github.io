@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T09:32:21.000Z",
+  "generated_at": "2026-12-03T09:40:55.000Z",
   "api_version": "v1",
   "schema_revision": 2,
   "status_url": "https://moneywithai.net/api/v1/status.json",
@@ -295,8 +295,7 @@
           "creator": "ericzakariasson",
           "tools": [
             "LinkedIn",
-            "Notion",
-            "Slack"
+            "Notion"
           ],
           "url": "https://moneywithai.net/bots/linkedin-profile-audit/",
           "official_share_url": null
@@ -304,8 +303,7 @@
       ],
       "tools": [
         "LinkedIn",
-        "Notion",
-        "Slack"
+        "Notion"
       ],
       "diagram": {
         "engine": "Grok Bot",
@@ -327,8 +325,7 @@
             "does": "Aligns your profile with what you sell",
             "tools": [
               "LinkedIn",
-              "Notion",
-              "Slack"
+              "Notion"
             ]
           },
           {
@@ -3992,8 +3989,7 @@
           "tools": [
             "Weft",
             "OneShot Agent",
-            "Google Sheets",
-            "Slack"
+            "Google Sheets"
           ],
           "url": "https://moneywithai.net/bots/lead-enricher/",
           "official_share_url": null
@@ -4020,7 +4016,6 @@
         "Grok",
         "Weft",
         "OneShot Agent",
-        "Slack",
         "Gmail",
         "Google Calendar",
         "Google Maps"
@@ -4076,8 +4071,7 @@
             "tools": [
               "Weft",
               "OneShot Agent",
-              "Google Sheets",
-              "Slack"
+              "Google Sheets"
             ]
           },
           {
@@ -4692,8 +4686,7 @@
           "tools": [
             "Weft",
             "OneShot Agent",
-            "Google Sheets",
-            "Slack"
+            "Google Sheets"
           ],
           "url": "https://moneywithai.net/bots/lead-enricher/",
           "official_share_url": null
@@ -4728,7 +4721,6 @@
         "Weft",
         "OneShot Agent",
         "Google Sheets",
-        "Slack",
         "n8n",
         "OpenAI",
         "Gmail",
@@ -4765,8 +4757,7 @@
             "tools": [
               "Weft",
               "OneShot Agent",
-              "Google Sheets",
-              "Slack"
+              "Google Sheets"
             ]
           },
           {
@@ -6107,8 +6098,7 @@
           "tools": [
             "Weft",
             "OneShot Agent",
-            "Google Sheets",
-            "Slack"
+            "Google Sheets"
           ],
           "url": "https://moneywithai.net/bots/lead-enricher/",
           "official_share_url": null
@@ -6153,7 +6143,6 @@
         "Weft",
         "OneShot Agent",
         "Google Sheets",
-        "Slack",
         "n8n",
         "Gmail",
         "Google Calendar",
@@ -6180,8 +6169,7 @@
             "tools": [
               "Weft",
               "OneShot Agent",
-              "Google Sheets",
-              "Slack"
+              "Google Sheets"
             ]
           },
           {
@@ -6473,8 +6461,7 @@
           "role": "Queues buyer-intent posts with draft replies.",
           "creator": "alexandr-belogubov",
           "tools": [
-            "HotMention",
-            "Slack"
+            "HotMention"
           ],
           "url": "https://moneywithai.net/bots/buyer-intent-reply-queue/",
           "official_share_url": null
@@ -6494,8 +6481,7 @@
       "tools": [
         "Reddit",
         "Grok",
-        "HotMention",
-        "Slack"
+        "HotMention"
       ],
       "diagram": {
         "engine": "Grok Bot",
@@ -6534,8 +6520,7 @@
             "name": "Buyer Intent Reply Queue",
             "does": "Queues intent posts",
             "tools": [
-              "HotMention",
-              "Slack"
+              "HotMention"
             ]
           },
           {
@@ -6617,8 +6602,7 @@
           "role": "Handles trust-center and NDA requests.",
           "creator": "Community submission",
           "tools": [
-            "Comp AI",
-            "Slack"
+            "Comp AI"
           ],
           "url": "https://moneywithai.net/bots/trust-center-deal-desk/",
           "official_share_url": null
@@ -6661,7 +6645,6 @@
       ],
       "tools": [
         "Comp AI",
-        "Slack",
         "GitHub",
         "Glean",
         "Grok",
@@ -6691,8 +6674,7 @@
             "name": "Trust Center Deal Desk",
             "does": "Handles trust requests",
             "tools": [
-              "Comp AI",
-              "Slack"
+              "Comp AI"
             ]
           },
           {
@@ -7924,7 +7906,6 @@
           "creator": "codyschneider",
           "tools": [
             "Gmail",
-            "Slack",
             "Notion",
             "Google Analytics",
             "HubSpot",
@@ -7939,7 +7920,6 @@
         "Canva",
         "Google Drive",
         "Gmail",
-        "Slack",
         "Notion",
         "Google Analytics",
         "HubSpot",
@@ -8006,7 +7986,6 @@
             "does": "Builds the context brief",
             "tools": [
               "Gmail",
-              "Slack",
               "Notion",
               "Google Analytics",
               "HubSpot",
@@ -8644,8 +8623,7 @@
           "tools": [
             "Castos",
             "Google Drive",
-            "YouTube",
-            "Slack"
+            "YouTube"
           ],
           "url": "https://moneywithai.net/bots/episode-launch-crew/",
           "official_share_url": null
@@ -8692,7 +8670,6 @@
         "Castos",
         "Google Drive",
         "YouTube",
-        "Slack",
         "Grok",
         "X",
         "Squarespace"
@@ -8728,8 +8705,7 @@
             "tools": [
               "Castos",
               "Google Drive",
-              "YouTube",
-              "Slack"
+              "YouTube"
             ]
           },
           {
@@ -8855,8 +8831,7 @@
           "tools": [
             "Castos",
             "Google Drive",
-            "YouTube",
-            "Slack"
+            "YouTube"
           ],
           "url": "https://moneywithai.net/bots/episode-launch-crew/",
           "official_share_url": null
@@ -8877,8 +8852,7 @@
         "Grok",
         "Castos",
         "Google Drive",
-        "YouTube",
-        "Slack"
+        "YouTube"
       ],
       "diagram": {
         "engine": "Grok Bot",
@@ -8919,8 +8893,7 @@
             "tools": [
               "Castos",
               "Google Drive",
-              "YouTube",
-              "Slack"
+              "YouTube"
             ]
           },
           {
@@ -9967,8 +9940,7 @@
           "creator": "Community submission",
           "tools": [
             "GitHub",
-            "Postiz",
-            "Slack"
+            "Postiz"
           ],
           "url": "https://moneywithai.net/bots/release-to-social-campaign/",
           "official_share_url": null
@@ -10014,7 +9986,6 @@
       "tools": [
         "GitHub",
         "Postiz",
-        "Slack",
         "Grok",
         "PostNitro",
         "LinkedIn",
@@ -10042,8 +10013,7 @@
             "does": "Drafts social posts",
             "tools": [
               "GitHub",
-              "Postiz",
-              "Slack"
+              "Postiz"
             ]
           },
           {
@@ -10148,8 +10118,7 @@
           "creator": "Community submission",
           "tools": [
             "FeedHive",
-            "Notion",
-            "Slack"
+            "Notion"
           ],
           "url": "https://moneywithai.net/bots/evergreen-content-flywheel/",
           "official_share_url": null
@@ -10202,7 +10171,6 @@
       "tools": [
         "FeedHive",
         "Notion",
-        "Slack",
         "X",
         "Threads",
         "LinkedIn",
@@ -10236,8 +10204,7 @@
             "does": "Finds winners",
             "tools": [
               "FeedHive",
-              "Notion",
-              "Slack"
+              "Notion"
             ]
           },
           {
@@ -10869,8 +10836,7 @@
           "creator": "ericzakariasson",
           "tools": [
             "LinkedIn",
-            "Notion",
-            "Slack"
+            "Notion"
           ],
           "url": "https://moneywithai.net/bots/linkedin-profile-audit/",
           "official_share_url": null
@@ -10919,7 +10885,6 @@
       "tools": [
         "LinkedIn",
         "Notion",
-        "Slack",
         "n8n",
         "Gmail",
         "Google Sheets",
@@ -10948,8 +10913,7 @@
             "does": "Tunes the profile",
             "tools": [
               "LinkedIn",
-              "Notion",
-              "Slack"
+              "Notion"
             ]
           },
           {
@@ -11264,8 +11228,7 @@
           "tools": [
             "Google Analytics",
             "Meta Ads",
-            "LinkedIn",
-            "Slack"
+            "LinkedIn"
           ],
           "url": "https://moneywithai.net/bots/campaign-autopilot/",
           "official_share_url": null
@@ -11277,7 +11240,6 @@
           "creator": "codyschneider",
           "tools": [
             "Gmail",
-            "Slack",
             "Notion",
             "Google Analytics",
             "HubSpot",
@@ -11305,7 +11267,6 @@
         "Google Analytics",
         "Meta Ads",
         "LinkedIn",
-        "Slack",
         "Gmail",
         "Notion",
         "HubSpot",
@@ -11350,8 +11311,7 @@
             "tools": [
               "Google Analytics",
               "Meta Ads",
-              "LinkedIn",
-              "Slack"
+              "LinkedIn"
             ]
           },
           {
@@ -11361,7 +11321,6 @@
             "does": "Builds the brief",
             "tools": [
               "Gmail",
-              "Slack",
               "Notion",
               "Google Analytics",
               "HubSpot",
@@ -11796,8 +11755,7 @@
           "creator": "Yaron Been",
           "tools": [
             "n8n",
-            "OpenAI",
-            "Slack"
+            "OpenAI"
           ],
           "url": "https://moneywithai.net/bots/big-order-slack-alert/",
           "official_share_url": null
@@ -11811,7 +11769,6 @@
             "n8n",
             "OpenAI",
             "OpenRouter",
-            "Slack",
             "WhatsApp"
           ],
           "url": "https://moneywithai.net/bots/shopify-whatsapp-support-agent/",
@@ -11834,7 +11791,6 @@
         "Shopify",
         "n8n",
         "OpenAI",
-        "Slack",
         "OpenRouter",
         "WhatsApp",
         "Google Sheets"
@@ -11878,8 +11834,7 @@
             "does": "Flags big orders",
             "tools": [
               "n8n",
-              "OpenAI",
-              "Slack"
+              "OpenAI"
             ]
           },
           {
@@ -11891,7 +11846,6 @@
               "n8n",
               "OpenAI",
               "OpenRouter",
-              "Slack",
               "WhatsApp"
             ]
           },
@@ -12370,8 +12324,7 @@
           "role": "Posts new rival ads to Slack.",
           "creator": "daniel-ddtech",
           "tools": [
-            "Adlicio",
-            "Slack"
+            "Adlicio"
           ],
           "url": "https://moneywithai.net/bots/competitor-ad-watch/",
           "official_share_url": null
@@ -12396,7 +12349,6 @@
         "Amazon",
         "TikTok Shop",
         "Adlicio",
-        "Slack",
         "Shopify"
       ],
       "diagram": {
@@ -12439,8 +12391,7 @@
             "name": "Competitor Ad Watch",
             "does": "Watches ads",
             "tools": [
-              "Adlicio",
-              "Slack"
+              "Adlicio"
             ]
           },
           {
@@ -12904,8 +12855,7 @@
           "tools": [
             "n8n",
             "Airtable",
-            "Gmail",
-            "Slack"
+            "Gmail"
           ],
           "url": "https://moneywithai.net/bots/quote-request-router/",
           "official_share_url": null
@@ -12938,7 +12888,6 @@
         "n8n",
         "Airtable",
         "Gmail",
-        "Slack",
         "Shopify",
         "Tally"
       ],
@@ -12981,8 +12930,7 @@
             "tools": [
               "n8n",
               "Airtable",
-              "Gmail",
-              "Slack"
+              "Gmail"
             ]
           },
           {
@@ -13427,8 +13375,7 @@
           "creator": "Yaron Been",
           "tools": [
             "n8n",
-            "OpenAI",
-            "Slack"
+            "OpenAI"
           ],
           "url": "https://moneywithai.net/bots/big-order-slack-alert/",
           "official_share_url": null
@@ -13470,7 +13417,6 @@
       "tools": [
         "n8n",
         "OpenAI",
-        "Slack",
         "Grok",
         "Shopify",
         "Mailchimp"
@@ -13495,8 +13441,7 @@
             "does": "Flags VIP orders",
             "tools": [
               "n8n",
-              "OpenAI",
-              "Slack"
+              "OpenAI"
             ]
           },
           {
@@ -13610,8 +13555,7 @@
           "creator": "Yaron Been",
           "tools": [
             "n8n",
-            "OpenAI",
-            "Slack"
+            "OpenAI"
           ],
           "url": "https://moneywithai.net/bots/big-order-slack-alert/",
           "official_share_url": null
@@ -13644,7 +13588,6 @@
         "Shopify",
         "Telegram",
         "OpenAI",
-        "Slack",
         "Grok"
       ],
       "diagram": {
@@ -13678,8 +13621,7 @@
             "does": "Alerts big orders",
             "tools": [
               "n8n",
-              "OpenAI",
-              "Slack"
+              "OpenAI"
             ]
           },
           {
@@ -14580,8 +14522,7 @@
           "tools": [
             "n8n",
             "Airtable",
-            "Gmail",
-            "Slack"
+            "Gmail"
           ],
           "url": "https://moneywithai.net/bots/quote-request-router/",
           "official_share_url": null
@@ -14618,7 +14559,6 @@
         "Google Slides",
         "OpenAI",
         "Airtable",
-        "Slack",
         "Google Calendar"
       ],
       "diagram": {
@@ -14664,8 +14604,7 @@
             "tools": [
               "n8n",
               "Airtable",
-              "Gmail",
-              "Slack"
+              "Gmail"
             ]
           },
           {
@@ -15825,7 +15764,6 @@
           "role": "Mines their tools for repeat work.",
           "creator": "ericzakariasson",
           "tools": [
-            "Slack",
             "Notion",
             "GitHub",
             "Linear"
@@ -15869,7 +15807,6 @@
       ],
       "tools": [
         "Grok",
-        "Slack",
         "Notion",
         "GitHub",
         "Linear"
@@ -15902,7 +15839,6 @@
             "name": "Automation Scout",
             "does": "Mines tool history",
             "tools": [
-              "Slack",
               "Notion",
               "GitHub",
               "Linear"
@@ -16421,8 +16357,7 @@
           "tools": [
             "n8n",
             "Google Sheets",
-            "OpenAI",
-            "Slack"
+            "OpenAI"
           ],
           "url": "https://moneywithai.net/bots/contract-renewal-reminder/",
           "official_share_url": null
@@ -16434,8 +16369,7 @@
         "Google Drive",
         "Google Sheets",
         "OpenAI",
-        "OpenRouter",
-        "Slack"
+        "OpenRouter"
       ],
       "diagram": {
         "engine": "Grok Bot",
@@ -16492,8 +16426,7 @@
             "tools": [
               "n8n",
               "Google Sheets",
-              "OpenAI",
-              "Slack"
+              "OpenAI"
             ]
           },
           {
@@ -16773,8 +16706,7 @@
           "tools": [
             "n8n",
             "Google Sheets",
-            "OpenAI",
-            "Slack"
+            "OpenAI"
           ],
           "url": "https://moneywithai.net/bots/contract-renewal-reminder/",
           "official_share_url": null
@@ -16800,7 +16732,6 @@
         "Google Sheets",
         "n8n",
         "OpenAI",
-        "Slack",
         "Stripe",
         "Xero",
         "QuickBooks"
@@ -16854,8 +16785,7 @@
             "tools": [
               "n8n",
               "Google Sheets",
-              "OpenAI",
-              "Slack"
+              "OpenAI"
             ]
           },
           {
@@ -18130,8 +18060,7 @@
           "role": "Drafts replies on tickets it is sure about.",
           "creator": "ericzakariasson",
           "tools": [
-            "Zendesk",
-            "Slack"
+            "Zendesk"
           ],
           "url": "https://moneywithai.net/bots/support-queue-pass/",
           "official_share_url": null
@@ -18174,7 +18103,6 @@
       ],
       "tools": [
         "Zendesk",
-        "Slack",
         "n8n",
         "OpenRouter",
         "Notion",
@@ -18200,8 +18128,7 @@
             "name": "Support Queue Pass",
             "does": "Drafts replies",
             "tools": [
-              "Zendesk",
-              "Slack"
+              "Zendesk"
             ]
           },
           {
@@ -18668,7 +18595,6 @@
             "n8n",
             "Gmail",
             "Ollama",
-            "Slack",
             "Supabase",
             "Wikipedia"
           ],
@@ -18705,7 +18631,6 @@
         "WhatsApp",
         "Gmail",
         "Ollama",
-        "Slack",
         "Supabase",
         "Wikipedia",
         "Plain"
@@ -18744,7 +18669,6 @@
               "n8n",
               "Gmail",
               "Ollama",
-              "Slack",
               "Supabase",
               "Wikipedia"
             ]
@@ -19555,8 +19479,7 @@
           "role": "Alerts on page changes.",
           "creator": "Community submission",
           "tools": [
-            "ScreenshotOne",
-            "Slack"
+            "ScreenshotOne"
           ],
           "url": "https://moneywithai.net/bots/competitor-website-watch/",
           "official_share_url": null
@@ -19567,8 +19490,7 @@
           "role": "Logs new ads.",
           "creator": "daniel-ddtech",
           "tools": [
-            "Adlicio",
-            "Slack"
+            "Adlicio"
           ],
           "url": "https://moneywithai.net/bots/competitor-ad-watch/",
           "official_share_url": null
@@ -19599,7 +19521,6 @@
       "tools": [
         "Treg",
         "ScreenshotOne",
-        "Slack",
         "Adlicio",
         "TranscriptAPI",
         "Grok",
@@ -19633,8 +19554,7 @@
             "name": "Competitor Website Watch",
             "does": "Watches sites",
             "tools": [
-              "ScreenshotOne",
-              "Slack"
+              "ScreenshotOne"
             ]
           },
           {
@@ -19643,8 +19563,7 @@
             "name": "Competitor Ad Watch",
             "does": "Watches ads",
             "tools": [
-              "Adlicio",
-              "Slack"
+              "Adlicio"
             ]
           },
           {
@@ -21006,8 +20925,7 @@
           "role": "Tests each release.",
           "creator": "Community submission",
           "tools": [
-            "GitHub",
-            "Slack"
+            "GitHub"
           ],
           "url": "https://moneywithai.net/bots/startup-qa-bot/",
           "official_share_url": null
@@ -21064,7 +20982,6 @@
       ],
       "tools": [
         "GitHub",
-        "Slack",
         "Grok",
         "Ferndesk",
         "Axiom",
@@ -21092,8 +21009,7 @@
             "name": "Startup QA Bot",
             "does": "Tests releases",
             "tools": [
-              "GitHub",
-              "Slack"
+              "GitHub"
             ]
           },
           {
@@ -26991,8 +26907,7 @@
           "tools": [
             "n8n",
             "Google Sheets",
-            "OpenAI",
-            "Slack"
+            "OpenAI"
           ],
           "url": "https://moneywithai.net/bots/contract-renewal-reminder/",
           "official_share_url": null
@@ -27013,7 +26928,6 @@
         "n8n",
         "Google Sheets",
         "OpenAI",
-        "Slack",
         "Grok"
       ],
       "diagram": {
@@ -27046,8 +26960,7 @@
             "tools": [
               "n8n",
               "Google Sheets",
-              "OpenAI",
-              "Slack"
+              "OpenAI"
             ]
           },
           {
@@ -31244,8 +31157,7 @@
           "tools": [
             "n8n",
             "Google Sheets",
-            "OpenAI",
-            "Slack"
+            "OpenAI"
           ],
           "url": "https://moneywithai.net/bots/contract-renewal-reminder/",
           "official_share_url": null
@@ -31255,8 +31167,7 @@
         "Grok",
         "n8n",
         "Google Sheets",
-        "OpenAI",
-        "Slack"
+        "OpenAI"
       ],
       "diagram": {
         "engine": "Grok Bot",
@@ -31297,8 +31208,7 @@
             "tools": [
               "n8n",
               "Google Sheets",
-              "OpenAI",
-              "Slack"
+              "OpenAI"
             ]
           },
           {
@@ -31382,8 +31292,7 @@
           "role": "Watches competitor ads and posts new creatives and angles to Slack.",
           "creator": "daniel-ddtech",
           "tools": [
-            "Adlicio",
-            "Slack"
+            "Adlicio"
           ],
           "url": "https://moneywithai.net/bots/competitor-ad-watch/",
           "official_share_url": null
@@ -31403,7 +31312,6 @@
       "tools": [
         "Grok",
         "Adlicio",
-        "Slack",
         "MaxFusion"
       ],
       "diagram": {
@@ -31434,8 +31342,7 @@
             "name": "Competitor Ad Watch",
             "does": "Posts new competitor angles",
             "tools": [
-              "Adlicio",
-              "Slack"
+              "Adlicio"
             ]
           },
           {
@@ -32421,8 +32328,7 @@
           "role": "Queues social posts that show buyer intent, with draft replies sent to Slack.",
           "creator": "alexandr-belogubov",
           "tools": [
-            "HotMention",
-            "Slack"
+            "HotMention"
           ],
           "url": "https://moneywithai.net/bots/buyer-intent-reply-queue/",
           "official_share_url": null
@@ -32441,7 +32347,6 @@
       ],
       "tools": [
         "HotMention",
-        "Slack",
         "X"
       ],
       "diagram": {
@@ -32467,8 +32372,7 @@
             "name": "Buyer Intent Reply Queue",
             "does": "Queues posts that show buying intent",
             "tools": [
-              "HotMention",
-              "Slack"
+              "HotMention"
             ]
           },
           {
@@ -33067,8 +32971,7 @@
           "tools": [
             "n8n",
             "Google Sheets",
-            "OpenAI",
-            "Slack"
+            "OpenAI"
           ],
           "url": "https://moneywithai.net/bots/contract-renewal-reminder/",
           "official_share_url": null
@@ -33089,7 +32992,6 @@
         "n8n",
         "Google Sheets",
         "OpenAI",
-        "Slack",
         "Grok"
       ],
       "diagram": {
@@ -33113,8 +33015,7 @@
             "tools": [
               "n8n",
               "Google Sheets",
-              "OpenAI",
-              "Slack"
+              "OpenAI"
             ]
           },
           {
@@ -33684,8 +33585,7 @@
           "creator": "Yaron Been",
           "tools": [
             "n8n",
-            "OpenAI",
-            "Slack"
+            "OpenAI"
           ],
           "url": "https://moneywithai.net/bots/big-order-slack-alert/",
           "official_share_url": null
@@ -33706,7 +33606,6 @@
       "tools": [
         "n8n",
         "OpenAI",
-        "Slack",
         "Shopify"
       ],
       "diagram": {
@@ -33725,8 +33624,7 @@
             "does": "Posts an alert to your team for large orders",
             "tools": [
               "n8n",
-              "OpenAI",
-              "Slack"
+              "OpenAI"
             ]
           },
           {

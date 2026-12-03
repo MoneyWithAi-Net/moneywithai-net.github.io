@@ -30,8 +30,7 @@
       "creator": "Yaron Been",
       "tools": [
         "n8n",
-        "OpenAI",
-        "Slack"
+        "OpenAI"
       ],
       "url": "https://moneywithai.net/bots/big-order-slack-alert/",
       "official_share_url": null
@@ -52,7 +51,6 @@
   "tools": [
     "n8n",
     "OpenAI",
-    "Slack",
     "Shopify"
   ],
   "diagram": {
@@ -71,8 +69,7 @@
         "does": "Posts an alert to your team for large orders",
         "tools": [
           "n8n",
-          "OpenAI",
-          "Slack"
+          "OpenAI"
         ]
       },
       {

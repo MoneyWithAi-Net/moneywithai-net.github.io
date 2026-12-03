@@ -7,8 +7,7 @@
     "sub_use_case": "Support triage",
     "summary": "Passes over the Zendesk queue hourly and drafts replies on the tickets it is confident about.",
     "tools": [
-      "Zendesk",
-      "Slack"
+      "Zendesk"
     ],
     "creator": {
       "handle": "ericzakariasson",

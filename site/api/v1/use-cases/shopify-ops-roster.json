@@ -53,8 +53,7 @@
       "creator": "Yaron Been",
       "tools": [
         "n8n",
-        "OpenAI",
-        "Slack"
+        "OpenAI"
       ],
       "url": "https://moneywithai.net/bots/big-order-slack-alert/",
       "official_share_url": null
@@ -68,7 +67,6 @@
         "n8n",
         "OpenAI",
         "OpenRouter",
-        "Slack",
         "WhatsApp"
       ],
       "url": "https://moneywithai.net/bots/shopify-whatsapp-support-agent/",
@@ -91,7 +89,6 @@
     "Shopify",
     "n8n",
     "OpenAI",
-    "Slack",
     "OpenRouter",
     "WhatsApp",
     "Google Sheets"
@@ -135,8 +132,7 @@
         "does": "Flags big orders",
         "tools": [
           "n8n",
-          "OpenAI",
-          "Slack"
+          "OpenAI"
         ]
       },
       {
@@ -148,7 +144,6 @@
           "n8n",
           "OpenAI",
           "OpenRouter",
-          "Slack",
           "WhatsApp"
         ]
       },

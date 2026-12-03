@@ -8,8 +8,7 @@
     "summary": "Sends a Slack alert with an AI summary whenever a big Shopify order comes in.",
     "tools": [
       "n8n",
-      "OpenAI",
-      "Slack"
+      "OpenAI"
     ],
     "creator": {
       "handle": "Yaron Been",

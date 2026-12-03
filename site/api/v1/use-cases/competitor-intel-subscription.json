@@ -40,8 +40,7 @@
       "role": "Alerts on page changes.",
       "creator": "Community submission",
       "tools": [
-        "ScreenshotOne",
-        "Slack"
+        "ScreenshotOne"
       ],
       "url": "https://moneywithai.net/bots/competitor-website-watch/",
       "official_share_url": null
@@ -52,8 +51,7 @@
       "role": "Logs new ads.",
       "creator": "daniel-ddtech",
       "tools": [
-        "Adlicio",
-        "Slack"
+        "Adlicio"
       ],
       "url": "https://moneywithai.net/bots/competitor-ad-watch/",
       "official_share_url": null
@@ -84,7 +82,6 @@
   "tools": [
     "Treg",
     "ScreenshotOne",
-    "Slack",
     "Adlicio",
     "TranscriptAPI",
     "Grok",
@@ -118,8 +115,7 @@
         "name": "Competitor Website Watch",
         "does": "Watches sites",
         "tools": [
-          "ScreenshotOne",
-          "Slack"
+          "ScreenshotOne"
         ]
       },
       {
@@ -128,8 +124,7 @@
         "name": "Competitor Ad Watch",
         "does": "Watches ads",
         "tools": [
-          "Adlicio",
-          "Slack"
+          "Adlicio"
         ]
       },
       {
