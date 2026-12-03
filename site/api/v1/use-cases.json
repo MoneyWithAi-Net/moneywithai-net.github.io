@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T08:18:50.000Z",
+  "generated_at": "2026-12-03T08:40:01.000Z",
   "api_version": "v1",
   "schema_revision": 2,
   "status_url": "https://moneywithai.net/api/v1/status.json",
@@ -1714,8 +1714,7 @@
           "creator": "Steph_Pierson",
           "tools": [
             "Amazon",
-            "TikTok Shop",
-            "Slack"
+            "TikTok Shop"
           ],
           "url": "https://moneywithai.net/bots/drop-radar/",
           "official_share_url": "https://x.ai/bot/KYM0C9BcyfXEP9uIyxlmE"
@@ -1735,7 +1734,6 @@
       "tools": [
         "Amazon",
         "TikTok Shop",
-        "Slack",
         "Grok"
       ],
       "diagram": {
@@ -1758,8 +1756,7 @@
             "does": "Alerts only on new product drops",
             "tools": [
               "Amazon",
-              "TikTok Shop",
-              "Slack"
+              "TikTok Shop"
             ]
           },
           {
@@ -12382,8 +12379,7 @@
           "creator": "Steph_Pierson",
           "tools": [
             "Amazon",
-            "TikTok Shop",
-            "Slack"
+            "TikTok Shop"
           ],
           "url": "https://moneywithai.net/bots/drop-radar/",
           "official_share_url": "https://x.ai/bot/KYM0C9BcyfXEP9uIyxlmE"
@@ -12419,8 +12415,8 @@
         "Google Sheets",
         "Amazon",
         "TikTok Shop",
-        "Slack",
         "Adlicio",
+        "Slack",
         "Shopify"
       ],
       "diagram": {
@@ -12454,8 +12450,7 @@
             "does": "Watches drops",
             "tools": [
               "Amazon",
-              "TikTok Shop",
-              "Slack"
+              "TikTok Shop"
             ]
           },
           {

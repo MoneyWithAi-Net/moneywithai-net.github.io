@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T08:18:50.000Z",
+  "generated_at": "2026-12-03T08:40:01.000Z",
   "api_version": "v1",
   "schema_revision": 2,
   "status_url": "https://moneywithai.net/api/v1/status.json",
@@ -1863,7 +1863,7 @@
       "found_via": null,
       "prompt_included": false,
       "proof_level": "source_verified",
-      "last_checked": "2026-11-23",
+      "last_checked": "2026-12-03",
       "url": "https://moneywithai.net/bots/chief-of-agents/",
       "json_url": "https://moneywithai.net/api/v1/bots/chief-of-agents.json",
       "use_cases": [],
@@ -11604,7 +11604,7 @@
       "found_via": "https://x.ai/bot/VHMdjIGjGpgDSJR7dW6Gz",
       "prompt_included": false,
       "proof_level": "source_verified",
-      "last_checked": "2026-10-31",
+      "last_checked": "2026-12-03",
       "url": "https://moneywithai.net/bots/figma-bro/",
       "json_url": "https://moneywithai.net/api/v1/bots/figma-bro.json",
       "use_cases": [],
@@ -28388,8 +28388,7 @@
       "summary": "Watches competitor brands on Amazon, their sites and TikTok Shop, and alerts you only when something new drops.",
       "tools": [
         "Amazon",
-        "TikTok Shop",
-        "Slack"
+        "TikTok Shop"
       ],
       "creator": {
         "handle": "Steph_Pierson",
@@ -28404,7 +28403,7 @@
       "found_via": null,
       "prompt_included": false,
       "proof_level": "source_verified",
-      "last_checked": "2026-10-24",
+      "last_checked": "2026-12-03",
       "url": "https://moneywithai.net/bots/drop-radar/",
       "json_url": "https://moneywithai.net/api/v1/bots/drop-radar.json",
       "use_cases": [
