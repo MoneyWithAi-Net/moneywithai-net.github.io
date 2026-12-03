@@ -4,12 +4,12 @@
   "name": "Maps Lead List Builder",
   "category": "Leads and Sales",
   "sub_use_case": "Local SEO prospect lists",
-  "summary": "Pulls local businesses from Google Maps for a niche and city, then cleans and stores them in Google Sheets.",
+  "summary": "Pulls local businesses from map listings for a niche and city, then cleans and stores them in a spreadsheet.",
   "tools": [
-    "n8n",
-    "Google Sheets",
-    "OpenAI",
-    "SerpApi"
+    "Workflow tool",
+    "Spreadsheet",
+    "AI model",
+    "Search API"
   ],
   "creator": {
     "handle": "Dr. Firas",

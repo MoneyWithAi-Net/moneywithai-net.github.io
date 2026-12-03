@@ -920,8 +920,8 @@ License and credit: Listings are public facts (name, creator, tools, category, s
 
 - URL: https://moneywithai.net/bots/chat-to-apollo-lead-finder/
 - Category: Leads and Sales
-- Summary (Money With AI's words): Finds leads in Apollo from a chat request, enriches them and saves them to a database.
-- Tools: n8n, OpenAI, Postgres, Supabase, Telegram
+- Summary (Money With AI's words): Finds leads from a chat request, enriches them and saves them to a database.
+- Tools: Workflow tool, AI model, Database, Chat app
 - Creator: Paul (https://n8n.io/creators/diagopl/)
 - Original source: https://n8n.io/workflows/5611/
 - Found via: https://n8n.io/workflows/
@@ -932,8 +932,8 @@ License and credit: Listings are public facts (name, creator, tools, category, s
 
 - URL: https://moneywithai.net/bots/chat-voice-and-phone-agent/
 - Category: Customer Support
-- Summary (Money With AI's words): A chat, voice and phone agent built on Voiceflow that answers from your documents and books on Google Calendar.
-- Tools: n8n, Google Calendar, Google Drive, OpenAI, Qdrant
+- Summary (Money With AI's words): A chat, voice and phone agent built on a no-code agent builder that answers from your documents and books on your calendar.
+- Tools: Workflow tool, Calendar, File storage, AI model, Search index
 - Creator: Davide Boizza (https://n8n.io/creators/n3witalia/)
 - Original source: https://n8n.io/workflows/3657/
 - Found via: https://n8n.io/workflows/
@@ -1366,7 +1366,7 @@ License and credit: Listings are public facts (name, creator, tools, category, s
 - URL: https://moneywithai.net/bots/competitor-price-alert/
 - Category: E-Commerce
 - Summary (Money With AI's words): Monitors competitor product prices with Bright Data and emails you when they change.
-- Tools: n8n, Gmail, Google Sheets
+- Tools: n8n, Email, Google Sheets
 - Creator: Yaron Been (https://n8n.io/creators/yaron-nofluff/)
 - Original source: https://n8n.io/workflows/5219/
 - Found via: https://n8n.io/workflows/
@@ -2272,7 +2272,7 @@ License and credit: Listings are public facts (name, creator, tools, category, s
 - URL: https://moneywithai.net/bots/docs-powered-ticket-answerer/
 - Category: Customer Support
 - Summary (Money With AI's words): Answers Zendesk tickets from your Mintlify documentation and leaves the rest for agents.
-- Tools: n8n, OpenRouter
+- Tools: n8n, AI model
 - Creator: Alex Gurinovich (https://n8n.io/creators/alexg/)
 - Original source: https://n8n.io/workflows/5046/
 - Found via: https://n8n.io/workflows/
@@ -3793,7 +3793,7 @@ License and credit: Listings are public facts (name, creator, tools, category, s
 - URL: https://moneywithai.net/bots/invoice-ocr-checker/
 - Category: Finance
 - Summary (Money With AI's words): Reads invoice PDFs with OCR, checks the fields and logs validated invoices to Google Sheets.
-- Tools: n8n, Google Sheets, OpenRouter
+- Tools: n8n, Google Sheets, AI model
 - Creator: Dhrumil Patel (https://n8n.io/creators/itechdp/)
 - Original source: https://n8n.io/workflows/4247/
 - Found via: https://n8n.io/workflows/
@@ -3817,7 +3817,7 @@ License and credit: Listings are public facts (name, creator, tools, category, s
 - URL: https://moneywithai.net/bots/job-to-shortlist-recruiter/
 - Category: Research and Ops
 - Summary (Money With AI's words): Turns a job description into a candidate shortlist from Apollo, scored and stored in Airtable.
-- Tools: n8n, Airtable, Claude, OpenAI
+- Tools: n8n, Airtable, AI model, OpenAI
 - Creator: Fabian Herhold (https://n8n.io/creators/fabianherh/)
 - Original source: https://n8n.io/workflows/8292/
 - Found via: https://n8n.io/workflows/
@@ -4174,7 +4174,7 @@ License and credit: Listings are public facts (name, creator, tools, category, s
 - URL: https://moneywithai.net/bots/linkedin-lead-enricher/
 - Category: Leads and Sales
 - Summary (Money With AI's words): Enriches LinkedIn leads and writes a personalised opener for each, stored in Google Sheets.
-- Tools: n8n, Google Sheets, OpenAI
+- Tools: n8n, Google Sheets, AI model
 - Creator: Krupal Patel (https://n8n.io/creators/krupalpatel/)
 - Original source: https://n8n.io/workflows/4685/
 - Found via: https://n8n.io/workflows/
@@ -4197,8 +4197,8 @@ License and credit: Listings are public facts (name, creator, tools, category, s
 
 - URL: https://moneywithai.net/bots/linkedin-lead-scorer/
 - Category: Leads and Sales
-- Summary (Money With AI's words): Scores LinkedIn leads against your criteria and drafts tailored first messages, tracked in Google Sheets.
-- Tools: n8n, Google Sheets, OpenAI
+- Summary (Money With AI's words): Scores leads from a professional network against your criteria and drafts tailored first messages, tracked in a spreadsheet.
+- Tools: Workflow tool, Spreadsheet, AI model
 - Creator: Andrey (https://n8n.io/creators/kulia/)
 - Original source: https://n8n.io/workflows/3490/
 - Found via: https://n8n.io/workflows/
@@ -4270,7 +4270,7 @@ License and credit: Listings are public facts (name, creator, tools, category, s
 - URL: https://moneywithai.net/bots/listing-video-maker/
 - Category: Content and Marketing
 - Summary (Money With AI's words): Creates real estate listing videos from Airtable records and emails them to the agent.
-- Tools: n8n, Airtable, Gmail, OpenAI
+- Tools: n8n, Airtable, Email, OpenAI
 - Creator: Orshot (https://n8n.io/creators/orshot/)
 - Original source: https://n8n.io/workflows/20306/
 - Found via: https://n8n.io/workflows/
@@ -4405,8 +4405,8 @@ License and credit: Listings are public facts (name, creator, tools, category, s
 
 - URL: https://moneywithai.net/bots/maps-lead-list-builder/
 - Category: Leads and Sales
-- Summary (Money With AI's words): Pulls local businesses from Google Maps for a niche and city, then cleans and stores them in Google Sheets.
-- Tools: n8n, Google Sheets, OpenAI, SerpApi
+- Summary (Money With AI's words): Pulls local businesses from map listings for a niche and city, then cleans and stores them in a spreadsheet.
+- Tools: Workflow tool, Spreadsheet, AI model, Search API
 - Creator: Dr. Firas (https://n8n.io/creators/drfiras/)
 - Original source: https://n8n.io/workflows/3443/
 - Found via: https://n8n.io/workflows/
@@ -6223,7 +6223,7 @@ License and credit: Listings are public facts (name, creator, tools, category, s
 - URL: https://moneywithai.net/bots/restaurant-order-chatbot/
 - Category: E-Commerce
 - Summary (Money With AI's words): A restaurant ordering chatbot that turns chat orders into structured tickets for your point-of-sale.
-- Tools: n8n, Google Sheets, OpenAI
+- Tools: Workflow tool, Spreadsheet, AI model
 - Creator: Kumar Shivam (https://n8n.io/creators/shivam840708/)
 - Original source: https://n8n.io/workflows/3942/
 - Found via: https://n8n.io/workflows/
@@ -6913,7 +6913,7 @@ License and credit: Listings are public facts (name, creator, tools, category, s
 - URL: https://moneywithai.net/bots/shopify-product-image-maker/
 - Category: E-Commerce
 - Summary (Money With AI's words): Generates product images for Shopify listings with an AI agent.
-- Tools: n8n, Claude, Shopify
+- Tools: n8n, AI model, Shopify
 - Creator: deAPI Team (https://n8n.io/creators/deapi/)
 - Original source: https://n8n.io/workflows/13704/
 - Found via: https://n8n.io/workflows/
@@ -7109,7 +7109,7 @@ License and credit: Listings are public facts (name, creator, tools, category, s
 - URL: https://moneywithai.net/bots/sms-property-lead-qualifier/
 - Category: Leads and Sales
 - Summary (Money With AI's words): Qualifies real estate leads over SMS with Twilio and records the answers in Google Sheets.
-- Tools: n8n, Google Sheets, OpenAI, Postgres, Twilio
+- Tools: n8n, Google Sheets, AI model, Postgres, Twilio
 - Creator: Robert Breen (https://n8n.io/creators/rbreen/)
 - Original source: https://n8n.io/workflows/6332/
 - Found via: https://n8n.io/workflows/
@@ -8281,8 +8281,8 @@ License and credit: Listings are public facts (name, creator, tools, category, s
 
 - URL: https://moneywithai.net/bots/whatsapp-docs-answer-bot/
 - Category: Customer Support
-- Summary (Money With AI's words): A WhatsApp chatbot that answers from your own Google Drive documents for a business help line.
-- Tools: n8n, Google Drive, OpenAI, Qdrant, WhatsApp
+- Summary (Money With AI's words): A messaging chatbot that answers from your own documents for a business help line.
+- Tools: Workflow tool, File storage, AI model, Search index, Messaging app
 - Creator: Davide Boizza (https://n8n.io/creators/n3witalia/)
 - Original source: https://n8n.io/workflows/2845/
 - Found via: https://n8n.io/workflows/
@@ -8293,8 +8293,8 @@ License and credit: Listings are public facts (name, creator, tools, category, s
 
 - URL: https://moneywithai.net/bots/whatsapp-help-desk-assistant/
 - Category: Customer Support
-- Summary (Money With AI's words): A WhatsApp support assistant for any small business that answers common questions with memory of each chat.
-- Tools: n8n, OpenAI, WhatsApp
+- Summary (Money With AI's words): A messaging support assistant for any small business that answers common questions with memory of each chat.
+- Tools: Workflow tool, AI model, Messaging app
 - Creator: Matt F. (https://n8n.io/creators/lemolex/)
 - Original source: https://n8n.io/workflows/3859/
 - Found via: https://n8n.io/workflows/
@@ -8596,7 +8596,7 @@ License and credit: Listings are public facts (name, creator, tools, category, s
 - URL: https://moneywithai.net/bots/x-posting-advisor/
 - Category: Content and Marketing
 - Summary (Money With AI's words): Advises when to post, quote or wait on X using public ranking signals and your own account metrics.
-- Tools: X, X API
+- Tools: X
 - Creator: @mattyp (https://x.com/mattyp)
 - Original source: https://x.com/mattyp/status/2094833468400447618
 - Proof level: Source verified: the original post exists and is by the named creator.

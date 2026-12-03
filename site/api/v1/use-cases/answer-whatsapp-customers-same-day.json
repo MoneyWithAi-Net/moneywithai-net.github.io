@@ -44,9 +44,9 @@
       "role": "Answers common questions with memory of each customer chat.",
       "creator": "Matt F.",
       "tools": [
-        "n8n",
-        "OpenAI",
-        "WhatsApp"
+        "Workflow tool",
+        "AI model",
+        "Messaging app"
       ],
       "url": "https://moneywithai.net/bots/whatsapp-help-desk-assistant/",
       "official_share_url": null
@@ -71,8 +71,10 @@
     "Grok",
     "GitHub",
     "Google Drive",
+    "Workflow tool",
+    "AI model",
+    "Messaging app",
     "n8n",
-    "OpenAI",
     "Google Sheets",
     "Google Translate"
   ],
@@ -107,9 +109,9 @@
         "name": "WhatsApp Help Desk Assistant",
         "does": "Answers common questions",
         "tools": [
-          "n8n",
-          "OpenAI",
-          "WhatsApp"
+          "Workflow tool",
+          "AI model",
+          "Messaging app"
         ]
       },
       {

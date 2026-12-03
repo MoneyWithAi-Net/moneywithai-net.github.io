@@ -1,7 +1,7 @@
 {
   "name": "Money With AI",
   "url": "https://moneywithai.net",
-  "generated_at": "2026-12-03T10:30:52.000Z",
+  "generated_at": "2026-12-03T10:54:16.000Z",
   "count": 720,
   "license_note": "Listings are public facts (name, creator, tools, category, source link) with credit to each creator. Summaries are written by Money With AI. Creator prompts are not included unless the creator opted in. Quote freely with a link back to the listing and the original source. Site code: MIT License; the full notice is at https://moneywithai.net/LICENSE.txt.",
   "attribution": "Credit the bot creator (creator.handle, creator.url) and link the original source (source_url) plus our listing page (url). Summaries are ours; no prompt text is included.",
@@ -2612,13 +2612,12 @@
       "name": "Chat to Apollo Lead Finder",
       "category": "Leads and Sales",
       "sub_use_case": "Outbound prospecting",
-      "summary": "Finds leads in Apollo from a chat request, enriches them and saves them to a database.",
+      "summary": "Finds leads from a chat request, enriches them and saves them to a database.",
       "tools": [
-        "n8n",
-        "OpenAI",
-        "Postgres",
-        "Supabase",
-        "Telegram"
+        "Workflow tool",
+        "AI model",
+        "Database",
+        "Chat app"
       ],
       "creator": {
         "handle": "Paul",
@@ -2650,13 +2649,13 @@
       "name": "Chat Voice and Phone Agent",
       "category": "Customer Support",
       "sub_use_case": "Phone answering",
-      "summary": "A chat, voice and phone agent built on Voiceflow that answers from your documents and books on Google Calendar.",
+      "summary": "A chat, voice and phone agent built on a no-code agent builder that answers from your documents and books on your calendar.",
       "tools": [
-        "n8n",
-        "Google Calendar",
-        "Google Drive",
-        "OpenAI",
-        "Qdrant"
+        "Workflow tool",
+        "Calendar",
+        "File storage",
+        "AI model",
+        "Search index"
       ],
       "creator": {
         "handle": "Davide Boizza",
@@ -3858,7 +3857,7 @@
       "summary": "Monitors competitor product prices with Bright Data and emails you when they change.",
       "tools": [
         "n8n",
-        "Gmail",
+        "Email",
         "Google Sheets"
       ],
       "creator": {
@@ -6402,7 +6401,7 @@
       "summary": "Answers Zendesk tickets from your Mintlify documentation and leaves the rest for agents.",
       "tools": [
         "n8n",
-        "OpenRouter"
+        "AI model"
       ],
       "creator": {
         "handle": "Alex Gurinovich",
@@ -10649,7 +10648,7 @@
       "tools": [
         "n8n",
         "Google Sheets",
-        "OpenRouter"
+        "AI model"
       ],
       "creator": {
         "handle": "Dhrumil Patel",
@@ -10719,7 +10718,7 @@
       "tools": [
         "n8n",
         "Airtable",
-        "Claude",
+        "AI model",
         "OpenAI"
       ],
       "creator": {
@@ -11726,7 +11725,7 @@
       "tools": [
         "n8n",
         "Google Sheets",
-        "OpenAI"
+        "AI model"
       ],
       "creator": {
         "handle": "Krupal Patel",
@@ -11793,11 +11792,11 @@
       "name": "LinkedIn Lead Scorer",
       "category": "Leads and Sales",
       "sub_use_case": "LinkedIn funnels",
-      "summary": "Scores LinkedIn leads against your criteria and drafts tailored first messages, tracked in Google Sheets.",
+      "summary": "Scores leads from a professional network against your criteria and drafts tailored first messages, tracked in a spreadsheet.",
       "tools": [
-        "n8n",
-        "Google Sheets",
-        "OpenAI"
+        "Workflow tool",
+        "Spreadsheet",
+        "AI model"
       ],
       "creator": {
         "handle": "Andrey",
@@ -12008,7 +12007,7 @@
       "tools": [
         "n8n",
         "Airtable",
-        "Gmail",
+        "Email",
         "OpenAI"
       ],
       "creator": {
@@ -12382,12 +12381,12 @@
       "name": "Maps Lead List Builder",
       "category": "Leads and Sales",
       "sub_use_case": "Local SEO prospect lists",
-      "summary": "Pulls local businesses from Google Maps for a niche and city, then cleans and stores them in Google Sheets.",
+      "summary": "Pulls local businesses from map listings for a niche and city, then cleans and stores them in a spreadsheet.",
       "tools": [
-        "n8n",
-        "Google Sheets",
-        "OpenAI",
-        "SerpApi"
+        "Workflow tool",
+        "Spreadsheet",
+        "AI model",
+        "Search API"
       ],
       "creator": {
         "handle": "Dr. Firas",
@@ -17506,9 +17505,9 @@
       "sub_use_case": "Store operations",
       "summary": "A restaurant ordering chatbot that turns chat orders into structured tickets for your point-of-sale.",
       "tools": [
-        "n8n",
-        "Google Sheets",
-        "OpenAI"
+        "Workflow tool",
+        "Spreadsheet",
+        "AI model"
       ],
       "creator": {
         "handle": "Kumar Shivam",
@@ -19482,7 +19481,7 @@
       "summary": "Generates product images for Shopify listings with an AI agent.",
       "tools": [
         "n8n",
-        "Claude",
+        "AI model",
         "Shopify"
       ],
       "creator": {
@@ -20035,7 +20034,7 @@
       "tools": [
         "n8n",
         "Google Sheets",
-        "OpenAI",
+        "AI model",
         "Postgres",
         "Twilio"
       ],
@@ -23393,13 +23392,13 @@
       "name": "WhatsApp Docs Answer Bot",
       "category": "Customer Support",
       "sub_use_case": "Chat and messaging support",
-      "summary": "A WhatsApp chatbot that answers from your own Google Drive documents for a business help line.",
+      "summary": "A messaging chatbot that answers from your own documents for a business help line.",
       "tools": [
-        "n8n",
-        "Google Drive",
-        "OpenAI",
-        "Qdrant",
-        "WhatsApp"
+        "Workflow tool",
+        "File storage",
+        "AI model",
+        "Search index",
+        "Messaging app"
       ],
       "creator": {
         "handle": "Davide Boizza",
@@ -23431,11 +23430,11 @@
       "name": "WhatsApp Help Desk Assistant",
       "category": "Customer Support",
       "sub_use_case": "Chat and messaging support",
-      "summary": "A WhatsApp support assistant for any small business that answers common questions with memory of each chat.",
+      "summary": "A messaging support assistant for any small business that answers common questions with memory of each chat.",
       "tools": [
-        "n8n",
-        "OpenAI",
-        "WhatsApp"
+        "Workflow tool",
+        "AI model",
+        "Messaging app"
       ],
       "creator": {
         "handle": "Matt F.",
@@ -24274,8 +24273,7 @@
       "sub_use_case": "X posting",
       "summary": "Advises when to post, quote or wait on X using public ranking signals and your own account metrics.",
       "tools": [
-        "X",
-        "X API"
+        "X"
       ],
       "creator": {
         "handle": "mattyp",

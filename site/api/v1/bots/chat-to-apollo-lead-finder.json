@@ -4,13 +4,12 @@
   "name": "Chat to Apollo Lead Finder",
   "category": "Leads and Sales",
   "sub_use_case": "Outbound prospecting",
-  "summary": "Finds leads in Apollo from a chat request, enriches them and saves them to a database.",
+  "summary": "Finds leads from a chat request, enriches them and saves them to a database.",
   "tools": [
-    "n8n",
-    "OpenAI",
-    "Postgres",
-    "Supabase",
-    "Telegram"
+    "Workflow tool",
+    "AI model",
+    "Database",
+    "Chat app"
   ],
   "creator": {
     "handle": "Paul",

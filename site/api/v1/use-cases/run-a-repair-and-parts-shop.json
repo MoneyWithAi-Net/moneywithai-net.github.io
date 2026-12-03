@@ -54,7 +54,7 @@
       "creator": "Yaron Been",
       "tools": [
         "n8n",
-        "Gmail",
+        "Email",
         "Google Sheets"
       ],
       "url": "https://moneywithai.net/bots/competitor-price-alert/",
@@ -65,7 +65,7 @@
     "eBay",
     "Grok",
     "n8n",
-    "Gmail",
+    "Email",
     "Google Sheets"
   ],
   "diagram": {
@@ -107,7 +107,7 @@
         "does": "Flags competitor price changes",
         "tools": [
           "n8n",
-          "Gmail",
+          "Email",
           "Google Sheets"
         ]
       },

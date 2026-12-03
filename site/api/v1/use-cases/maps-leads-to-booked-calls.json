@@ -29,10 +29,10 @@
       "role": "Pulls businesses for one niche and city into a sheet.",
       "creator": "Dr. Firas",
       "tools": [
-        "n8n",
-        "Google Sheets",
-        "OpenAI",
-        "SerpApi"
+        "Workflow tool",
+        "Spreadsheet",
+        "AI model",
+        "Search API"
       ],
       "url": "https://moneywithai.net/bots/maps-lead-list-builder/",
       "official_share_url": null
@@ -86,14 +86,15 @@
     }
   ],
   "tools": [
-    "n8n",
-    "Google Sheets",
-    "OpenAI",
-    "SerpApi",
+    "Workflow tool",
+    "Spreadsheet",
+    "AI model",
+    "Search API",
     "WebsiteAudit",
     "Grok",
     "Weft",
     "OneShot Agent",
+    "Google Sheets",
     "Gmail",
     "Google Calendar",
     "Google Maps"
@@ -117,10 +118,10 @@
         "name": "Maps Lead List Builder",
         "does": "Pulls local businesses into a sheet",
         "tools": [
-          "n8n",
-          "Google Sheets",
-          "OpenAI",
-          "SerpApi"
+          "Workflow tool",
+          "Spreadsheet",
+          "AI model",
+          "Search API"
         ]
       },
       {

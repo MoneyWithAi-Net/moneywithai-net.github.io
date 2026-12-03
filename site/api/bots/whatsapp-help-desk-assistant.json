@@ -5,11 +5,11 @@
     "name": "WhatsApp Help Desk Assistant",
     "category": "Customer Support",
     "sub_use_case": "Chat and messaging support",
-    "summary": "A WhatsApp support assistant for any small business that answers common questions with memory of each chat.",
+    "summary": "A messaging support assistant for any small business that answers common questions with memory of each chat.",
     "tools": [
-      "n8n",
-      "OpenAI",
-      "WhatsApp"
+      "Workflow tool",
+      "AI model",
+      "Messaging app"
     ],
     "creator": {
       "handle": "Matt F.",

@@ -5,13 +5,13 @@
     "name": "Chat Voice and Phone Agent",
     "category": "Customer Support",
     "sub_use_case": "Phone answering",
-    "summary": "A chat, voice and phone agent built on Voiceflow that answers from your documents and books on Google Calendar.",
+    "summary": "A chat, voice and phone agent built on a no-code agent builder that answers from your documents and books on your calendar.",
     "tools": [
-      "n8n",
-      "Google Calendar",
-      "Google Drive",
-      "OpenAI",
-      "Qdrant"
+      "Workflow tool",
+      "Calendar",
+      "File storage",
+      "AI model",
+      "Search index"
     ],
     "creator": {
       "handle": "Davide Boizza",

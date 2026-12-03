@@ -29,11 +29,11 @@
       "role": "Answers chat and phone from your docs and books.",
       "creator": "Davide Boizza",
       "tools": [
-        "n8n",
-        "Google Calendar",
-        "Google Drive",
-        "OpenAI",
-        "Qdrant"
+        "Workflow tool",
+        "Calendar",
+        "File storage",
+        "AI model",
+        "Search index"
       ],
       "url": "https://moneywithai.net/bots/chat-voice-and-phone-agent/",
       "official_share_url": null
@@ -76,13 +76,15 @@
     }
   ],
   "tools": [
-    "n8n",
-    "Google Calendar",
-    "Google Drive",
-    "OpenAI",
-    "Qdrant",
+    "Workflow tool",
+    "Calendar",
+    "File storage",
+    "AI model",
+    "Search index",
     "Grok",
     "Gmail",
+    "n8n",
+    "OpenAI",
     "Telegram",
     "Slack"
   ],
@@ -109,11 +111,11 @@
         "name": "Chat Voice and Phone Agent",
         "does": "Answers and books",
         "tools": [
-          "n8n",
-          "Google Calendar",
-          "Google Drive",
-          "OpenAI",
-          "Qdrant"
+          "Workflow tool",
+          "Calendar",
+          "File storage",
+          "AI model",
+          "Search index"
         ]
       },
       {

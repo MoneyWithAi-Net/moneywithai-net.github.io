@@ -43,7 +43,7 @@
       "creator": "deAPI Team",
       "tools": [
         "n8n",
-        "Claude",
+        "AI model",
         "Shopify"
       ],
       "url": "https://moneywithai.net/bots/shopify-product-image-maker/",
@@ -66,7 +66,7 @@
     "Grok",
     "Shopify",
     "n8n",
-    "Claude",
+    "AI model",
     "Google Sheets"
   ],
   "diagram": {
@@ -99,7 +99,7 @@
         "does": "Makes clean listing images",
         "tools": [
           "n8n",
-          "Claude",
+          "AI model",
           "Shopify"
         ]
       },

@@ -5,13 +5,13 @@
     "name": "WhatsApp Docs Answer Bot",
     "category": "Customer Support",
     "sub_use_case": "Chat and messaging support",
-    "summary": "A WhatsApp chatbot that answers from your own Google Drive documents for a business help line.",
+    "summary": "A messaging chatbot that answers from your own documents for a business help line.",
     "tools": [
-      "n8n",
-      "Google Drive",
-      "OpenAI",
-      "Qdrant",
-      "WhatsApp"
+      "Workflow tool",
+      "File storage",
+      "AI model",
+      "Search index",
+      "Messaging app"
     ],
     "creator": {
       "handle": "Davide Boizza",

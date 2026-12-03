@@ -6,9 +6,9 @@
   "sub_use_case": "Store operations",
   "summary": "A restaurant ordering chatbot that turns chat orders into structured tickets for your point-of-sale.",
   "tools": [
-    "n8n",
-    "Google Sheets",
-    "OpenAI"
+    "Workflow tool",
+    "Spreadsheet",
+    "AI model"
   ],
   "creator": {
     "handle": "Kumar Shivam",

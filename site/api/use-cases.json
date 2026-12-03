@@ -1,7 +1,7 @@
 {
   "name": "Money With AI: business use cases",
   "url": "https://moneywithai.net/use-cases/",
-  "generated_at": "2026-12-03T10:30:52.000Z",
+  "generated_at": "2026-12-03T10:54:16.000Z",
   "count": 260,
   "license_note": "Listings are public facts (name, creator, tools, category, source link) with credit to each creator. Summaries are written by Money With AI. Creator prompts are not included unless the creator opted in. Quote freely with a link back to the listing and the original source. Site code: MIT License; the full notice is at https://moneywithai.net/LICENSE.txt.",
   "attribution": "Credit the bot creator (creator.handle, creator.url) and link the original source (source_url) plus our listing page (url). Summaries are ours; no prompt text is included.",
@@ -2204,14 +2204,15 @@
         "claim_label": "E"
       },
       "tools": [
-        "n8n",
-        "Google Sheets",
-        "OpenAI",
-        "SerpApi",
+        "Workflow tool",
+        "Spreadsheet",
+        "AI model",
+        "Search API",
         "WebsiteAudit",
         "Grok",
         "Weft",
         "OneShot Agent",
+        "Google Sheets",
         "Gmail",
         "Google Calendar",
         "Google Maps"
@@ -2224,10 +2225,10 @@
           "creator": "Dr. Firas",
           "creator_url": "https://n8n.io/creators/drfiras/",
           "tools": [
-            "n8n",
-            "Google Sheets",
-            "OpenAI",
-            "SerpApi"
+            "Workflow tool",
+            "Spreadsheet",
+            "AI model",
+            "Search API"
           ],
           "category": "Leads and Sales",
           "source_url": "https://n8n.io/workflows/3443/",
@@ -3070,7 +3071,7 @@
         "n8n",
         "HubSpot",
         "Google Sheets",
-        "OpenAI",
+        "AI model",
         "Postgres",
         "Twilio",
         "StayingAPI"
@@ -3114,7 +3115,7 @@
           "tools": [
             "n8n",
             "Google Sheets",
-            "OpenAI",
+            "AI model",
             "Postgres",
             "Twilio"
           ],
@@ -5752,7 +5753,6 @@
       },
       "tools": [
         "X",
-        "X API",
         "Hacker News",
         "GitHub",
         "Reddit",
@@ -5766,8 +5766,7 @@
           "creator": "mattyp",
           "creator_url": "https://x.com/mattyp",
           "tools": [
-            "X",
-            "X API"
+            "X"
           ],
           "category": "Content and Marketing",
           "source_url": "https://x.com/mattyp/status/2094833468400447618",
@@ -7648,7 +7647,7 @@
         "Shopify",
         "Google Drive",
         "n8n",
-        "Claude",
+        "AI model",
         "PostNitro",
         "LinkedIn",
         "Instagram",
@@ -7695,7 +7694,7 @@
           "creator_url": "https://n8n.io/creators/deapi/",
           "tools": [
             "n8n",
-            "Claude",
+            "AI model",
             "Shopify"
           ],
           "category": "E-Commerce",
@@ -7899,7 +7898,7 @@
       },
       "tools": [
         "n8n",
-        "Gmail",
+        "Email",
         "Google Sheets",
         "Amazon",
         "TikTok Shop",
@@ -7915,7 +7914,7 @@
           "creator_url": "https://n8n.io/creators/yaron-nofluff/",
           "tools": [
             "n8n",
-            "Gmail",
+            "Email",
             "Google Sheets"
           ],
           "category": "E-Commerce",
@@ -8018,7 +8017,7 @@
         "n8n",
         "OpenAI",
         "Shopify",
-        "Claude",
+        "AI model",
         "Gmail",
         "Google Drive",
         "Google Sheets",
@@ -8051,7 +8050,7 @@
           "creator_url": "https://n8n.io/creators/deapi/",
           "tools": [
             "n8n",
-            "Claude",
+            "AI model",
             "Shopify"
           ],
           "category": "E-Commerce",
@@ -8389,9 +8388,10 @@
         "claim_label": "E"
       },
       "tools": [
+        "Workflow tool",
+        "Spreadsheet",
+        "AI model",
         "n8n",
-        "Google Sheets",
-        "OpenAI",
         "Postgres",
         "Grok",
         "Email"
@@ -8404,9 +8404,9 @@
           "creator": "Kumar Shivam",
           "creator_url": "https://n8n.io/creators/shivam840708/",
           "tools": [
-            "n8n",
-            "Google Sheets",
-            "OpenAI"
+            "Workflow tool",
+            "Spreadsheet",
+            "AI model"
           ],
           "category": "E-Commerce",
           "source_url": "https://n8n.io/workflows/3942/",
@@ -8852,7 +8852,7 @@
       },
       "tools": [
         "n8n",
-        "Claude",
+        "AI model",
         "Shopify",
         "Gmail",
         "Google Drive",
@@ -8873,7 +8873,7 @@
           "creator_url": "https://n8n.io/creators/deapi/",
           "tools": [
             "n8n",
-            "Claude",
+            "AI model",
             "Shopify"
           ],
           "category": "E-Commerce",
@@ -9118,12 +9118,15 @@
         "claim_label": "E"
       },
       "tools": [
+        "Workflow tool",
+        "AI model",
+        "Messaging app",
+        "File storage",
+        "Search index",
         "n8n",
+        "Google Sheets",
         "OpenAI",
         "WhatsApp",
-        "Google Drive",
-        "Qdrant",
-        "Google Sheets",
         "Grok"
       ],
       "bots": [
@@ -9134,9 +9137,9 @@
           "creator": "Matt F.",
           "creator_url": "https://n8n.io/creators/lemolex/",
           "tools": [
-            "n8n",
-            "OpenAI",
-            "WhatsApp"
+            "Workflow tool",
+            "AI model",
+            "Messaging app"
           ],
           "category": "Customer Support",
           "source_url": "https://n8n.io/workflows/3859/",
@@ -9150,11 +9153,11 @@
           "creator": "Davide Boizza",
           "creator_url": "https://n8n.io/creators/n3witalia/",
           "tools": [
-            "n8n",
-            "Google Drive",
-            "OpenAI",
-            "Qdrant",
-            "WhatsApp"
+            "Workflow tool",
+            "File storage",
+            "AI model",
+            "Search index",
+            "Messaging app"
           ],
           "category": "Customer Support",
           "source_url": "https://n8n.io/workflows/2845/",
@@ -10528,7 +10531,7 @@
         "QuickBooks",
         "n8n",
         "Google Sheets",
-        "OpenRouter",
+        "AI model",
         "Grok"
       ],
       "bots": [
@@ -10555,7 +10558,7 @@
           "tools": [
             "n8n",
             "Google Sheets",
-            "OpenRouter"
+            "AI model"
           ],
           "category": "Finance",
           "source_url": "https://n8n.io/workflows/4247/",
@@ -10664,7 +10667,7 @@
         "Google Drive",
         "Google Sheets",
         "OpenAI",
-        "OpenRouter"
+        "AI model"
       ],
       "bots": [
         {
@@ -10694,7 +10697,7 @@
           "tools": [
             "n8n",
             "Google Sheets",
-            "OpenRouter"
+            "AI model"
           ],
           "category": "Finance",
           "source_url": "https://n8n.io/workflows/4247/",
@@ -11832,7 +11835,7 @@
       "tools": [
         "Zendesk",
         "n8n",
-        "OpenRouter",
+        "AI model",
         "Notion",
         "Plain",
         "Mintlify"
@@ -11860,7 +11863,7 @@
           "creator_url": "https://n8n.io/creators/alexg/",
           "tools": [
             "n8n",
-            "OpenRouter"
+            "AI model"
           ],
           "category": "Customer Support",
           "source_url": "https://n8n.io/workflows/5046/",
@@ -12409,13 +12412,15 @@
         "claim_label": "E"
       },
       "tools": [
-        "n8n",
-        "Google Calendar",
-        "Google Drive",
-        "OpenAI",
-        "Qdrant",
+        "Workflow tool",
+        "Calendar",
+        "File storage",
+        "AI model",
+        "Search index",
         "Grok",
         "Gmail",
+        "n8n",
+        "OpenAI",
         "Telegram",
         "Slack"
       ],
@@ -12427,11 +12432,11 @@
           "creator": "Davide Boizza",
           "creator_url": "https://n8n.io/creators/n3witalia/",
           "tools": [
-            "n8n",
-            "Google Calendar",
-            "Google Drive",
-            "OpenAI",
-            "Qdrant"
+            "Workflow tool",
+            "Calendar",
+            "File storage",
+            "AI model",
+            "Search index"
           ],
           "category": "Customer Support",
           "source_url": "https://n8n.io/workflows/3657/",
@@ -12915,7 +12920,7 @@
       "tools": [
         "n8n",
         "Airtable",
-        "Claude",
+        "AI model",
         "OpenAI",
         "Grok",
         "Google Drive",
@@ -12933,7 +12938,7 @@
           "tools": [
             "n8n",
             "Airtable",
-            "Claude",
+            "AI model",
             "OpenAI"
           ],
           "category": "Research and Ops",
@@ -14285,7 +14290,7 @@
       "tools": [
         "n8n",
         "Airtable",
-        "Gmail",
+        "Email",
         "OpenAI",
         "PostNitro",
         "LinkedIn",
@@ -14294,6 +14299,7 @@
         "TikTok",
         "Grok",
         "Google Sheets",
+        "AI model",
         "Postgres",
         "Twilio"
       ],
@@ -14307,7 +14313,7 @@
           "tools": [
             "n8n",
             "Airtable",
-            "Gmail",
+            "Email",
             "OpenAI"
           ],
           "category": "Content and Marketing",
@@ -14356,7 +14362,7 @@
           "tools": [
             "n8n",
             "Google Sheets",
-            "OpenAI",
+            "AI model",
             "Postgres",
             "Twilio"
           ],
@@ -14670,7 +14676,7 @@
       "tools": [
         "n8n",
         "Airtable",
-        "Claude",
+        "AI model",
         "OpenAI",
         "Facebook",
         "X",
@@ -14687,7 +14693,7 @@
           "tools": [
             "n8n",
             "Airtable",
-            "Claude",
+            "AI model",
             "OpenAI"
           ],
           "category": "Research and Ops",
@@ -14800,7 +14806,7 @@
       "tools": [
         "n8n",
         "Google Sheets",
-        "OpenRouter"
+        "AI model"
       ],
       "bots": [
         {
@@ -14812,7 +14818,7 @@
           "tools": [
             "n8n",
             "Google Sheets",
-            "OpenRouter"
+            "AI model"
           ],
           "category": "Finance",
           "source_url": "https://n8n.io/workflows/4247/",
@@ -16433,7 +16439,7 @@
       "tools": [
         "Grok",
         "n8n",
-        "Claude",
+        "AI model",
         "Shopify"
       ],
       "bots": [
@@ -16459,7 +16465,7 @@
           "creator_url": "https://n8n.io/creators/deapi/",
           "tools": [
             "n8n",
-            "Claude",
+            "AI model",
             "Shopify"
           ],
           "category": "E-Commerce",
@@ -16629,8 +16635,7 @@
           "creator": "mattyp",
           "creator_url": "https://x.com/mattyp",
           "tools": [
-            "X",
-            "X API"
+            "X"
           ],
           "category": "Content and Marketing",
           "source_url": "https://x.com/mattyp/status/2094833468400447618",
@@ -17163,8 +17168,7 @@
           "creator": "mattyp",
           "creator_url": "https://x.com/mattyp",
           "tools": [
-            "X",
-            "X API"
+            "X"
           ],
           "category": "Content and Marketing",
           "source_url": "https://x.com/mattyp/status/2094833468400447618",
@@ -17216,8 +17220,10 @@
         "Grok",
         "GitHub",
         "Google Drive",
+        "Workflow tool",
+        "AI model",
+        "Messaging app",
         "n8n",
-        "OpenAI",
         "Google Sheets",
         "Google Translate"
       ],
@@ -17246,9 +17252,9 @@
           "creator": "Matt F.",
           "creator_url": "https://n8n.io/creators/lemolex/",
           "tools": [
-            "n8n",
-            "OpenAI",
-            "WhatsApp"
+            "Workflow tool",
+            "AI model",
+            "Messaging app"
           ],
           "category": "Customer Support",
           "source_url": "https://n8n.io/workflows/3859/",
@@ -17383,7 +17389,7 @@
         "eBay",
         "Grok",
         "n8n",
-        "Gmail",
+        "Email",
         "Google Sheets"
       ],
       "bots": [
@@ -17424,7 +17430,7 @@
           "creator_url": "https://n8n.io/creators/yaron-nofluff/",
           "tools": [
             "n8n",
-            "Gmail",
+            "Email",
             "Google Sheets"
           ],
           "category": "E-Commerce",
@@ -18812,7 +18818,7 @@
         "Grok",
         "Shopify",
         "n8n",
-        "Claude",
+        "AI model",
         "Google Sheets"
       ],
       "bots": [
@@ -18839,7 +18845,7 @@
           "creator_url": "https://n8n.io/creators/deapi/",
           "tools": [
             "n8n",
-            "Claude",
+            "AI model",
             "Shopify"
           ],
           "category": "E-Commerce",
@@ -19484,7 +19490,7 @@
         "Grok",
         "FAL",
         "n8n",
-        "Claude",
+        "AI model",
         "Shopify"
       ],
       "bots": [
@@ -19511,7 +19517,7 @@
           "creator_url": "https://n8n.io/creators/deapi/",
           "tools": [
             "n8n",
-            "Claude",
+            "AI model",
             "Shopify"
           ],
           "category": "E-Commerce",
@@ -19927,7 +19933,7 @@
       },
       "tools": [
         "n8n",
-        "Gmail",
+        "Email",
         "Google Sheets",
         "Shopify"
       ],
@@ -19940,7 +19946,7 @@
           "creator_url": "https://n8n.io/creators/yaron-nofluff/",
           "tools": [
             "n8n",
-            "Gmail",
+            "Email",
             "Google Sheets"
           ],
           "category": "E-Commerce",
