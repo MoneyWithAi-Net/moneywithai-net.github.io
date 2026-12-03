@@ -1,0 +1,116 @@
+{
+  "type": "use-case",
+  "slug": "stay-top-of-mind-in-your-farm-area",
+  "title": "Stay Top of Mind in Your Farm Area Every Morning",
+  "category": "Leads and Sales",
+  "category_slug": "leads-and-sales",
+  "money_model": "Grow sales",
+  "difficulty": "Beginner",
+  "summary": "Start each morning with what moved in your farm area, three follow-ups to send and a market card you can post.",
+  "money_potential": {
+    "tier": 1,
+    "symbol": "$",
+    "label": "Low",
+    "basis": "Assumes you work one farm area well enough that a daily sheet keeps your follow-up steady.",
+    "claim_label": "E",
+    "note": "Value tiers are our rough estimates (labeled Estimate) of relative value to the business, each with its assumption. They are not promises, income claims or advice. Results depend on your market, offer and effort."
+  },
+  "how_it_makes_money": [
+    "Homeowners in your farm hear from you while the market is fresh.",
+    "Follow-ups are ready each morning, so fewer leads go cold."
+  ],
+  "who_its_for": [
+    "Real estate agents who work one farm area.",
+    "Brokers who train agents on local follow-up."
+  ],
+  "stack": [
+    {
+      "bot": "hot-sheet",
+      "name": "Hot Sheet",
+      "role": "Builds a morning sheet of what moved in your farm area overnight, three follow-ups and a branded market card.",
+      "creator": "power moves",
+      "tools": [
+        "Grok"
+      ],
+      "url": "https://moneywithai.net/bots/hot-sheet/",
+      "official_share_url": "https://x.ai/bot/-Kd5faVbWx2bloyDjKwoG"
+    }
+  ],
+  "tools": [
+    "Grok"
+  ],
+  "diagram": {
+    "engine": "Grok Bot",
+    "inputs": [
+      {
+        "label": "Your farm area",
+        "tool": null
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "by": "hot-sheet",
+        "name": "Hot Sheet",
+        "does": "Builds the morning sheet, three follow-ups and a market card",
+        "tools": [
+          "Grok"
+        ]
+      },
+      {
+        "order": 2,
+        "by": "you",
+        "name": "You",
+        "does": "Sends the approved follow-ups and posts the card",
+        "tools": []
+      }
+    ],
+    "outputs": [
+      "A morning sheet",
+      "Follow-ups and a market card"
+    ]
+  },
+  "steps": [
+    "Add Hot Sheet from the official share link in Grok Bot.",
+    "Set your farm area.",
+    "Read the morning sheet and the three follow-ups.",
+    "Send the follow-ups you approve and post the market card."
+  ],
+  "guardrails": [
+    "Check the market card against your local records before you post it.",
+    "Send each follow-up in your own words."
+  ],
+  "claims": [
+    {
+      "text": "The share page says the hot sheet covers what moved in your farm area overnight.",
+      "label": "V",
+      "source": "https://x.ai/bot/-Kd5faVbWx2bloyDjKwoG",
+      "checked": "2026-12-03"
+    },
+    {
+      "text": "The share page says it gives three follow-ups worth sending today.",
+      "label": "V",
+      "source": "https://x.ai/bot/-Kd5faVbWx2bloyDjKwoG",
+      "checked": "2026-12-03"
+    },
+    {
+      "text": "The share page says it includes a branded market card ready to post, with a daily follow-up streak.",
+      "label": "V",
+      "source": "https://x.ai/bot/-Kd5faVbWx2bloyDjKwoG",
+      "checked": "2026-12-03"
+    }
+  ],
+  "latest_bot_added_at": "2026-10-31T16:00:00.000Z",
+  "featured": {
+    "rank": 243,
+    "score": 67,
+    "money": 13,
+    "profile": 24,
+    "visuals": 20,
+    "difficulty": 10,
+    "override": null,
+    "rules": "https://moneywithai.net/llms.txt"
+  },
+  "url": "https://moneywithai.net/use-cases/stay-top-of-mind-in-your-farm-area/",
+  "json_url": "https://moneywithai.net/api/v1/use-cases/stay-top-of-mind-in-your-farm-area.json"
+}

@@ -1,0 +1,146 @@
+{
+  "type": "use-case",
+  "slug": "keep-the-deal-pipeline-honest-each-week",
+  "title": "Keep Your Deal Pipeline Honest Every Week",
+  "category": "Leads and Sales",
+  "category_slug": "leads-and-sales",
+  "money_model": "Grow sales",
+  "difficulty": "Intermediate",
+  "summary": "Find stale next steps and forecast risk in your pipeline, then check each deal that changed stage against your rules before you trust the forecast.",
+  "money_potential": {
+    "tier": 2,
+    "symbol": "$$",
+    "label": "Medium",
+    "basis": "Assumes a pipeline large enough that weekly checks catch deals that would otherwise drift.",
+    "claim_label": "E",
+    "note": "Value tiers are our rough estimates (labeled Estimate) of relative value to the business, each with its assumption. They are not promises, income claims or advice. Results depend on your market, offer and effort."
+  },
+  "how_it_makes_money": [
+    "A forecast you can trust, with fewer surprises at month end.",
+    "Stale deals get a next step sooner."
+  ],
+  "who_its_for": [
+    "Sales leads and founders who run a CRM pipeline.",
+    "Small sales teams that forecast from their CRM."
+  ],
+  "stack": [
+    {
+      "bot": "pipeline-pulse",
+      "name": "Pipeline Pulse",
+      "role": "Scans the full pipeline for stale next steps, forecast risk and CRM gaps, and drafts the updates.",
+      "creator": "Krista Letz",
+      "tools": [
+        "Grok"
+      ],
+      "url": "https://moneywithai.net/bots/pipeline-pulse/",
+      "official_share_url": "https://x.ai/bot/X-hZf_AreWNt-ZQPYs0Ev"
+    },
+    {
+      "bot": "deal-inspector",
+      "name": "Deal Inspector",
+      "role": "Checks each deal that moved stage against your qualifying rules, using the call transcripts.",
+      "creator": "Jon Grigull",
+      "tools": [
+        "Grok"
+      ],
+      "url": "https://moneywithai.net/bots/deal-inspector/",
+      "official_share_url": "https://x.ai/bot/vZfC76-4UC1XU7qC4m726"
+    }
+  ],
+  "tools": [
+    "Grok"
+  ],
+  "diagram": {
+    "engine": "Grok Bot",
+    "inputs": [
+      {
+        "label": "Your full pipeline and CRM records",
+        "tool": null
+      },
+      {
+        "label": "Deals that moved stage and their call transcripts",
+        "tool": null
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "by": "pipeline-pulse",
+        "name": "Pipeline Pulse",
+        "does": "Finds stale next steps, forecast risk and CRM gaps",
+        "tools": [
+          "Grok"
+        ]
+      },
+      {
+        "order": 2,
+        "by": "deal-inspector",
+        "name": "Deal Inspector",
+        "does": "Checks stage moves against your rules and quotes the evidence",
+        "tools": [
+          "Grok"
+        ]
+      },
+      {
+        "order": 3,
+        "by": "you",
+        "name": "You",
+        "does": "Approves CRM updates and decides which deals to promote or close",
+        "tools": []
+      }
+    ],
+    "outputs": [
+      "A list of stale deals and draft CRM updates",
+      "Promote or close advice with evidence"
+    ]
+  },
+  "steps": [
+    "Add Pipeline Pulse and Deal Inspector from their official share links in Grok Bot.",
+    "Give both bots your pipeline and your qualifying rules.",
+    "Read the stale deals and the stage checks with their quoted evidence.",
+    "Approve the CRM updates and decide which deals to promote or close."
+  ],
+  "guardrails": [
+    "Approve every CRM update before it is saved.",
+    "Check the quoted call evidence yourself before you move a deal."
+  ],
+  "claims": [
+    {
+      "text": "The share page says Pipeline Pulse scans your full pipeline for movement, stale next steps, forecast risk and CRM gaps.",
+      "label": "V",
+      "source": "https://x.ai/bot/X-hZf_AreWNt-ZQPYs0Ev",
+      "checked": "2026-12-03"
+    },
+    {
+      "text": "The share page says Pipeline Pulse drafts the updates needed to keep the forecast honest.",
+      "label": "V",
+      "source": "https://x.ai/bot/X-hZf_AreWNt-ZQPYs0Ev",
+      "checked": "2026-12-03"
+    },
+    {
+      "text": "The share page says Deal Inspector checks every deal that moved stage against your qualification criteria using the actual call transcripts.",
+      "label": "V",
+      "source": "https://x.ai/bot/vZfC76-4UC1XU7qC4m726",
+      "checked": "2026-12-03"
+    },
+    {
+      "text": "The share page says Deal Inspector quotes the evidence, flags what is missing, recommends promote or close, and proposes CRM updates for your approval.",
+      "label": "V",
+      "source": "https://x.ai/bot/vZfC76-4UC1XU7qC4m726",
+      "checked": "2026-12-03"
+    }
+  ],
+  "latest_bot_added_at": "2026-10-31T17:00:00.000Z",
+  "featured": {
+    "rank": 90,
+    "score": 83,
+    "money": 27,
+    "profile": 30,
+    "visuals": 20,
+    "difficulty": 6,
+    "override": null,
+    "rules": "https://moneywithai.net/llms.txt"
+  },
+  "url": "https://moneywithai.net/use-cases/keep-the-deal-pipeline-honest-each-week/",
+  "json_url": "https://moneywithai.net/api/v1/use-cases/keep-the-deal-pipeline-honest-each-week.json"
+}

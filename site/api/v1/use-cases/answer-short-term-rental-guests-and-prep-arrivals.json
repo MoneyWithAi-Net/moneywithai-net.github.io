@@ -1,0 +1,120 @@
+{
+  "type": "use-case",
+  "slug": "answer-short-term-rental-guests-and-prep-arrivals",
+  "title": "Answer Short-Term Rental Guests and Prep Every Arrival",
+  "category": "Customer Support",
+  "category_slug": "customer-support",
+  "money_model": "Save costs",
+  "difficulty": "Beginner",
+  "summary": "Draft replies to guest messages in your voice, check each arrival and keep the ops inbox tidy, with nothing sent until you say yes.",
+  "money_potential": {
+    "tier": 1,
+    "symbol": "$",
+    "label": "Low",
+    "basis": "Assumes you host often enough that faster replies and checked arrivals save time on each booking.",
+    "claim_label": "E",
+    "note": "Value tiers are our rough estimates (labeled Estimate) of relative value to the business, each with its assumption. They are not promises, income claims or advice. Results depend on your market, offer and effort."
+  },
+  "how_it_makes_money": [
+    "Guest questions get a fast, consistent reply.",
+    "Arrivals are checked before guests walk in."
+  ],
+  "who_its_for": [
+    "Hosts and small property managers with short-term rentals.",
+    "Owners who run guest messages from one inbox."
+  ],
+  "stack": [
+    {
+      "bot": "airbnb-and-short-term-rental-manager",
+      "name": "Airbnb & Short-Term Rental Manager",
+      "role": "Watches guest messages and inquiries, drafts replies in your voice, checks arrivals and tidies the ops inbox.",
+      "creator": "Benjamin",
+      "tools": [
+        "Grok"
+      ],
+      "url": "https://moneywithai.net/bots/airbnb-and-short-term-rental-manager/",
+      "official_share_url": "https://x.ai/bot/A4ku8kkVSTMvIG9eX2oCG"
+    }
+  ],
+  "tools": [
+    "Grok"
+  ],
+  "diagram": {
+    "engine": "Grok Bot",
+    "inputs": [
+      {
+        "label": "Guest messages and inquiries",
+        "tool": null
+      },
+      {
+        "label": "The arrival list",
+        "tool": null
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "by": "airbnb-and-short-term-rental-manager",
+        "name": "Airbnb & Short-Term Rental Manager",
+        "does": "Drafts replies, checks arrivals and tidies the ops inbox",
+        "tools": [
+          "Grok"
+        ]
+      },
+      {
+        "order": 2,
+        "by": "you",
+        "name": "You",
+        "does": "Approves each reply before it goes out and decides on any pricing fix",
+        "tools": []
+      }
+    ],
+    "outputs": [
+      "Reply drafts for your approval",
+      "A checked arrival list"
+    ]
+  },
+  "steps": [
+    "Add Airbnb and Short-Term Rental Manager from the official share link in Grok Bot.",
+    "Connect the guest inbox and the arrival list you use.",
+    "Review the reply drafts and the arrival checks each morning.",
+    "Approve the replies you want, then send them yourself."
+  ],
+  "guardrails": [
+    "Nothing goes out without your yes, as the share page says.",
+    "Check each reply against the booking before you send it."
+  ],
+  "claims": [
+    {
+      "text": "The share page says the bot watches guest messages and inquiries and drafts replies in your voice.",
+      "label": "V",
+      "source": "https://x.ai/bot/A4ku8kkVSTMvIG9eX2oCG",
+      "checked": "2026-12-03"
+    },
+    {
+      "text": "The share page says it checks arrivals, tidies the ops inbox and proposes pricing fixes.",
+      "label": "V",
+      "source": "https://x.ai/bot/A4ku8kkVSTMvIG9eX2oCG",
+      "checked": "2026-12-03"
+    },
+    {
+      "text": "The share page says drafts are the default and nothing goes out without your yes.",
+      "label": "V",
+      "source": "https://x.ai/bot/A4ku8kkVSTMvIG9eX2oCG",
+      "checked": "2026-12-03"
+    }
+  ],
+  "latest_bot_added_at": "2026-10-31T16:00:00.000Z",
+  "featured": {
+    "rank": 234,
+    "score": 67,
+    "money": 13,
+    "profile": 24,
+    "visuals": 20,
+    "difficulty": 10,
+    "override": null,
+    "rules": "https://moneywithai.net/llms.txt"
+  },
+  "url": "https://moneywithai.net/use-cases/answer-short-term-rental-guests-and-prep-arrivals/",
+  "json_url": "https://moneywithai.net/api/v1/use-cases/answer-short-term-rental-guests-and-prep-arrivals.json"
+}

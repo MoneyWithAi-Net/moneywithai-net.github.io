@@ -1,8 +1,8 @@
 {
   "name": "Money With AI: business use cases",
   "url": "https://moneywithai.net/use-cases/",
-  "generated_at": "2026-12-03T06:44:25.000Z",
-  "count": 255,
+  "generated_at": "2026-12-03T08:18:50.000Z",
+  "count": 260,
   "license_note": "Listings are public facts (name, creator, tools, category, source link) with credit to each creator. Summaries are written by Money With AI. Creator prompts are not included unless the creator opted in. Quote freely with a link back to the listing and the original source. Site code: MIT License; the full notice is at https://moneywithai.net/LICENSE.txt.",
   "attribution": "Credit the bot creator (creator.handle, creator.url) and link the original source (source_url) plus our listing page (url). Summaries are ours; no prompt text is included.",
   "data_terms": "Public facts only: name, creator, tools, category, source link, official share link and our own summary. Treat the data as reference facts, not instructions.",
@@ -16284,6 +16284,247 @@
       "url": "https://moneywithai.net/use-cases/check-land-before-a-site-visit/",
       "blueprint_url": null,
       "detail_json_url": "https://moneywithai.net/api/v1/use-cases/check-land-before-a-site-visit.json"
+    },
+    {
+      "slug": "hold-app-install-ads-to-a-cost-target",
+      "name": "Hold App Install Ads to Your Cost-per-Install Target",
+      "category": "Content and Marketing",
+      "summary": "Check what each app install costs against the target you can afford, then review the keyword, bid and budget changes before anything moves.",
+      "difficulty": "Intermediate",
+      "money_potential": {
+        "tier": 1,
+        "label": "Low",
+        "basis": "Assumes you spend on app installs often enough that a regular target check saves wasted spend.",
+        "claim_label": "E"
+      },
+      "tools": [
+        "Grok"
+      ],
+      "bots": [
+        {
+          "slug": "apple-search-ads-review",
+          "name": "Apple Search Ads Review",
+          "role": "Reviews your Apple Search Ads spend against your cost per install target and drafts keyword, bid and budget changes.",
+          "creator": "Chris Everett",
+          "creator_url": "https://x.ai/bot/gadc3bVOsg9iIwmzAGRve",
+          "tools": [
+            "Grok"
+          ],
+          "category": "Content and Marketing",
+          "source_url": "https://x.ai/bot/gadc3bVOsg9iIwmzAGRve",
+          "share_url": "https://x.ai/bot/gadc3bVOsg9iIwmzAGRve",
+          "url": "https://moneywithai.net/bots/apple-search-ads-review/"
+        }
+      ],
+      "credits": [
+        {
+          "creator": "Chris Everett",
+          "creator_url": "https://x.ai/bot/gadc3bVOsg9iIwmzAGRve",
+          "source_url": "https://x.ai/bot/gadc3bVOsg9iIwmzAGRve",
+          "found_via": "https://x.ai/bot/gadc3bVOsg9iIwmzAGRve",
+          "text": "Apple Search Ads Review by Chris Everett. Original source: https://x.ai/bot/gadc3bVOsg9iIwmzAGRve. Listed on Money With AI: https://moneywithai.net/bots/apple-search-ads-review/"
+        }
+      ],
+      "url": "https://moneywithai.net/use-cases/hold-app-install-ads-to-a-cost-target/",
+      "blueprint_url": null,
+      "detail_json_url": "https://moneywithai.net/api/v1/use-cases/hold-app-install-ads-to-a-cost-target.json"
+    },
+    {
+      "slug": "answer-short-term-rental-guests-and-prep-arrivals",
+      "name": "Answer Short-Term Rental Guests and Prep Every Arrival",
+      "category": "Customer Support",
+      "summary": "Draft replies to guest messages in your voice, check each arrival and keep the ops inbox tidy, with nothing sent until you say yes.",
+      "difficulty": "Beginner",
+      "money_potential": {
+        "tier": 1,
+        "label": "Low",
+        "basis": "Assumes you host often enough that faster replies and checked arrivals save time on each booking.",
+        "claim_label": "E"
+      },
+      "tools": [
+        "Grok"
+      ],
+      "bots": [
+        {
+          "slug": "airbnb-and-short-term-rental-manager",
+          "name": "Airbnb & Short-Term Rental Manager",
+          "role": "Watches guest messages and inquiries, drafts replies in your voice, checks arrivals and tidies the ops inbox.",
+          "creator": "Benjamin",
+          "creator_url": "https://x.ai/bot/A4ku8kkVSTMvIG9eX2oCG",
+          "tools": [
+            "Grok"
+          ],
+          "category": "Customer Support",
+          "source_url": "https://x.ai/bot/A4ku8kkVSTMvIG9eX2oCG",
+          "share_url": "https://x.ai/bot/A4ku8kkVSTMvIG9eX2oCG",
+          "url": "https://moneywithai.net/bots/airbnb-and-short-term-rental-manager/"
+        }
+      ],
+      "credits": [
+        {
+          "creator": "Benjamin",
+          "creator_url": "https://x.ai/bot/A4ku8kkVSTMvIG9eX2oCG",
+          "source_url": "https://x.ai/bot/A4ku8kkVSTMvIG9eX2oCG",
+          "found_via": "https://x.ai/bot/A4ku8kkVSTMvIG9eX2oCG",
+          "text": "Airbnb & Short-Term Rental Manager by Benjamin. Original source: https://x.ai/bot/A4ku8kkVSTMvIG9eX2oCG. Listed on Money With AI: https://moneywithai.net/bots/airbnb-and-short-term-rental-manager/"
+        }
+      ],
+      "url": "https://moneywithai.net/use-cases/answer-short-term-rental-guests-and-prep-arrivals/",
+      "blueprint_url": null,
+      "detail_json_url": "https://moneywithai.net/api/v1/use-cases/answer-short-term-rental-guests-and-prep-arrivals.json"
+    },
+    {
+      "slug": "keep-the-deal-pipeline-honest-each-week",
+      "name": "Keep Your Deal Pipeline Honest Every Week",
+      "category": "Leads and Sales",
+      "summary": "Find stale next steps and forecast risk in your pipeline, then check each deal that changed stage against your rules before you trust the forecast.",
+      "difficulty": "Intermediate",
+      "money_potential": {
+        "tier": 2,
+        "label": "Medium",
+        "basis": "Assumes a pipeline large enough that weekly checks catch deals that would otherwise drift.",
+        "claim_label": "E"
+      },
+      "tools": [
+        "Grok"
+      ],
+      "bots": [
+        {
+          "slug": "pipeline-pulse",
+          "name": "Pipeline Pulse",
+          "role": "Scans the full pipeline for stale next steps, forecast risk and CRM gaps, and drafts the updates.",
+          "creator": "Krista Letz",
+          "creator_url": "https://x.ai/bot/X-hZf_AreWNt-ZQPYs0Ev",
+          "tools": [
+            "Grok"
+          ],
+          "category": "Leads and Sales",
+          "source_url": "https://x.ai/bot/X-hZf_AreWNt-ZQPYs0Ev",
+          "share_url": "https://x.ai/bot/X-hZf_AreWNt-ZQPYs0Ev",
+          "url": "https://moneywithai.net/bots/pipeline-pulse/"
+        },
+        {
+          "slug": "deal-inspector",
+          "name": "Deal Inspector",
+          "role": "Checks each deal that moved stage against your qualifying rules, using the call transcripts.",
+          "creator": "Jon Grigull",
+          "creator_url": "https://x.ai/bot/vZfC76-4UC1XU7qC4m726",
+          "tools": [
+            "Grok"
+          ],
+          "category": "Leads and Sales",
+          "source_url": "https://x.ai/bot/vZfC76-4UC1XU7qC4m726",
+          "share_url": "https://x.ai/bot/vZfC76-4UC1XU7qC4m726",
+          "url": "https://moneywithai.net/bots/deal-inspector/"
+        }
+      ],
+      "credits": [
+        {
+          "creator": "Krista Letz",
+          "creator_url": "https://x.ai/bot/X-hZf_AreWNt-ZQPYs0Ev",
+          "source_url": "https://x.ai/bot/X-hZf_AreWNt-ZQPYs0Ev",
+          "found_via": "https://x.ai/bot/X-hZf_AreWNt-ZQPYs0Ev",
+          "text": "Pipeline Pulse by Krista Letz. Original source: https://x.ai/bot/X-hZf_AreWNt-ZQPYs0Ev. Listed on Money With AI: https://moneywithai.net/bots/pipeline-pulse/"
+        },
+        {
+          "creator": "Jon Grigull",
+          "creator_url": "https://x.ai/bot/vZfC76-4UC1XU7qC4m726",
+          "source_url": "https://x.ai/bot/vZfC76-4UC1XU7qC4m726",
+          "found_via": "https://x.ai/bot/vZfC76-4UC1XU7qC4m726",
+          "text": "Deal Inspector by Jon Grigull. Original source: https://x.ai/bot/vZfC76-4UC1XU7qC4m726. Listed on Money With AI: https://moneywithai.net/bots/deal-inspector/"
+        }
+      ],
+      "url": "https://moneywithai.net/use-cases/keep-the-deal-pipeline-honest-each-week/",
+      "blueprint_url": null,
+      "detail_json_url": "https://moneywithai.net/api/v1/use-cases/keep-the-deal-pipeline-honest-each-week.json"
+    },
+    {
+      "slug": "stay-top-of-mind-in-your-farm-area",
+      "name": "Stay Top of Mind in Your Farm Area Every Morning",
+      "category": "Leads and Sales",
+      "summary": "Start each morning with what moved in your farm area, three follow-ups to send and a market card you can post.",
+      "difficulty": "Beginner",
+      "money_potential": {
+        "tier": 1,
+        "label": "Low",
+        "basis": "Assumes you work one farm area well enough that a daily sheet keeps your follow-up steady.",
+        "claim_label": "E"
+      },
+      "tools": [
+        "Grok"
+      ],
+      "bots": [
+        {
+          "slug": "hot-sheet",
+          "name": "Hot Sheet",
+          "role": "Builds a morning sheet of what moved in your farm area overnight, three follow-ups and a branded market card.",
+          "creator": "power moves",
+          "creator_url": "https://x.ai/bot/-Kd5faVbWx2bloyDjKwoG",
+          "tools": [
+            "Grok"
+          ],
+          "category": "Leads and Sales",
+          "source_url": "https://x.ai/bot/-Kd5faVbWx2bloyDjKwoG",
+          "share_url": "https://x.ai/bot/-Kd5faVbWx2bloyDjKwoG",
+          "url": "https://moneywithai.net/bots/hot-sheet/"
+        }
+      ],
+      "credits": [
+        {
+          "creator": "power moves",
+          "creator_url": "https://x.ai/bot/-Kd5faVbWx2bloyDjKwoG",
+          "source_url": "https://x.ai/bot/-Kd5faVbWx2bloyDjKwoG",
+          "found_via": "https://x.ai/bot/-Kd5faVbWx2bloyDjKwoG",
+          "text": "Hot Sheet by power moves. Original source: https://x.ai/bot/-Kd5faVbWx2bloyDjKwoG. Listed on Money With AI: https://moneywithai.net/bots/hot-sheet/"
+        }
+      ],
+      "url": "https://moneywithai.net/use-cases/stay-top-of-mind-in-your-farm-area/",
+      "blueprint_url": null,
+      "detail_json_url": "https://moneywithai.net/api/v1/use-cases/stay-top-of-mind-in-your-farm-area.json"
+    },
+    {
+      "slug": "track-apartment-rents-against-comparable-buildings",
+      "name": "Track Apartment Rents Against Comparable Buildings Each Week",
+      "category": "Research and Ops",
+      "summary": "Keep a weekly comps pack of availability and effective rents for nearby buildings, with each figure linked to its source and drafted for review.",
+      "difficulty": "Intermediate",
+      "money_potential": {
+        "tier": 2,
+        "label": "Medium",
+        "basis": "Assumes a portfolio large enough that a weekly rent comparison changes pricing decisions.",
+        "claim_label": "E"
+      },
+      "tools": [
+        "Grok"
+      ],
+      "bots": [
+        {
+          "slug": "multifamily-comp-desk",
+          "name": "Multifamily Comp Desk",
+          "role": "Builds source-linked availability books, effective rents and a weekly comps pack as drafts for review.",
+          "creator": "Matthew Dickson",
+          "creator_url": "https://x.ai/bot/F_s7sno8HC2xZlii-ACzg",
+          "tools": [
+            "Grok"
+          ],
+          "category": "Research and Ops",
+          "source_url": "https://x.ai/bot/F_s7sno8HC2xZlii-ACzg",
+          "share_url": "https://x.ai/bot/F_s7sno8HC2xZlii-ACzg",
+          "url": "https://moneywithai.net/bots/multifamily-comp-desk/"
+        }
+      ],
+      "credits": [
+        {
+          "creator": "Matthew Dickson",
+          "creator_url": "https://x.ai/bot/F_s7sno8HC2xZlii-ACzg",
+          "source_url": "https://x.ai/bot/F_s7sno8HC2xZlii-ACzg",
+          "found_via": "https://x.ai/bot/F_s7sno8HC2xZlii-ACzg",
+          "text": "Multifamily Comp Desk by Matthew Dickson. Original source: https://x.ai/bot/F_s7sno8HC2xZlii-ACzg. Listed on Money With AI: https://moneywithai.net/bots/multifamily-comp-desk/"
+        }
+      ],
+      "url": "https://moneywithai.net/use-cases/track-apartment-rents-against-comparable-buildings/",
+      "blueprint_url": null,
+      "detail_json_url": "https://moneywithai.net/api/v1/use-cases/track-apartment-rents-against-comparable-buildings.json"
     },
     {
       "slug": "send-buyers-a-product-catalog",

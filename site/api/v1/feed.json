@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-03T06:44:25.000Z",
+  "generated_at": "2026-12-03T08:18:50.000Z",
   "api_version": "v1",
   "schema_revision": 2,
   "status_url": "https://moneywithai.net/api/v1/status.json",
-  "count": 989,
+  "count": 994,
   "items": [
     {
       "type": "bot",
@@ -9850,6 +9850,19 @@
     },
     {
       "type": "use-case",
+      "slug": "answer-short-term-rental-guests-and-prep-arrivals",
+      "title": "Answer Short-Term Rental Guests and Prep Every Arrival",
+      "category": "Customer Support",
+      "summary": "Draft replies to guest messages in your voice, check each arrival and keep the ops inbox tidy, with nothing sent until you say yes.",
+      "bots": [
+        "airbnb-and-short-term-rental-manager"
+      ],
+      "url": "https://moneywithai.net/use-cases/answer-short-term-rental-guests-and-prep-arrivals/",
+      "detail_url": "https://moneywithai.net/api/v1/use-cases/answer-short-term-rental-guests-and-prep-arrivals.json",
+      "added_at": "2026-10-24T00:00:00.000Z"
+    },
+    {
+      "type": "use-case",
       "slug": "answer-whatsapp-customers-same-day",
       "title": "Answer Every WhatsApp Customer the Same Day",
       "category": "Customer Support",
@@ -10923,6 +10936,19 @@
     },
     {
       "type": "use-case",
+      "slug": "hold-app-install-ads-to-a-cost-target",
+      "title": "Hold App Install Ads to Your Cost-per-Install Target",
+      "category": "Content and Marketing",
+      "summary": "Check what each app install costs against the target you can afford, then review the keyword, bid and budget changes before anything moves.",
+      "bots": [
+        "apple-search-ads-review"
+      ],
+      "url": "https://moneywithai.net/use-cases/hold-app-install-ads-to-a-cost-target/",
+      "detail_url": "https://moneywithai.net/api/v1/use-cases/hold-app-install-ads-to-a-cost-target.json",
+      "added_at": "2026-10-24T00:00:00.000Z"
+    },
+    {
+      "type": "use-case",
       "slug": "home-services-speed-to-quote",
       "title": "Answer, Quote and Follow Up on Every Home-Service Lead",
       "category": "Leads and Sales",
@@ -11039,6 +11065,20 @@
       ],
       "url": "https://moneywithai.net/use-cases/keep-bot-work-running-past-usage-limits/",
       "detail_url": "https://moneywithai.net/api/v1/use-cases/keep-bot-work-running-past-usage-limits.json",
+      "added_at": "2026-10-24T00:00:00.000Z"
+    },
+    {
+      "type": "use-case",
+      "slug": "keep-the-deal-pipeline-honest-each-week",
+      "title": "Keep Your Deal Pipeline Honest Every Week",
+      "category": "Leads and Sales",
+      "summary": "Find stale next steps and forecast risk in your pipeline, then check each deal that changed stage against your rules before you trust the forecast.",
+      "bots": [
+        "pipeline-pulse",
+        "deal-inspector"
+      ],
+      "url": "https://moneywithai.net/use-cases/keep-the-deal-pipeline-honest-each-week/",
+      "detail_url": "https://moneywithai.net/api/v1/use-cases/keep-the-deal-pipeline-honest-each-week.json",
       "added_at": "2026-10-24T00:00:00.000Z"
     },
     {
@@ -12688,6 +12728,19 @@
     },
     {
       "type": "use-case",
+      "slug": "stay-top-of-mind-in-your-farm-area",
+      "title": "Stay Top of Mind in Your Farm Area Every Morning",
+      "category": "Leads and Sales",
+      "summary": "Start each morning with what moved in your farm area, three follow-ups to send and a market card you can post.",
+      "bots": [
+        "hot-sheet"
+      ],
+      "url": "https://moneywithai.net/use-cases/stay-top-of-mind-in-your-farm-area/",
+      "detail_url": "https://moneywithai.net/api/v1/use-cases/stay-top-of-mind-in-your-farm-area.json",
+      "added_at": "2026-10-24T00:00:00.000Z"
+    },
+    {
+      "type": "use-case",
       "slug": "stop-ad-budget-leaking",
       "title": "Stop Ad Budget Leaking into Dead Campaigns",
       "category": "Content and Marketing",
@@ -12941,6 +12994,19 @@
       ],
       "url": "https://moneywithai.net/use-cases/track-ai-lab-changes-for-your-team/",
       "detail_url": "https://moneywithai.net/api/v1/use-cases/track-ai-lab-changes-for-your-team.json",
+      "added_at": "2026-10-24T00:00:00.000Z"
+    },
+    {
+      "type": "use-case",
+      "slug": "track-apartment-rents-against-comparable-buildings",
+      "title": "Track Apartment Rents Against Comparable Buildings Each Week",
+      "category": "Research and Ops",
+      "summary": "Keep a weekly comps pack of availability and effective rents for nearby buildings, with each figure linked to its source and drafted for review.",
+      "bots": [
+        "multifamily-comp-desk"
+      ],
+      "url": "https://moneywithai.net/use-cases/track-apartment-rents-against-comparable-buildings/",
+      "detail_url": "https://moneywithai.net/api/v1/use-cases/track-apartment-rents-against-comparable-buildings.json",
       "added_at": "2026-10-24T00:00:00.000Z"
     },
     {
