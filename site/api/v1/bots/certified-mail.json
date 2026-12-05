@@ -1,0 +1,39 @@
+{
+  "type": "bot",
+  "slug": "certified-mail",
+  "name": "Certified Mail",
+  "category": "Research and Ops",
+  "sub_use_case": "Compliance and admin",
+  "summary": "Sends certified and return-receipt letters through Lob, with address checks, a proof preview and tracking.",
+  "tools": [
+    "Grok"
+  ],
+  "creator": {
+    "handle": "Zach",
+    "url": "https://x.ai/bot/2_atrZhx9w5HRmJKlw7DM"
+  },
+  "scouted_by": null,
+  "source": {
+    "kind": "web",
+    "url": "https://x.ai/bot/2_atrZhx9w5HRmJKlw7DM"
+  },
+  "official_share_url": "https://x.ai/bot/2_atrZhx9w5HRmJKlw7DM",
+  "found_via": "https://x.ai/bot/2_atrZhx9w5HRmJKlw7DM",
+  "prompt_included": false,
+  "proof_level": "source_verified",
+  "last_checked": "2026-12-05",
+  "url": "https://moneywithai.net/bots/certified-mail/",
+  "json_url": "https://moneywithai.net/api/v1/bots/certified-mail.json",
+  "use_cases": [],
+  "added_at": "2026-12-05T08:55:00.000Z",
+  "featured": {
+    "rank": 441,
+    "score": 40,
+    "money": 0,
+    "profile": 30,
+    "visuals": 10,
+    "difficulty": 0,
+    "override": null,
+    "rules": "https://moneywithai.net/llms.txt"
+  }
+}

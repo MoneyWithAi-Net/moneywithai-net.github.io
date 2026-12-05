@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T06:25:00.000Z",
+  "generated_at": "2026-12-05T09:17:05.000Z",
   "api_version": "v1",
   "schema_revision": 2,
   "status_url": "https://moneywithai.net/api/v1/status.json",
@@ -9,7 +9,7 @@
       "slug": "leads-and-sales",
       "label": "Leads and Sales",
       "bots": 127,
-      "use_cases": 48,
+      "use_cases": 49,
       "sub_use_cases": [
         {
           "slug": "local-seo-prospect-lists",
@@ -166,13 +166,13 @@
     {
       "slug": "e-commerce",
       "label": "E-Commerce",
-      "bots": 37,
-      "use_cases": 25,
+      "bots": 39,
+      "use_cases": 26,
       "sub_use_cases": [
         {
           "slug": "store-operations",
           "label": "Store operations",
-          "bots": 20
+          "bots": 22
         },
         {
           "slug": "store-chief-of-staff",
@@ -200,8 +200,8 @@
     {
       "slug": "client-services",
       "label": "Client Services",
-      "bots": 41,
-      "use_cases": 31,
+      "bots": 42,
+      "use_cases": 32,
       "sub_use_cases": [
         {
           "slug": "client-confirmations",
@@ -211,7 +211,7 @@
         {
           "slug": "quotes",
           "label": "Quotes",
-          "bots": 7
+          "bots": 8
         },
         {
           "slug": "client-delivery",
@@ -234,13 +234,13 @@
     {
       "slug": "finance",
       "label": "Finance",
-      "bots": 47,
+      "bots": 48,
       "use_cases": 27,
       "sub_use_cases": [
         {
           "slug": "invoices",
           "label": "Invoices",
-          "bots": 3
+          "bots": 4
         },
         {
           "slug": "rental-bookkeeping",
@@ -322,8 +322,8 @@
     {
       "slug": "research-and-ops",
       "label": "Research and Ops",
-      "bots": 238,
-      "use_cases": 54,
+      "bots": 239,
+      "use_cases": 56,
       "sub_use_cases": [
         {
           "slug": "competitor-intel",
@@ -383,7 +383,7 @@
         {
           "slug": "compliance-and-admin",
           "label": "Compliance and admin",
-          "bots": 16
+          "bots": 17
         },
         {
           "slug": "real-estate-analysis",

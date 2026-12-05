@@ -24,15 +24,17 @@
   "last_checked": "2026-12-03",
   "url": "https://moneywithai.net/bots/lockdown/",
   "json_url": "https://moneywithai.net/api/v1/bots/lockdown.json",
-  "use_cases": [],
+  "use_cases": [
+    "https://moneywithai.net/use-cases/catch-failing-soc-2-controls-before-the-audit/"
+  ],
   "added_at": "2026-10-31T16:00:00.000Z",
   "featured": {
-    "rank": 556,
-    "score": 40,
-    "money": 0,
+    "rank": 228,
+    "score": 83,
+    "money": 27,
     "profile": 30,
-    "visuals": 10,
-    "difficulty": 0,
+    "visuals": 20,
+    "difficulty": 6,
     "override": null,
     "rules": "https://moneywithai.net/llms.txt"
   }

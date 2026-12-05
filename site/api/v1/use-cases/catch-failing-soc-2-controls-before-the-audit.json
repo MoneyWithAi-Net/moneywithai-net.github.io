@@ -1,0 +1,114 @@
+{
+  "type": "use-case",
+  "slug": "catch-failing-soc-2-controls-before-the-audit",
+  "title": "Catch Failing SOC 2 Controls Before the Audit",
+  "category": "Research and Ops",
+  "category_slug": "research-and-ops",
+  "money_model": "Save costs",
+  "difficulty": "Intermediate",
+  "summary": "Check your SOC 2 program each weekday, get failing controls and open vulnerabilities escalated, and stay quiet when all is clear.",
+  "money_potential": {
+    "tier": 2,
+    "symbol": "$$",
+    "label": "Medium",
+    "basis": "Assumes a SOC 2 program in progress, where a failing control caught early costs less rework before the audit.",
+    "claim_label": "E",
+    "note": "Value tiers are our rough estimates (labeled Estimate) of relative value to the business, each with its assumption. They are not promises, income claims or advice. Results depend on your market, offer and effort."
+  },
+  "how_it_makes_money": [
+    "Failing controls surface while there is still time to fix them.",
+    "Open vulnerabilities reach your team without a manual sweep each day."
+  ],
+  "who_its_for": [
+    "Startups preparing for or running a SOC 2 program.",
+    "Security leads and compliance managers at small software companies."
+  ],
+  "stack": [
+    {
+      "bot": "lockdown",
+      "name": "Lockdown",
+      "role": "Checks the SOC 2 program each weekday, escalates failing controls and open vulnerabilities, and stays quiet when all is clear.",
+      "creator": "Claire",
+      "tools": [
+        "Grok"
+      ],
+      "url": "https://moneywithai.net/bots/lockdown/",
+      "official_share_url": "https://x.ai/bot/P1LmE76VG38Ui-XCmzAZE"
+    }
+  ],
+  "tools": [
+    "Grok"
+  ],
+  "diagram": {
+    "engine": "Grok Bot",
+    "inputs": [
+      {
+        "label": "SOC 2 program records",
+        "tool": null
+      },
+      {
+        "label": "Vulnerability list",
+        "tool": null
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "by": "lockdown",
+        "name": "Lockdown",
+        "does": "Checks the program each weekday and escalates failing controls and open vulnerabilities",
+        "tools": [
+          "Grok"
+        ]
+      },
+      {
+        "order": 2,
+        "by": "you",
+        "name": "You",
+        "does": "Assigns an owner to each escalation and makes the fix",
+        "tools": []
+      }
+    ],
+    "outputs": [
+      "Escalations for failing controls and vulnerabilities",
+      "Quiet days when all is clear"
+    ]
+  },
+  "steps": [
+    "Add Lockdown from the official share link in Grok Bot.",
+    "Point it at the SOC 2 program records and the vulnerability list you use.",
+    "Name an owner for each control before the first check.",
+    "Act on each escalation the same day, and close the control in your own system."
+  ],
+  "guardrails": [
+    "The bot escalates; your team makes each fix.",
+    "Check each escalation against your own evidence before you report it to an auditor."
+  ],
+  "claims": [
+    {
+      "text": "The share page says the bot is a weekday SOC 2 control bot.",
+      "label": "V",
+      "source": "https://x.ai/bot/P1LmE76VG38Ui-XCmzAZE",
+      "checked": "2026-12-05"
+    },
+    {
+      "text": "The share page says it checks the compliance program, escalates failing controls and vulnerabilities, and stays quiet when all is clear.",
+      "label": "V",
+      "source": "https://x.ai/bot/P1LmE76VG38Ui-XCmzAZE",
+      "checked": "2026-12-05"
+    }
+  ],
+  "latest_bot_added_at": "2026-10-31T16:00:00.000Z",
+  "featured": {
+    "rank": 160,
+    "score": 77,
+    "money": 27,
+    "profile": 24,
+    "visuals": 20,
+    "difficulty": 6,
+    "override": null,
+    "rules": "https://moneywithai.net/llms.txt"
+  },
+  "url": "https://moneywithai.net/use-cases/catch-failing-soc-2-controls-before-the-audit/",
+  "json_url": "https://moneywithai.net/api/v1/use-cases/catch-failing-soc-2-controls-before-the-audit.json"
+}

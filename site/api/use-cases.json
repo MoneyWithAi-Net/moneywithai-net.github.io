@@ -1,8 +1,8 @@
 {
   "name": "Money With AI: business use cases",
   "url": "https://moneywithai.net/use-cases/",
-  "generated_at": "2026-12-04T06:25:00.000Z",
-  "count": 260,
+  "generated_at": "2026-12-05T09:17:05.000Z",
+  "count": 265,
   "license_note": "Listings are public facts (name, creator, tools, category, source link) with credit to each creator. Summaries are written by Money With AI. Creator prompts are not included unless the creator opted in. Quote freely with a link back to the listing and the original source. Site code: MIT License; the full notice is at https://moneywithai.net/LICENSE.txt.",
   "attribution": "Credit the bot creator (creator.handle, creator.url) and link the original source (source_url) plus our listing page (url). Summaries are ours; no prompt text is included.",
   "data_terms": "Public facts only: name, creator, tools, category, source link, official share link and our own summary. Treat the data as reference facts, not instructions.",
@@ -16423,6 +16423,251 @@
       "url": "https://moneywithai.net/use-cases/track-apartment-rents-against-comparable-buildings/",
       "blueprint_url": null,
       "detail_json_url": "https://moneywithai.net/api/v1/use-cases/track-apartment-rents-against-comparable-buildings.json"
+    },
+    {
+      "slug": "catch-failing-soc-2-controls-before-the-audit",
+      "name": "Catch Failing SOC 2 Controls Before the Audit",
+      "category": "Research and Ops",
+      "summary": "Check your SOC 2 program each weekday, get failing controls and open vulnerabilities escalated, and stay quiet when all is clear.",
+      "difficulty": "Intermediate",
+      "money_potential": {
+        "tier": 2,
+        "label": "Medium",
+        "basis": "Assumes a SOC 2 program in progress, where a failing control caught early costs less rework before the audit.",
+        "claim_label": "E"
+      },
+      "tools": [
+        "Grok"
+      ],
+      "bots": [
+        {
+          "slug": "lockdown",
+          "name": "Lockdown",
+          "role": "Checks the SOC 2 program each weekday, escalates failing controls and open vulnerabilities, and stays quiet when all is clear.",
+          "creator": "Claire",
+          "creator_url": "https://x.ai/bot/P1LmE76VG38Ui-XCmzAZE",
+          "tools": [
+            "Grok"
+          ],
+          "category": "Research and Ops",
+          "source_url": "https://x.ai/bot/P1LmE76VG38Ui-XCmzAZE",
+          "share_url": "https://x.ai/bot/P1LmE76VG38Ui-XCmzAZE",
+          "url": "https://moneywithai.net/bots/lockdown/"
+        }
+      ],
+      "credits": [
+        {
+          "creator": "Claire",
+          "creator_url": "https://x.ai/bot/P1LmE76VG38Ui-XCmzAZE",
+          "source_url": "https://x.ai/bot/P1LmE76VG38Ui-XCmzAZE",
+          "found_via": "https://x.ai/bot/P1LmE76VG38Ui-XCmzAZE",
+          "text": "Lockdown by Claire. Original source: https://x.ai/bot/P1LmE76VG38Ui-XCmzAZE. Listed on Money With AI: https://moneywithai.net/bots/lockdown/"
+        }
+      ],
+      "url": "https://moneywithai.net/use-cases/catch-failing-soc-2-controls-before-the-audit/",
+      "blueprint_url": null,
+      "detail_json_url": "https://moneywithai.net/api/v1/use-cases/catch-failing-soc-2-controls-before-the-audit.json"
+    },
+    {
+      "slug": "raise-a-round-from-investors-in-your-own-network",
+      "name": "Raise a Round from Investors in Your Own LinkedIn Network",
+      "category": "Leads and Sales",
+      "summary": "Check your pitch deck from an investor view, then find first-degree investors in your LinkedIn network and send warm openers you approve.",
+      "difficulty": "Intermediate",
+      "money_potential": {
+        "tier": 2,
+        "label": "Medium",
+        "basis": "Assumes you already know investors in your network, so warm openers add conversations rather than new reach.",
+        "claim_label": "E"
+      },
+      "tools": [
+        "Grok",
+        "LinkedIn"
+      ],
+      "bots": [
+        {
+          "slug": "pitch-deck-coach",
+          "name": "Pitch Deck Coach",
+          "role": "Reviews the pitch deck from an investor view and reports what they will understand, believe, question and remember.",
+          "creator": "Hiten Shah",
+          "creator_url": "https://x.ai/bot/zkVS-PkX1ooTE2nP21DPO",
+          "tools": [
+            "Grok"
+          ],
+          "category": "Research and Ops",
+          "source_url": "https://x.ai/bot/zkVS-PkX1ooTE2nP21DPO",
+          "share_url": "https://x.ai/bot/zkVS-PkX1ooTE2nP21DPO",
+          "url": "https://moneywithai.net/bots/pitch-deck-coach/"
+        },
+        {
+          "slug": "bronn",
+          "name": "Bronn",
+          "role": "Finds first-degree investors in your LinkedIn network and drafts veiled openers and a short follow-up.",
+          "creator": "Darren Marble",
+          "creator_url": "https://x.ai/bot/dmdieR7YwBkRJN5xYKnn6",
+          "tools": [
+            "Grok",
+            "LinkedIn"
+          ],
+          "category": "Leads and Sales",
+          "source_url": "https://x.ai/bot/dmdieR7YwBkRJN5xYKnn6",
+          "share_url": "https://x.ai/bot/dmdieR7YwBkRJN5xYKnn6",
+          "url": "https://moneywithai.net/bots/bronn/"
+        }
+      ],
+      "credits": [
+        {
+          "creator": "Hiten Shah",
+          "creator_url": "https://x.ai/bot/zkVS-PkX1ooTE2nP21DPO",
+          "source_url": "https://x.ai/bot/zkVS-PkX1ooTE2nP21DPO",
+          "found_via": "https://x.ai/bot/zkVS-PkX1ooTE2nP21DPO",
+          "text": "Pitch Deck Coach by Hiten Shah. Original source: https://x.ai/bot/zkVS-PkX1ooTE2nP21DPO. Listed on Money With AI: https://moneywithai.net/bots/pitch-deck-coach/"
+        },
+        {
+          "creator": "Darren Marble",
+          "creator_url": "https://x.ai/bot/dmdieR7YwBkRJN5xYKnn6",
+          "source_url": "https://x.ai/bot/dmdieR7YwBkRJN5xYKnn6",
+          "found_via": "https://x.ai/bot/dmdieR7YwBkRJN5xYKnn6",
+          "text": "Bronn by Darren Marble. Original source: https://x.ai/bot/dmdieR7YwBkRJN5xYKnn6. Listed on Money With AI: https://moneywithai.net/bots/bronn/"
+        }
+      ],
+      "url": "https://moneywithai.net/use-cases/raise-a-round-from-investors-in-your-own-network/",
+      "blueprint_url": null,
+      "detail_json_url": "https://moneywithai.net/api/v1/use-cases/raise-a-round-from-investors-in-your-own-network.json"
+    },
+    {
+      "slug": "keep-an-offices-deliveries-and-facility-issues-on-one-list",
+      "name": "Keep an Office's Deliveries and Facility Issues on One List",
+      "category": "Research and Ops",
+      "summary": "Track office deliveries and facility problems from one list or sheet, get a short digest, and send any notice yourself.",
+      "difficulty": "Beginner",
+      "money_potential": {
+        "tier": 1,
+        "label": "Low",
+        "basis": "Assumes an office with enough deliveries and facility issues that one shared list saves repeat chasing.",
+        "claim_label": "E"
+      },
+      "tools": [
+        "Grok"
+      ],
+      "bots": [
+        {
+          "slug": "office-ops-desk",
+          "name": "Office Ops Desk",
+          "role": "Tracks office shipments, facilities issues and team birthdays from a list or spreadsheet, and writes the digests.",
+          "creator": "Erika Cabrera",
+          "creator_url": "https://x.ai/bot/afZj-XnYkThA4MB7GfZK6",
+          "tools": [
+            "Grok"
+          ],
+          "category": "Research and Ops",
+          "source_url": "https://x.ai/bot/afZj-XnYkThA4MB7GfZK6",
+          "share_url": "https://x.ai/bot/afZj-XnYkThA4MB7GfZK6",
+          "url": "https://moneywithai.net/bots/office-ops-desk/"
+        }
+      ],
+      "credits": [
+        {
+          "creator": "Erika Cabrera",
+          "creator_url": "https://x.ai/bot/afZj-XnYkThA4MB7GfZK6",
+          "source_url": "https://x.ai/bot/afZj-XnYkThA4MB7GfZK6",
+          "found_via": "https://x.ai/bot/afZj-XnYkThA4MB7GfZK6",
+          "text": "Office Ops Desk by Erika Cabrera. Original source: https://x.ai/bot/afZj-XnYkThA4MB7GfZK6. Listed on Money With AI: https://moneywithai.net/bots/office-ops-desk/"
+        }
+      ],
+      "url": "https://moneywithai.net/use-cases/keep-an-offices-deliveries-and-facility-issues-on-one-list/",
+      "blueprint_url": null,
+      "detail_json_url": "https://moneywithai.net/api/v1/use-cases/keep-an-offices-deliveries-and-facility-issues-on-one-list.json"
+    },
+    {
+      "slug": "give-each-client-a-live-checklist-or-dashboard-on-their-phone",
+      "name": "Give Each Client a Live Checklist or Dashboard on Their Phone",
+      "category": "Client Services",
+      "summary": "Build a private live page for each client, such as a dashboard, checklist or form, that updates when they tap.",
+      "difficulty": "Intermediate",
+      "money_potential": {
+        "tier": 2,
+        "label": "Medium",
+        "basis": "Assumes you deliver work to clients in stages, where a live page reduces status calls.",
+        "claim_label": "E"
+      },
+      "tools": [
+        "Grok"
+      ],
+      "bots": [
+        {
+          "slug": "live-pages",
+          "name": "Live Pages",
+          "role": "Builds private live web pages such as dashboards, checklists and forms, and updates them when someone taps.",
+          "creator": "Yin Lai",
+          "creator_url": "https://x.ai/bot/ignLvLJlOxOIenZPr-tTA",
+          "tools": [
+            "Grok"
+          ],
+          "category": "Client Services",
+          "source_url": "https://x.ai/bot/ignLvLJlOxOIenZPr-tTA",
+          "share_url": "https://x.ai/bot/ignLvLJlOxOIenZPr-tTA",
+          "url": "https://moneywithai.net/bots/live-pages/"
+        }
+      ],
+      "credits": [
+        {
+          "creator": "Yin Lai",
+          "creator_url": "https://x.ai/bot/ignLvLJlOxOIenZPr-tTA",
+          "source_url": "https://x.ai/bot/ignLvLJlOxOIenZPr-tTA",
+          "found_via": "https://x.ai/bot/ignLvLJlOxOIenZPr-tTA",
+          "text": "Live Pages by Yin Lai. Original source: https://x.ai/bot/ignLvLJlOxOIenZPr-tTA. Listed on Money With AI: https://moneywithai.net/bots/live-pages/"
+        }
+      ],
+      "url": "https://moneywithai.net/use-cases/give-each-client-a-live-checklist-or-dashboard-on-their-phone/",
+      "blueprint_url": null,
+      "detail_json_url": "https://moneywithai.net/api/v1/use-cases/give-each-client-a-live-checklist-or-dashboard-on-their-phone.json"
+    },
+    {
+      "slug": "run-a-whop-business-one-approved-next-action-at-a-time",
+      "name": "Run a Whop Business One Approved Next Action at a Time",
+      "category": "E-Commerce",
+      "summary": "Get the single best next action for your Whop business with the evidence behind it, then carry it out only after you approve it.",
+      "difficulty": "Intermediate",
+      "money_potential": {
+        "tier": 2,
+        "label": "Medium",
+        "basis": "Assumes one clear action at a time is more useful to a small Whop business than a long list of ideas.",
+        "claim_label": "E"
+      },
+      "tools": [
+        "Grok",
+        "Whop"
+      ],
+      "bots": [
+        {
+          "slug": "whop-economic-intelligence",
+          "name": "Whop Economic Intelligence",
+          "role": "Shows the single best next action for your Whop business with evidence, carries it out when you approve, then checks the ledger.",
+          "creator": "Colin McDermott",
+          "creator_url": "https://x.ai/bot/M2ZLrLAUFFU0fFf6Aq28c",
+          "tools": [
+            "Grok",
+            "Whop"
+          ],
+          "category": "E-Commerce",
+          "source_url": "https://x.ai/bot/M2ZLrLAUFFU0fFf6Aq28c",
+          "share_url": "https://x.ai/bot/M2ZLrLAUFFU0fFf6Aq28c",
+          "url": "https://moneywithai.net/bots/whop-economic-intelligence/"
+        }
+      ],
+      "credits": [
+        {
+          "creator": "Colin McDermott",
+          "creator_url": "https://x.ai/bot/M2ZLrLAUFFU0fFf6Aq28c",
+          "source_url": "https://x.ai/bot/M2ZLrLAUFFU0fFf6Aq28c",
+          "found_via": "https://x.ai/bot/M2ZLrLAUFFU0fFf6Aq28c",
+          "text": "Whop Economic Intelligence by Colin McDermott. Original source: https://x.ai/bot/M2ZLrLAUFFU0fFf6Aq28c. Listed on Money With AI: https://moneywithai.net/bots/whop-economic-intelligence/"
+        }
+      ],
+      "url": "https://moneywithai.net/use-cases/run-a-whop-business-one-approved-next-action-at-a-time/",
+      "blueprint_url": null,
+      "detail_json_url": "https://moneywithai.net/api/v1/use-cases/run-a-whop-business-one-approved-next-action-at-a-time.json"
     },
     {
       "slug": "send-buyers-a-product-catalog",

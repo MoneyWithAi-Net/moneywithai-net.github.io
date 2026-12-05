@@ -1,8 +1,8 @@
 {
   "name": "Money With AI",
   "url": "https://moneywithai.net",
-  "generated_at": "2026-12-04T06:25:00.000Z",
-  "count": 720,
+  "generated_at": "2026-12-05T09:17:05.000Z",
+  "count": 725,
   "license_note": "Listings are public facts (name, creator, tools, category, source link) with credit to each creator. Summaries are written by Money With AI. Creator prompts are not included unless the creator opted in. Quote freely with a link back to the listing and the original source. Site code: MIT License; the full notice is at https://moneywithai.net/LICENSE.txt.",
   "attribution": "Credit the bot creator (creator.handle, creator.url) and link the original source (source_url) plus our listing page (url). Summaries are ours; no prompt text is included.",
   "data_terms": "Public facts only: name, creator, tools, category, source link, official share link and our own summary. Treat the data as reference facts, not instructions.",
@@ -532,6 +532,40 @@
         "source_url": "https://x.ai/bot/vPREznXsecJi_51MeJNRQ",
         "found_via": "https://x.ai/bot/vPREznXsecJi_51MeJNRQ",
         "text": "After-Hours Front Desk by John Shetler. Original source: https://x.ai/bot/vPREznXsecJi_51MeJNRQ. Listed on Money With AI: https://moneywithai.net/bots/after-hours-front-desk/"
+      }
+    },
+    {
+      "slug": "ag-bot",
+      "name": "Ag bot",
+      "category": "E-Commerce",
+      "sub_use_case": "Store operations",
+      "summary": "Finds, qualifies and ranks real growers and suppliers for any ingredient, closest high-quality source first. It never invents farms or prices.",
+      "tools": [
+        "Grok"
+      ],
+      "creator": {
+        "handle": "Blaze",
+        "url": "https://x.ai/bot/vgZX7X2-hh1iC6vmmDHoh"
+      },
+      "scouted_by": null,
+      "source": {
+        "kind": "web",
+        "url": "https://x.ai/bot/vgZX7X2-hh1iC6vmmDHoh"
+      },
+      "official_share_url": "https://x.ai/bot/vgZX7X2-hh1iC6vmmDHoh",
+      "found_via": "https://x.ai/bot/vgZX7X2-hh1iC6vmmDHoh",
+      "prompt_included": false,
+      "proof_level": "source_verified",
+      "last_checked": "2026-12-05",
+      "url": "https://moneywithai.net/bots/ag-bot/",
+      "json_url": "https://moneywithai.net/api/bots/ag-bot.json",
+      "share_url": "https://x.ai/bot/vgZX7X2-hh1iC6vmmDHoh",
+      "credit": {
+        "creator": "Blaze",
+        "creator_url": "https://x.ai/bot/vgZX7X2-hh1iC6vmmDHoh",
+        "source_url": "https://x.ai/bot/vgZX7X2-hh1iC6vmmDHoh",
+        "found_via": "https://x.ai/bot/vgZX7X2-hh1iC6vmmDHoh",
+        "text": "Ag bot by Blaze. Original source: https://x.ai/bot/vgZX7X2-hh1iC6vmmDHoh. Listed on Money With AI: https://moneywithai.net/bots/ag-bot/"
       }
     },
     {
@@ -2159,6 +2193,40 @@
       }
     },
     {
+      "slug": "buyer",
+      "name": "Buyer",
+      "category": "Finance",
+      "sub_use_case": "Invoices",
+      "summary": "Rolls up supplier invoices, compares prices and drafts restock carts and vendor emails for trade shops. It never sends or spends without your yes.",
+      "tools": [
+        "Grok"
+      ],
+      "creator": {
+        "handle": "AARON",
+        "url": "https://x.ai/bot/UYl9ANy65KCyA2bC1KDHr"
+      },
+      "scouted_by": null,
+      "source": {
+        "kind": "web",
+        "url": "https://x.ai/bot/UYl9ANy65KCyA2bC1KDHr"
+      },
+      "official_share_url": "https://x.ai/bot/UYl9ANy65KCyA2bC1KDHr",
+      "found_via": "https://x.ai/bot/UYl9ANy65KCyA2bC1KDHr",
+      "prompt_included": false,
+      "proof_level": "source_verified",
+      "last_checked": "2026-12-05",
+      "url": "https://moneywithai.net/bots/buyer/",
+      "json_url": "https://moneywithai.net/api/bots/buyer.json",
+      "share_url": "https://x.ai/bot/UYl9ANy65KCyA2bC1KDHr",
+      "credit": {
+        "creator": "AARON",
+        "creator_url": "https://x.ai/bot/UYl9ANy65KCyA2bC1KDHr",
+        "source_url": "https://x.ai/bot/UYl9ANy65KCyA2bC1KDHr",
+        "found_via": "https://x.ai/bot/UYl9ANy65KCyA2bC1KDHr",
+        "text": "Buyer by AARON. Original source: https://x.ai/bot/UYl9ANy65KCyA2bC1KDHr. Listed on Money With AI: https://moneywithai.net/bots/buyer/"
+      }
+    },
+    {
       "slug": "buyer-intent-reply-queue",
       "name": "Buyer Intent Reply Queue",
       "category": "Leads and Sales",
@@ -2503,6 +2571,40 @@
         "source_url": "https://x.com/JyKim90832/status/2101196598193635602",
         "found_via": null,
         "text": "CEO Morning Secretary by JyKim90832. Original source: https://x.com/JyKim90832/status/2101196598193635602. Listed on Money With AI: https://moneywithai.net/bots/ceo-morning-secretary/"
+      }
+    },
+    {
+      "slug": "certified-mail",
+      "name": "Certified Mail",
+      "category": "Research and Ops",
+      "sub_use_case": "Compliance and admin",
+      "summary": "Sends certified and return-receipt letters through Lob, with address checks, a proof preview and tracking.",
+      "tools": [
+        "Grok"
+      ],
+      "creator": {
+        "handle": "Zach",
+        "url": "https://x.ai/bot/2_atrZhx9w5HRmJKlw7DM"
+      },
+      "scouted_by": null,
+      "source": {
+        "kind": "web",
+        "url": "https://x.ai/bot/2_atrZhx9w5HRmJKlw7DM"
+      },
+      "official_share_url": "https://x.ai/bot/2_atrZhx9w5HRmJKlw7DM",
+      "found_via": "https://x.ai/bot/2_atrZhx9w5HRmJKlw7DM",
+      "prompt_included": false,
+      "proof_level": "source_verified",
+      "last_checked": "2026-12-05",
+      "url": "https://moneywithai.net/bots/certified-mail/",
+      "json_url": "https://moneywithai.net/api/bots/certified-mail.json",
+      "share_url": "https://x.ai/bot/2_atrZhx9w5HRmJKlw7DM",
+      "credit": {
+        "creator": "Zach",
+        "creator_url": "https://x.ai/bot/2_atrZhx9w5HRmJKlw7DM",
+        "source_url": "https://x.ai/bot/2_atrZhx9w5HRmJKlw7DM",
+        "found_via": "https://x.ai/bot/2_atrZhx9w5HRmJKlw7DM",
+        "text": "Certified Mail by Zach. Original source: https://x.ai/bot/2_atrZhx9w5HRmJKlw7DM. Listed on Money With AI: https://moneywithai.net/bots/certified-mail/"
       }
     },
     {
@@ -13835,6 +13937,40 @@
       }
     },
     {
+      "slug": "noshipsherlock",
+      "name": "NoShipSherlock",
+      "category": "E-Commerce",
+      "sub_use_case": "Store operations",
+      "summary": "Tracks missing, stalled and delivered-but-not-received store shipments, runs carrier playbooks, and never files or refunds without a human yes.",
+      "tools": [
+        "Grok"
+      ],
+      "creator": {
+        "handle": "Nourhan",
+        "url": "https://x.ai/bot/Lll9_CtLlBh_nEOWVQfMY"
+      },
+      "scouted_by": null,
+      "source": {
+        "kind": "web",
+        "url": "https://x.ai/bot/Lll9_CtLlBh_nEOWVQfMY"
+      },
+      "official_share_url": "https://x.ai/bot/Lll9_CtLlBh_nEOWVQfMY",
+      "found_via": "https://x.ai/bot/Lll9_CtLlBh_nEOWVQfMY",
+      "prompt_included": false,
+      "proof_level": "source_verified",
+      "last_checked": "2026-12-05",
+      "url": "https://moneywithai.net/bots/noshipsherlock/",
+      "json_url": "https://moneywithai.net/api/bots/noshipsherlock.json",
+      "share_url": "https://x.ai/bot/Lll9_CtLlBh_nEOWVQfMY",
+      "credit": {
+        "creator": "Nourhan",
+        "creator_url": "https://x.ai/bot/Lll9_CtLlBh_nEOWVQfMY",
+        "source_url": "https://x.ai/bot/Lll9_CtLlBh_nEOWVQfMY",
+        "found_via": "https://x.ai/bot/Lll9_CtLlBh_nEOWVQfMY",
+        "text": "NoShipSherlock by Nourhan. Original source: https://x.ai/bot/Lll9_CtLlBh_nEOWVQfMY. Listed on Money With AI: https://moneywithai.net/bots/noshipsherlock/"
+      }
+    },
+    {
       "slug": "notion-bot",
       "name": "Notion Bot",
       "category": "Research and Ops",
@@ -21896,6 +22032,40 @@
         "source_url": "https://x.ai/bot/aU_t4X-Yf6w9DHfhIGD9n",
         "found_via": "https://x.ai/bot/aU_t4X-Yf6w9DHfhIGD9n",
         "text": "Terminal Boss by Phillip Holland. Original source: https://x.ai/bot/aU_t4X-Yf6w9DHfhIGD9n. Listed on Money With AI: https://moneywithai.net/bots/terminal-boss/"
+      }
+    },
+    {
+      "slug": "termlock",
+      "name": "Termlock",
+      "category": "Client Services",
+      "sub_use_case": "Quotes",
+      "summary": "Drafts a counter-offer from a pasted agency or portal offer, with a cited market band, gap list and counter table. Sending stays gated on your yes.",
+      "tools": [
+        "Grok"
+      ],
+      "creator": {
+        "handle": "Basho",
+        "url": "https://x.ai/bot/ChuFYfELJdp6iA-5ImjFU"
+      },
+      "scouted_by": null,
+      "source": {
+        "kind": "web",
+        "url": "https://x.ai/bot/ChuFYfELJdp6iA-5ImjFU"
+      },
+      "official_share_url": "https://x.ai/bot/ChuFYfELJdp6iA-5ImjFU",
+      "found_via": "https://x.ai/bot/ChuFYfELJdp6iA-5ImjFU",
+      "prompt_included": false,
+      "proof_level": "source_verified",
+      "last_checked": "2026-12-05",
+      "url": "https://moneywithai.net/bots/termlock/",
+      "json_url": "https://moneywithai.net/api/bots/termlock.json",
+      "share_url": "https://x.ai/bot/ChuFYfELJdp6iA-5ImjFU",
+      "credit": {
+        "creator": "Basho",
+        "creator_url": "https://x.ai/bot/ChuFYfELJdp6iA-5ImjFU",
+        "source_url": "https://x.ai/bot/ChuFYfELJdp6iA-5ImjFU",
+        "found_via": "https://x.ai/bot/ChuFYfELJdp6iA-5ImjFU",
+        "text": "Termlock by Basho. Original source: https://x.ai/bot/ChuFYfELJdp6iA-5ImjFU. Listed on Money With AI: https://moneywithai.net/bots/termlock/"
       }
     },
     {

@@ -1,10 +1,75 @@
 {
-  "generated_at": "2026-12-04T06:25:00.000Z",
+  "generated_at": "2026-12-05T09:17:05.000Z",
   "api_version": "v1",
   "schema_revision": 2,
   "status_url": "https://moneywithai.net/api/v1/status.json",
-  "count": 980,
+  "count": 990,
   "items": [
+    {
+      "type": "bot",
+      "slug": "ag-bot",
+      "title": "Ag bot",
+      "category": "E-Commerce",
+      "sub_use_case": "Store operations",
+      "summary": "Finds, qualifies and ranks real growers and suppliers for any ingredient, closest high-quality source first. It never invents farms or prices.",
+      "creator": "Blaze",
+      "url": "https://moneywithai.net/bots/ag-bot/",
+      "detail_url": "https://moneywithai.net/api/v1/bots/ag-bot.json",
+      "official_share_url": "https://x.ai/bot/vgZX7X2-hh1iC6vmmDHoh",
+      "added_at": "2026-12-05T08:55:00.000Z"
+    },
+    {
+      "type": "bot",
+      "slug": "buyer",
+      "title": "Buyer",
+      "category": "Finance",
+      "sub_use_case": "Invoices",
+      "summary": "Rolls up supplier invoices, compares prices and drafts restock carts and vendor emails for trade shops. It never sends or spends without your yes.",
+      "creator": "AARON",
+      "url": "https://moneywithai.net/bots/buyer/",
+      "detail_url": "https://moneywithai.net/api/v1/bots/buyer.json",
+      "official_share_url": "https://x.ai/bot/UYl9ANy65KCyA2bC1KDHr",
+      "added_at": "2026-12-05T08:55:00.000Z"
+    },
+    {
+      "type": "bot",
+      "slug": "certified-mail",
+      "title": "Certified Mail",
+      "category": "Research and Ops",
+      "sub_use_case": "Compliance and admin",
+      "summary": "Sends certified and return-receipt letters through Lob, with address checks, a proof preview and tracking.",
+      "creator": "Zach",
+      "url": "https://moneywithai.net/bots/certified-mail/",
+      "detail_url": "https://moneywithai.net/api/v1/bots/certified-mail.json",
+      "official_share_url": "https://x.ai/bot/2_atrZhx9w5HRmJKlw7DM",
+      "added_at": "2026-12-05T08:55:00.000Z"
+    },
+    {
+      "type": "bot",
+      "slug": "noshipsherlock",
+      "title": "NoShipSherlock",
+      "category": "E-Commerce",
+      "sub_use_case": "Store operations",
+      "summary": "Tracks missing, stalled and delivered-but-not-received store shipments, runs carrier playbooks, and never files or refunds without a human yes.",
+      "creator": "Nourhan",
+      "url": "https://moneywithai.net/bots/noshipsherlock/",
+      "detail_url": "https://moneywithai.net/api/v1/bots/noshipsherlock.json",
+      "official_share_url": "https://x.ai/bot/Lll9_CtLlBh_nEOWVQfMY",
+      "added_at": "2026-12-05T08:55:00.000Z"
+    },
+    {
+      "type": "bot",
+      "slug": "termlock",
+      "title": "Termlock",
+      "category": "Client Services",
+      "sub_use_case": "Quotes",
+      "summary": "Drafts a counter-offer from a pasted agency or portal offer, with a cited market band, gap list and counter table. Sending stays gated on your yes.",
+      "creator": "Basho",
+      "url": "https://moneywithai.net/bots/termlock/",
+      "detail_url": "https://moneywithai.net/api/v1/bots/termlock.json",
+      "official_share_url": "https://x.ai/bot/ChuFYfELJdp6iA-5ImjFU",
+      "added_at": "2026-12-05T08:55:00.000Z"
+    },
     {
       "type": "bot",
       "slug": "bloks",
@@ -9875,6 +9940,19 @@
     },
     {
       "type": "use-case",
+      "slug": "catch-failing-soc-2-controls-before-the-audit",
+      "title": "Catch Failing SOC 2 Controls Before the Audit",
+      "category": "Research and Ops",
+      "summary": "Check your SOC 2 program each weekday, get failing controls and open vulnerabilities escalated, and stay quiet when all is clear.",
+      "bots": [
+        "lockdown"
+      ],
+      "url": "https://moneywithai.net/use-cases/catch-failing-soc-2-controls-before-the-audit/",
+      "detail_url": "https://moneywithai.net/api/v1/use-cases/catch-failing-soc-2-controls-before-the-audit.json",
+      "added_at": "2026-10-24T00:00:00.000Z"
+    },
+    {
+      "type": "use-case",
       "slug": "catch-outages-before-customers-do",
       "title": "Catch an Outage Before Customers Do",
       "category": "Research and Ops",
@@ -10725,6 +10803,19 @@
     },
     {
       "type": "use-case",
+      "slug": "give-each-client-a-live-checklist-or-dashboard-on-their-phone",
+      "title": "Give Each Client a Live Checklist or Dashboard on Their Phone",
+      "category": "Client Services",
+      "summary": "Build a private live page for each client, such as a dashboard, checklist or form, that updates when they tap.",
+      "bots": [
+        "live-pages"
+      ],
+      "url": "https://moneywithai.net/use-cases/give-each-client-a-live-checklist-or-dashboard-on-their-phone/",
+      "detail_url": "https://moneywithai.net/api/v1/use-cases/give-each-client-a-live-checklist-or-dashboard-on-their-phone.json",
+      "added_at": "2026-10-24T00:00:00.000Z"
+    },
+    {
+      "type": "use-case",
       "slug": "grant-writing-service",
       "title": "Offer Grant Finding as a Service",
       "category": "Client Services",
@@ -10852,6 +10943,19 @@
       ],
       "url": "https://moneywithai.net/use-cases/keep-ai-tool-costs-in-check/",
       "detail_url": "https://moneywithai.net/api/v1/use-cases/keep-ai-tool-costs-in-check.json",
+      "added_at": "2026-10-24T00:00:00.000Z"
+    },
+    {
+      "type": "use-case",
+      "slug": "keep-an-offices-deliveries-and-facility-issues-on-one-list",
+      "title": "Keep an Office's Deliveries and Facility Issues on One List",
+      "category": "Research and Ops",
+      "summary": "Track office deliveries and facility problems from one list or sheet, get a short digest, and send any notice yourself.",
+      "bots": [
+        "office-ops-desk"
+      ],
+      "url": "https://moneywithai.net/use-cases/keep-an-offices-deliveries-and-facility-issues-on-one-list/",
+      "detail_url": "https://moneywithai.net/api/v1/use-cases/keep-an-offices-deliveries-and-facility-issues-on-one-list.json",
       "added_at": "2026-10-24T00:00:00.000Z"
     },
     {
@@ -11844,6 +11948,20 @@
     },
     {
       "type": "use-case",
+      "slug": "raise-a-round-from-investors-in-your-own-network",
+      "title": "Raise a Round from Investors in Your Own LinkedIn Network",
+      "category": "Leads and Sales",
+      "summary": "Check your pitch deck from an investor view, then find first-degree investors in your LinkedIn network and send warm openers you approve.",
+      "bots": [
+        "pitch-deck-coach",
+        "bronn"
+      ],
+      "url": "https://moneywithai.net/use-cases/raise-a-round-from-investors-in-your-own-network/",
+      "detail_url": "https://moneywithai.net/api/v1/use-cases/raise-a-round-from-investors-in-your-own-network.json",
+      "added_at": "2026-10-24T00:00:00.000Z"
+    },
+    {
+      "type": "use-case",
       "slug": "rank-landing-page-fixes-before-launch",
       "title": "Rank the Fixes for a Landing Page Before You Launch",
       "category": "Content and Marketing",
@@ -12046,6 +12164,19 @@
       ],
       "url": "https://moneywithai.net/use-cases/run-a-tour-agency-desk/",
       "detail_url": "https://moneywithai.net/api/v1/use-cases/run-a-tour-agency-desk.json",
+      "added_at": "2026-10-24T00:00:00.000Z"
+    },
+    {
+      "type": "use-case",
+      "slug": "run-a-whop-business-one-approved-next-action-at-a-time",
+      "title": "Run a Whop Business One Approved Next Action at a Time",
+      "category": "E-Commerce",
+      "summary": "Get the single best next action for your Whop business with the evidence behind it, then carry it out only after you approve it.",
+      "bots": [
+        "whop-economic-intelligence"
+      ],
+      "url": "https://moneywithai.net/use-cases/run-a-whop-business-one-approved-next-action-at-a-time/",
+      "detail_url": "https://moneywithai.net/api/v1/use-cases/run-a-whop-business-one-approved-next-action-at-a-time.json",
       "added_at": "2026-10-24T00:00:00.000Z"
     },
     {

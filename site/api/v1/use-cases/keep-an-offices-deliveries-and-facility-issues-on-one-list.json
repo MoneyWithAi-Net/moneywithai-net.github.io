@@ -1,0 +1,114 @@
+{
+  "type": "use-case",
+  "slug": "keep-an-offices-deliveries-and-facility-issues-on-one-list",
+  "title": "Keep an Office's Deliveries and Facility Issues on One List",
+  "category": "Research and Ops",
+  "category_slug": "research-and-ops",
+  "money_model": "Save costs",
+  "difficulty": "Beginner",
+  "summary": "Track office deliveries and facility problems from one list or sheet, get a short digest, and send any notice yourself.",
+  "money_potential": {
+    "tier": 1,
+    "symbol": "$",
+    "label": "Low",
+    "basis": "Assumes an office with enough deliveries and facility issues that one shared list saves repeat chasing.",
+    "claim_label": "E",
+    "note": "Value tiers are our rough estimates (labeled Estimate) of relative value to the business, each with its assumption. They are not promises, income claims or advice. Results depend on your market, offer and effort."
+  },
+  "how_it_makes_money": [
+    "Missed deliveries and open facility problems get caught in one place.",
+    "A short digest replaces chasing each item by hand."
+  ],
+  "who_its_for": [
+    "Office managers at small companies.",
+    "Teams that share one office and its deliveries."
+  ],
+  "stack": [
+    {
+      "bot": "office-ops-desk",
+      "name": "Office Ops Desk",
+      "role": "Tracks office shipments, facilities issues and team birthdays from a list or spreadsheet, and writes the digests.",
+      "creator": "Erika Cabrera",
+      "tools": [
+        "Grok"
+      ],
+      "url": "https://moneywithai.net/bots/office-ops-desk/",
+      "official_share_url": "https://x.ai/bot/afZj-XnYkThA4MB7GfZK6"
+    }
+  ],
+  "tools": [
+    "Grok"
+  ],
+  "diagram": {
+    "engine": "Grok Bot",
+    "inputs": [
+      {
+        "label": "Office deliveries and facility issues",
+        "tool": null
+      },
+      {
+        "label": "Team birthdays",
+        "tool": null
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "by": "office-ops-desk",
+        "name": "Office Ops Desk",
+        "does": "Tracks each item and writes the digest",
+        "tools": [
+          "Grok"
+        ]
+      },
+      {
+        "order": 2,
+        "by": "you",
+        "name": "You",
+        "does": "Acts on each open item and sends any notice yourself",
+        "tools": []
+      }
+    ],
+    "outputs": [
+      "A digest of open items",
+      "Items closed on one list"
+    ]
+  },
+  "steps": [
+    "Add Office Ops Desk from the official share link in Grok Bot.",
+    "Paste your delivery and facilities list, or point it at the spreadsheet you use.",
+    "Read the digest each day or week.",
+    "Send any notice yourself, since the bot never sends without you."
+  ],
+  "guardrails": [
+    "The share page says the bot never sends without you.",
+    "Check each digest against the list before you act on it."
+  ],
+  "claims": [
+    {
+      "text": "The share page says the bot tracks office shipments, facilities issues and team birthdays, then writes the digests.",
+      "label": "V",
+      "source": "https://x.ai/bot/afZj-XnYkThA4MB7GfZK6",
+      "checked": "2026-12-05"
+    },
+    {
+      "text": "The share page says it works from a pasted list or a spreadsheet and never sends without you.",
+      "label": "V",
+      "source": "https://x.ai/bot/afZj-XnYkThA4MB7GfZK6",
+      "checked": "2026-12-05"
+    }
+  ],
+  "latest_bot_added_at": "2026-10-31T16:00:00.000Z",
+  "featured": {
+    "rank": 243,
+    "score": 67,
+    "money": 13,
+    "profile": 24,
+    "visuals": 20,
+    "difficulty": 10,
+    "override": null,
+    "rules": "https://moneywithai.net/llms.txt"
+  },
+  "url": "https://moneywithai.net/use-cases/keep-an-offices-deliveries-and-facility-issues-on-one-list/",
+  "json_url": "https://moneywithai.net/api/v1/use-cases/keep-an-offices-deliveries-and-facility-issues-on-one-list.json"
+}

@@ -1,0 +1,120 @@
+{
+  "type": "use-case",
+  "slug": "run-a-whop-business-one-approved-next-action-at-a-time",
+  "title": "Run a Whop Business One Approved Next Action at a Time",
+  "category": "E-Commerce",
+  "category_slug": "e-commerce",
+  "money_model": "Grow sales",
+  "difficulty": "Intermediate",
+  "summary": "Get the single best next action for your Whop business with the evidence behind it, then carry it out only after you approve it.",
+  "money_potential": {
+    "tier": 2,
+    "symbol": "$$",
+    "label": "Medium",
+    "basis": "Assumes one clear action at a time is more useful to a small Whop business than a long list of ideas.",
+    "claim_label": "E",
+    "note": "Value tiers are our rough estimates (labeled Estimate) of relative value to the business, each with its assumption. They are not promises, income claims or advice. Results depend on your market, offer and effort."
+  },
+  "how_it_makes_money": [
+    "Each run starts with one clear action backed by evidence.",
+    "Actions run only after you approve them."
+  ],
+  "who_its_for": [
+    "Creators and small businesses that sell on Whop.",
+    "Operators who want one next action at a time."
+  ],
+  "stack": [
+    {
+      "bot": "whop-economic-intelligence",
+      "name": "Whop Economic Intelligence",
+      "role": "Shows the single best next action for your Whop business with evidence, carries it out when you approve, then checks the ledger.",
+      "creator": "Colin McDermott",
+      "tools": [
+        "Grok",
+        "Whop"
+      ],
+      "url": "https://moneywithai.net/bots/whop-economic-intelligence/",
+      "official_share_url": "https://x.ai/bot/M2ZLrLAUFFU0fFf6Aq28c"
+    }
+  ],
+  "tools": [
+    "Grok",
+    "Whop"
+  ],
+  "diagram": {
+    "engine": "Grok Bot",
+    "inputs": [
+      {
+        "label": "Your Whop business data",
+        "tool": null
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "by": "whop-economic-intelligence",
+        "name": "Whop Economic Intelligence",
+        "does": "Picks the single best next action and shows the evidence",
+        "tools": [
+          "Grok",
+          "Whop"
+        ]
+      },
+      {
+        "order": 2,
+        "by": "you",
+        "name": "You",
+        "does": "Approves or declines each action",
+        "tools": []
+      }
+    ],
+    "outputs": [
+      "One next action with its evidence",
+      "Approved actions carried out by the bot"
+    ]
+  },
+  "steps": [
+    "Add Whop Economic Intelligence from the official share link in Grok Bot.",
+    "Give it access to your Whop business data, as its setup asks.",
+    "Read the single next action and the evidence behind it.",
+    "Approve the action if you agree, or decline it.",
+    "Review the ledger each week to see what the bot has learned."
+  ],
+  "guardrails": [
+    "The share page says it carries out an action only when you approve.",
+    "Decline any action whose evidence you cannot check."
+  ],
+  "claims": [
+    {
+      "text": "The share page says it shows the single best next action with evidence.",
+      "label": "V",
+      "source": "https://x.ai/bot/M2ZLrLAUFFU0fFf6Aq28c",
+      "checked": "2026-12-05"
+    },
+    {
+      "text": "The share page says it carries out the action when you approve, then checks the ledger.",
+      "label": "V",
+      "source": "https://x.ai/bot/M2ZLrLAUFFU0fFf6Aq28c",
+      "checked": "2026-12-05"
+    },
+    {
+      "text": "The share page says it works alone or hands off to your other Grok Bot specialists.",
+      "label": "V",
+      "source": "https://x.ai/bot/M2ZLrLAUFFU0fFf6Aq28c",
+      "checked": "2026-12-05"
+    }
+  ],
+  "latest_bot_added_at": "2026-10-31T16:00:00.000Z",
+  "featured": {
+    "rank": 164,
+    "score": 77,
+    "money": 27,
+    "profile": 24,
+    "visuals": 20,
+    "difficulty": 6,
+    "override": null,
+    "rules": "https://moneywithai.net/llms.txt"
+  },
+  "url": "https://moneywithai.net/use-cases/run-a-whop-business-one-approved-next-action-at-a-time/",
+  "json_url": "https://moneywithai.net/api/v1/use-cases/run-a-whop-business-one-approved-next-action-at-a-time.json"
+}

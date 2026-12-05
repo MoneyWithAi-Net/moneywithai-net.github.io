@@ -1,0 +1,121 @@
+{
+  "type": "use-case",
+  "slug": "give-each-client-a-live-checklist-or-dashboard-on-their-phone",
+  "title": "Give Each Client a Live Checklist or Dashboard on Their Phone",
+  "category": "Client Services",
+  "category_slug": "client-services",
+  "money_model": "Sell a service",
+  "difficulty": "Intermediate",
+  "summary": "Build a private live page for each client, such as a dashboard, checklist or form, that updates when they tap.",
+  "money_potential": {
+    "tier": 2,
+    "symbol": "$$",
+    "label": "Medium",
+    "basis": "Assumes you deliver work to clients in stages, where a live page reduces status calls.",
+    "claim_label": "E",
+    "note": "Value tiers are our rough estimates (labeled Estimate) of relative value to the business, each with its assumption. They are not promises, income claims or advice. Results depend on your market, offer and effort."
+  },
+  "how_it_makes_money": [
+    "A client page you can include in a paid delivery.",
+    "Clients see progress without waiting for the next update email."
+  ],
+  "who_its_for": [
+    "Agencies and consultants who deliver work in stages.",
+    "Small service firms that want clients to see progress."
+  ],
+  "stack": [
+    {
+      "bot": "live-pages",
+      "name": "Live Pages",
+      "role": "Builds private live web pages such as dashboards, checklists and forms, and updates them when someone taps.",
+      "creator": "Yin Lai",
+      "tools": [
+        "Grok"
+      ],
+      "url": "https://moneywithai.net/bots/live-pages/",
+      "official_share_url": "https://x.ai/bot/ignLvLJlOxOIenZPr-tTA"
+    }
+  ],
+  "tools": [
+    "Grok"
+  ],
+  "diagram": {
+    "engine": "Grok Bot",
+    "inputs": [
+      {
+        "label": "What each client needs to see",
+        "tool": null
+      },
+      {
+        "label": "Private access over Tailscale",
+        "tool": null
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "by": "live-pages",
+        "name": "Live Pages",
+        "does": "Builds the private page and updates it when a client taps",
+        "tools": [
+          "Grok"
+        ]
+      },
+      {
+        "order": 2,
+        "by": "you",
+        "name": "You",
+        "does": "Checks the page, shares the link and reviews each update",
+        "tools": []
+      }
+    ],
+    "outputs": [
+      "Private live pages for each client",
+      "Fewer status calls"
+    ]
+  },
+  "steps": [
+    "Add Live Pages from the official share link in Grok Bot.",
+    "Describe the page each client needs, such as a checklist or dashboard.",
+    "Open the page privately from your phone or laptop and check it.",
+    "Share the link only with the client who needs it.",
+    "Review the updates the bot makes when a client taps."
+  ],
+  "guardrails": [
+    "The share page says you open the pages privately over Tailscale, so set up that access before a client uses one.",
+    "Keep client data off any page that other people can reach."
+  ],
+  "claims": [
+    {
+      "text": "The share page says the bot builds live web pages such as dashboards, checklists, forms and interactive explainers.",
+      "label": "V",
+      "source": "https://x.ai/bot/ignLvLJlOxOIenZPr-tTA",
+      "checked": "2026-12-05"
+    },
+    {
+      "text": "The share page says you open the pages privately from your phone or laptop over Tailscale.",
+      "label": "V",
+      "source": "https://x.ai/bot/ignLvLJlOxOIenZPr-tTA",
+      "checked": "2026-12-05"
+    },
+    {
+      "text": "The share page says taps on a page come back to the bot, which updates the page.",
+      "label": "V",
+      "source": "https://x.ai/bot/ignLvLJlOxOIenZPr-tTA",
+      "checked": "2026-12-05"
+    }
+  ],
+  "latest_bot_added_at": "2026-10-31T17:00:00.000Z",
+  "featured": {
+    "rank": 161,
+    "score": 77,
+    "money": 27,
+    "profile": 24,
+    "visuals": 20,
+    "difficulty": 6,
+    "override": null,
+    "rules": "https://moneywithai.net/llms.txt"
+  },
+  "url": "https://moneywithai.net/use-cases/give-each-client-a-live-checklist-or-dashboard-on-their-phone/",
+  "json_url": "https://moneywithai.net/api/v1/use-cases/give-each-client-a-live-checklist-or-dashboard-on-their-phone.json"
+}

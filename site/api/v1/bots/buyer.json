@@ -1,0 +1,39 @@
+{
+  "type": "bot",
+  "slug": "buyer",
+  "name": "Buyer",
+  "category": "Finance",
+  "sub_use_case": "Invoices",
+  "summary": "Rolls up supplier invoices, compares prices and drafts restock carts and vendor emails for trade shops. It never sends or spends without your yes.",
+  "tools": [
+    "Grok"
+  ],
+  "creator": {
+    "handle": "AARON",
+    "url": "https://x.ai/bot/UYl9ANy65KCyA2bC1KDHr"
+  },
+  "scouted_by": null,
+  "source": {
+    "kind": "web",
+    "url": "https://x.ai/bot/UYl9ANy65KCyA2bC1KDHr"
+  },
+  "official_share_url": "https://x.ai/bot/UYl9ANy65KCyA2bC1KDHr",
+  "found_via": "https://x.ai/bot/UYl9ANy65KCyA2bC1KDHr",
+  "prompt_included": false,
+  "proof_level": "source_verified",
+  "last_checked": "2026-12-05",
+  "url": "https://moneywithai.net/bots/buyer/",
+  "json_url": "https://moneywithai.net/api/v1/bots/buyer.json",
+  "use_cases": [],
+  "added_at": "2026-12-05T08:55:00.000Z",
+  "featured": {
+    "rank": 437,
+    "score": 40,
+    "money": 0,
+    "profile": 30,
+    "visuals": 10,
+    "difficulty": 0,
+    "override": null,
+    "rules": "https://moneywithai.net/llms.txt"
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "type": "bot",
+  "slug": "termlock",
+  "name": "Termlock",
+  "category": "Client Services",
+  "sub_use_case": "Quotes",
+  "summary": "Drafts a counter-offer from a pasted agency or portal offer, with a cited market band, gap list and counter table. Sending stays gated on your yes.",
+  "tools": [
+    "Grok"
+  ],
+  "creator": {
+    "handle": "Basho",
+    "url": "https://x.ai/bot/ChuFYfELJdp6iA-5ImjFU"
+  },
+  "scouted_by": null,
+  "source": {
+    "kind": "web",
+    "url": "https://x.ai/bot/ChuFYfELJdp6iA-5ImjFU"
+  },
+  "official_share_url": "https://x.ai/bot/ChuFYfELJdp6iA-5ImjFU",
+  "found_via": "https://x.ai/bot/ChuFYfELJdp6iA-5ImjFU",
+  "prompt_included": false,
+  "proof_level": "source_verified",
+  "last_checked": "2026-12-05",
+  "url": "https://moneywithai.net/bots/termlock/",
+  "json_url": "https://moneywithai.net/api/v1/bots/termlock.json",
+  "use_cases": [],
+  "added_at": "2026-12-05T08:55:00.000Z",
+  "featured": {
+    "rank": 665,
+    "score": 40,
+    "money": 0,
+    "profile": 30,
+    "visuals": 10,
+    "difficulty": 0,
+    "override": null,
+    "rules": "https://moneywithai.net/llms.txt"
+  }
+}

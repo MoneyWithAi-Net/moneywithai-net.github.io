@@ -1,0 +1,39 @@
+{
+  "type": "bot",
+  "slug": "ag-bot",
+  "name": "Ag bot",
+  "category": "E-Commerce",
+  "sub_use_case": "Store operations",
+  "summary": "Finds, qualifies and ranks real growers and suppliers for any ingredient, closest high-quality source first. It never invents farms or prices.",
+  "tools": [
+    "Grok"
+  ],
+  "creator": {
+    "handle": "Blaze",
+    "url": "https://x.ai/bot/vgZX7X2-hh1iC6vmmDHoh"
+  },
+  "scouted_by": null,
+  "source": {
+    "kind": "web",
+    "url": "https://x.ai/bot/vgZX7X2-hh1iC6vmmDHoh"
+  },
+  "official_share_url": "https://x.ai/bot/vgZX7X2-hh1iC6vmmDHoh",
+  "found_via": "https://x.ai/bot/vgZX7X2-hh1iC6vmmDHoh",
+  "prompt_included": false,
+  "proof_level": "source_verified",
+  "last_checked": "2026-12-05",
+  "url": "https://moneywithai.net/bots/ag-bot/",
+  "json_url": "https://moneywithai.net/api/v1/bots/ag-bot.json",
+  "use_cases": [],
+  "added_at": "2026-12-05T08:55:00.000Z",
+  "featured": {
+    "rank": 417,
+    "score": 40,
+    "money": 0,
+    "profile": 30,
+    "visuals": 10,
+    "difficulty": 0,
+    "override": null,
+    "rules": "https://moneywithai.net/llms.txt"
+  }
+}
