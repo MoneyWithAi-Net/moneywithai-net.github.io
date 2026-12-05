@@ -1,0 +1,39 @@
+{
+  "type": "bot",
+  "slug": "returns-and-warranties",
+  "name": "Returns & Warranties",
+  "category": "Research and Ops",
+  "sub_use_case": "Compliance and admin",
+  "summary": "Tracks meaningful purchases and alerts before return, refund, warranty, or guarantee deadlines expire. Pulls order confirmations from Gmail and Drive.",
+  "tools": [
+    "Grok"
+  ],
+  "creator": {
+    "handle": "Liam",
+    "url": "https://x.ai/bot/HmUpwJbVbgLEGisEj0FPt"
+  },
+  "scouted_by": null,
+  "source": {
+    "kind": "web",
+    "url": "https://x.ai/bot/HmUpwJbVbgLEGisEj0FPt"
+  },
+  "official_share_url": "https://x.ai/bot/HmUpwJbVbgLEGisEj0FPt",
+  "found_via": "https://x.ai/bot/HmUpwJbVbgLEGisEj0FPt",
+  "prompt_included": false,
+  "proof_level": "source_verified",
+  "last_checked": "2026-12-05",
+  "url": "https://moneywithai.net/bots/returns-and-warranties/",
+  "json_url": "https://moneywithai.net/api/v1/bots/returns-and-warranties.json",
+  "use_cases": [],
+  "added_at": "2026-12-04T00:00:00.000Z",
+  "featured": {
+    "rank": 625,
+    "score": 40,
+    "money": 0,
+    "profile": 30,
+    "visuals": 10,
+    "difficulty": 0,
+    "override": null,
+    "rules": "https://moneywithai.net/llms.txt"
+  }
+}

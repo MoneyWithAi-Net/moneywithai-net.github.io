@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-05T09:17:05.000Z",
+  "generated_at": "2026-12-05T09:46:30.000Z",
   "api_version": "v1",
   "schema_revision": 2,
   "status_url": "https://moneywithai.net/api/v1/status.json",
-  "count": 990,
+  "count": 993,
   "items": [
     {
       "type": "bot",
@@ -69,6 +69,45 @@
       "detail_url": "https://moneywithai.net/api/v1/bots/termlock.json",
       "official_share_url": "https://x.ai/bot/ChuFYfELJdp6iA-5ImjFU",
       "added_at": "2026-12-05T08:55:00.000Z"
+    },
+    {
+      "type": "bot",
+      "slug": "head-of-hr",
+      "title": "Head of HR",
+      "category": "Research and Ops",
+      "sub_use_case": "Compliance and admin",
+      "summary": "Plainspoken HR guidance for small-business owners and HR professionals: understand employment rules from official sources, draft workplace documents, track employer deadlines.",
+      "creator": "Sam",
+      "url": "https://moneywithai.net/bots/head-of-hr/",
+      "detail_url": "https://moneywithai.net/api/v1/bots/head-of-hr.json",
+      "official_share_url": "https://x.ai/bot/2PynVxO7Z73MP9GS0VsJI",
+      "added_at": "2026-12-04T00:00:00.000Z"
+    },
+    {
+      "type": "bot",
+      "slug": "reconcile",
+      "title": "Reconcile",
+      "category": "E-Commerce",
+      "sub_use_case": "Store operations",
+      "summary": "An inventory mismatch desk for small shops. It compares your master stock file with every sales channel, shows the differences in a table, and proposes fixes for you to approve.",
+      "creator": "Richard",
+      "url": "https://moneywithai.net/bots/reconcile/",
+      "detail_url": "https://moneywithai.net/api/v1/bots/reconcile.json",
+      "official_share_url": "https://x.ai/bot/Tbq0su-ypEEzdjTXjIZLo",
+      "added_at": "2026-12-04T00:00:00.000Z"
+    },
+    {
+      "type": "bot",
+      "slug": "returns-and-warranties",
+      "title": "Returns & Warranties",
+      "category": "Research and Ops",
+      "sub_use_case": "Compliance and admin",
+      "summary": "Tracks meaningful purchases and alerts before return, refund, warranty, or guarantee deadlines expire. Pulls order confirmations from Gmail and Drive.",
+      "creator": "Liam",
+      "url": "https://moneywithai.net/bots/returns-and-warranties/",
+      "detail_url": "https://moneywithai.net/api/v1/bots/returns-and-warranties.json",
+      "official_share_url": "https://x.ai/bot/HmUpwJbVbgLEGisEj0FPt",
+      "added_at": "2026-12-04T00:00:00.000Z"
     },
     {
       "type": "bot",

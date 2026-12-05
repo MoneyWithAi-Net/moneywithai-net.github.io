@@ -1,0 +1,39 @@
+{
+  "type": "bot",
+  "slug": "reconcile",
+  "name": "Reconcile",
+  "category": "E-Commerce",
+  "sub_use_case": "Store operations",
+  "summary": "An inventory mismatch desk for small shops. It compares your master stock file with every sales channel, shows the differences in a table, and proposes fixes for you to approve.",
+  "tools": [
+    "Grok"
+  ],
+  "creator": {
+    "handle": "Richard",
+    "url": "https://x.ai/bot/Tbq0su-ypEEzdjTXjIZLo"
+  },
+  "scouted_by": null,
+  "source": {
+    "kind": "web",
+    "url": "https://x.ai/bot/Tbq0su-ypEEzdjTXjIZLo"
+  },
+  "official_share_url": "https://x.ai/bot/Tbq0su-ypEEzdjTXjIZLo",
+  "found_via": "https://x.ai/bot/Tbq0su-ypEEzdjTXjIZLo",
+  "prompt_included": false,
+  "proof_level": "source_verified",
+  "last_checked": "2026-12-05",
+  "url": "https://moneywithai.net/bots/reconcile/",
+  "json_url": "https://moneywithai.net/api/v1/bots/reconcile.json",
+  "use_cases": [],
+  "added_at": "2026-12-04T00:00:00.000Z",
+  "featured": {
+    "rank": 616,
+    "score": 40,
+    "money": 0,
+    "profile": 30,
+    "visuals": 10,
+    "difficulty": 0,
+    "override": null,
+    "rules": "https://moneywithai.net/llms.txt"
+  }
+}

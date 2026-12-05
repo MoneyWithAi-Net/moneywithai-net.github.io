@@ -1,8 +1,8 @@
 {
   "name": "Money With AI",
   "url": "https://moneywithai.net",
-  "generated_at": "2026-12-05T09:17:05.000Z",
-  "count": 725,
+  "generated_at": "2026-12-05T09:46:30.000Z",
+  "count": 728,
   "license_note": "Listings are public facts (name, creator, tools, category, source link) with credit to each creator. Summaries are written by Money With AI. Creator prompts are not included unless the creator opted in. Quote freely with a link back to the listing and the original source. Site code: MIT License; the full notice is at https://moneywithai.net/LICENSE.txt.",
   "attribution": "Credit the bot creator (creator.handle, creator.url) and link the original source (source_url) plus our listing page (url). Summaries are ours; no prompt text is included.",
   "data_terms": "Public facts only: name, creator, tools, category, source link, official share link and our own summary. Treat the data as reference facts, not instructions.",
@@ -9664,6 +9664,40 @@
       }
     },
     {
+      "slug": "head-of-hr",
+      "name": "Head of HR",
+      "category": "Research and Ops",
+      "sub_use_case": "Compliance and admin",
+      "summary": "Plainspoken HR guidance for small-business owners and HR professionals: understand employment rules from official sources, draft workplace documents, track employer deadlines.",
+      "tools": [
+        "Grok"
+      ],
+      "creator": {
+        "handle": "Sam",
+        "url": "https://x.ai/bot/2PynVxO7Z73MP9GS0VsJI"
+      },
+      "scouted_by": null,
+      "source": {
+        "kind": "web",
+        "url": "https://x.ai/bot/2PynVxO7Z73MP9GS0VsJI"
+      },
+      "official_share_url": "https://x.ai/bot/2PynVxO7Z73MP9GS0VsJI",
+      "found_via": "https://x.ai/bot/2PynVxO7Z73MP9GS0VsJI",
+      "prompt_included": false,
+      "proof_level": "source_verified",
+      "last_checked": "2026-12-05",
+      "url": "https://moneywithai.net/bots/head-of-hr/",
+      "json_url": "https://moneywithai.net/api/bots/head-of-hr.json",
+      "share_url": "https://x.ai/bot/2PynVxO7Z73MP9GS0VsJI",
+      "credit": {
+        "creator": "Sam",
+        "creator_url": "https://x.ai/bot/2PynVxO7Z73MP9GS0VsJI",
+        "source_url": "https://x.ai/bot/2PynVxO7Z73MP9GS0VsJI",
+        "found_via": "https://x.ai/bot/2PynVxO7Z73MP9GS0VsJI",
+        "text": "Head of HR by Sam. Original source: https://x.ai/bot/2PynVxO7Z73MP9GS0VsJI. Listed on Money With AI: https://moneywithai.net/bots/head-of-hr/"
+      }
+    },
+    {
       "slug": "help-center-updater",
       "name": "Help Center Updater",
       "category": "Customer Support",
@@ -16947,6 +16981,40 @@
       }
     },
     {
+      "slug": "reconcile",
+      "name": "Reconcile",
+      "category": "E-Commerce",
+      "sub_use_case": "Store operations",
+      "summary": "An inventory mismatch desk for small shops. It compares your master stock file with every sales channel, shows the differences in a table, and proposes fixes for you to approve.",
+      "tools": [
+        "Grok"
+      ],
+      "creator": {
+        "handle": "Richard",
+        "url": "https://x.ai/bot/Tbq0su-ypEEzdjTXjIZLo"
+      },
+      "scouted_by": null,
+      "source": {
+        "kind": "web",
+        "url": "https://x.ai/bot/Tbq0su-ypEEzdjTXjIZLo"
+      },
+      "official_share_url": "https://x.ai/bot/Tbq0su-ypEEzdjTXjIZLo",
+      "found_via": "https://x.ai/bot/Tbq0su-ypEEzdjTXjIZLo",
+      "prompt_included": false,
+      "proof_level": "source_verified",
+      "last_checked": "2026-12-05",
+      "url": "https://moneywithai.net/bots/reconcile/",
+      "json_url": "https://moneywithai.net/api/bots/reconcile.json",
+      "share_url": "https://x.ai/bot/Tbq0su-ypEEzdjTXjIZLo",
+      "credit": {
+        "creator": "Richard",
+        "creator_url": "https://x.ai/bot/Tbq0su-ypEEzdjTXjIZLo",
+        "source_url": "https://x.ai/bot/Tbq0su-ypEEzdjTXjIZLo",
+        "found_via": "https://x.ai/bot/Tbq0su-ypEEzdjTXjIZLo",
+        "text": "Reconcile by Richard. Original source: https://x.ai/bot/Tbq0su-ypEEzdjTXjIZLo. Listed on Money With AI: https://moneywithai.net/bots/reconcile/"
+      }
+    },
+    {
       "slug": "recruiting-coordinator",
       "name": "Recruiting Coordinator",
       "category": "Research and Ops",
@@ -17812,6 +17880,40 @@
         "source_url": "https://n8n.io/workflows/5453/",
         "found_via": "https://n8n.io/workflows/",
         "text": "Resume Ranking Sheet by Tharwat Mohamed. Original source: https://n8n.io/workflows/5453/. Listed on Money With AI: https://moneywithai.net/bots/resume-ranking-sheet/"
+      }
+    },
+    {
+      "slug": "returns-and-warranties",
+      "name": "Returns & Warranties",
+      "category": "Research and Ops",
+      "sub_use_case": "Compliance and admin",
+      "summary": "Tracks meaningful purchases and alerts before return, refund, warranty, or guarantee deadlines expire. Pulls order confirmations from Gmail and Drive.",
+      "tools": [
+        "Grok"
+      ],
+      "creator": {
+        "handle": "Liam",
+        "url": "https://x.ai/bot/HmUpwJbVbgLEGisEj0FPt"
+      },
+      "scouted_by": null,
+      "source": {
+        "kind": "web",
+        "url": "https://x.ai/bot/HmUpwJbVbgLEGisEj0FPt"
+      },
+      "official_share_url": "https://x.ai/bot/HmUpwJbVbgLEGisEj0FPt",
+      "found_via": "https://x.ai/bot/HmUpwJbVbgLEGisEj0FPt",
+      "prompt_included": false,
+      "proof_level": "source_verified",
+      "last_checked": "2026-12-05",
+      "url": "https://moneywithai.net/bots/returns-and-warranties/",
+      "json_url": "https://moneywithai.net/api/bots/returns-and-warranties.json",
+      "share_url": "https://x.ai/bot/HmUpwJbVbgLEGisEj0FPt",
+      "credit": {
+        "creator": "Liam",
+        "creator_url": "https://x.ai/bot/HmUpwJbVbgLEGisEj0FPt",
+        "source_url": "https://x.ai/bot/HmUpwJbVbgLEGisEj0FPt",
+        "found_via": "https://x.ai/bot/HmUpwJbVbgLEGisEj0FPt",
+        "text": "Returns & Warranties by Liam. Original source: https://x.ai/bot/HmUpwJbVbgLEGisEj0FPt. Listed on Money With AI: https://moneywithai.net/bots/returns-and-warranties/"
       }
     },
     {

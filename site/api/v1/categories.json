@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T09:17:05.000Z",
+  "generated_at": "2026-12-05T09:46:30.000Z",
   "api_version": "v1",
   "schema_revision": 2,
   "status_url": "https://moneywithai.net/api/v1/status.json",
@@ -166,13 +166,13 @@
     {
       "slug": "e-commerce",
       "label": "E-Commerce",
-      "bots": 39,
+      "bots": 40,
       "use_cases": 26,
       "sub_use_cases": [
         {
           "slug": "store-operations",
           "label": "Store operations",
-          "bots": 22
+          "bots": 23
         },
         {
           "slug": "store-chief-of-staff",
@@ -322,7 +322,7 @@
     {
       "slug": "research-and-ops",
       "label": "Research and Ops",
-      "bots": 239,
+      "bots": 241,
       "use_cases": 56,
       "sub_use_cases": [
         {
@@ -383,7 +383,7 @@
         {
           "slug": "compliance-and-admin",
           "label": "Compliance and admin",
-          "bots": 17
+          "bots": 19
         },
         {
           "slug": "real-estate-analysis",
