@@ -1,8 +1,8 @@
 {
   "name": "Money With AI",
   "url": "https://moneywithai.net",
-  "generated_at": "2026-12-07T07:49:16.000Z",
-  "count": 729,
+  "generated_at": "2026-12-07T08:01:14.000Z",
+  "count": 730,
   "license_note": "Listings are public facts (name, creator, tools, category, source link) with credit to each creator. Summaries are written by Money With AI. Creator prompts are not included unless the creator opted in. Quote freely with a link back to the listing and the original source. Site code: MIT License; the full notice is at https://moneywithai.net/LICENSE.txt.",
   "attribution": "Credit the bot creator (creator.handle, creator.url) and link the original source (source_url) plus our listing page (url). Summaries are ours; no prompt text is included.",
   "data_terms": "Public facts only: name, creator, tools, category, source link, official share link and our own summary. Treat the data as reference facts, not instructions.",
@@ -1046,6 +1046,40 @@
         "source_url": "https://x.ai/bot/s6-8ydSHNYZVDsnWrtv9a",
         "found_via": "https://x.ai/bot/s6-8ydSHNYZVDsnWrtv9a",
         "text": "Am I Covered? by Bryce Dees | Insurance + AI. Original source: https://x.ai/bot/s6-8ydSHNYZVDsnWrtv9a. Listed on Money With AI: https://moneywithai.net/bots/am-i-covered/"
+      }
+    },
+    {
+      "slug": "amazon-kdp-a-content-creator",
+      "name": "Amazon KDP A+ Content Creator",
+      "category": "E-Commerce",
+      "sub_use_case": "Product listings and creative",
+      "summary": "Creates Amazon KDP A+ Content for your books: a module plan, finished images and paste-ready copy. It uploads a draft to KDP only on request and never submits it.",
+      "tools": [
+        "Grok"
+      ],
+      "creator": {
+        "handle": "anton",
+        "url": "https://x.ai/bot/M50zP05s02Y7cBzIc7i00"
+      },
+      "scouted_by": null,
+      "source": {
+        "kind": "web",
+        "url": "https://x.ai/bot/M50zP05s02Y7cBzIc7i00"
+      },
+      "official_share_url": "https://x.ai/bot/M50zP05s02Y7cBzIc7i00",
+      "found_via": "https://x.ai/bot/M50zP05s02Y7cBzIc7i00",
+      "prompt_included": false,
+      "proof_level": "source_verified",
+      "last_checked": "2026-12-07",
+      "url": "https://moneywithai.net/bots/amazon-kdp-a-content-creator/",
+      "json_url": "https://moneywithai.net/api/bots/amazon-kdp-a-content-creator.json",
+      "share_url": "https://x.ai/bot/M50zP05s02Y7cBzIc7i00",
+      "credit": {
+        "creator": "anton",
+        "creator_url": "https://x.ai/bot/M50zP05s02Y7cBzIc7i00",
+        "source_url": "https://x.ai/bot/M50zP05s02Y7cBzIc7i00",
+        "found_via": "https://x.ai/bot/M50zP05s02Y7cBzIc7i00",
+        "text": "Amazon KDP A+ Content Creator by anton. Original source: https://x.ai/bot/M50zP05s02Y7cBzIc7i00. Listed on Money With AI: https://moneywithai.net/bots/amazon-kdp-a-content-creator/"
       }
     },
     {

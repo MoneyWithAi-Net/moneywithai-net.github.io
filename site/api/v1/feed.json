@@ -1,10 +1,23 @@
 {
-  "generated_at": "2026-12-07T07:49:16.000Z",
+  "generated_at": "2026-12-07T08:01:14.000Z",
   "api_version": "v1",
   "schema_revision": 2,
   "status_url": "https://moneywithai.net/api/v1/status.json",
-  "count": 999,
+  "count": 1000,
   "items": [
+    {
+      "type": "bot",
+      "slug": "amazon-kdp-a-content-creator",
+      "title": "Amazon KDP A+ Content Creator",
+      "category": "E-Commerce",
+      "sub_use_case": "Product listings and creative",
+      "summary": "Creates Amazon KDP A+ Content for your books: a module plan, finished images and paste-ready copy. It uploads a draft to KDP only on request and never submits it.",
+      "creator": "anton",
+      "url": "https://moneywithai.net/bots/amazon-kdp-a-content-creator/",
+      "detail_url": "https://moneywithai.net/api/v1/bots/amazon-kdp-a-content-creator.json",
+      "official_share_url": "https://x.ai/bot/M50zP05s02Y7cBzIc7i00",
+      "added_at": "2026-12-07T08:00:00.000Z"
+    },
     {
       "type": "bot",
       "slug": "listing-fixer",

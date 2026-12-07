@@ -1,0 +1,39 @@
+{
+  "type": "bot",
+  "slug": "amazon-kdp-a-content-creator",
+  "name": "Amazon KDP A+ Content Creator",
+  "category": "E-Commerce",
+  "sub_use_case": "Product listings and creative",
+  "summary": "Creates Amazon KDP A+ Content for your books: a module plan, finished images and paste-ready copy. It uploads a draft to KDP only on request and never submits it.",
+  "tools": [
+    "Grok"
+  ],
+  "creator": {
+    "handle": "anton",
+    "url": "https://x.ai/bot/M50zP05s02Y7cBzIc7i00"
+  },
+  "scouted_by": null,
+  "source": {
+    "kind": "web",
+    "url": "https://x.ai/bot/M50zP05s02Y7cBzIc7i00"
+  },
+  "official_share_url": "https://x.ai/bot/M50zP05s02Y7cBzIc7i00",
+  "found_via": "https://x.ai/bot/M50zP05s02Y7cBzIc7i00",
+  "prompt_included": false,
+  "proof_level": "source_verified",
+  "last_checked": "2026-12-07",
+  "url": "https://moneywithai.net/bots/amazon-kdp-a-content-creator/",
+  "json_url": "https://moneywithai.net/api/v1/bots/amazon-kdp-a-content-creator.json",
+  "use_cases": [],
+  "added_at": "2026-12-07T08:00:00.000Z",
+  "featured": {
+    "rank": 430,
+    "score": 40,
+    "money": 0,
+    "profile": 30,
+    "visuals": 10,
+    "difficulty": 0,
+    "override": null,
+    "rules": "https://moneywithai.net/llms.txt"
+  }
+}

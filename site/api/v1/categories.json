@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T07:49:16.000Z",
+  "generated_at": "2026-12-07T08:01:14.000Z",
   "api_version": "v1",
   "schema_revision": 2,
   "status_url": "https://moneywithai.net/api/v1/status.json",
@@ -166,7 +166,7 @@
     {
       "slug": "e-commerce",
       "label": "E-Commerce",
-      "bots": 40,
+      "bots": 41,
       "use_cases": 27,
       "sub_use_cases": [
         {
@@ -192,7 +192,7 @@
         {
           "slug": "product-listings-and-creative",
           "label": "Product listings and creative",
-          "bots": 8
+          "bots": 9
         }
       ],
       "url": "https://moneywithai.net/?category=e-commerce"
