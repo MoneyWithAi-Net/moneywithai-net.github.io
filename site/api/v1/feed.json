@@ -1,10 +1,23 @@
 {
-  "generated_at": "2026-12-05T09:46:30.000Z",
+  "generated_at": "2026-12-07T07:49:16.000Z",
   "api_version": "v1",
   "schema_revision": 2,
   "status_url": "https://moneywithai.net/api/v1/status.json",
-  "count": 993,
+  "count": 999,
   "items": [
+    {
+      "type": "bot",
+      "slug": "listing-fixer",
+      "title": "Listing Fixer",
+      "category": "Content and Marketing",
+      "sub_use_case": "Local SEO content",
+      "summary": "Checks your business listings on Google, Apple, Bing, Yelp and major directories, lists each wrong detail, and fixes only what you approve. It is free, with no upsell.",
+      "creator": "Dario",
+      "url": "https://moneywithai.net/bots/listing-fixer/",
+      "detail_url": "https://moneywithai.net/api/v1/bots/listing-fixer.json",
+      "official_share_url": "https://x.ai/bot/er21b5gxo0hKabMQ9Zecq",
+      "added_at": "2026-12-07T05:00:00.000Z"
+    },
     {
       "type": "bot",
       "slug": "ag-bot",
@@ -9688,6 +9701,19 @@
     },
     {
       "type": "use-case",
+      "slug": "answer-hr-questions-and-draft-workplace-documents",
+      "title": "Answer HR Questions and Draft Workplace Documents",
+      "category": "Research and Ops",
+      "summary": "Get plain answers on employment rules from official sources, draft workplace documents for your review, and track employer deadlines.",
+      "bots": [
+        "head-of-hr"
+      ],
+      "url": "https://moneywithai.net/use-cases/answer-hr-questions-and-draft-workplace-documents/",
+      "detail_url": "https://moneywithai.net/api/v1/use-cases/answer-hr-questions-and-draft-workplace-documents.json",
+      "added_at": "2026-10-24T00:00:00.000Z"
+    },
+    {
+      "type": "use-case",
       "slug": "answer-line-customers-with-approval",
       "title": "Answer LINE Customers with Your Approval",
       "category": "Customer Support",
@@ -10014,6 +10040,19 @@
       ],
       "url": "https://moneywithai.net/use-cases/catch-phishing-emails-before-anyone-clicks-a-login/",
       "detail_url": "https://moneywithai.net/api/v1/use-cases/catch-phishing-emails-before-anyone-clicks-a-login.json",
+      "added_at": "2026-10-24T00:00:00.000Z"
+    },
+    {
+      "type": "use-case",
+      "slug": "catch-stock-mismatches-across-every-sales-channel",
+      "title": "Catch Stock Mismatches Across Every Sales Channel",
+      "category": "E-Commerce",
+      "summary": "Compare your master stock file with every sales channel, show each difference in a table and propose fixes for you to approve.",
+      "bots": [
+        "reconcile"
+      ],
+      "url": "https://moneywithai.net/use-cases/catch-stock-mismatches-across-every-sales-channel/",
+      "detail_url": "https://moneywithai.net/api/v1/use-cases/catch-stock-mismatches-across-every-sales-channel.json",
       "added_at": "2026-10-24T00:00:00.000Z"
     },
     {
@@ -11536,6 +11575,20 @@
     },
     {
       "type": "use-case",
+      "slug": "never-miss-a-return-or-warranty-deadline-on-business-purchases",
+      "title": "Never Miss a Return or Warranty Deadline on Business Purchases",
+      "category": "Finance",
+      "summary": "Track business purchases from order emails and alert you before return, refund and warranty windows close. It never starts a return unless you ask.",
+      "bots": [
+        "returns-and-warranties",
+        "receipt-ledger"
+      ],
+      "url": "https://moneywithai.net/use-cases/never-miss-a-return-or-warranty-deadline-on-business-purchases/",
+      "detail_url": "https://moneywithai.net/api/v1/use-cases/never-miss-a-return-or-warranty-deadline-on-business-purchases.json",
+      "added_at": "2026-10-24T00:00:00.000Z"
+    },
+    {
+      "type": "use-case",
       "slug": "niche-ai-directory-business",
       "title": "Run a Niche AI Tools Directory",
       "category": "Research and Ops",
@@ -11657,6 +11710,19 @@
       ],
       "url": "https://moneywithai.net/use-cases/pick-a-first-agent-without-the-guesswork/",
       "detail_url": "https://moneywithai.net/api/v1/use-cases/pick-a-first-agent-without-the-guesswork.json",
+      "added_at": "2026-10-24T00:00:00.000Z"
+    },
+    {
+      "type": "use-case",
+      "slug": "pick-the-right-card-and-track-statement-credits",
+      "title": "Pick the Right Card and Track Statement Credits",
+      "category": "Finance",
+      "summary": "Choose the best card for each business purchase from your priorities, track statement credits before they expire, and flag recurring charges on the wrong card.",
+      "bots": [
+        "credit-card-max"
+      ],
+      "url": "https://moneywithai.net/use-cases/pick-the-right-card-and-track-statement-credits/",
+      "detail_url": "https://moneywithai.net/api/v1/use-cases/pick-the-right-card-and-track-statement-credits.json",
       "added_at": "2026-10-24T00:00:00.000Z"
     },
     {
@@ -12469,6 +12535,19 @@
       ],
       "url": "https://moneywithai.net/use-cases/send-buyers-a-product-catalog/",
       "detail_url": "https://moneywithai.net/api/v1/use-cases/send-buyers-a-product-catalog.json",
+      "added_at": "2026-10-24T00:00:00.000Z"
+    },
+    {
+      "type": "use-case",
+      "slug": "send-certified-mail-with-proof-of-delivery",
+      "title": "Send Certified Mail with Proof of Delivery for Formal Notices",
+      "category": "Research and Ops",
+      "summary": "Send certified and return-receipt letters with address checks, a proof preview and tracking, so a formal notice has a delivery record.",
+      "bots": [
+        "certified-mail"
+      ],
+      "url": "https://moneywithai.net/use-cases/send-certified-mail-with-proof-of-delivery/",
+      "detail_url": "https://moneywithai.net/api/v1/use-cases/send-certified-mail-with-proof-of-delivery.json",
       "added_at": "2026-10-24T00:00:00.000Z"
     },
     {

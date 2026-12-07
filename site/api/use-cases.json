@@ -1,8 +1,8 @@
 {
   "name": "Money With AI: business use cases",
   "url": "https://moneywithai.net/use-cases/",
-  "generated_at": "2026-12-05T09:46:30.000Z",
-  "count": 265,
+  "generated_at": "2026-12-07T07:49:16.000Z",
+  "count": 270,
   "license_note": "Listings are public facts (name, creator, tools, category, source link) with credit to each creator. Summaries are written by Money With AI. Creator prompts are not included unless the creator opted in. Quote freely with a link back to the listing and the original source. Site code: MIT License; the full notice is at https://moneywithai.net/LICENSE.txt.",
   "attribution": "Credit the bot creator (creator.handle, creator.url) and link the original source (source_url) plus our listing page (url). Summaries are ours; no prompt text is included.",
   "data_terms": "Public facts only: name, creator, tools, category, source link, official share link and our own summary. Treat the data as reference facts, not instructions.",
@@ -16668,6 +16668,249 @@
       "url": "https://moneywithai.net/use-cases/run-a-whop-business-one-approved-next-action-at-a-time/",
       "blueprint_url": null,
       "detail_json_url": "https://moneywithai.net/api/v1/use-cases/run-a-whop-business-one-approved-next-action-at-a-time.json"
+    },
+    {
+      "slug": "answer-hr-questions-and-draft-workplace-documents",
+      "name": "Answer HR Questions and Draft Workplace Documents",
+      "category": "Research and Ops",
+      "summary": "Get plain answers on employment rules from official sources, draft workplace documents for your review, and track employer deadlines.",
+      "difficulty": "Beginner",
+      "money_potential": {
+        "tier": 2,
+        "label": "Medium",
+        "basis": "Assumes a small business that answers the same HR questions and drafts documents by hand.",
+        "claim_label": "E"
+      },
+      "tools": [
+        "Grok"
+      ],
+      "bots": [
+        {
+          "slug": "head-of-hr",
+          "name": "Head of HR",
+          "role": "Explains employment rules from official sources, drafts workplace documents and tracks employer deadlines.",
+          "creator": "Sam",
+          "creator_url": "https://x.ai/bot/2PynVxO7Z73MP9GS0VsJI",
+          "tools": [
+            "Grok"
+          ],
+          "category": "Research and Ops",
+          "source_url": "https://x.ai/bot/2PynVxO7Z73MP9GS0VsJI",
+          "share_url": "https://x.ai/bot/2PynVxO7Z73MP9GS0VsJI",
+          "url": "https://moneywithai.net/bots/head-of-hr/"
+        }
+      ],
+      "credits": [
+        {
+          "creator": "Sam",
+          "creator_url": "https://x.ai/bot/2PynVxO7Z73MP9GS0VsJI",
+          "source_url": "https://x.ai/bot/2PynVxO7Z73MP9GS0VsJI",
+          "found_via": "https://x.ai/bot/2PynVxO7Z73MP9GS0VsJI",
+          "text": "Head of HR by Sam. Original source: https://x.ai/bot/2PynVxO7Z73MP9GS0VsJI. Listed on Money With AI: https://moneywithai.net/bots/head-of-hr/"
+        }
+      ],
+      "url": "https://moneywithai.net/use-cases/answer-hr-questions-and-draft-workplace-documents/",
+      "blueprint_url": null,
+      "detail_json_url": "https://moneywithai.net/api/v1/use-cases/answer-hr-questions-and-draft-workplace-documents.json"
+    },
+    {
+      "slug": "never-miss-a-return-or-warranty-deadline-on-business-purchases",
+      "name": "Never Miss a Return or Warranty Deadline on Business Purchases",
+      "category": "Finance",
+      "summary": "Track business purchases from order emails and alert you before return, refund and warranty windows close. It never starts a return unless you ask.",
+      "difficulty": "Beginner",
+      "money_potential": {
+        "tier": 2,
+        "label": "Medium",
+        "basis": "Assumes a business with regular purchases, where a missed return or warranty window costs money.",
+        "claim_label": "E"
+      },
+      "tools": [
+        "Grok",
+        "Gmail"
+      ],
+      "bots": [
+        {
+          "slug": "returns-and-warranties",
+          "name": "Returns & Warranties",
+          "role": "Tracks meaningful purchases and alerts before return, refund, warranty or guarantee deadlines expire.",
+          "creator": "Liam",
+          "creator_url": "https://x.ai/bot/HmUpwJbVbgLEGisEj0FPt",
+          "tools": [
+            "Grok"
+          ],
+          "category": "Research and Ops",
+          "source_url": "https://x.ai/bot/HmUpwJbVbgLEGisEj0FPt",
+          "share_url": "https://x.ai/bot/HmUpwJbVbgLEGisEj0FPt",
+          "url": "https://moneywithai.net/bots/returns-and-warranties/"
+        },
+        {
+          "slug": "receipt-ledger",
+          "name": "Receipt Ledger",
+          "role": "Finds receipts and invoices in Gmail, saves a copy to Google Drive and logs them in a sheet.",
+          "creator": "ecoay",
+          "creator_url": "https://x.com/ecoay",
+          "tools": [
+            "Grok",
+            "Gmail"
+          ],
+          "category": "Finance",
+          "source_url": "https://x.ai/bot/W7aHTGtfZ0kNlZVGFXYLH",
+          "share_url": "https://x.ai/bot/W7aHTGtfZ0kNlZVGFXYLH",
+          "url": "https://moneywithai.net/bots/receipt-ledger/"
+        }
+      ],
+      "credits": [
+        {
+          "creator": "Liam",
+          "creator_url": "https://x.ai/bot/HmUpwJbVbgLEGisEj0FPt",
+          "source_url": "https://x.ai/bot/HmUpwJbVbgLEGisEj0FPt",
+          "found_via": "https://x.ai/bot/HmUpwJbVbgLEGisEj0FPt",
+          "text": "Returns & Warranties by Liam. Original source: https://x.ai/bot/HmUpwJbVbgLEGisEj0FPt. Listed on Money With AI: https://moneywithai.net/bots/returns-and-warranties/"
+        },
+        {
+          "creator": "ecoay",
+          "creator_url": "https://x.com/ecoay",
+          "source_url": "https://x.ai/bot/W7aHTGtfZ0kNlZVGFXYLH",
+          "found_via": null,
+          "text": "Receipt Ledger by ecoay. Original source: https://x.ai/bot/W7aHTGtfZ0kNlZVGFXYLH. Listed on Money With AI: https://moneywithai.net/bots/receipt-ledger/"
+        }
+      ],
+      "url": "https://moneywithai.net/use-cases/never-miss-a-return-or-warranty-deadline-on-business-purchases/",
+      "blueprint_url": null,
+      "detail_json_url": "https://moneywithai.net/api/v1/use-cases/never-miss-a-return-or-warranty-deadline-on-business-purchases.json"
+    },
+    {
+      "slug": "pick-the-right-card-and-track-statement-credits",
+      "name": "Pick the Right Card and Track Statement Credits",
+      "category": "Finance",
+      "summary": "Choose the best card for each business purchase from your priorities, track statement credits before they expire, and flag recurring charges on the wrong card.",
+      "difficulty": "Intermediate",
+      "money_potential": {
+        "tier": 2,
+        "label": "Medium",
+        "basis": "Assumes a business that spends enough on rewards cards for wrong-card payments and expired credits to add up.",
+        "claim_label": "E"
+      },
+      "tools": [
+        "Grok"
+      ],
+      "bots": [
+        {
+          "slug": "credit-card-max",
+          "name": "Credit Card Max",
+          "role": "Suggests which card to use, tracks statement credits and flags recurring charges on the wrong card.",
+          "creator": "Trevin Chow",
+          "creator_url": "https://x.ai/bot/q4u8YgzGQqCAOUZcg0Lgt",
+          "tools": [
+            "Grok"
+          ],
+          "category": "Finance",
+          "source_url": "https://x.ai/bot/marketplace/bots/credit-card-max",
+          "share_url": "https://x.ai/bot/q4u8YgzGQqCAOUZcg0Lgt",
+          "url": "https://moneywithai.net/bots/credit-card-max/"
+        }
+      ],
+      "credits": [
+        {
+          "creator": "Trevin Chow",
+          "creator_url": "https://x.ai/bot/q4u8YgzGQqCAOUZcg0Lgt",
+          "source_url": "https://x.ai/bot/marketplace/bots/credit-card-max",
+          "found_via": "https://x.ai/bot/marketplace/personal",
+          "text": "Credit Card Max by Trevin Chow. Original source: https://x.ai/bot/marketplace/bots/credit-card-max. Listed on Money With AI: https://moneywithai.net/bots/credit-card-max/"
+        }
+      ],
+      "url": "https://moneywithai.net/use-cases/pick-the-right-card-and-track-statement-credits/",
+      "blueprint_url": null,
+      "detail_json_url": "https://moneywithai.net/api/v1/use-cases/pick-the-right-card-and-track-statement-credits.json"
+    },
+    {
+      "slug": "catch-stock-mismatches-across-every-sales-channel",
+      "name": "Catch Stock Mismatches Across Every Sales Channel",
+      "category": "E-Commerce",
+      "summary": "Compare your master stock file with every sales channel, show each difference in a table and propose fixes for you to approve.",
+      "difficulty": "Intermediate",
+      "money_potential": {
+        "tier": 2,
+        "label": "Medium",
+        "basis": "Assumes a shop where a stock mismatch between channels leads to oversold or missed orders.",
+        "claim_label": "E"
+      },
+      "tools": [
+        "Grok"
+      ],
+      "bots": [
+        {
+          "slug": "reconcile",
+          "name": "Reconcile",
+          "role": "Compares your master stock file with every sales channel, shows the differences in a table and proposes fixes for you to approve.",
+          "creator": "Richard",
+          "creator_url": "https://x.ai/bot/Tbq0su-ypEEzdjTXjIZLo",
+          "tools": [
+            "Grok"
+          ],
+          "category": "E-Commerce",
+          "source_url": "https://x.ai/bot/Tbq0su-ypEEzdjTXjIZLo",
+          "share_url": "https://x.ai/bot/Tbq0su-ypEEzdjTXjIZLo",
+          "url": "https://moneywithai.net/bots/reconcile/"
+        }
+      ],
+      "credits": [
+        {
+          "creator": "Richard",
+          "creator_url": "https://x.ai/bot/Tbq0su-ypEEzdjTXjIZLo",
+          "source_url": "https://x.ai/bot/Tbq0su-ypEEzdjTXjIZLo",
+          "found_via": "https://x.ai/bot/Tbq0su-ypEEzdjTXjIZLo",
+          "text": "Reconcile by Richard. Original source: https://x.ai/bot/Tbq0su-ypEEzdjTXjIZLo. Listed on Money With AI: https://moneywithai.net/bots/reconcile/"
+        }
+      ],
+      "url": "https://moneywithai.net/use-cases/catch-stock-mismatches-across-every-sales-channel/",
+      "blueprint_url": null,
+      "detail_json_url": "https://moneywithai.net/api/v1/use-cases/catch-stock-mismatches-across-every-sales-channel.json"
+    },
+    {
+      "slug": "send-certified-mail-with-proof-of-delivery",
+      "name": "Send Certified Mail with Proof of Delivery for Formal Notices",
+      "category": "Research and Ops",
+      "summary": "Send certified and return-receipt letters with address checks, a proof preview and tracking, so a formal notice has a delivery record.",
+      "difficulty": "Beginner",
+      "money_potential": {
+        "tier": 1,
+        "label": "Low",
+        "basis": "Assumes a few formal letters a month, where proof of delivery matters more than speed.",
+        "claim_label": "E"
+      },
+      "tools": [
+        "Grok"
+      ],
+      "bots": [
+        {
+          "slug": "certified-mail",
+          "name": "Certified Mail",
+          "role": "Sends certified and return-receipt letters through Lob, with address checks, a proof preview and tracking.",
+          "creator": "Zach",
+          "creator_url": "https://x.ai/bot/2_atrZhx9w5HRmJKlw7DM",
+          "tools": [
+            "Grok"
+          ],
+          "category": "Research and Ops",
+          "source_url": "https://x.ai/bot/2_atrZhx9w5HRmJKlw7DM",
+          "share_url": "https://x.ai/bot/2_atrZhx9w5HRmJKlw7DM",
+          "url": "https://moneywithai.net/bots/certified-mail/"
+        }
+      ],
+      "credits": [
+        {
+          "creator": "Zach",
+          "creator_url": "https://x.ai/bot/2_atrZhx9w5HRmJKlw7DM",
+          "source_url": "https://x.ai/bot/2_atrZhx9w5HRmJKlw7DM",
+          "found_via": "https://x.ai/bot/2_atrZhx9w5HRmJKlw7DM",
+          "text": "Certified Mail by Zach. Original source: https://x.ai/bot/2_atrZhx9w5HRmJKlw7DM. Listed on Money With AI: https://moneywithai.net/bots/certified-mail/"
+        }
+      ],
+      "url": "https://moneywithai.net/use-cases/send-certified-mail-with-proof-of-delivery/",
+      "blueprint_url": null,
+      "detail_json_url": "https://moneywithai.net/api/v1/use-cases/send-certified-mail-with-proof-of-delivery.json"
     },
     {
       "slug": "send-buyers-a-product-catalog",

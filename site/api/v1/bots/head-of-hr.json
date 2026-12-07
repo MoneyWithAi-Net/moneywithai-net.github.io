@@ -24,15 +24,17 @@
   "last_checked": "2026-12-05",
   "url": "https://moneywithai.net/bots/head-of-hr/",
   "json_url": "https://moneywithai.net/api/v1/bots/head-of-hr.json",
-  "use_cases": [],
+  "use_cases": [
+    "https://moneywithai.net/use-cases/answer-hr-questions-and-draft-workplace-documents/"
+  ],
   "added_at": "2026-12-04T00:00:00.000Z",
   "featured": {
-    "rank": 532,
-    "score": 40,
-    "money": 0,
+    "rank": 110,
+    "score": 87,
+    "money": 27,
     "profile": 30,
-    "visuals": 10,
-    "difficulty": 0,
+    "visuals": 20,
+    "difficulty": 10,
     "override": null,
     "rules": "https://moneywithai.net/llms.txt"
   }

@@ -24,15 +24,17 @@
   "last_checked": "2026-12-03",
   "url": "https://moneywithai.net/bots/credit-card-max/",
   "json_url": "https://moneywithai.net/api/v1/bots/credit-card-max.json",
-  "use_cases": [],
+  "use_cases": [
+    "https://moneywithai.net/use-cases/pick-the-right-card-and-track-statement-credits/"
+  ],
   "added_at": "2026-11-12T00:00:00.000Z",
   "featured": {
-    "rank": 473,
-    "score": 40,
-    "money": 0,
+    "rank": 216,
+    "score": 83,
+    "money": 27,
     "profile": 30,
-    "visuals": 10,
-    "difficulty": 0,
+    "visuals": 20,
+    "difficulty": 6,
     "override": null,
     "rules": "https://moneywithai.net/llms.txt"
   }

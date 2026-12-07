@@ -1,8 +1,8 @@
 {
   "name": "Money With AI",
   "url": "https://moneywithai.net",
-  "generated_at": "2026-12-05T09:46:30.000Z",
-  "count": 728,
+  "generated_at": "2026-12-07T07:49:16.000Z",
+  "count": 729,
   "license_note": "Listings are public facts (name, creator, tools, category, source link) with credit to each creator. Summaries are written by Money With AI. Creator prompts are not included unless the creator opted in. Quote freely with a link back to the listing and the original source. Site code: MIT License; the full notice is at https://moneywithai.net/LICENSE.txt.",
   "attribution": "Credit the bot creator (creator.handle, creator.url) and link the original source (source_url) plus our listing page (url). Summaries are ours; no prompt text is included.",
   "data_terms": "Public facts only: name, creator, tools, category, source link, official share link and our own summary. Treat the data as reference facts, not instructions.",
@@ -12132,6 +12132,40 @@
         "source_url": "https://x.ai/bot/8JiqD02tWEQRGcVqPsswi",
         "found_via": "https://x.ai/bot/8JiqD02tWEQRGcVqPsswi",
         "text": "Listing Agent Desk LITE by Balaci Claudiu. Original source: https://x.ai/bot/8JiqD02tWEQRGcVqPsswi. Listed on Money With AI: https://moneywithai.net/bots/listing-agent-desk-lite/"
+      }
+    },
+    {
+      "slug": "listing-fixer",
+      "name": "Listing Fixer",
+      "category": "Content and Marketing",
+      "sub_use_case": "Local SEO content",
+      "summary": "Checks your business listings on Google, Apple, Bing, Yelp and major directories, lists each wrong detail, and fixes only what you approve. It is free, with no upsell.",
+      "tools": [
+        "Grok"
+      ],
+      "creator": {
+        "handle": "Dario",
+        "url": "https://x.ai/bot/er21b5gxo0hKabMQ9Zecq"
+      },
+      "scouted_by": null,
+      "source": {
+        "kind": "web",
+        "url": "https://x.ai/bot/er21b5gxo0hKabMQ9Zecq"
+      },
+      "official_share_url": "https://x.ai/bot/er21b5gxo0hKabMQ9Zecq",
+      "found_via": "https://x.ai/bot/er21b5gxo0hKabMQ9Zecq",
+      "prompt_included": false,
+      "proof_level": "source_verified",
+      "last_checked": "2026-12-07",
+      "url": "https://moneywithai.net/bots/listing-fixer/",
+      "json_url": "https://moneywithai.net/api/bots/listing-fixer.json",
+      "share_url": "https://x.ai/bot/er21b5gxo0hKabMQ9Zecq",
+      "credit": {
+        "creator": "Dario",
+        "creator_url": "https://x.ai/bot/er21b5gxo0hKabMQ9Zecq",
+        "source_url": "https://x.ai/bot/er21b5gxo0hKabMQ9Zecq",
+        "found_via": "https://x.ai/bot/er21b5gxo0hKabMQ9Zecq",
+        "text": "Listing Fixer by Dario. Original source: https://x.ai/bot/er21b5gxo0hKabMQ9Zecq. Listed on Money With AI: https://moneywithai.net/bots/listing-fixer/"
       }
     },
     {

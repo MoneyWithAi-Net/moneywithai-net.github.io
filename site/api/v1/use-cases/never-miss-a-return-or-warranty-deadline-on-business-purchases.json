@@ -1,0 +1,143 @@
+{
+  "type": "use-case",
+  "slug": "never-miss-a-return-or-warranty-deadline-on-business-purchases",
+  "title": "Never Miss a Return or Warranty Deadline on Business Purchases",
+  "category": "Finance",
+  "category_slug": "finance",
+  "money_model": "Save costs",
+  "difficulty": "Beginner",
+  "summary": "Track business purchases from order emails and alert you before return, refund and warranty windows close. It never starts a return unless you ask.",
+  "money_potential": {
+    "tier": 2,
+    "symbol": "$$",
+    "label": "Medium",
+    "basis": "Assumes a business with regular purchases, where a missed return or warranty window costs money.",
+    "claim_label": "E",
+    "note": "Value tiers are our rough estimates (labeled Estimate) of relative value to the business, each with its assumption. They are not promises, income claims or advice. Results depend on your market, offer and effort."
+  },
+  "how_it_makes_money": [
+    "Fewer purchases that pass a return or warranty window unnoticed.",
+    "Each alert leaves you time to decide before the deadline."
+  ],
+  "who_its_for": [
+    "Owners who buy equipment, tools and supplies for the business.",
+    "Office managers who handle purchases and returns."
+  ],
+  "stack": [
+    {
+      "bot": "returns-and-warranties",
+      "name": "Returns & Warranties",
+      "role": "Tracks meaningful purchases and alerts before return, refund, warranty or guarantee deadlines expire.",
+      "creator": "Liam",
+      "tools": [
+        "Grok"
+      ],
+      "url": "https://moneywithai.net/bots/returns-and-warranties/",
+      "official_share_url": "https://x.ai/bot/HmUpwJbVbgLEGisEj0FPt"
+    },
+    {
+      "bot": "receipt-ledger",
+      "name": "Receipt Ledger",
+      "role": "Finds receipts and invoices in Gmail, saves a copy to Google Drive and logs them in a sheet.",
+      "creator": "ecoay",
+      "tools": [
+        "Grok",
+        "Gmail"
+      ],
+      "url": "https://moneywithai.net/bots/receipt-ledger/",
+      "official_share_url": "https://x.ai/bot/W7aHTGtfZ0kNlZVGFXYLH"
+    }
+  ],
+  "tools": [
+    "Grok",
+    "Gmail"
+  ],
+  "diagram": {
+    "engine": "Grok Bot",
+    "inputs": [
+      {
+        "label": "Order confirmations in Gmail",
+        "tool": null
+      },
+      {
+        "label": "Receipts in Google Drive",
+        "tool": null
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "by": "receipt-ledger",
+        "name": "Receipt Ledger",
+        "does": "Finds each receipt and invoice and logs it with a copy in Drive",
+        "tools": [
+          "Grok",
+          "Gmail"
+        ]
+      },
+      {
+        "order": 2,
+        "by": "returns-and-warranties",
+        "name": "Returns & Warranties",
+        "does": "Tracks each meaningful purchase and alerts before its deadline",
+        "tools": [
+          "Grok"
+        ]
+      },
+      {
+        "order": 3,
+        "by": "you",
+        "name": "You",
+        "does": "Decides whether to start a return or a claim",
+        "tools": []
+      }
+    ],
+    "outputs": [
+      "A deadline alert for each tracked purchase",
+      "Returns you choose to start, with dates in view"
+    ]
+  },
+  "steps": [
+    "Add Returns and Warranties and Receipt Ledger from their official share links in Grok Bot.",
+    "Connect the Gmail and Google Drive account where your order confirmations and receipts arrive.",
+    "Check each purchase the bot lists as meaningful to the business.",
+    "Decide on each return or warranty claim yourself. The bot starts none unless you ask."
+  ],
+  "guardrails": [
+    "The bot never starts a return unless you ask it to.",
+    "Check each warranty term on the official warranty page before you rely on it."
+  ],
+  "claims": [
+    {
+      "text": "The share page says the bot tracks meaningful purchases and alerts before return, refund, warranty or guarantee deadlines expire.",
+      "label": "V",
+      "source": "https://x.ai/bot/HmUpwJbVbgLEGisEj0FPt",
+      "checked": "2026-12-07"
+    },
+    {
+      "text": "The share page says it pulls order confirmations from Gmail and Drive, looks up official warranty pages and never starts a return unless asked.",
+      "label": "V",
+      "source": "https://x.ai/bot/HmUpwJbVbgLEGisEj0FPt",
+      "checked": "2026-12-07"
+    },
+    {
+      "text": "The share page says Receipt Ledger finds receipts, invoices and order confirmations in Gmail, saves a copy to Google Drive and logs them in a Google Sheet.",
+      "label": "V",
+      "source": "https://x.ai/bot/W7aHTGtfZ0kNlZVGFXYLH",
+      "checked": "2026-12-07"
+    }
+  ],
+  "latest_bot_added_at": "2026-12-04T00:00:00.000Z",
+  "featured": {
+    "rank": 28,
+    "score": 87,
+    "money": 27,
+    "profile": 30,
+    "visuals": 20,
+    "difficulty": 10,
+    "override": null,
+    "rules": "https://moneywithai.net/llms.txt"
+  },
+  "url": "https://moneywithai.net/use-cases/never-miss-a-return-or-warranty-deadline-on-business-purchases/",
+  "json_url": "https://moneywithai.net/api/v1/use-cases/never-miss-a-return-or-warranty-deadline-on-business-purchases.json"
+}

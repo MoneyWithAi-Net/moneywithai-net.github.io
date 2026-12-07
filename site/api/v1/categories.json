@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T09:46:30.000Z",
+  "generated_at": "2026-12-07T07:49:16.000Z",
   "api_version": "v1",
   "schema_revision": 2,
   "status_url": "https://moneywithai.net/api/v1/status.json",
@@ -82,7 +82,7 @@
     {
       "slug": "content-and-marketing",
       "label": "Content and Marketing",
-      "bots": 178,
+      "bots": 179,
       "use_cases": 55,
       "sub_use_cases": [
         {
@@ -108,7 +108,7 @@
         {
           "slug": "local-seo-content",
           "label": "Local SEO content",
-          "bots": 5
+          "bots": 6
         },
         {
           "slug": "brand-social",
@@ -167,7 +167,7 @@
       "slug": "e-commerce",
       "label": "E-Commerce",
       "bots": 40,
-      "use_cases": 26,
+      "use_cases": 27,
       "sub_use_cases": [
         {
           "slug": "store-operations",
@@ -235,7 +235,7 @@
       "slug": "finance",
       "label": "Finance",
       "bots": 48,
-      "use_cases": 27,
+      "use_cases": 29,
       "sub_use_cases": [
         {
           "slug": "invoices",
@@ -323,7 +323,7 @@
       "slug": "research-and-ops",
       "label": "Research and Ops",
       "bots": 241,
-      "use_cases": 56,
+      "use_cases": 58,
       "sub_use_cases": [
         {
           "slug": "competitor-intel",

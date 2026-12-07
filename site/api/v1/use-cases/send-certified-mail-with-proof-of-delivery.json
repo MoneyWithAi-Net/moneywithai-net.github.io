@@ -1,0 +1,124 @@
+{
+  "type": "use-case",
+  "slug": "send-certified-mail-with-proof-of-delivery",
+  "title": "Send Certified Mail with Proof of Delivery for Formal Notices",
+  "category": "Research and Ops",
+  "category_slug": "research-and-ops",
+  "money_model": "Save costs",
+  "difficulty": "Beginner",
+  "summary": "Send certified and return-receipt letters with address checks, a proof preview and tracking, so a formal notice has a delivery record.",
+  "money_potential": {
+    "tier": 1,
+    "symbol": "$",
+    "label": "Low",
+    "basis": "Assumes a few formal letters a month, where proof of delivery matters more than speed.",
+    "claim_label": "E",
+    "note": "Value tiers are our rough estimates (labeled Estimate) of relative value to the business, each with its assumption. They are not promises, income claims or advice. Results depend on your market, offer and effort."
+  },
+  "how_it_makes_money": [
+    "A delivery record for each formal notice you mail.",
+    "Address checks before a letter is mailed."
+  ],
+  "who_its_for": [
+    "Small businesses that send formal notices or demand letters.",
+    "Landlords and contractors who need proof of mailing."
+  ],
+  "stack": [
+    {
+      "bot": "certified-mail",
+      "name": "Certified Mail",
+      "role": "Sends certified and return-receipt letters through Lob, with address checks, a proof preview and tracking.",
+      "creator": "Zach",
+      "tools": [
+        "Grok"
+      ],
+      "url": "https://moneywithai.net/bots/certified-mail/",
+      "official_share_url": "https://x.ai/bot/2_atrZhx9w5HRmJKlw7DM"
+    }
+  ],
+  "tools": [
+    "Grok"
+  ],
+  "diagram": {
+    "engine": "Grok Bot",
+    "inputs": [
+      {
+        "label": "Recipient address",
+        "tool": null
+      },
+      {
+        "label": "Letter text",
+        "tool": null
+      },
+      {
+        "label": "Lob key or pay-per-letter account",
+        "tool": null
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "by": "certified-mail",
+        "name": "Certified Mail",
+        "does": "Checks the address, builds a proof preview and sends the letter with tracking",
+        "tools": [
+          "Grok"
+        ]
+      },
+      {
+        "order": 2,
+        "by": "you",
+        "name": "You",
+        "does": "Reviews the preview and approves each letter",
+        "tools": []
+      }
+    ],
+    "outputs": [
+      "A tracked certified or return-receipt letter",
+      "A proof preview you approved"
+    ]
+  },
+  "steps": [
+    "Add Certified Mail from the official share link in Grok Bot.",
+    "Add your own Lob key, or pay per letter through Better Call Mail.",
+    "Check the address and the proof preview for each letter.",
+    "Approve each letter before it is sent, and keep its tracking record."
+  ],
+  "guardrails": [
+    "Check the proof preview for every letter before it is sent.",
+    "Have a lawyer review any notice that has legal effect."
+  ],
+  "claims": [
+    {
+      "text": "The share page says the bot sends certified and return-receipt letters through Lob.",
+      "label": "V",
+      "source": "https://x.ai/bot/2_atrZhx9w5HRmJKlw7DM",
+      "checked": "2026-12-07"
+    },
+    {
+      "text": "The share page says it includes address checks, a proof preview and tracking.",
+      "label": "V",
+      "source": "https://x.ai/bot/2_atrZhx9w5HRmJKlw7DM",
+      "checked": "2026-12-07"
+    },
+    {
+      "text": "The share page says it is free with your own Lob key, or you can pay per letter through Better Call Mail.",
+      "label": "V",
+      "source": "https://x.ai/bot/2_atrZhx9w5HRmJKlw7DM",
+      "checked": "2026-12-07"
+    }
+  ],
+  "latest_bot_added_at": "2026-12-05T08:55:00.000Z",
+  "featured": {
+    "rank": 251,
+    "score": 67,
+    "money": 13,
+    "profile": 24,
+    "visuals": 20,
+    "difficulty": 10,
+    "override": null,
+    "rules": "https://moneywithai.net/llms.txt"
+  },
+  "url": "https://moneywithai.net/use-cases/send-certified-mail-with-proof-of-delivery/",
+  "json_url": "https://moneywithai.net/api/v1/use-cases/send-certified-mail-with-proof-of-delivery.json"
+}

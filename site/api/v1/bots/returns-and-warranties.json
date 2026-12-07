@@ -24,15 +24,17 @@
   "last_checked": "2026-12-05",
   "url": "https://moneywithai.net/bots/returns-and-warranties/",
   "json_url": "https://moneywithai.net/api/v1/bots/returns-and-warranties.json",
-  "use_cases": [],
+  "use_cases": [
+    "https://moneywithai.net/use-cases/never-miss-a-return-or-warranty-deadline-on-business-purchases/"
+  ],
   "added_at": "2026-12-04T00:00:00.000Z",
   "featured": {
-    "rank": 625,
-    "score": 40,
-    "money": 0,
+    "rank": 139,
+    "score": 87,
+    "money": 27,
     "profile": 30,
-    "visuals": 10,
-    "difficulty": 0,
+    "visuals": 20,
+    "difficulty": 10,
     "override": null,
     "rules": "https://moneywithai.net/llms.txt"
   }

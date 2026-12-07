@@ -25,15 +25,17 @@
   "last_checked": "2026-12-03",
   "url": "https://moneywithai.net/bots/receipt-ledger/",
   "json_url": "https://moneywithai.net/api/v1/bots/receipt-ledger.json",
-  "use_cases": [],
+  "use_cases": [
+    "https://moneywithai.net/use-cases/never-miss-a-return-or-warranty-deadline-on-business-purchases/"
+  ],
   "added_at": "2026-11-08T10:00:00.000Z",
   "featured": {
-    "rank": 615,
-    "score": 40,
-    "money": 0,
+    "rank": 133,
+    "score": 87,
+    "money": 27,
     "profile": 30,
-    "visuals": 10,
-    "difficulty": 0,
+    "visuals": 20,
+    "difficulty": 10,
     "override": null,
     "rules": "https://moneywithai.net/llms.txt"
   }

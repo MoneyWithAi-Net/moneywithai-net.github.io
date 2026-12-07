@@ -1,0 +1,120 @@
+{
+  "type": "use-case",
+  "slug": "pick-the-right-card-and-track-statement-credits",
+  "title": "Pick the Right Card and Track Statement Credits",
+  "category": "Finance",
+  "category_slug": "finance",
+  "money_model": "Save costs",
+  "difficulty": "Intermediate",
+  "summary": "Choose the best card for each business purchase from your priorities, track statement credits before they expire, and flag recurring charges on the wrong card.",
+  "money_potential": {
+    "tier": 2,
+    "symbol": "$$",
+    "label": "Medium",
+    "basis": "Assumes a business that spends enough on rewards cards for wrong-card payments and expired credits to add up.",
+    "claim_label": "E",
+    "note": "Value tiers are our rough estimates (labeled Estimate) of relative value to the business, each with its assumption. They are not promises, income claims or advice. Results depend on your market, offer and effort."
+  },
+  "how_it_makes_money": [
+    "Statement credits used rather than missed.",
+    "Recurring charges flagged when they sit on the wrong card."
+  ],
+  "who_its_for": [
+    "Owners who pay business expenses on rewards cards.",
+    "Bookkeepers who manage card spend for a small business."
+  ],
+  "stack": [
+    {
+      "bot": "credit-card-max",
+      "name": "Credit Card Max",
+      "role": "Suggests which card to use, tracks statement credits and flags recurring charges on the wrong card.",
+      "creator": "Trevin Chow",
+      "tools": [
+        "Grok"
+      ],
+      "url": "https://moneywithai.net/bots/credit-card-max/",
+      "official_share_url": "https://x.ai/bot/q4u8YgzGQqCAOUZcg0Lgt"
+    }
+  ],
+  "tools": [
+    "Grok"
+  ],
+  "diagram": {
+    "engine": "Grok Bot",
+    "inputs": [
+      {
+        "label": "Card statements through Grok Finance",
+        "tool": null
+      },
+      {
+        "label": "Your priorities for points and cash back",
+        "tool": null
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "by": "credit-card-max",
+        "name": "Credit Card Max",
+        "does": "Suggests the card to use, tracks credits and flags wrong-card recurring charges",
+        "tools": [
+          "Grok"
+        ]
+      },
+      {
+        "order": 2,
+        "by": "you",
+        "name": "You",
+        "does": "Chooses the card for each purchase and acts on each reminder",
+        "tools": []
+      }
+    ],
+    "outputs": [
+      "A card choice for each purchase type",
+      "Statement-credit reminders and a monthly rollup"
+    ]
+  },
+  "steps": [
+    "Add Credit Card Max from the official share link in Grok Bot.",
+    "Connect your cards through the live Grok Finance (Plaid) link.",
+    "Set your priorities: points, cash back or airline and hotel status.",
+    "Review each card suggestion and credit reminder before you change how you pay."
+  ],
+  "guardrails": [
+    "The bot is about cards and credits, not budgeting. Keep your own budget.",
+    "Check each reward rule with your card issuer before you rely on it."
+  ],
+  "claims": [
+    {
+      "text": "The share page says the bot suggests which card to swipe given your priorities, such as points, cash back or airline and hotel status.",
+      "label": "V",
+      "source": "https://x.ai/bot/q4u8YgzGQqCAOUZcg0Lgt",
+      "checked": "2026-12-07"
+    },
+    {
+      "text": "The share page says it tracks statement credits with expiry reminders you can mute, flags recurring charges on the wrong card and rolls up points and perks monthly.",
+      "label": "V",
+      "source": "https://x.ai/bot/q4u8YgzGQqCAOUZcg0Lgt",
+      "checked": "2026-12-07"
+    },
+    {
+      "text": "The share page says it runs on live Grok Finance (Plaid) and is not a budgeting tool.",
+      "label": "V",
+      "source": "https://x.ai/bot/q4u8YgzGQqCAOUZcg0Lgt",
+      "checked": "2026-12-07"
+    }
+  ],
+  "latest_bot_added_at": "2026-11-12T00:00:00.000Z",
+  "featured": {
+    "rank": 166,
+    "score": 77,
+    "money": 27,
+    "profile": 24,
+    "visuals": 20,
+    "difficulty": 6,
+    "override": null,
+    "rules": "https://moneywithai.net/llms.txt"
+  },
+  "url": "https://moneywithai.net/use-cases/pick-the-right-card-and-track-statement-credits/",
+  "json_url": "https://moneywithai.net/api/v1/use-cases/pick-the-right-card-and-track-statement-credits.json"
+}

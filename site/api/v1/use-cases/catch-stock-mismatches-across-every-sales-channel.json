@@ -1,0 +1,120 @@
+{
+  "type": "use-case",
+  "slug": "catch-stock-mismatches-across-every-sales-channel",
+  "title": "Catch Stock Mismatches Across Every Sales Channel",
+  "category": "E-Commerce",
+  "category_slug": "e-commerce",
+  "money_model": "Save costs",
+  "difficulty": "Intermediate",
+  "summary": "Compare your master stock file with every sales channel, show each difference in a table and propose fixes for you to approve.",
+  "money_potential": {
+    "tier": 2,
+    "symbol": "$$",
+    "label": "Medium",
+    "basis": "Assumes a shop where a stock mismatch between channels leads to oversold or missed orders.",
+    "claim_label": "E",
+    "note": "Value tiers are our rough estimates (labeled Estimate) of relative value to the business, each with its assumption. They are not promises, income claims or advice. Results depend on your market, offer and effort."
+  },
+  "how_it_makes_money": [
+    "Fewer oversold orders when a channel shows the wrong stock.",
+    "Stock counts checked across channels before the next sale."
+  ],
+  "who_its_for": [
+    "Small shops that sell on more than one channel.",
+    "Owners who update stock counts by hand."
+  ],
+  "stack": [
+    {
+      "bot": "reconcile",
+      "name": "Reconcile",
+      "role": "Compares your master stock file with every sales channel, shows the differences in a table and proposes fixes for you to approve.",
+      "creator": "Richard",
+      "tools": [
+        "Grok"
+      ],
+      "url": "https://moneywithai.net/bots/reconcile/",
+      "official_share_url": "https://x.ai/bot/Tbq0su-ypEEzdjTXjIZLo"
+    }
+  ],
+  "tools": [
+    "Grok"
+  ],
+  "diagram": {
+    "engine": "Grok Bot",
+    "inputs": [
+      {
+        "label": "Master stock file",
+        "tool": null
+      },
+      {
+        "label": "Stock export from each sales channel",
+        "tool": null
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "by": "reconcile",
+        "name": "Reconcile",
+        "does": "Compares every channel with the master file and shows the differences",
+        "tools": [
+          "Grok"
+        ]
+      },
+      {
+        "order": 2,
+        "by": "you",
+        "name": "You",
+        "does": "Approves each fix and applies it in each channel",
+        "tools": []
+      }
+    ],
+    "outputs": [
+      "A differences table for every channel",
+      "Approved fixes applied by you"
+    ]
+  },
+  "steps": [
+    "Add Reconcile from the official share link in Grok Bot.",
+    "Give it your master stock file and a stock export from each sales channel.",
+    "Review the differences table it shows.",
+    "Approve each fix, then make the change in each channel yourself."
+  ],
+  "guardrails": [
+    "The bot never writes changes itself. You apply each fix.",
+    "Confirm your master stock file is current before you act on the differences."
+  ],
+  "claims": [
+    {
+      "text": "The share page says the bot is an inventory mismatch desk for small shops.",
+      "label": "V",
+      "source": "https://x.ai/bot/Tbq0su-ypEEzdjTXjIZLo",
+      "checked": "2026-12-07"
+    },
+    {
+      "text": "The share page says it compares your master stock file with every sales channel and shows the differences in a table.",
+      "label": "V",
+      "source": "https://x.ai/bot/Tbq0su-ypEEzdjTXjIZLo",
+      "checked": "2026-12-07"
+    },
+    {
+      "text": "The share page says it proposes fixes for you to approve and never writes changes itself.",
+      "label": "V",
+      "source": "https://x.ai/bot/Tbq0su-ypEEzdjTXjIZLo",
+      "checked": "2026-12-07"
+    }
+  ],
+  "latest_bot_added_at": "2026-12-04T00:00:00.000Z",
+  "featured": {
+    "rank": 163,
+    "score": 77,
+    "money": 27,
+    "profile": 24,
+    "visuals": 20,
+    "difficulty": 6,
+    "override": null,
+    "rules": "https://moneywithai.net/llms.txt"
+  },
+  "url": "https://moneywithai.net/use-cases/catch-stock-mismatches-across-every-sales-channel/",
+  "json_url": "https://moneywithai.net/api/v1/use-cases/catch-stock-mismatches-across-every-sales-channel.json"
+}

@@ -1,0 +1,114 @@
+{
+  "type": "use-case",
+  "slug": "answer-hr-questions-and-draft-workplace-documents",
+  "title": "Answer HR Questions and Draft Workplace Documents",
+  "category": "Research and Ops",
+  "category_slug": "research-and-ops",
+  "money_model": "Save costs",
+  "difficulty": "Beginner",
+  "summary": "Get plain answers on employment rules from official sources, draft workplace documents for your review, and track employer deadlines.",
+  "money_potential": {
+    "tier": 2,
+    "symbol": "$$",
+    "label": "Medium",
+    "basis": "Assumes a small business that answers the same HR questions and drafts documents by hand.",
+    "claim_label": "E",
+    "note": "Value tiers are our rough estimates (labeled Estimate) of relative value to the business, each with its assumption. They are not promises, income claims or advice. Results depend on your market, offer and effort."
+  },
+  "how_it_makes_money": [
+    "Fewer hours spent looking up employment rules for each question.",
+    "Workplace documents drafted before a deadline, not after it."
+  ],
+  "who_its_for": [
+    "Small-business owners who do not have an HR person.",
+    "HR professionals at small firms who want a quick first draft."
+  ],
+  "stack": [
+    {
+      "bot": "head-of-hr",
+      "name": "Head of HR",
+      "role": "Explains employment rules from official sources, drafts workplace documents and tracks employer deadlines.",
+      "creator": "Sam",
+      "tools": [
+        "Grok"
+      ],
+      "url": "https://moneywithai.net/bots/head-of-hr/",
+      "official_share_url": "https://x.ai/bot/2PynVxO7Z73MP9GS0VsJI"
+    }
+  ],
+  "tools": [
+    "Grok"
+  ],
+  "diagram": {
+    "engine": "Grok Bot",
+    "inputs": [
+      {
+        "label": "Your employment question",
+        "tool": null
+      },
+      {
+        "label": "Your handbook or policy notes",
+        "tool": null
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "by": "head-of-hr",
+        "name": "Head of HR",
+        "does": "Explains the rule from official sources and drafts the document",
+        "tools": [
+          "Grok"
+        ]
+      },
+      {
+        "order": 2,
+        "by": "you",
+        "name": "You",
+        "does": "Reviews and edits each answer and draft before anything is used",
+        "tools": []
+      }
+    ],
+    "outputs": [
+      "A sourced answer to each question",
+      "Workplace drafts for your review"
+    ]
+  },
+  "steps": [
+    "Add Head of HR from the official share link in Grok Bot.",
+    "Ask your employment question and check the official source it gives.",
+    "Have it draft the workplace document you need.",
+    "Review and edit each draft before anyone signs or receives it."
+  ],
+  "guardrails": [
+    "The bot is not legal advice. Check any rule with a lawyer when the stakes are high.",
+    "You review and take every action yourself."
+  ],
+  "claims": [
+    {
+      "text": "The share page says the bot helps you understand employment rules from official sources, draft workplace documents and track employer deadlines.",
+      "label": "V",
+      "source": "https://x.ai/bot/2PynVxO7Z73MP9GS0VsJI",
+      "checked": "2026-12-07"
+    },
+    {
+      "text": "The share page says it is not legal advice and that you review and take all actions.",
+      "label": "V",
+      "source": "https://x.ai/bot/2PynVxO7Z73MP9GS0VsJI",
+      "checked": "2026-12-07"
+    }
+  ],
+  "latest_bot_added_at": "2026-12-04T00:00:00.000Z",
+  "featured": {
+    "rank": 91,
+    "score": 81,
+    "money": 27,
+    "profile": 24,
+    "visuals": 20,
+    "difficulty": 10,
+    "override": null,
+    "rules": "https://moneywithai.net/llms.txt"
+  },
+  "url": "https://moneywithai.net/use-cases/answer-hr-questions-and-draft-workplace-documents/",
+  "json_url": "https://moneywithai.net/api/v1/use-cases/answer-hr-questions-and-draft-workplace-documents.json"
+}
