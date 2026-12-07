@@ -1,0 +1,39 @@
+{
+  "type": "bot",
+  "slug": "serial-return-watch",
+  "name": "Serial Return Watch",
+  "category": "E-Commerce",
+  "sub_use_case": "Store operations",
+  "summary": "Catches repeat returners and wardrobing on Shopify, Etsy, eBay, WooCommerce and TikTok Shop before a refund goes out. Scores each return and drafts calm replies. It never acts without your tap.",
+  "tools": [
+    "Grok"
+  ],
+  "creator": {
+    "handle": "Mark",
+    "url": "https://x.ai/bot/XHt4xaX22jUw6aFrRu3JH"
+  },
+  "scouted_by": null,
+  "source": {
+    "kind": "web",
+    "url": "https://x.ai/bot/XHt4xaX22jUw6aFrRu3JH"
+  },
+  "official_share_url": "https://x.ai/bot/XHt4xaX22jUw6aFrRu3JH",
+  "found_via": "https://x.ai/bot/XHt4xaX22jUw6aFrRu3JH",
+  "prompt_included": false,
+  "proof_level": "source_verified",
+  "last_checked": "2026-12-07",
+  "url": "https://moneywithai.net/bots/serial-return-watch/",
+  "json_url": "https://moneywithai.net/api/v1/bots/serial-return-watch.json",
+  "use_cases": [],
+  "added_at": "2026-12-07T10:00:00.000Z",
+  "featured": {
+    "rank": 644,
+    "score": 40,
+    "money": 0,
+    "profile": 30,
+    "visuals": 10,
+    "difficulty": 0,
+    "override": null,
+    "rules": "https://moneywithai.net/llms.txt"
+  }
+}
