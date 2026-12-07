@@ -1,0 +1,39 @@
+{
+  "type": "bot",
+  "slug": "enablement-fulfillment-specialist",
+  "name": "Enablement Fulfillment Specialist",
+  "category": "Client Services",
+  "sub_use_case": "Client delivery",
+  "summary": "Answers requests for recordings: finds Zoom assets, builds one-pagers, uploads them to Drive and drafts the reply with links. It may act on your behalf.",
+  "tools": [
+    "Grok"
+  ],
+  "creator": {
+    "handle": "Third-party user",
+    "url": "https://x.ai/bot/s0dfd5486dc759d409d69"
+  },
+  "scouted_by": null,
+  "source": {
+    "kind": "web",
+    "url": "https://x.ai/bot/s0dfd5486dc759d409d69"
+  },
+  "official_share_url": "https://x.ai/bot/s0dfd5486dc759d409d69",
+  "found_via": "https://x.ai/bot/s0dfd5486dc759d409d69",
+  "prompt_included": false,
+  "proof_level": "source_verified",
+  "last_checked": "2026-12-07",
+  "url": "https://moneywithai.net/bots/enablement-fulfillment-specialist/",
+  "json_url": "https://moneywithai.net/api/v1/bots/enablement-fulfillment-specialist.json",
+  "use_cases": [],
+  "added_at": "2026-12-07T09:00:00.000Z",
+  "featured": {
+    "rank": 503,
+    "score": 40,
+    "money": 0,
+    "profile": 30,
+    "visuals": 10,
+    "difficulty": 0,
+    "override": null,
+    "rules": "https://moneywithai.net/llms.txt"
+  }
+}

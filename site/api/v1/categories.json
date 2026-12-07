@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T08:01:14.000Z",
+  "generated_at": "2026-12-07T08:09:18.000Z",
   "api_version": "v1",
   "schema_revision": 2,
   "status_url": "https://moneywithai.net/api/v1/status.json",
@@ -200,7 +200,7 @@
     {
       "slug": "client-services",
       "label": "Client Services",
-      "bots": 42,
+      "bots": 43,
       "use_cases": 32,
       "sub_use_cases": [
         {
@@ -216,7 +216,7 @@
         {
           "slug": "client-delivery",
           "label": "Client delivery",
-          "bots": 20
+          "bots": 21
         },
         {
           "slug": "grant-packs",

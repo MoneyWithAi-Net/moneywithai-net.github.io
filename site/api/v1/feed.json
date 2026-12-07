@@ -1,10 +1,23 @@
 {
-  "generated_at": "2026-12-07T08:01:14.000Z",
+  "generated_at": "2026-12-07T08:09:18.000Z",
   "api_version": "v1",
   "schema_revision": 2,
   "status_url": "https://moneywithai.net/api/v1/status.json",
-  "count": 1000,
+  "count": 1001,
   "items": [
+    {
+      "type": "bot",
+      "slug": "enablement-fulfillment-specialist",
+      "title": "Enablement Fulfillment Specialist",
+      "category": "Client Services",
+      "sub_use_case": "Client delivery",
+      "summary": "Answers requests for recordings: finds Zoom assets, builds one-pagers, uploads them to Drive and drafts the reply with links. It may act on your behalf.",
+      "creator": "Third-party user",
+      "url": "https://moneywithai.net/bots/enablement-fulfillment-specialist/",
+      "detail_url": "https://moneywithai.net/api/v1/bots/enablement-fulfillment-specialist.json",
+      "official_share_url": "https://x.ai/bot/s0dfd5486dc759d409d69",
+      "added_at": "2026-12-07T09:00:00.000Z"
+    },
     {
       "type": "bot",
       "slug": "amazon-kdp-a-content-creator",
