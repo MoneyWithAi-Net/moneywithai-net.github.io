@@ -1,0 +1,39 @@
+{
+  "type": "bot",
+  "slug": "call-faq-miner",
+  "name": "Call FAQ Miner",
+  "category": "Customer Support",
+  "sub_use_case": "Help center",
+  "summary": "Keeps enablement current from real calls. Tracks the questions asked, timestamps the answers and links each answer back to its source recording.",
+  "tools": [
+    "Grok"
+  ],
+  "creator": {
+    "handle": "SpaceX",
+    "url": "https://x.ai/bot/s297976f738dc390d23df"
+  },
+  "scouted_by": null,
+  "source": {
+    "kind": "web",
+    "url": "https://x.ai/bot/s297976f738dc390d23df"
+  },
+  "official_share_url": "https://x.ai/bot/s297976f738dc390d23df",
+  "found_via": "https://x.ai/bot/s297976f738dc390d23df",
+  "prompt_included": false,
+  "proof_level": "source_verified",
+  "last_checked": "2026-12-08",
+  "url": "https://moneywithai.net/bots/call-faq-miner/",
+  "json_url": "https://moneywithai.net/api/v1/bots/call-faq-miner.json",
+  "use_cases": [],
+  "added_at": "2026-12-08T05:30:00.000Z",
+  "featured": {
+    "rank": 447,
+    "score": 40,
+    "money": 0,
+    "profile": 30,
+    "visuals": 10,
+    "difficulty": 0,
+    "override": null,
+    "rules": "https://moneywithai.net/llms.txt"
+  }
+}

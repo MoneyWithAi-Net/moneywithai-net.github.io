@@ -1,0 +1,39 @@
+{
+  "type": "bot",
+  "slug": "shop-checkup",
+  "name": "Shop Checkup",
+  "category": "E-Commerce",
+  "sub_use_case": "Store operations",
+  "summary": "A read-only security checkup for small online stores on Shopify, WooCommerce, BigCommerce or custom sites. Checks sign-in access, connected apps, ads, inbox and domain, then scores them.",
+  "tools": [
+    "Grok"
+  ],
+  "creator": {
+    "handle": "Kosta",
+    "url": "https://x.ai/bot/SBXEXw0dl0huU0_wb2pIK"
+  },
+  "scouted_by": null,
+  "source": {
+    "kind": "web",
+    "url": "https://x.ai/bot/SBXEXw0dl0huU0_wb2pIK"
+  },
+  "official_share_url": "https://x.ai/bot/SBXEXw0dl0huU0_wb2pIK",
+  "found_via": "https://x.ai/bot/SBXEXw0dl0huU0_wb2pIK",
+  "prompt_included": false,
+  "proof_level": "source_verified",
+  "last_checked": "2026-12-08",
+  "url": "https://moneywithai.net/bots/shop-checkup/",
+  "json_url": "https://moneywithai.net/api/v1/bots/shop-checkup.json",
+  "use_cases": [],
+  "added_at": "2026-12-08T05:30:00.000Z",
+  "featured": {
+    "rank": 650,
+    "score": 40,
+    "money": 0,
+    "profile": 30,
+    "visuals": 10,
+    "difficulty": 0,
+    "override": null,
+    "rules": "https://moneywithai.net/llms.txt"
+  }
+}

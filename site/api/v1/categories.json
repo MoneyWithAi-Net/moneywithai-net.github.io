@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T08:11:23.000Z",
+  "generated_at": "2026-12-08T05:18:21.000Z",
   "api_version": "v1",
   "schema_revision": 2,
   "status_url": "https://moneywithai.net/api/v1/status.json",
@@ -82,7 +82,7 @@
     {
       "slug": "content-and-marketing",
       "label": "Content and Marketing",
-      "bots": 180,
+      "bots": 181,
       "use_cases": 55,
       "sub_use_cases": [
         {
@@ -143,7 +143,7 @@
         {
           "slug": "copy-and-creative",
           "label": "Copy and creative",
-          "bots": 26
+          "bots": 27
         },
         {
           "slug": "video-production",
@@ -166,13 +166,13 @@
     {
       "slug": "e-commerce",
       "label": "E-Commerce",
-      "bots": 42,
+      "bots": 43,
       "use_cases": 27,
       "sub_use_cases": [
         {
           "slug": "store-operations",
           "label": "Store operations",
-          "bots": 24
+          "bots": 25
         },
         {
           "slug": "store-chief-of-staff",
@@ -200,7 +200,7 @@
     {
       "slug": "client-services",
       "label": "Client Services",
-      "bots": 43,
+      "bots": 44,
       "use_cases": 32,
       "sub_use_cases": [
         {
@@ -211,7 +211,7 @@
         {
           "slug": "quotes",
           "label": "Quotes",
-          "bots": 8
+          "bots": 9
         },
         {
           "slug": "client-delivery",
@@ -234,7 +234,7 @@
     {
       "slug": "finance",
       "label": "Finance",
-      "bots": 48,
+      "bots": 49,
       "use_cases": 29,
       "sub_use_cases": [
         {
@@ -260,7 +260,7 @@
         {
           "slug": "revenue-recovery",
           "label": "Revenue recovery",
-          "bots": 6
+          "bots": 7
         },
         {
           "slug": "saas-spend",
@@ -278,7 +278,7 @@
     {
       "slug": "customer-support",
       "label": "Customer Support",
-      "bots": 52,
+      "bots": 53,
       "use_cases": 20,
       "sub_use_cases": [
         {
@@ -289,7 +289,7 @@
         {
           "slug": "help-center",
           "label": "Help center",
-          "bots": 5
+          "bots": 6
         },
         {
           "slug": "feedback-watch",

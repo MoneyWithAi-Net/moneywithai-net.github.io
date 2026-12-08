@@ -1,0 +1,29 @@
+{
+  "license_note": "Listings are public facts (name, creator, tools, category, source link) with credit to each creator. Summaries are written by Money With AI. Creator prompts are not included unless the creator opted in. Quote freely with a link back to the listing and the original source. Site code: MIT License; the full notice is at https://moneywithai.net/LICENSE.txt.",
+  "bot": {
+    "slug": "call-faq-miner",
+    "name": "Call FAQ Miner",
+    "category": "Customer Support",
+    "sub_use_case": "Help center",
+    "summary": "Keeps enablement current from real calls. Tracks the questions asked, timestamps the answers and links each answer back to its source recording.",
+    "tools": [
+      "Grok"
+    ],
+    "creator": {
+      "handle": "SpaceX",
+      "url": "https://x.ai/bot/s297976f738dc390d23df"
+    },
+    "scouted_by": null,
+    "source": {
+      "kind": "web",
+      "url": "https://x.ai/bot/s297976f738dc390d23df"
+    },
+    "official_share_url": "https://x.ai/bot/s297976f738dc390d23df",
+    "found_via": "https://x.ai/bot/s297976f738dc390d23df",
+    "prompt_included": false,
+    "proof_level": "source_verified",
+    "last_checked": "2026-12-08",
+    "url": "https://moneywithai.net/bots/call-faq-miner/",
+    "json_url": "https://moneywithai.net/api/bots/call-faq-miner.json"
+  }
+}

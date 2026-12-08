@@ -1,0 +1,39 @@
+{
+  "type": "bot",
+  "slug": "internal-communications-manager",
+  "name": "Internal Communications Manager",
+  "category": "Content and Marketing",
+  "sub_use_case": "Copy and creative",
+  "summary": "Drafts clear, on-voice copy from your real context, matched to each audience and channel. It is review-only and never sends on its own.",
+  "tools": [
+    "Grok"
+  ],
+  "creator": {
+    "handle": "SpaceX",
+    "url": "https://x.ai/bot/s066a9145d936e74d0c80"
+  },
+  "scouted_by": null,
+  "source": {
+    "kind": "web",
+    "url": "https://x.ai/bot/s066a9145d936e74d0c80"
+  },
+  "official_share_url": "https://x.ai/bot/s066a9145d936e74d0c80",
+  "found_via": "https://x.ai/bot/s066a9145d936e74d0c80",
+  "prompt_included": false,
+  "proof_level": "source_verified",
+  "last_checked": "2026-12-08",
+  "url": "https://moneywithai.net/bots/internal-communications-manager/",
+  "json_url": "https://moneywithai.net/api/v1/bots/internal-communications-manager.json",
+  "use_cases": [],
+  "added_at": "2026-12-08T05:30:00.000Z",
+  "featured": {
+    "rank": 556,
+    "score": 40,
+    "money": 0,
+    "profile": 30,
+    "visuals": 10,
+    "difficulty": 0,
+    "override": null,
+    "rules": "https://moneywithai.net/llms.txt"
+  }
+}

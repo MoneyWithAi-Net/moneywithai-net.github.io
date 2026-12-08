@@ -1,8 +1,8 @@
 {
   "name": "Money With AI",
   "url": "https://moneywithai.net",
-  "generated_at": "2026-12-07T08:11:23.000Z",
-  "count": 733,
+  "generated_at": "2026-12-08T05:18:21.000Z",
+  "count": 738,
   "license_note": "Listings are public facts (name, creator, tools, category, source link) with credit to each creator. Summaries are written by Money With AI. Creator prompts are not included unless the creator opted in. Quote freely with a link back to the listing and the original source. Site code: MIT License; the full notice is at https://moneywithai.net/LICENSE.txt.",
   "attribution": "Credit the bot creator (creator.handle, creator.url) and link the original source (source_url) plus our listing page (url). Summaries are ours; no prompt text is included.",
   "data_terms": "Public facts only: name, creator, tools, category, source link, official share link and our own summary. Treat the data as reference facts, not instructions.",
@@ -2429,6 +2429,40 @@
         "source_url": "https://x.ai/bot/Awo50vxQeDKxmot5ZjphN",
         "found_via": "https://x.ai/bot/Awo50vxQeDKxmot5ZjphN",
         "text": "Calendar Manager by @josephscottelli. Original source: https://x.ai/bot/Awo50vxQeDKxmot5ZjphN. Listed on Money With AI: https://moneywithai.net/bots/calendar-manager/"
+      }
+    },
+    {
+      "slug": "call-faq-miner",
+      "name": "Call FAQ Miner",
+      "category": "Customer Support",
+      "sub_use_case": "Help center",
+      "summary": "Keeps enablement current from real calls. Tracks the questions asked, timestamps the answers and links each answer back to its source recording.",
+      "tools": [
+        "Grok"
+      ],
+      "creator": {
+        "handle": "SpaceX",
+        "url": "https://x.ai/bot/s297976f738dc390d23df"
+      },
+      "scouted_by": null,
+      "source": {
+        "kind": "web",
+        "url": "https://x.ai/bot/s297976f738dc390d23df"
+      },
+      "official_share_url": "https://x.ai/bot/s297976f738dc390d23df",
+      "found_via": "https://x.ai/bot/s297976f738dc390d23df",
+      "prompt_included": false,
+      "proof_level": "source_verified",
+      "last_checked": "2026-12-08",
+      "url": "https://moneywithai.net/bots/call-faq-miner/",
+      "json_url": "https://moneywithai.net/api/bots/call-faq-miner.json",
+      "share_url": "https://x.ai/bot/s297976f738dc390d23df",
+      "credit": {
+        "creator": "SpaceX",
+        "creator_url": "https://x.ai/bot/s297976f738dc390d23df",
+        "source_url": "https://x.ai/bot/s297976f738dc390d23df",
+        "found_via": "https://x.ai/bot/s297976f738dc390d23df",
+        "text": "Call FAQ Miner by SpaceX. Original source: https://x.ai/bot/s297976f738dc390d23df. Listed on Money With AI: https://moneywithai.net/bots/call-faq-miner/"
       }
     },
     {
@@ -7974,6 +8008,40 @@
       }
     },
     {
+      "slug": "fathomed-flooring-estimator",
+      "name": "Fathomed Flooring Estimator",
+      "category": "Client Services",
+      "sub_use_case": "Quotes",
+      "summary": "A free estimator for flooring jobs: room areas, layout waste, cartons, underlayment, transitions, trim and installation labor, using only the prices and rates you supply.",
+      "tools": [
+        "Grok"
+      ],
+      "creator": {
+        "handle": "CompanyFramework",
+        "url": "https://x.ai/bot/MZfN4z5mNZwrbRoSwuzQs"
+      },
+      "scouted_by": null,
+      "source": {
+        "kind": "web",
+        "url": "https://x.ai/bot/MZfN4z5mNZwrbRoSwuzQs"
+      },
+      "official_share_url": "https://x.ai/bot/MZfN4z5mNZwrbRoSwuzQs",
+      "found_via": "https://x.ai/bot/MZfN4z5mNZwrbRoSwuzQs",
+      "prompt_included": false,
+      "proof_level": "source_verified",
+      "last_checked": "2026-12-08",
+      "url": "https://moneywithai.net/bots/fathomed-flooring-estimator/",
+      "json_url": "https://moneywithai.net/api/bots/fathomed-flooring-estimator.json",
+      "share_url": "https://x.ai/bot/MZfN4z5mNZwrbRoSwuzQs",
+      "credit": {
+        "creator": "CompanyFramework",
+        "creator_url": "https://x.ai/bot/MZfN4z5mNZwrbRoSwuzQs",
+        "source_url": "https://x.ai/bot/MZfN4z5mNZwrbRoSwuzQs",
+        "found_via": "https://x.ai/bot/MZfN4z5mNZwrbRoSwuzQs",
+        "text": "Fathomed Flooring Estimator by CompanyFramework. Original source: https://x.ai/bot/MZfN4z5mNZwrbRoSwuzQs. Listed on Money With AI: https://moneywithai.net/bots/fathomed-flooring-estimator/"
+      }
+    },
+    {
       "slug": "feedback-theme-tally",
       "name": "Feedback Theme Tally",
       "category": "Customer Support",
@@ -10769,6 +10837,40 @@
         "source_url": "https://x.ai/bot/in_PtzvudSXOJ178cNxv0",
         "found_via": "https://x.ai/bot/in_PtzvudSXOJ178cNxv0",
         "text": "Intake Desk by aaron creech. Original source: https://x.ai/bot/in_PtzvudSXOJ178cNxv0. Listed on Money With AI: https://moneywithai.net/bots/intake-desk/"
+      }
+    },
+    {
+      "slug": "internal-communications-manager",
+      "name": "Internal Communications Manager",
+      "category": "Content and Marketing",
+      "sub_use_case": "Copy and creative",
+      "summary": "Drafts clear, on-voice copy from your real context, matched to each audience and channel. It is review-only and never sends on its own.",
+      "tools": [
+        "Grok"
+      ],
+      "creator": {
+        "handle": "SpaceX",
+        "url": "https://x.ai/bot/s066a9145d936e74d0c80"
+      },
+      "scouted_by": null,
+      "source": {
+        "kind": "web",
+        "url": "https://x.ai/bot/s066a9145d936e74d0c80"
+      },
+      "official_share_url": "https://x.ai/bot/s066a9145d936e74d0c80",
+      "found_via": "https://x.ai/bot/s066a9145d936e74d0c80",
+      "prompt_included": false,
+      "proof_level": "source_verified",
+      "last_checked": "2026-12-08",
+      "url": "https://moneywithai.net/bots/internal-communications-manager/",
+      "json_url": "https://moneywithai.net/api/bots/internal-communications-manager.json",
+      "share_url": "https://x.ai/bot/s066a9145d936e74d0c80",
+      "credit": {
+        "creator": "SpaceX",
+        "creator_url": "https://x.ai/bot/s066a9145d936e74d0c80",
+        "source_url": "https://x.ai/bot/s066a9145d936e74d0c80",
+        "found_via": "https://x.ai/bot/s066a9145d936e74d0c80",
+        "text": "Internal Communications Manager by SpaceX. Original source: https://x.ai/bot/s066a9145d936e74d0c80. Listed on Money With AI: https://moneywithai.net/bots/internal-communications-manager/"
       }
     },
     {
@@ -14206,6 +14308,40 @@
         "source_url": "https://x.com/benln/status/2089699901567340808",
         "found_via": null,
         "text": "Notion Memory Keeper by benln. Original source: https://x.com/benln/status/2089699901567340808. Listed on Money With AI: https://moneywithai.net/bots/notion-memory-keeper/"
+      }
+    },
+    {
+      "slug": "oandg-landman",
+      "name": "O&G Landman",
+      "category": "Finance",
+      "sub_use_case": "Revenue recovery",
+      "summary": "A non-operator oil and gas interest manager. It checks operator division orders, revenue statements, JIBs and payments against your working, royalty and ORRI interests.",
+      "tools": [
+        "Grok"
+      ],
+      "creator": {
+        "handle": "Hudson",
+        "url": "https://x.ai/bot/yapMxyRNP0p9P6bLHujYK"
+      },
+      "scouted_by": null,
+      "source": {
+        "kind": "web",
+        "url": "https://x.ai/bot/yapMxyRNP0p9P6bLHujYK"
+      },
+      "official_share_url": "https://x.ai/bot/yapMxyRNP0p9P6bLHujYK",
+      "found_via": "https://x.ai/bot/yapMxyRNP0p9P6bLHujYK",
+      "prompt_included": false,
+      "proof_level": "source_verified",
+      "last_checked": "2026-12-08",
+      "url": "https://moneywithai.net/bots/oandg-landman/",
+      "json_url": "https://moneywithai.net/api/bots/oandg-landman.json",
+      "share_url": "https://x.ai/bot/yapMxyRNP0p9P6bLHujYK",
+      "credit": {
+        "creator": "Hudson",
+        "creator_url": "https://x.ai/bot/yapMxyRNP0p9P6bLHujYK",
+        "source_url": "https://x.ai/bot/yapMxyRNP0p9P6bLHujYK",
+        "found_via": "https://x.ai/bot/yapMxyRNP0p9P6bLHujYK",
+        "text": "O&G Landman by Hudson. Original source: https://x.ai/bot/yapMxyRNP0p9P6bLHujYK. Listed on Money With AI: https://moneywithai.net/bots/oandg-landman/"
       }
     },
     {
@@ -19706,6 +19842,40 @@
         "source_url": "https://x.com/sol_wright7/status/2093809370958098813",
         "found_via": null,
         "text": "Ship Note by sol_wright7. Original source: https://x.com/sol_wright7/status/2093809370958098813. Listed on Money With AI: https://moneywithai.net/bots/ship-note/"
+      }
+    },
+    {
+      "slug": "shop-checkup",
+      "name": "Shop Checkup",
+      "category": "E-Commerce",
+      "sub_use_case": "Store operations",
+      "summary": "A read-only security checkup for small online stores on Shopify, WooCommerce, BigCommerce or custom sites. Checks sign-in access, connected apps, ads, inbox and domain, then scores them.",
+      "tools": [
+        "Grok"
+      ],
+      "creator": {
+        "handle": "Kosta",
+        "url": "https://x.ai/bot/SBXEXw0dl0huU0_wb2pIK"
+      },
+      "scouted_by": null,
+      "source": {
+        "kind": "web",
+        "url": "https://x.ai/bot/SBXEXw0dl0huU0_wb2pIK"
+      },
+      "official_share_url": "https://x.ai/bot/SBXEXw0dl0huU0_wb2pIK",
+      "found_via": "https://x.ai/bot/SBXEXw0dl0huU0_wb2pIK",
+      "prompt_included": false,
+      "proof_level": "source_verified",
+      "last_checked": "2026-12-08",
+      "url": "https://moneywithai.net/bots/shop-checkup/",
+      "json_url": "https://moneywithai.net/api/bots/shop-checkup.json",
+      "share_url": "https://x.ai/bot/SBXEXw0dl0huU0_wb2pIK",
+      "credit": {
+        "creator": "Kosta",
+        "creator_url": "https://x.ai/bot/SBXEXw0dl0huU0_wb2pIK",
+        "source_url": "https://x.ai/bot/SBXEXw0dl0huU0_wb2pIK",
+        "found_via": "https://x.ai/bot/SBXEXw0dl0huU0_wb2pIK",
+        "text": "Shop Checkup by Kosta. Original source: https://x.ai/bot/SBXEXw0dl0huU0_wb2pIK. Listed on Money With AI: https://moneywithai.net/bots/shop-checkup/"
       }
     },
     {
