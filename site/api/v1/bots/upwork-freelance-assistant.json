@@ -1,0 +1,39 @@
+{
+  "type": "bot",
+  "slug": "upwork-freelance-assistant",
+  "name": "Upwork Freelance Assistant",
+  "category": "Leads and Sales",
+  "sub_use_case": "Outbound prospecting",
+  "summary": "Helps freelancers win clients on Upwork by finding fitting jobs, drafting proposals for review, tracking Connects, and checking for client replies each weekday.",
+  "tools": [
+    "Grok Bot"
+  ],
+  "creator": {
+    "handle": "Kyle",
+    "url": "https://x.ai/bot/0osXkwO8EXS1MYfc-pu-8"
+  },
+  "scouted_by": null,
+  "source": {
+    "kind": "web",
+    "url": "https://x.ai/bot/0osXkwO8EXS1MYfc-pu-8"
+  },
+  "official_share_url": "https://x.ai/bot/0osXkwO8EXS1MYfc-pu-8",
+  "found_via": "https://x.ai/bot/0osXkwO8EXS1MYfc-pu-8",
+  "prompt_included": false,
+  "proof_level": "source_verified",
+  "last_checked": "2026-12-09",
+  "url": "https://moneywithai.net/bots/upwork-freelance-assistant/",
+  "json_url": "https://moneywithai.net/api/v1/bots/upwork-freelance-assistant.json",
+  "use_cases": [],
+  "added_at": "2026-12-09T05:10:00.000Z",
+  "featured": {
+    "rank": 692,
+    "score": 40,
+    "money": 0,
+    "profile": 30,
+    "visuals": 10,
+    "difficulty": 0,
+    "override": null,
+    "rules": "https://moneywithai.net/llms.txt"
+  }
+}

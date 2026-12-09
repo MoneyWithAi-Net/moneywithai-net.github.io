@@ -1,0 +1,39 @@
+{
+  "type": "bot",
+  "slug": "merch-fulfillment-operator",
+  "name": "Merch Fulfillment Operator",
+  "category": "Content and Marketing",
+  "sub_use_case": "Brand social",
+  "summary": "Sends merch to the right prospects: runs outreach, watches the redemption form, asks you to approve or reject each submission, and sends your swag vendor a daily order form.",
+  "tools": [
+    "Grok Bot"
+  ],
+  "creator": {
+    "handle": "SpaceX",
+    "url": "https://x.ai/bot/se479952f3c9e373dfd64"
+  },
+  "scouted_by": null,
+  "source": {
+    "kind": "web",
+    "url": "https://x.ai/bot/se479952f3c9e373dfd64"
+  },
+  "official_share_url": "https://x.ai/bot/se479952f3c9e373dfd64",
+  "found_via": "https://x.ai/bot/se479952f3c9e373dfd64",
+  "prompt_included": false,
+  "proof_level": "source_verified",
+  "last_checked": "2026-12-09",
+  "url": "https://moneywithai.net/bots/merch-fulfillment-operator/",
+  "json_url": "https://moneywithai.net/api/v1/bots/merch-fulfillment-operator.json",
+  "use_cases": [],
+  "added_at": "2026-12-09T05:10:00.000Z",
+  "featured": {
+    "rank": 585,
+    "score": 40,
+    "money": 0,
+    "profile": 30,
+    "visuals": 10,
+    "difficulty": 0,
+    "override": null,
+    "rules": "https://moneywithai.net/llms.txt"
+  }
+}

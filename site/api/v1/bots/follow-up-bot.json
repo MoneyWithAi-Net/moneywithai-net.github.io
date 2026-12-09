@@ -1,0 +1,39 @@
+{
+  "type": "bot",
+  "slug": "follow-up-bot",
+  "name": "Follow-Up Bot",
+  "category": "Client Services",
+  "sub_use_case": "Meetings and follow-up",
+  "summary": "Turns the people you meet at events into warm, personal follow-ups by email or X DM that you approve, then reminds you when a thread goes quiet.",
+  "tools": [
+    "Grok Bot"
+  ],
+  "creator": {
+    "handle": "Day",
+    "url": "https://x.ai/bot/9X3XAP55-_L_47wFmH-jf"
+  },
+  "scouted_by": null,
+  "source": {
+    "kind": "web",
+    "url": "https://x.ai/bot/9X3XAP55-_L_47wFmH-jf"
+  },
+  "official_share_url": "https://x.ai/bot/9X3XAP55-_L_47wFmH-jf",
+  "found_via": "https://x.ai/bot/9X3XAP55-_L_47wFmH-jf",
+  "prompt_included": false,
+  "proof_level": "source_verified",
+  "last_checked": "2026-12-09",
+  "url": "https://moneywithai.net/bots/follow-up-bot/",
+  "json_url": "https://moneywithai.net/api/v1/bots/follow-up-bot.json",
+  "use_cases": [],
+  "added_at": "2026-12-09T05:10:00.000Z",
+  "featured": {
+    "rank": 520,
+    "score": 40,
+    "money": 0,
+    "profile": 30,
+    "visuals": 10,
+    "difficulty": 0,
+    "override": null,
+    "rules": "https://moneywithai.net/llms.txt"
+  }
+}
