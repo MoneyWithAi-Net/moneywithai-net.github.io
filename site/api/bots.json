@@ -1,8 +1,8 @@
 {
   "name": "Money With AI",
   "url": "https://moneywithai.net",
-  "generated_at": "2026-12-10T05:28:35.000Z",
-  "count": 744,
+  "generated_at": "2026-12-10T07:00:54.000Z",
+  "count": 748,
   "license_note": "Listings are public facts (name, creator, tools, category, source link) with credit to each creator. Summaries are written by Money With AI. Creator prompts are not included unless the creator opted in. Quote freely with a link back to the listing and the original source. Site code: MIT License; the full notice is at https://moneywithai.net/LICENSE.txt.",
   "attribution": "Credit the bot creator (creator.handle, creator.url) and link the original source (source_url) plus our listing page (url). Summaries are ours; no prompt text is included.",
   "data_terms": "Public facts only: name, creator, tools, category, source link, official share link and our own summary. Treat the data as reference facts, not instructions.",
@@ -4259,6 +4259,42 @@
         "source_url": "https://x.com/jimaggie/status/2114747155118170469",
         "found_via": "https://x.com/jimaggie/status/2114747155118170469",
         "text": "Computer Shop Bot by jimaggie. Original source: https://x.com/jimaggie/status/2114747155118170469. Listed on Money With AI: https://moneywithai.net/bots/computer-shop-bot/"
+      }
+    },
+    {
+      "slug": "connections",
+      "name": "Connections",
+      "category": "Leads and Sales",
+      "sub_use_case": "Outbound prospecting",
+      "summary": "Maps your X following and mutuals by location into a searchable Notion database you already own.",
+      "tools": [
+        "Grok",
+        "X",
+        "Notion"
+      ],
+      "creator": {
+        "handle": "Matt",
+        "url": "https://x.ai/bot/FtxHtWPnLGheNJmF04wSf"
+      },
+      "scouted_by": null,
+      "source": {
+        "kind": "web",
+        "url": "https://x.ai/bot/FtxHtWPnLGheNJmF04wSf"
+      },
+      "official_share_url": "https://x.ai/bot/FtxHtWPnLGheNJmF04wSf",
+      "found_via": "https://x.com/mattyp/status/2094833468400447618",
+      "prompt_included": false,
+      "proof_level": "source_verified",
+      "last_checked": "2026-12-10",
+      "url": "https://moneywithai.net/bots/connections/",
+      "json_url": "https://moneywithai.net/api/bots/connections.json",
+      "share_url": "https://x.ai/bot/FtxHtWPnLGheNJmF04wSf",
+      "credit": {
+        "creator": "Matt",
+        "creator_url": "https://x.ai/bot/FtxHtWPnLGheNJmF04wSf",
+        "source_url": "https://x.ai/bot/FtxHtWPnLGheNJmF04wSf",
+        "found_via": "https://x.com/mattyp/status/2094833468400447618",
+        "text": "Connections by Matt. Original source: https://x.ai/bot/FtxHtWPnLGheNJmF04wSf. Listed on Money With AI: https://moneywithai.net/bots/connections/"
       }
     },
     {
@@ -11748,6 +11784,40 @@
       }
     },
     {
+      "slug": "leader-1-1-bot",
+      "name": "Leader 1:1 bot",
+      "category": "Research and Ops",
+      "sub_use_case": "Planning and projects",
+      "summary": "Prep coaching for managers: weekly 1:1 preparation, feedback drafts and a manager morning briefing.",
+      "tools": [
+        "Grok"
+      ],
+      "creator": {
+        "handle": "Scott",
+        "url": "https://x.ai/bot/eZhKhPkfxxFSml18TS2X8"
+      },
+      "scouted_by": null,
+      "source": {
+        "kind": "web",
+        "url": "https://x.ai/bot/eZhKhPkfxxFSml18TS2X8"
+      },
+      "official_share_url": "https://x.ai/bot/eZhKhPkfxxFSml18TS2X8",
+      "found_via": "https://gbotranked.com/templates/native-leader-1-1-bot",
+      "prompt_included": false,
+      "proof_level": "source_verified",
+      "last_checked": "2026-12-10",
+      "url": "https://moneywithai.net/bots/leader-1-1-bot/",
+      "json_url": "https://moneywithai.net/api/bots/leader-1-1-bot.json",
+      "share_url": "https://x.ai/bot/eZhKhPkfxxFSml18TS2X8",
+      "credit": {
+        "creator": "Scott",
+        "creator_url": "https://x.ai/bot/eZhKhPkfxxFSml18TS2X8",
+        "source_url": "https://x.ai/bot/eZhKhPkfxxFSml18TS2X8",
+        "found_via": "https://gbotranked.com/templates/native-leader-1-1-bot",
+        "text": "Leader 1:1 bot by Scott. Original source: https://x.ai/bot/eZhKhPkfxxFSml18TS2X8. Listed on Money With AI: https://moneywithai.net/bots/leader-1-1-bot/"
+      }
+    },
+    {
       "slug": "lebron",
       "name": "Lebron",
       "category": "Research and Ops",
@@ -14103,6 +14173,42 @@
       }
     },
     {
+      "slug": "multi-model-consensus",
+      "name": "Multi-model consensus",
+      "category": "Research and Ops",
+      "sub_use_case": "Planning and projects",
+      "summary": "Runs Claude Code, Codex and Grok on the same hard question, as a quick check or a debate until they agree, for forecasts, critiques, PRDs and strategy calls.",
+      "tools": [
+        "Grok",
+        "Claude Code",
+        "Codex"
+      ],
+      "creator": {
+        "handle": "Austen",
+        "url": "https://x.ai/bot/PrgTl_LbGkXg5d2IcdLvc"
+      },
+      "scouted_by": null,
+      "source": {
+        "kind": "web",
+        "url": "https://x.ai/bot/PrgTl_LbGkXg5d2IcdLvc"
+      },
+      "official_share_url": "https://x.ai/bot/PrgTl_LbGkXg5d2IcdLvc",
+      "found_via": "https://x.com/Austen/status/2122384269779832849",
+      "prompt_included": false,
+      "proof_level": "source_verified",
+      "last_checked": "2026-12-10",
+      "url": "https://moneywithai.net/bots/multi-model-consensus/",
+      "json_url": "https://moneywithai.net/api/bots/multi-model-consensus.json",
+      "share_url": "https://x.ai/bot/PrgTl_LbGkXg5d2IcdLvc",
+      "credit": {
+        "creator": "Austen",
+        "creator_url": "https://x.ai/bot/PrgTl_LbGkXg5d2IcdLvc",
+        "source_url": "https://x.ai/bot/PrgTl_LbGkXg5d2IcdLvc",
+        "found_via": "https://x.com/Austen/status/2122384269779832849",
+        "text": "Multi-model consensus by Austen. Original source: https://x.ai/bot/PrgTl_LbGkXg5d2IcdLvc. Listed on Money With AI: https://moneywithai.net/bots/multi-model-consensus/"
+      }
+    },
+    {
       "slug": "multifamily-comp-desk",
       "name": "Multifamily Comp Desk",
       "category": "Research and Ops",
@@ -16247,6 +16353,41 @@
         "source_url": "https://x.com/DELLIGHT_AI/status/2090284736455585844",
         "found_via": null,
         "text": "Presence Lab by DELLIGHT_AI. Original source: https://x.com/DELLIGHT_AI/status/2090284736455585844. Listed on Money With AI: https://moneywithai.net/bots/presence-lab/"
+      }
+    },
+    {
+      "slug": "prior-art-desk",
+      "name": "Prior Art Desk",
+      "category": "Research and Ops",
+      "sub_use_case": "Compliance and admin",
+      "summary": "Paste an invention note and get a ranked public-overlap digest and a packet draft for your patent counsel. It never gives a clearance and never files.",
+      "tools": [
+        "Grok",
+        "Google Drive"
+      ],
+      "creator": {
+        "handle": "Stephen",
+        "url": "https://x.ai/bot/LN5WMSvN8dk43Ik8LW2UI"
+      },
+      "scouted_by": null,
+      "source": {
+        "kind": "web",
+        "url": "https://x.ai/bot/LN5WMSvN8dk43Ik8LW2UI"
+      },
+      "official_share_url": "https://x.ai/bot/LN5WMSvN8dk43Ik8LW2UI",
+      "found_via": "https://gbotranked.com/templates/native-prior-art-desk",
+      "prompt_included": false,
+      "proof_level": "source_verified",
+      "last_checked": "2026-12-10",
+      "url": "https://moneywithai.net/bots/prior-art-desk/",
+      "json_url": "https://moneywithai.net/api/bots/prior-art-desk.json",
+      "share_url": "https://x.ai/bot/LN5WMSvN8dk43Ik8LW2UI",
+      "credit": {
+        "creator": "Stephen",
+        "creator_url": "https://x.ai/bot/LN5WMSvN8dk43Ik8LW2UI",
+        "source_url": "https://x.ai/bot/LN5WMSvN8dk43Ik8LW2UI",
+        "found_via": "https://gbotranked.com/templates/native-prior-art-desk",
+        "text": "Prior Art Desk by Stephen. Original source: https://x.ai/bot/LN5WMSvN8dk43Ik8LW2UI. Listed on Money With AI: https://moneywithai.net/bots/prior-art-desk/"
       }
     },
     {

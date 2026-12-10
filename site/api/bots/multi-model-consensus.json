@@ -1,0 +1,31 @@
+{
+  "license_note": "Listings are public facts (name, creator, tools, category, source link) with credit to each creator. Summaries are written by Money With AI. Creator prompts are not included unless the creator opted in. Quote freely with a link back to the listing and the original source. Site code: MIT License; the full notice is at https://moneywithai.net/LICENSE.txt.",
+  "bot": {
+    "slug": "multi-model-consensus",
+    "name": "Multi-model consensus",
+    "category": "Research and Ops",
+    "sub_use_case": "Planning and projects",
+    "summary": "Runs Claude Code, Codex and Grok on the same hard question, as a quick check or a debate until they agree, for forecasts, critiques, PRDs and strategy calls.",
+    "tools": [
+      "Grok",
+      "Claude Code",
+      "Codex"
+    ],
+    "creator": {
+      "handle": "Austen",
+      "url": "https://x.ai/bot/PrgTl_LbGkXg5d2IcdLvc"
+    },
+    "scouted_by": null,
+    "source": {
+      "kind": "web",
+      "url": "https://x.ai/bot/PrgTl_LbGkXg5d2IcdLvc"
+    },
+    "official_share_url": "https://x.ai/bot/PrgTl_LbGkXg5d2IcdLvc",
+    "found_via": "https://x.com/Austen/status/2122384269779832849",
+    "prompt_included": false,
+    "proof_level": "source_verified",
+    "last_checked": "2026-12-10",
+    "url": "https://moneywithai.net/bots/multi-model-consensus/",
+    "json_url": "https://moneywithai.net/api/bots/multi-model-consensus.json"
+  }
+}

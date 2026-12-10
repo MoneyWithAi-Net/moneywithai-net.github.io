@@ -1,0 +1,41 @@
+{
+  "type": "bot",
+  "slug": "multi-model-consensus",
+  "name": "Multi-model consensus",
+  "category": "Research and Ops",
+  "sub_use_case": "Planning and projects",
+  "summary": "Runs Claude Code, Codex and Grok on the same hard question, as a quick check or a debate until they agree, for forecasts, critiques, PRDs and strategy calls.",
+  "tools": [
+    "Grok",
+    "Claude Code",
+    "Codex"
+  ],
+  "creator": {
+    "handle": "Austen",
+    "url": "https://x.ai/bot/PrgTl_LbGkXg5d2IcdLvc"
+  },
+  "scouted_by": null,
+  "source": {
+    "kind": "web",
+    "url": "https://x.ai/bot/PrgTl_LbGkXg5d2IcdLvc"
+  },
+  "official_share_url": "https://x.ai/bot/PrgTl_LbGkXg5d2IcdLvc",
+  "found_via": "https://x.com/Austen/status/2122384269779832849",
+  "prompt_included": false,
+  "proof_level": "source_verified",
+  "last_checked": "2026-12-10",
+  "url": "https://moneywithai.net/bots/multi-model-consensus/",
+  "json_url": "https://moneywithai.net/api/v1/bots/multi-model-consensus.json",
+  "use_cases": [],
+  "added_at": "2026-12-10T10:30:00.000Z",
+  "featured": {
+    "rank": 596,
+    "score": 40,
+    "money": 0,
+    "profile": 30,
+    "visuals": 10,
+    "difficulty": 0,
+    "override": null,
+    "rules": "https://moneywithai.net/llms.txt"
+  }
+}

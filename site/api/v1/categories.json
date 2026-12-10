@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T05:28:35.000Z",
+  "generated_at": "2026-12-10T07:00:54.000Z",
   "api_version": "v1",
   "schema_revision": 2,
   "status_url": "https://moneywithai.net/api/v1/status.json",
@@ -8,7 +8,7 @@
     {
       "slug": "leads-and-sales",
       "label": "Leads and Sales",
-      "bots": 129,
+      "bots": 130,
       "use_cases": 49,
       "sub_use_cases": [
         {
@@ -64,7 +64,7 @@
         {
           "slug": "outbound-prospecting",
           "label": "Outbound prospecting",
-          "bots": 38
+          "bots": 39
         },
         {
           "slug": "real-estate-leads",
@@ -322,7 +322,7 @@
     {
       "slug": "research-and-ops",
       "label": "Research and Ops",
-      "bots": 243,
+      "bots": 246,
       "use_cases": 58,
       "sub_use_cases": [
         {
@@ -373,7 +373,7 @@
         {
           "slug": "planning-and-projects",
           "label": "Planning and projects",
-          "bots": 40
+          "bots": 42
         },
         {
           "slug": "product-and-engineering",
@@ -383,7 +383,7 @@
         {
           "slug": "compliance-and-admin",
           "label": "Compliance and admin",
-          "bots": 19
+          "bots": 20
         },
         {
           "slug": "real-estate-analysis",
