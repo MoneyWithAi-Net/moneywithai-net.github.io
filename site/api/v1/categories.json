@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T04:36:02.000Z",
+  "generated_at": "2026-12-10T05:28:35.000Z",
   "api_version": "v1",
   "schema_revision": 2,
   "status_url": "https://moneywithai.net/api/v1/status.json",
@@ -322,7 +322,7 @@
     {
       "slug": "research-and-ops",
       "label": "Research and Ops",
-      "bots": 242,
+      "bots": 243,
       "use_cases": 58,
       "sub_use_cases": [
         {
@@ -378,7 +378,7 @@
         {
           "slug": "product-and-engineering",
           "label": "Product and engineering",
-          "bots": 52
+          "bots": 53
         },
         {
           "slug": "compliance-and-admin",

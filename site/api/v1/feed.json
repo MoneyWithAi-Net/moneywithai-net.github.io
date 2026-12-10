@@ -1,10 +1,23 @@
 {
-  "generated_at": "2026-12-10T04:36:02.000Z",
+  "generated_at": "2026-12-10T05:28:35.000Z",
   "api_version": "v1",
   "schema_revision": 2,
   "status_url": "https://moneywithai.net/api/v1/status.json",
-  "count": 1013,
+  "count": 1014,
   "items": [
+    {
+      "type": "bot",
+      "slug": "chief-design-engineer",
+      "title": "Chief Design Engineer",
+      "category": "Research and Ops",
+      "sub_use_case": "Product and engineering",
+      "summary": "A weekly product design partner for founders that finds your sharpest drop-off, files a Linear ticket with three Paper designs and waits for your approval.",
+      "creator": "Felix",
+      "url": "https://moneywithai.net/bots/chief-design-engineer/",
+      "detail_url": "https://moneywithai.net/api/v1/bots/chief-design-engineer.json",
+      "official_share_url": "https://x.ai/bot/1SnvqJd1RMwYsWdwh8kYI",
+      "added_at": "2026-12-10T09:30:00.000Z"
+    },
     {
       "type": "bot",
       "slug": "domain-name-broker",
