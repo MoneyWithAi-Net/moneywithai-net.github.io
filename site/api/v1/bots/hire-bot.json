@@ -1,0 +1,40 @@
+{
+  "type": "bot",
+  "slug": "hire-bot",
+  "name": "hire-bot",
+  "category": "Research and Ops",
+  "sub_use_case": "Hiring",
+  "summary": "Hiring assistant across your ATS, LinkedIn and email that pulls candidate context from threads and drafts contractor agreements or offers. It never sends or e-signs without a yes.",
+  "tools": [
+    "Grok",
+    "LinkedIn"
+  ],
+  "creator": {
+    "handle": "stephoshi",
+    "url": "https://x.ai/bot/Q9Vbc3gbldDnJBmUfcip-"
+  },
+  "scouted_by": null,
+  "source": {
+    "kind": "web",
+    "url": "https://x.ai/bot/Q9Vbc3gbldDnJBmUfcip-"
+  },
+  "official_share_url": "https://x.ai/bot/Q9Vbc3gbldDnJBmUfcip-",
+  "found_via": "https://gbotranked.com/templates/native-hire-bot",
+  "prompt_included": false,
+  "proof_level": "source_verified",
+  "last_checked": "2026-12-11",
+  "url": "https://moneywithai.net/bots/hire-bot/",
+  "json_url": "https://moneywithai.net/api/v1/bots/hire-bot.json",
+  "use_cases": [],
+  "added_at": "2026-12-11T05:30:00.000Z",
+  "featured": {
+    "rank": 547,
+    "score": 40,
+    "money": 0,
+    "profile": 30,
+    "visuals": 10,
+    "difficulty": 0,
+    "override": null,
+    "rules": "https://moneywithai.net/llms.txt"
+  }
+}

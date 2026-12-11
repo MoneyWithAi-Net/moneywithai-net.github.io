@@ -1,0 +1,39 @@
+{
+  "type": "bot",
+  "slug": "spam-solo",
+  "name": "Spam Solo",
+  "category": "Research and Ops",
+  "sub_use_case": "Inbox triage",
+  "summary": "For new business owners, sorts official-looking solicitations into real, junk or likely scam, with a one-line reason and a weekday digest. It never replies or pays.",
+  "tools": [
+    "Grok"
+  ],
+  "creator": {
+    "handle": "Darrell",
+    "url": "https://x.ai/bot/KQf4Oh2_pqo-lIlJBAsWy"
+  },
+  "scouted_by": null,
+  "source": {
+    "kind": "web",
+    "url": "https://x.ai/bot/KQf4Oh2_pqo-lIlJBAsWy"
+  },
+  "official_share_url": "https://x.ai/bot/KQf4Oh2_pqo-lIlJBAsWy",
+  "found_via": "https://gbotranked.com/templates/native-spam-solo",
+  "prompt_included": false,
+  "proof_level": "source_verified",
+  "last_checked": "2026-12-11",
+  "url": "https://moneywithai.net/bots/spam-solo/",
+  "json_url": "https://moneywithai.net/api/v1/bots/spam-solo.json",
+  "use_cases": [],
+  "added_at": "2026-12-11T05:30:00.000Z",
+  "featured": {
+    "rank": 673,
+    "score": 40,
+    "money": 0,
+    "profile": 30,
+    "visuals": 10,
+    "difficulty": 0,
+    "override": null,
+    "rules": "https://moneywithai.net/llms.txt"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "license_note": "Listings are public facts (name, creator, tools, category, source link) with credit to each creator. Summaries are written by Money With AI. Creator prompts are not included unless the creator opted in. Quote freely with a link back to the listing and the original source. Site code: MIT License; the full notice is at https://moneywithai.net/LICENSE.txt.",
+  "bot": {
+    "slug": "spam-solo",
+    "name": "Spam Solo",
+    "category": "Research and Ops",
+    "sub_use_case": "Inbox triage",
+    "summary": "For new business owners, sorts official-looking solicitations into real, junk or likely scam, with a one-line reason and a weekday digest. It never replies or pays.",
+    "tools": [
+      "Grok"
+    ],
+    "creator": {
+      "handle": "Darrell",
+      "url": "https://x.ai/bot/KQf4Oh2_pqo-lIlJBAsWy"
+    },
+    "scouted_by": null,
+    "source": {
+      "kind": "web",
+      "url": "https://x.ai/bot/KQf4Oh2_pqo-lIlJBAsWy"
+    },
+    "official_share_url": "https://x.ai/bot/KQf4Oh2_pqo-lIlJBAsWy",
+    "found_via": "https://gbotranked.com/templates/native-spam-solo",
+    "prompt_included": false,
+    "proof_level": "source_verified",
+    "last_checked": "2026-12-11",
+    "url": "https://moneywithai.net/bots/spam-solo/",
+    "json_url": "https://moneywithai.net/api/bots/spam-solo.json"
+  }
+}
