@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T05:06:42.000Z",
+  "generated_at": "2026-12-12T05:08:52.000Z",
   "api_version": "v1",
   "schema_revision": 2,
   "status_url": "https://moneywithai.net/api/v1/status.json",
@@ -8,7 +8,7 @@
     {
       "slug": "leads-and-sales",
       "label": "Leads and Sales",
-      "bots": 130,
+      "bots": 131,
       "use_cases": 49,
       "sub_use_cases": [
         {
@@ -59,7 +59,7 @@
         {
           "slug": "sales-call-support",
           "label": "Sales-call support",
-          "bots": 18
+          "bots": 19
         },
         {
           "slug": "outbound-prospecting",
@@ -82,7 +82,7 @@
     {
       "slug": "content-and-marketing",
       "label": "Content and Marketing",
-      "bots": 184,
+      "bots": 187,
       "use_cases": 55,
       "sub_use_cases": [
         {
@@ -123,7 +123,7 @@
         {
           "slug": "practice-marketing",
           "label": "Practice marketing",
-          "bots": 1
+          "bots": 2
         },
         {
           "slug": "paid-ads",
@@ -143,12 +143,12 @@
         {
           "slug": "copy-and-creative",
           "label": "Copy and creative",
-          "bots": 28
+          "bots": 29
         },
         {
           "slug": "video-production",
           "label": "Video production",
-          "bots": 27
+          "bots": 28
         },
         {
           "slug": "podcasts",
@@ -278,7 +278,7 @@
     {
       "slug": "customer-support",
       "label": "Customer Support",
-      "bots": 53,
+      "bots": 54,
       "use_cases": 20,
       "sub_use_cases": [
         {
@@ -289,7 +289,7 @@
         {
           "slug": "help-center",
           "label": "Help center",
-          "bots": 6
+          "bots": 7
         },
         {
           "slug": "feedback-watch",

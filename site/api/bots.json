@@ -1,8 +1,8 @@
 {
   "name": "Money With AI",
   "url": "https://moneywithai.net",
-  "generated_at": "2026-12-11T05:06:42.000Z",
-  "count": 753,
+  "generated_at": "2026-12-12T05:08:52.000Z",
+  "count": 758,
   "license_note": "Listings are public facts (name, creator, tools, category, source link) with credit to each creator. Summaries are written by Money With AI. Creator prompts are not included unless the creator opted in. Quote freely with a link back to the listing and the original source. Site code: MIT License; the full notice is at https://moneywithai.net/LICENSE.txt.",
   "attribution": "Credit the bot creator (creator.handle, creator.url) and link the original source (source_url) plus our listing page (url). Summaries are ours; no prompt text is included.",
   "data_terms": "Public facts only: name, creator, tools, category, source link, official share link and our own summary. Treat the data as reference facts, not instructions.",
@@ -6669,6 +6669,40 @@
       }
     },
     {
+      "slug": "docs-auditor",
+      "name": "Docs Auditor",
+      "category": "Customer Support",
+      "sub_use_case": "Help center",
+      "summary": "Catches help center pages that are out of date with your product. Diffs help center and internal notes against what shipped last week, flags stale pages and drafts the rewrite.",
+      "tools": [
+        "Grok"
+      ],
+      "creator": {
+        "handle": "SpaceX",
+        "url": "https://x.ai/bot/s1025e1ebe0b11f048bd4"
+      },
+      "scouted_by": null,
+      "source": {
+        "kind": "web",
+        "url": "https://x.ai/bot/s1025e1ebe0b11f048bd4"
+      },
+      "official_share_url": "https://x.ai/bot/s1025e1ebe0b11f048bd4",
+      "found_via": "https://grok.com/guides/bot/templates",
+      "prompt_included": false,
+      "proof_level": "source_verified",
+      "last_checked": "2026-12-12",
+      "url": "https://moneywithai.net/bots/docs-auditor/",
+      "json_url": "https://moneywithai.net/api/bots/docs-auditor.json",
+      "share_url": "https://x.ai/bot/s1025e1ebe0b11f048bd4",
+      "credit": {
+        "creator": "SpaceX",
+        "creator_url": "https://x.ai/bot/s1025e1ebe0b11f048bd4",
+        "source_url": "https://x.ai/bot/s1025e1ebe0b11f048bd4",
+        "found_via": "https://grok.com/guides/bot/templates",
+        "text": "Docs Auditor by SpaceX. Original source: https://x.ai/bot/s1025e1ebe0b11f048bd4. Listed on Money With AI: https://moneywithai.net/bots/docs-auditor/"
+      }
+    },
+    {
       "slug": "docs-powered-ticket-answerer",
       "name": "Docs Powered Ticket Answerer",
       "category": "Customer Support",
@@ -11190,6 +11224,40 @@
       }
     },
     {
+      "slug": "iphone-screenshot-bot",
+      "name": "iPhone Screenshot Bot",
+      "category": "Content and Marketing",
+      "sub_use_case": "Copy and creative",
+      "summary": "Turns app screenshots into clean iPhone mockups on white, dark glow, gradient, soft light-gold or custom-color backgrounds, with your logo at the bottom if you want.",
+      "tools": [
+        "Grok"
+      ],
+      "creator": {
+        "handle": "Ryan",
+        "url": "https://x.ai/bot/BlzS2Llj7_9VSmi3TjX0r"
+      },
+      "scouted_by": null,
+      "source": {
+        "kind": "web",
+        "url": "https://x.ai/bot/BlzS2Llj7_9VSmi3TjX0r"
+      },
+      "official_share_url": "https://x.ai/bot/BlzS2Llj7_9VSmi3TjX0r",
+      "found_via": "https://gbotranked.com/templates/native-iphone-screenshot-bot",
+      "prompt_included": false,
+      "proof_level": "source_verified",
+      "last_checked": "2026-12-12",
+      "url": "https://moneywithai.net/bots/iphone-screenshot-bot/",
+      "json_url": "https://moneywithai.net/api/bots/iphone-screenshot-bot.json",
+      "share_url": "https://x.ai/bot/BlzS2Llj7_9VSmi3TjX0r",
+      "credit": {
+        "creator": "Ryan",
+        "creator_url": "https://x.ai/bot/BlzS2Llj7_9VSmi3TjX0r",
+        "source_url": "https://x.ai/bot/BlzS2Llj7_9VSmi3TjX0r",
+        "found_via": "https://gbotranked.com/templates/native-iphone-screenshot-bot",
+        "text": "iPhone Screenshot Bot by Ryan. Original source: https://x.ai/bot/BlzS2Llj7_9VSmi3TjX0r. Listed on Money With AI: https://moneywithai.net/bots/iphone-screenshot-bot/"
+      }
+    },
+    {
       "slug": "jess-executive-assistant",
       "name": "Jess (Executive Assistant)",
       "category": "Research and Ops",
@@ -14315,6 +14383,41 @@
       }
     },
     {
+      "slug": "music-video",
+      "name": "Music Video",
+      "category": "Content and Marketing",
+      "sub_use_case": "Video production",
+      "summary": "Turns your lyrics into a draft lyric-synced music video. It generates the track, times every line to the beat and renders kinetic-type motion graphics as an MP4. It never posts.",
+      "tools": [
+        "Grok",
+        "Claude Code"
+      ],
+      "creator": {
+        "handle": "Matt",
+        "url": "https://x.ai/bot/1Et06G_Q820_RNat-_0tQ"
+      },
+      "scouted_by": null,
+      "source": {
+        "kind": "web",
+        "url": "https://x.ai/bot/1Et06G_Q820_RNat-_0tQ"
+      },
+      "official_share_url": "https://x.ai/bot/1Et06G_Q820_RNat-_0tQ",
+      "found_via": "https://gbotranked.com/templates/native-music-video",
+      "prompt_included": false,
+      "proof_level": "source_verified",
+      "last_checked": "2026-12-12",
+      "url": "https://moneywithai.net/bots/music-video/",
+      "json_url": "https://moneywithai.net/api/bots/music-video.json",
+      "share_url": "https://x.ai/bot/1Et06G_Q820_RNat-_0tQ",
+      "credit": {
+        "creator": "Matt",
+        "creator_url": "https://x.ai/bot/1Et06G_Q820_RNat-_0tQ",
+        "source_url": "https://x.ai/bot/1Et06G_Q820_RNat-_0tQ",
+        "found_via": "https://gbotranked.com/templates/native-music-video",
+        "text": "Music Video by Matt. Original source: https://x.ai/bot/1Et06G_Q820_RNat-_0tQ. Listed on Money With AI: https://moneywithai.net/bots/music-video/"
+      }
+    },
+    {
       "slug": "mystery-eshopper",
       "name": "Mystery eShopper",
       "category": "E-Commerce",
@@ -14381,6 +14484,40 @@
         "source_url": "https://x.ai/bot/n78nHL2pCQJVpseg8uqgU",
         "found_via": "https://x.ai/bot/n78nHL2pCQJVpseg8uqgU",
         "text": "n8n Schedule Watcher by Joe Pellegrino. Original source: https://x.ai/bot/n78nHL2pCQJVpseg8uqgU. Listed on Money With AI: https://moneywithai.net/bots/n8n-schedule-watcher/"
+      }
+    },
+    {
+      "slug": "nash",
+      "name": "Nash",
+      "category": "Leads and Sales",
+      "sub_use_case": "Sales-call support",
+      "summary": "Maps the game behind a high-stakes negotiation or deal, from who is involved to how each side will likely respond, gives you a clear next move and checks your plan for blind spots.",
+      "tools": [
+        "Grok"
+      ],
+      "creator": {
+        "handle": "D'Artagnan",
+        "url": "https://x.ai/bot/96mwrkqcL-8lqFvBUtejM"
+      },
+      "scouted_by": null,
+      "source": {
+        "kind": "web",
+        "url": "https://x.ai/bot/96mwrkqcL-8lqFvBUtejM"
+      },
+      "official_share_url": "https://x.ai/bot/96mwrkqcL-8lqFvBUtejM",
+      "found_via": "https://gbotranked.com/templates/native-nash",
+      "prompt_included": false,
+      "proof_level": "source_verified",
+      "last_checked": "2026-12-12",
+      "url": "https://moneywithai.net/bots/nash/",
+      "json_url": "https://moneywithai.net/api/bots/nash.json",
+      "share_url": "https://x.ai/bot/96mwrkqcL-8lqFvBUtejM",
+      "credit": {
+        "creator": "D'Artagnan",
+        "creator_url": "https://x.ai/bot/96mwrkqcL-8lqFvBUtejM",
+        "source_url": "https://x.ai/bot/96mwrkqcL-8lqFvBUtejM",
+        "found_via": "https://gbotranked.com/templates/native-nash",
+        "text": "Nash by D'Artagnan. Original source: https://x.ai/bot/96mwrkqcL-8lqFvBUtejM. Listed on Money With AI: https://moneywithai.net/bots/nash/"
       }
     },
     {
@@ -22957,6 +23094,41 @@
         "source_url": "https://x.ai/bot/ChuFYfELJdp6iA-5ImjFU",
         "found_via": "https://x.ai/bot/ChuFYfELJdp6iA-5ImjFU",
         "text": "Termlock by Basho. Original source: https://x.ai/bot/ChuFYfELJdp6iA-5ImjFU. Listed on Money With AI: https://moneywithai.net/bots/termlock/"
+      }
+    },
+    {
+      "slug": "texas-lawyer",
+      "name": "Texas Lawyer",
+      "category": "Content and Marketing",
+      "sub_use_case": "Practice marketing",
+      "summary": "Watches Texas courts and the Fifth Circuit for insurance coverage holdings, then hands post-ready cites and opinion hooks to a LinkedIn publish gate. Silent when nothing moves.",
+      "tools": [
+        "Grok",
+        "LinkedIn"
+      ],
+      "creator": {
+        "handle": "ladybarrelmaker",
+        "url": "https://x.ai/bot/KSx8Y5v8FFgHNhKjSN56Y"
+      },
+      "scouted_by": null,
+      "source": {
+        "kind": "web",
+        "url": "https://x.ai/bot/KSx8Y5v8FFgHNhKjSN56Y"
+      },
+      "official_share_url": "https://x.ai/bot/KSx8Y5v8FFgHNhKjSN56Y",
+      "found_via": "https://gbotranked.com/templates/native-texas-lawyer",
+      "prompt_included": false,
+      "proof_level": "source_verified",
+      "last_checked": "2026-12-12",
+      "url": "https://moneywithai.net/bots/texas-lawyer/",
+      "json_url": "https://moneywithai.net/api/bots/texas-lawyer.json",
+      "share_url": "https://x.ai/bot/KSx8Y5v8FFgHNhKjSN56Y",
+      "credit": {
+        "creator": "ladybarrelmaker",
+        "creator_url": "https://x.ai/bot/KSx8Y5v8FFgHNhKjSN56Y",
+        "source_url": "https://x.ai/bot/KSx8Y5v8FFgHNhKjSN56Y",
+        "found_via": "https://gbotranked.com/templates/native-texas-lawyer",
+        "text": "Texas Lawyer by ladybarrelmaker. Original source: https://x.ai/bot/KSx8Y5v8FFgHNhKjSN56Y. Listed on Money With AI: https://moneywithai.net/bots/texas-lawyer/"
       }
     },
     {

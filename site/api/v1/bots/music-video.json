@@ -1,0 +1,40 @@
+{
+  "type": "bot",
+  "slug": "music-video",
+  "name": "Music Video",
+  "category": "Content and Marketing",
+  "sub_use_case": "Video production",
+  "summary": "Turns your lyrics into a draft lyric-synced music video. It generates the track, times every line to the beat and renders kinetic-type motion graphics as an MP4. It never posts.",
+  "tools": [
+    "Grok",
+    "Claude Code"
+  ],
+  "creator": {
+    "handle": "Matt",
+    "url": "https://x.ai/bot/1Et06G_Q820_RNat-_0tQ"
+  },
+  "scouted_by": null,
+  "source": {
+    "kind": "web",
+    "url": "https://x.ai/bot/1Et06G_Q820_RNat-_0tQ"
+  },
+  "official_share_url": "https://x.ai/bot/1Et06G_Q820_RNat-_0tQ",
+  "found_via": "https://gbotranked.com/templates/native-music-video",
+  "prompt_included": false,
+  "proof_level": "source_verified",
+  "last_checked": "2026-12-12",
+  "url": "https://moneywithai.net/bots/music-video/",
+  "json_url": "https://moneywithai.net/api/v1/bots/music-video.json",
+  "use_cases": [],
+  "added_at": "2026-12-12T05:30:00.000Z",
+  "featured": {
+    "rank": 600,
+    "score": 40,
+    "money": 0,
+    "profile": 30,
+    "visuals": 10,
+    "difficulty": 0,
+    "override": null,
+    "rules": "https://moneywithai.net/llms.txt"
+  }
+}

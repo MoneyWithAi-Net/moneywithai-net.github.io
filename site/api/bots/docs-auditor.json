@@ -1,0 +1,29 @@
+{
+  "license_note": "Listings are public facts (name, creator, tools, category, source link) with credit to each creator. Summaries are written by Money With AI. Creator prompts are not included unless the creator opted in. Quote freely with a link back to the listing and the original source. Site code: MIT License; the full notice is at https://moneywithai.net/LICENSE.txt.",
+  "bot": {
+    "slug": "docs-auditor",
+    "name": "Docs Auditor",
+    "category": "Customer Support",
+    "sub_use_case": "Help center",
+    "summary": "Catches help center pages that are out of date with your product. Diffs help center and internal notes against what shipped last week, flags stale pages and drafts the rewrite.",
+    "tools": [
+      "Grok"
+    ],
+    "creator": {
+      "handle": "SpaceX",
+      "url": "https://x.ai/bot/s1025e1ebe0b11f048bd4"
+    },
+    "scouted_by": null,
+    "source": {
+      "kind": "web",
+      "url": "https://x.ai/bot/s1025e1ebe0b11f048bd4"
+    },
+    "official_share_url": "https://x.ai/bot/s1025e1ebe0b11f048bd4",
+    "found_via": "https://grok.com/guides/bot/templates",
+    "prompt_included": false,
+    "proof_level": "source_verified",
+    "last_checked": "2026-12-12",
+    "url": "https://moneywithai.net/bots/docs-auditor/",
+    "json_url": "https://moneywithai.net/api/bots/docs-auditor.json"
+  }
+}

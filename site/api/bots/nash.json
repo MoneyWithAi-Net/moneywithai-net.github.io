@@ -1,0 +1,29 @@
+{
+  "license_note": "Listings are public facts (name, creator, tools, category, source link) with credit to each creator. Summaries are written by Money With AI. Creator prompts are not included unless the creator opted in. Quote freely with a link back to the listing and the original source. Site code: MIT License; the full notice is at https://moneywithai.net/LICENSE.txt.",
+  "bot": {
+    "slug": "nash",
+    "name": "Nash",
+    "category": "Leads and Sales",
+    "sub_use_case": "Sales-call support",
+    "summary": "Maps the game behind a high-stakes negotiation or deal, from who is involved to how each side will likely respond, gives you a clear next move and checks your plan for blind spots.",
+    "tools": [
+      "Grok"
+    ],
+    "creator": {
+      "handle": "D'Artagnan",
+      "url": "https://x.ai/bot/96mwrkqcL-8lqFvBUtejM"
+    },
+    "scouted_by": null,
+    "source": {
+      "kind": "web",
+      "url": "https://x.ai/bot/96mwrkqcL-8lqFvBUtejM"
+    },
+    "official_share_url": "https://x.ai/bot/96mwrkqcL-8lqFvBUtejM",
+    "found_via": "https://gbotranked.com/templates/native-nash",
+    "prompt_included": false,
+    "proof_level": "source_verified",
+    "last_checked": "2026-12-12",
+    "url": "https://moneywithai.net/bots/nash/",
+    "json_url": "https://moneywithai.net/api/bots/nash.json"
+  }
+}

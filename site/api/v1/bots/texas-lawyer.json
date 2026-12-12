@@ -1,0 +1,40 @@
+{
+  "type": "bot",
+  "slug": "texas-lawyer",
+  "name": "Texas Lawyer",
+  "category": "Content and Marketing",
+  "sub_use_case": "Practice marketing",
+  "summary": "Watches Texas courts and the Fifth Circuit for insurance coverage holdings, then hands post-ready cites and opinion hooks to a LinkedIn publish gate. Silent when nothing moves.",
+  "tools": [
+    "Grok",
+    "LinkedIn"
+  ],
+  "creator": {
+    "handle": "ladybarrelmaker",
+    "url": "https://x.ai/bot/KSx8Y5v8FFgHNhKjSN56Y"
+  },
+  "scouted_by": null,
+  "source": {
+    "kind": "web",
+    "url": "https://x.ai/bot/KSx8Y5v8FFgHNhKjSN56Y"
+  },
+  "official_share_url": "https://x.ai/bot/KSx8Y5v8FFgHNhKjSN56Y",
+  "found_via": "https://gbotranked.com/templates/native-texas-lawyer",
+  "prompt_included": false,
+  "proof_level": "source_verified",
+  "last_checked": "2026-12-12",
+  "url": "https://moneywithai.net/bots/texas-lawyer/",
+  "json_url": "https://moneywithai.net/api/v1/bots/texas-lawyer.json",
+  "use_cases": [],
+  "added_at": "2026-12-12T05:30:00.000Z",
+  "featured": {
+    "rank": 696,
+    "score": 40,
+    "money": 0,
+    "profile": 30,
+    "visuals": 10,
+    "difficulty": 0,
+    "override": null,
+    "rules": "https://moneywithai.net/llms.txt"
+  }
+}
