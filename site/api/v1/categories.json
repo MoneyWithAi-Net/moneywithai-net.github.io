@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T21:22:55.000Z",
+  "generated_at": "2026-12-13T05:11:56.000Z",
   "api_version": "v1",
   "schema_revision": 2,
   "status_url": "https://moneywithai.net/api/v1/status.json",
@@ -8,7 +8,7 @@
     {
       "slug": "leads-and-sales",
       "label": "Leads and Sales",
-      "bots": 131,
+      "bots": 133,
       "use_cases": 49,
       "sub_use_cases": [
         {
@@ -24,12 +24,12 @@
         {
           "slug": "social-engagement-leads",
           "label": "Social engagement leads",
-          "bots": 8
+          "bots": 9
         },
         {
           "slug": "linkedin-funnels",
           "label": "LinkedIn funnels",
-          "bots": 9
+          "bots": 10
         },
         {
           "slug": "x-prospecting",
@@ -82,7 +82,7 @@
     {
       "slug": "content-and-marketing",
       "label": "Content and Marketing",
-      "bots": 187,
+      "bots": 189,
       "use_cases": 55,
       "sub_use_cases": [
         {
@@ -113,7 +113,7 @@
         {
           "slug": "brand-social",
           "label": "Brand social",
-          "bots": 29
+          "bots": 30
         },
         {
           "slug": "compliance-review",
@@ -128,7 +128,7 @@
         {
           "slug": "paid-ads",
           "label": "Paid ads",
-          "bots": 16
+          "bots": 17
         },
         {
           "slug": "seo-and-ai-search",
@@ -200,7 +200,7 @@
     {
       "slug": "client-services",
       "label": "Client Services",
-      "bots": 45,
+      "bots": 46,
       "use_cases": 32,
       "sub_use_cases": [
         {
@@ -216,7 +216,7 @@
         {
           "slug": "client-delivery",
           "label": "Client delivery",
-          "bots": 21
+          "bots": 22
         },
         {
           "slug": "grant-packs",
@@ -234,7 +234,7 @@
     {
       "slug": "finance",
       "label": "Finance",
-      "bots": 49,
+      "bots": 50,
       "use_cases": 29,
       "sub_use_cases": [
         {
@@ -265,7 +265,7 @@
         {
           "slug": "saas-spend",
           "label": "SaaS spend",
-          "bots": 17
+          "bots": 18
         },
         {
           "slug": "bookkeeping-and-reporting",

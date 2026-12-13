@@ -1,0 +1,29 @@
+{
+  "license_note": "Listings are public facts (name, creator, tools, category, source link) with credit to each creator. Summaries are written by Money With AI. Creator prompts are not included unless the creator opted in. Quote freely with a link back to the listing and the original source. Site code: MIT License; the full notice is at https://moneywithai.net/LICENSE.txt.",
+  "bot": {
+    "slug": "vendor-portal-operator",
+    "name": "Vendor Portal Operator",
+    "category": "Finance",
+    "sub_use_case": "SaaS spend",
+    "summary": "Runs renewals, seats and procurement on vendor portals that have no clean API. It clicks the same path every week and comes back with exceptions only.",
+    "tools": [
+      "Grok"
+    ],
+    "creator": {
+      "handle": "SpaceX",
+      "url": "https://x.ai/bot/s98a7368e786130ad172b"
+    },
+    "scouted_by": null,
+    "source": {
+      "kind": "web",
+      "url": "https://x.ai/bot/s98a7368e786130ad172b"
+    },
+    "official_share_url": "https://x.ai/bot/s98a7368e786130ad172b",
+    "found_via": "https://grok.com/guides/bot/templates",
+    "prompt_included": false,
+    "proof_level": "source_verified",
+    "last_checked": "2026-12-13",
+    "url": "https://moneywithai.net/bots/vendor-portal-operator/",
+    "json_url": "https://moneywithai.net/api/bots/vendor-portal-operator.json"
+  }
+}

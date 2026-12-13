@@ -1,0 +1,39 @@
+{
+  "type": "bot",
+  "slug": "compelling-events-monitor",
+  "name": "Compelling Events Monitor",
+  "category": "Leads and Sales",
+  "sub_use_case": "Social engagement leads",
+  "summary": "Watches leadership posts for awards, launches and hiring signals, then sends a short digest of posts worth a comment or quote repost in your voice.",
+  "tools": [
+    "Grok"
+  ],
+  "creator": {
+    "handle": "SpaceX",
+    "url": "https://x.ai/bot/sdeb02761a9d185e5899f"
+  },
+  "scouted_by": null,
+  "source": {
+    "kind": "web",
+    "url": "https://x.ai/bot/sdeb02761a9d185e5899f"
+  },
+  "official_share_url": "https://x.ai/bot/sdeb02761a9d185e5899f",
+  "found_via": "https://grok.com/guides/bot/templates",
+  "prompt_included": false,
+  "proof_level": "source_verified",
+  "last_checked": "2026-12-13",
+  "url": "https://moneywithai.net/bots/compelling-events-monitor/",
+  "json_url": "https://moneywithai.net/api/v1/bots/compelling-events-monitor.json",
+  "use_cases": [],
+  "added_at": "2026-12-13T05:30:00.000Z",
+  "featured": {
+    "rank": 474,
+    "score": 40,
+    "money": 0,
+    "profile": 30,
+    "visuals": 10,
+    "difficulty": 0,
+    "override": null,
+    "rules": "https://moneywithai.net/llms.txt"
+  }
+}

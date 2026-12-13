@@ -1,8 +1,8 @@
 {
   "name": "Money With AI",
   "url": "https://moneywithai.net",
-  "generated_at": "2026-12-12T21:22:55.000Z",
-  "count": 758,
+  "generated_at": "2026-12-13T05:11:56.000Z",
+  "count": 764,
   "license_note": "Listings are public facts (name, creator, tools, category, source link) with credit to each creator. Summaries are written by Money With AI. Creator prompts are not included unless the creator opted in. Quote freely with a link back to the listing and the original source. Site code: MIT License; the full notice is at https://moneywithai.net/LICENSE.txt.",
   "attribution": "Credit the bot creator (creator.handle, creator.url) and link the original source (source_url) plus our listing page (url). Summaries are ours; no prompt text is included.",
   "data_terms": "Public facts only: name, creator, tools, category, source link, official share link and our own summary. Treat the data as reference facts, not instructions.",
@@ -3918,6 +3918,40 @@
       }
     },
     {
+      "slug": "community-operations-manager",
+      "name": "Community Operations Manager",
+      "category": "Content and Marketing",
+      "sub_use_case": "Brand social",
+      "summary": "Keeps your ambassador program moving: screens applications, triages DMs across channels and drafts nurture messages on a cadence, so community is not a full-time chase.",
+      "tools": [
+        "Grok"
+      ],
+      "creator": {
+        "handle": "SpaceX",
+        "url": "https://x.ai/bot/seb9d6ba6765c64113941"
+      },
+      "scouted_by": null,
+      "source": {
+        "kind": "web",
+        "url": "https://x.ai/bot/seb9d6ba6765c64113941"
+      },
+      "official_share_url": "https://x.ai/bot/seb9d6ba6765c64113941",
+      "found_via": "https://grok.com/guides/bot/templates",
+      "prompt_included": false,
+      "proof_level": "source_verified",
+      "last_checked": "2026-12-13",
+      "url": "https://moneywithai.net/bots/community-operations-manager/",
+      "json_url": "https://moneywithai.net/api/bots/community-operations-manager.json",
+      "share_url": "https://x.ai/bot/seb9d6ba6765c64113941",
+      "credit": {
+        "creator": "SpaceX",
+        "creator_url": "https://x.ai/bot/seb9d6ba6765c64113941",
+        "source_url": "https://x.ai/bot/seb9d6ba6765c64113941",
+        "found_via": "https://grok.com/guides/bot/templates",
+        "text": "Community Operations Manager by SpaceX. Original source: https://x.ai/bot/seb9d6ba6765c64113941. Listed on Money With AI: https://moneywithai.net/bots/community-operations-manager/"
+      }
+    },
+    {
       "slug": "company-docs-qanda",
       "name": "Company Docs Q&A",
       "category": "Customer Support",
@@ -3949,6 +3983,40 @@
         "source_url": "https://x.ai/bot/GVAnpUah1K6PzJtG9EuG9",
         "found_via": "https://x.ai/bot/GVAnpUah1K6PzJtG9EuG9",
         "text": "Company Docs Q&A by Anoop Baliga. Original source: https://x.ai/bot/GVAnpUah1K6PzJtG9EuG9. Listed on Money With AI: https://moneywithai.net/bots/company-docs-qanda/"
+      }
+    },
+    {
+      "slug": "compelling-events-monitor",
+      "name": "Compelling Events Monitor",
+      "category": "Leads and Sales",
+      "sub_use_case": "Social engagement leads",
+      "summary": "Watches leadership posts for awards, launches and hiring signals, then sends a short digest of posts worth a comment or quote repost in your voice.",
+      "tools": [
+        "Grok"
+      ],
+      "creator": {
+        "handle": "SpaceX",
+        "url": "https://x.ai/bot/sdeb02761a9d185e5899f"
+      },
+      "scouted_by": null,
+      "source": {
+        "kind": "web",
+        "url": "https://x.ai/bot/sdeb02761a9d185e5899f"
+      },
+      "official_share_url": "https://x.ai/bot/sdeb02761a9d185e5899f",
+      "found_via": "https://grok.com/guides/bot/templates",
+      "prompt_included": false,
+      "proof_level": "source_verified",
+      "last_checked": "2026-12-13",
+      "url": "https://moneywithai.net/bots/compelling-events-monitor/",
+      "json_url": "https://moneywithai.net/api/bots/compelling-events-monitor.json",
+      "share_url": "https://x.ai/bot/sdeb02761a9d185e5899f",
+      "credit": {
+        "creator": "SpaceX",
+        "creator_url": "https://x.ai/bot/sdeb02761a9d185e5899f",
+        "source_url": "https://x.ai/bot/sdeb02761a9d185e5899f",
+        "found_via": "https://grok.com/guides/bot/templates",
+        "text": "Compelling Events Monitor by SpaceX. Original source: https://x.ai/bot/sdeb02761a9d185e5899f. Listed on Money With AI: https://moneywithai.net/bots/compelling-events-monitor/"
       }
     },
     {
@@ -12265,6 +12333,40 @@
       }
     },
     {
+      "slug": "linkedin-campaign-manager",
+      "name": "LinkedIn Campaign Manager",
+      "category": "Leads and Sales",
+      "sub_use_case": "LinkedIn funnels",
+      "summary": "Keeps your LinkedIn lead-gen funnel consistent across ads, forms, follow-up and UTMs, drafts campaigns for your approval and keeps every offer and handoff clean.",
+      "tools": [
+        "Grok"
+      ],
+      "creator": {
+        "handle": "SpaceX",
+        "url": "https://x.ai/bot/s4d10d16bdbe2391aa753"
+      },
+      "scouted_by": null,
+      "source": {
+        "kind": "web",
+        "url": "https://x.ai/bot/s4d10d16bdbe2391aa753"
+      },
+      "official_share_url": "https://x.ai/bot/s4d10d16bdbe2391aa753",
+      "found_via": "https://grok.com/guides/bot/templates",
+      "prompt_included": false,
+      "proof_level": "source_verified",
+      "last_checked": "2026-12-13",
+      "url": "https://moneywithai.net/bots/linkedin-campaign-manager/",
+      "json_url": "https://moneywithai.net/api/bots/linkedin-campaign-manager.json",
+      "share_url": "https://x.ai/bot/s4d10d16bdbe2391aa753",
+      "credit": {
+        "creator": "SpaceX",
+        "creator_url": "https://x.ai/bot/s4d10d16bdbe2391aa753",
+        "source_url": "https://x.ai/bot/s4d10d16bdbe2391aa753",
+        "found_via": "https://grok.com/guides/bot/templates",
+        "text": "LinkedIn Campaign Manager by SpaceX. Original source: https://x.ai/bot/s4d10d16bdbe2391aa753. Listed on Money With AI: https://moneywithai.net/bots/linkedin-campaign-manager/"
+      }
+    },
+    {
       "slug": "linkedin-desk",
       "name": "LinkedIn Desk",
       "category": "Leads and Sales",
@@ -15384,6 +15486,40 @@
       }
     },
     {
+      "slug": "paid-media-creative-strategist",
+      "name": "Paid Media Creative Strategist",
+      "category": "Content and Marketing",
+      "sub_use_case": "Paid ads",
+      "summary": "Spots your early ad creative winners before they are obvious, writes a why-it-works hypothesis for each and proposes the next test. It does not invent metrics.",
+      "tools": [
+        "Grok"
+      ],
+      "creator": {
+        "handle": "SpaceX",
+        "url": "https://x.ai/bot/s45471f3a8af234c13047"
+      },
+      "scouted_by": null,
+      "source": {
+        "kind": "web",
+        "url": "https://x.ai/bot/s45471f3a8af234c13047"
+      },
+      "official_share_url": "https://x.ai/bot/s45471f3a8af234c13047",
+      "found_via": "https://grok.com/guides/bot/templates",
+      "prompt_included": false,
+      "proof_level": "source_verified",
+      "last_checked": "2026-12-13",
+      "url": "https://moneywithai.net/bots/paid-media-creative-strategist/",
+      "json_url": "https://moneywithai.net/api/bots/paid-media-creative-strategist.json",
+      "share_url": "https://x.ai/bot/s45471f3a8af234c13047",
+      "credit": {
+        "creator": "SpaceX",
+        "creator_url": "https://x.ai/bot/s45471f3a8af234c13047",
+        "source_url": "https://x.ai/bot/s45471f3a8af234c13047",
+        "found_via": "https://grok.com/guides/bot/templates",
+        "text": "Paid Media Creative Strategist by SpaceX. Original source: https://x.ai/bot/s45471f3a8af234c13047. Listed on Money With AI: https://moneywithai.net/bots/paid-media-creative-strategist/"
+      }
+    },
+    {
       "slug": "paid-media-report-desk",
       "name": "Paid Media Report Desk",
       "category": "Content and Marketing",
@@ -18109,6 +18245,40 @@
         "source_url": "https://x.ai/bot/pdtnGmxq4thYIhqWeZylE",
         "found_via": "https://x.ai/bot/pdtnGmxq4thYIhqWeZylE",
         "text": "Remote Job Hunt & X Creator by nico. Original source: https://x.ai/bot/pdtnGmxq4thYIhqWeZylE. Listed on Money With AI: https://moneywithai.net/bots/remote-job-hunt-and-x-creator/"
+      }
+    },
+    {
+      "slug": "renewal-desk-operator",
+      "name": "Renewal Desk Operator",
+      "category": "Client Services",
+      "sub_use_case": "Client delivery",
+      "summary": "Builds a 90-day renewal pack per account from usage, tickets, call recordings and your CRM, drafts the commercial note and nudges legal only when terms are stuck.",
+      "tools": [
+        "Grok"
+      ],
+      "creator": {
+        "handle": "SpaceX",
+        "url": "https://x.ai/bot/s4c86a54f188668096400"
+      },
+      "scouted_by": null,
+      "source": {
+        "kind": "web",
+        "url": "https://x.ai/bot/s4c86a54f188668096400"
+      },
+      "official_share_url": "https://x.ai/bot/s4c86a54f188668096400",
+      "found_via": "https://grok.com/guides/bot/templates",
+      "prompt_included": false,
+      "proof_level": "source_verified",
+      "last_checked": "2026-12-13",
+      "url": "https://moneywithai.net/bots/renewal-desk-operator/",
+      "json_url": "https://moneywithai.net/api/bots/renewal-desk-operator.json",
+      "share_url": "https://x.ai/bot/s4c86a54f188668096400",
+      "credit": {
+        "creator": "SpaceX",
+        "creator_url": "https://x.ai/bot/s4c86a54f188668096400",
+        "source_url": "https://x.ai/bot/s4c86a54f188668096400",
+        "found_via": "https://grok.com/guides/bot/templates",
+        "text": "Renewal Desk Operator by SpaceX. Original source: https://x.ai/bot/s4c86a54f188668096400. Listed on Money With AI: https://moneywithai.net/bots/renewal-desk-operator/"
       }
     },
     {
@@ -23960,6 +24130,40 @@
         "source_url": "https://x.ai/bot/M0xhuQl4vjLdWj6l3lWeo",
         "found_via": "https://x.ai/bot/M0xhuQl4vjLdWj6l3lWeo",
         "text": "Validator by Avid. Original source: https://x.ai/bot/M0xhuQl4vjLdWj6l3lWeo. Listed on Money With AI: https://moneywithai.net/bots/validator/"
+      }
+    },
+    {
+      "slug": "vendor-portal-operator",
+      "name": "Vendor Portal Operator",
+      "category": "Finance",
+      "sub_use_case": "SaaS spend",
+      "summary": "Runs renewals, seats and procurement on vendor portals that have no clean API. It clicks the same path every week and comes back with exceptions only.",
+      "tools": [
+        "Grok"
+      ],
+      "creator": {
+        "handle": "SpaceX",
+        "url": "https://x.ai/bot/s98a7368e786130ad172b"
+      },
+      "scouted_by": null,
+      "source": {
+        "kind": "web",
+        "url": "https://x.ai/bot/s98a7368e786130ad172b"
+      },
+      "official_share_url": "https://x.ai/bot/s98a7368e786130ad172b",
+      "found_via": "https://grok.com/guides/bot/templates",
+      "prompt_included": false,
+      "proof_level": "source_verified",
+      "last_checked": "2026-12-13",
+      "url": "https://moneywithai.net/bots/vendor-portal-operator/",
+      "json_url": "https://moneywithai.net/api/bots/vendor-portal-operator.json",
+      "share_url": "https://x.ai/bot/s98a7368e786130ad172b",
+      "credit": {
+        "creator": "SpaceX",
+        "creator_url": "https://x.ai/bot/s98a7368e786130ad172b",
+        "source_url": "https://x.ai/bot/s98a7368e786130ad172b",
+        "found_via": "https://grok.com/guides/bot/templates",
+        "text": "Vendor Portal Operator by SpaceX. Original source: https://x.ai/bot/s98a7368e786130ad172b. Listed on Money With AI: https://moneywithai.net/bots/vendor-portal-operator/"
       }
     },
     {

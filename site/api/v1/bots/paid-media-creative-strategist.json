@@ -1,0 +1,39 @@
+{
+  "type": "bot",
+  "slug": "paid-media-creative-strategist",
+  "name": "Paid Media Creative Strategist",
+  "category": "Content and Marketing",
+  "sub_use_case": "Paid ads",
+  "summary": "Spots your early ad creative winners before they are obvious, writes a why-it-works hypothesis for each and proposes the next test. It does not invent metrics.",
+  "tools": [
+    "Grok"
+  ],
+  "creator": {
+    "handle": "SpaceX",
+    "url": "https://x.ai/bot/s45471f3a8af234c13047"
+  },
+  "scouted_by": null,
+  "source": {
+    "kind": "web",
+    "url": "https://x.ai/bot/s45471f3a8af234c13047"
+  },
+  "official_share_url": "https://x.ai/bot/s45471f3a8af234c13047",
+  "found_via": "https://grok.com/guides/bot/templates",
+  "prompt_included": false,
+  "proof_level": "source_verified",
+  "last_checked": "2026-12-13",
+  "url": "https://moneywithai.net/bots/paid-media-creative-strategist/",
+  "json_url": "https://moneywithai.net/api/v1/bots/paid-media-creative-strategist.json",
+  "use_cases": [],
+  "added_at": "2026-12-13T05:30:00.000Z",
+  "featured": {
+    "rank": 619,
+    "score": 40,
+    "money": 0,
+    "profile": 30,
+    "visuals": 10,
+    "difficulty": 0,
+    "override": null,
+    "rules": "https://moneywithai.net/llms.txt"
+  }
+}

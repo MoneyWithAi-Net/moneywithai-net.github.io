@@ -1,0 +1,39 @@
+{
+  "type": "bot",
+  "slug": "vendor-portal-operator",
+  "name": "Vendor Portal Operator",
+  "category": "Finance",
+  "sub_use_case": "SaaS spend",
+  "summary": "Runs renewals, seats and procurement on vendor portals that have no clean API. It clicks the same path every week and comes back with exceptions only.",
+  "tools": [
+    "Grok"
+  ],
+  "creator": {
+    "handle": "SpaceX",
+    "url": "https://x.ai/bot/s98a7368e786130ad172b"
+  },
+  "scouted_by": null,
+  "source": {
+    "kind": "web",
+    "url": "https://x.ai/bot/s98a7368e786130ad172b"
+  },
+  "official_share_url": "https://x.ai/bot/s98a7368e786130ad172b",
+  "found_via": "https://grok.com/guides/bot/templates",
+  "prompt_included": false,
+  "proof_level": "source_verified",
+  "last_checked": "2026-12-13",
+  "url": "https://moneywithai.net/bots/vendor-portal-operator/",
+  "json_url": "https://moneywithai.net/api/v1/bots/vendor-portal-operator.json",
+  "use_cases": [],
+  "added_at": "2026-12-13T05:30:00.000Z",
+  "featured": {
+    "rank": 715,
+    "score": 40,
+    "money": 0,
+    "profile": 30,
+    "visuals": 10,
+    "difficulty": 0,
+    "override": null,
+    "rules": "https://moneywithai.net/llms.txt"
+  }
+}

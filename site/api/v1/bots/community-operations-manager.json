@@ -1,0 +1,39 @@
+{
+  "type": "bot",
+  "slug": "community-operations-manager",
+  "name": "Community Operations Manager",
+  "category": "Content and Marketing",
+  "sub_use_case": "Brand social",
+  "summary": "Keeps your ambassador program moving: screens applications, triages DMs across channels and drafts nurture messages on a cadence, so community is not a full-time chase.",
+  "tools": [
+    "Grok"
+  ],
+  "creator": {
+    "handle": "SpaceX",
+    "url": "https://x.ai/bot/seb9d6ba6765c64113941"
+  },
+  "scouted_by": null,
+  "source": {
+    "kind": "web",
+    "url": "https://x.ai/bot/seb9d6ba6765c64113941"
+  },
+  "official_share_url": "https://x.ai/bot/seb9d6ba6765c64113941",
+  "found_via": "https://grok.com/guides/bot/templates",
+  "prompt_included": false,
+  "proof_level": "source_verified",
+  "last_checked": "2026-12-13",
+  "url": "https://moneywithai.net/bots/community-operations-manager/",
+  "json_url": "https://moneywithai.net/api/v1/bots/community-operations-manager.json",
+  "use_cases": [],
+  "added_at": "2026-12-13T05:30:00.000Z",
+  "featured": {
+    "rank": 472,
+    "score": 40,
+    "money": 0,
+    "profile": 30,
+    "visuals": 10,
+    "difficulty": 0,
+    "override": null,
+    "rules": "https://moneywithai.net/llms.txt"
+  }
+}
