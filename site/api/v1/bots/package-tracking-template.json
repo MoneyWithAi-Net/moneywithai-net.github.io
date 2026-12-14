@@ -1,0 +1,40 @@
+{
+  "type": "bot",
+  "slug": "package-tracking-template",
+  "name": "Package Tracking Template",
+  "category": "Customer Support",
+  "sub_use_case": "Chat and messaging support",
+  "summary": "A ChatBot.com template that lets customers check their delivery status in chat whenever they want, answering one of support's most common questions.",
+  "tools": [
+    "Chat app",
+    "Facebook"
+  ],
+  "creator": {
+    "handle": "ChatBot.com",
+    "url": "https://www.chatbot.com/"
+  },
+  "scouted_by": null,
+  "source": {
+    "kind": "web",
+    "url": "https://www.chatbot.com/chatbot-templates/package-tracking-template/"
+  },
+  "official_share_url": null,
+  "found_via": "https://www.chatbot.com/chatbot-templates/package-tracking-template/",
+  "prompt_included": false,
+  "proof_level": "source_verified",
+  "last_checked": "2026-12-14",
+  "url": "https://moneywithai.net/bots/package-tracking-template/",
+  "json_url": "https://moneywithai.net/api/v1/bots/package-tracking-template.json",
+  "use_cases": [],
+  "added_at": "2026-12-14T05:00:00.000Z",
+  "featured": {
+    "rank": 758,
+    "score": 36,
+    "money": 0,
+    "profile": 26,
+    "visuals": 10,
+    "difficulty": 0,
+    "override": null,
+    "rules": "https://moneywithai.net/llms.txt"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "type": "bot",
+  "slug": "customer-satisfaction-template",
+  "name": "Customer Satisfaction Template",
+  "category": "Customer Support",
+  "sub_use_case": "Feedback watch",
+  "summary": "A ChatBot.com template that asks customers to rate your service and leave feedback each time they finish a chat with a human agent.",
+  "tools": [
+    "Chat app",
+    "Facebook"
+  ],
+  "creator": {
+    "handle": "ChatBot.com",
+    "url": "https://www.chatbot.com/"
+  },
+  "scouted_by": null,
+  "source": {
+    "kind": "web",
+    "url": "https://www.chatbot.com/chatbot-templates/customer-satisfaction-template/"
+  },
+  "official_share_url": null,
+  "found_via": "https://www.chatbot.com/chatbot-templates/customer-satisfaction-template/",
+  "prompt_included": false,
+  "proof_level": "source_verified",
+  "last_checked": "2026-12-14",
+  "url": "https://moneywithai.net/bots/customer-satisfaction-template/",
+  "json_url": "https://moneywithai.net/api/v1/bots/customer-satisfaction-template.json",
+  "use_cases": [],
+  "added_at": "2026-12-14T05:00:00.000Z",
+  "featured": {
+    "rank": 747,
+    "score": 36,
+    "money": 0,
+    "profile": 26,
+    "visuals": 10,
+    "difficulty": 0,
+    "override": null,
+    "rules": "https://moneywithai.net/llms.txt"
+  }
+}

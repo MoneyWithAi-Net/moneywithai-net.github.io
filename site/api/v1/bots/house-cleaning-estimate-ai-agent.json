@@ -1,0 +1,39 @@
+{
+  "type": "bot",
+  "slug": "house-cleaning-estimate-ai-agent",
+  "name": "House Cleaning Estimate AI Agent",
+  "category": "Client Services",
+  "sub_use_case": "Quotes",
+  "summary": "A Jotform AI agent template that collects cleaning job details in a conversation, such as address, rooms, frequency and services, so a cleaning business can send a quote.",
+  "tools": [
+    "Chat app"
+  ],
+  "creator": {
+    "handle": "Jotform",
+    "url": "https://www.jotform.com/"
+  },
+  "scouted_by": null,
+  "source": {
+    "kind": "web",
+    "url": "https://www.jotform.com/agent-templates/house-cleaning-estimate-ai-agent"
+  },
+  "official_share_url": null,
+  "found_via": "https://www.jotform.com/agent-templates/house-cleaning-estimate-ai-agent",
+  "prompt_included": false,
+  "proof_level": "source_verified",
+  "last_checked": "2026-12-14",
+  "url": "https://moneywithai.net/bots/house-cleaning-estimate-ai-agent/",
+  "json_url": "https://moneywithai.net/api/v1/bots/house-cleaning-estimate-ai-agent.json",
+  "use_cases": [],
+  "added_at": "2026-12-14T05:00:00.000Z",
+  "featured": {
+    "rank": 751,
+    "score": 36,
+    "money": 0,
+    "profile": 26,
+    "visuals": 10,
+    "difficulty": 0,
+    "override": null,
+    "rules": "https://moneywithai.net/llms.txt"
+  }
+}

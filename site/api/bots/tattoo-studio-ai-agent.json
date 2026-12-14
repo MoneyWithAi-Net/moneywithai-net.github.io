@@ -1,0 +1,29 @@
+{
+  "license_note": "Listings are public facts (name, creator, tools, category, source link) with credit to each creator. Summaries are written by Money With AI. Creator prompts are not included unless the creator opted in. Quote freely with a link back to the listing and the original source. Site code: MIT License; the full notice is at https://moneywithai.net/LICENSE.txt.",
+  "bot": {
+    "slug": "tattoo-studio-ai-agent",
+    "name": "Tattoo Studio AI Agent",
+    "category": "Client Services",
+    "sub_use_case": "Client confirmations",
+    "summary": "A Jotform AI agent template that turns tattoo studio paperwork into a conversation: it collects client details, appointment preferences and consent waivers.",
+    "tools": [
+      "Chat app"
+    ],
+    "creator": {
+      "handle": "Jotform",
+      "url": "https://www.jotform.com/"
+    },
+    "scouted_by": null,
+    "source": {
+      "kind": "web",
+      "url": "https://www.jotform.com/agent-templates/tattoo-studio-ai-agent"
+    },
+    "official_share_url": null,
+    "found_via": "https://www.jotform.com/agent-templates/tattoo-studio-ai-agent",
+    "prompt_included": false,
+    "proof_level": "source_verified",
+    "last_checked": "2026-12-14",
+    "url": "https://moneywithai.net/bots/tattoo-studio-ai-agent/",
+    "json_url": "https://moneywithai.net/api/bots/tattoo-studio-ai-agent.json"
+  }
+}

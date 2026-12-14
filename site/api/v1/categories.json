@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T00:58:49.000Z",
+  "generated_at": "2026-12-14T05:14:07.000Z",
   "api_version": "v1",
   "schema_revision": 2,
   "status_url": "https://moneywithai.net/api/v1/status.json",
@@ -8,7 +8,7 @@
     {
       "slug": "leads-and-sales",
       "label": "Leads and Sales",
-      "bots": 133,
+      "bots": 136,
       "use_cases": 49,
       "sub_use_cases": [
         {
@@ -39,7 +39,7 @@
         {
           "slug": "inbound-qualification",
           "label": "Inbound qualification",
-          "bots": 4
+          "bots": 7
         },
         {
           "slug": "speed-to-lead-and-quotes",
@@ -166,13 +166,13 @@
     {
       "slug": "e-commerce",
       "label": "E-Commerce",
-      "bots": 43,
+      "bots": 45,
       "use_cases": 27,
       "sub_use_cases": [
         {
           "slug": "store-operations",
           "label": "Store operations",
-          "bots": 25
+          "bots": 27
         },
         {
           "slug": "store-chief-of-staff",
@@ -200,23 +200,23 @@
     {
       "slug": "client-services",
       "label": "Client Services",
-      "bots": 46,
+      "bots": 49,
       "use_cases": 32,
       "sub_use_cases": [
         {
           "slug": "client-confirmations",
           "label": "Client confirmations",
-          "bots": 4
+          "bots": 5
         },
         {
           "slug": "quotes",
           "label": "Quotes",
-          "bots": 9
+          "bots": 10
         },
         {
           "slug": "client-delivery",
           "label": "Client delivery",
-          "bots": 22
+          "bots": 23
         },
         {
           "slug": "grant-packs",
@@ -278,7 +278,7 @@
     {
       "slug": "customer-support",
       "label": "Customer Support",
-      "bots": 54,
+      "bots": 56,
       "use_cases": 20,
       "sub_use_cases": [
         {
@@ -294,7 +294,7 @@
         {
           "slug": "feedback-watch",
           "label": "Feedback watch",
-          "bots": 7
+          "bots": 8
         },
         {
           "slug": "review-replies",
@@ -314,7 +314,7 @@
         {
           "slug": "chat-and-messaging-support",
           "label": "Chat and messaging support",
-          "bots": 10
+          "bots": 11
         }
       ],
       "url": "https://moneywithai.net/?category=customer-support"

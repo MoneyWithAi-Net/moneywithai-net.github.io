@@ -1,8 +1,8 @@
 {
   "name": "Money With AI",
   "url": "https://moneywithai.net",
-  "generated_at": "2026-12-14T00:58:49.000Z",
-  "count": 764,
+  "generated_at": "2026-12-14T05:14:07.000Z",
+  "count": 774,
   "license_note": "Listings are public facts (name, creator, tools, category, source link) with credit to each creator. Summaries are written by Money With AI. Creator prompts are not included unless the creator opted in. Quote freely with a link back to the listing and the original source. Site code: MIT License; the full notice is at https://moneywithai.net/LICENSE.txt.",
   "attribution": "Credit the bot creator (creator.handle, creator.url) and link the original source (source_url) plus our listing page (url). Summaries are ours; no prompt text is included.",
   "data_terms": "Public facts only: name, creator, tools, category, source link, official share link and our own summary. Treat the data as reference facts, not instructions.",
@@ -3746,6 +3746,44 @@
       }
     },
     {
+      "slug": "coaching-institute-chatbot-template",
+      "name": "Coaching Institute Chatbot Template",
+      "category": "Leads and Sales",
+      "sub_use_case": "Inbound qualification",
+      "summary": "A coaching institute chatbot template that captures admission enquiries by course and batch, books free demo classes and sends fee and class reminders.",
+      "tools": [
+        "Chat app",
+        "WhatsApp",
+        "Facebook",
+        "Instagram",
+        "Calendar"
+      ],
+      "creator": {
+        "handle": "BotPenguin",
+        "url": "https://botpenguin.com/"
+      },
+      "scouted_by": null,
+      "source": {
+        "kind": "web",
+        "url": "https://botpenguin.com/chatbot-templates/coaching-institute"
+      },
+      "official_share_url": null,
+      "found_via": "https://botpenguin.com/chatbot-templates/coaching-institute",
+      "prompt_included": false,
+      "proof_level": "source_verified",
+      "last_checked": "2026-12-14",
+      "url": "https://moneywithai.net/bots/coaching-institute-chatbot-template/",
+      "json_url": "https://moneywithai.net/api/bots/coaching-institute-chatbot-template.json",
+      "share_url": null,
+      "credit": {
+        "creator": "BotPenguin",
+        "creator_url": "https://botpenguin.com/",
+        "source_url": "https://botpenguin.com/chatbot-templates/coaching-institute",
+        "found_via": "https://botpenguin.com/chatbot-templates/coaching-institute",
+        "text": "Coaching Institute Chatbot Template by BotPenguin. Original source: https://botpenguin.com/chatbot-templates/coaching-institute. Listed on Money With AI: https://moneywithai.net/bots/coaching-institute-chatbot-template/"
+      }
+    },
+    {
       "slug": "cold-email-campaign-team",
       "name": "Cold Email Campaign Team",
       "category": "Leads and Sales",
@@ -5912,6 +5950,41 @@
       }
     },
     {
+      "slug": "customer-satisfaction-template",
+      "name": "Customer Satisfaction Template",
+      "category": "Customer Support",
+      "sub_use_case": "Feedback watch",
+      "summary": "A ChatBot.com template that asks customers to rate your service and leave feedback each time they finish a chat with a human agent.",
+      "tools": [
+        "Chat app",
+        "Facebook"
+      ],
+      "creator": {
+        "handle": "ChatBot.com",
+        "url": "https://www.chatbot.com/"
+      },
+      "scouted_by": null,
+      "source": {
+        "kind": "web",
+        "url": "https://www.chatbot.com/chatbot-templates/customer-satisfaction-template/"
+      },
+      "official_share_url": null,
+      "found_via": "https://www.chatbot.com/chatbot-templates/customer-satisfaction-template/",
+      "prompt_included": false,
+      "proof_level": "source_verified",
+      "last_checked": "2026-12-14",
+      "url": "https://moneywithai.net/bots/customer-satisfaction-template/",
+      "json_url": "https://moneywithai.net/api/bots/customer-satisfaction-template.json",
+      "share_url": null,
+      "credit": {
+        "creator": "ChatBot.com",
+        "creator_url": "https://www.chatbot.com/",
+        "source_url": "https://www.chatbot.com/chatbot-templates/customer-satisfaction-template/",
+        "found_via": "https://www.chatbot.com/chatbot-templates/customer-satisfaction-template/",
+        "text": "Customer Satisfaction Template by ChatBot.com. Original source: https://www.chatbot.com/chatbot-templates/customer-satisfaction-template/. Listed on Money With AI: https://moneywithai.net/bots/customer-satisfaction-template/"
+      }
+    },
+    {
       "slug": "customer-voice-ad-writer",
       "name": "Customer-Voice Ad Writer",
       "category": "Content and Marketing",
@@ -6631,6 +6704,40 @@
         "source_url": "https://x.ai/bot/r9v2LNQY0VHF8JXe8y6VF",
         "found_via": "https://x.ai/bot/r9v2LNQY0VHF8JXe8y6VF",
         "text": "Director by Xi Yan. Original source: https://x.ai/bot/r9v2LNQY0VHF8JXe8y6VF. Listed on Money With AI: https://moneywithai.net/bots/director-xi-yan/"
+      }
+    },
+    {
+      "slug": "discount-chatbot-template",
+      "name": "Discount Chatbot Template",
+      "category": "E-Commerce",
+      "sub_use_case": "Store operations",
+      "summary": "A ChatBot.com template that shares a promo code or free-shipping offer you approved when a shopper raises price, explains the deal and tags the chat as a sales opportunity.",
+      "tools": [
+        "Chat app"
+      ],
+      "creator": {
+        "handle": "ChatBot.com",
+        "url": "https://www.chatbot.com/"
+      },
+      "scouted_by": null,
+      "source": {
+        "kind": "web",
+        "url": "https://www.chatbot.com/chatbot-templates/discount-template/"
+      },
+      "official_share_url": null,
+      "found_via": "https://www.chatbot.com/chatbot-templates/discount-template/",
+      "prompt_included": false,
+      "proof_level": "source_verified",
+      "last_checked": "2026-12-14",
+      "url": "https://moneywithai.net/bots/discount-chatbot-template/",
+      "json_url": "https://moneywithai.net/api/bots/discount-chatbot-template.json",
+      "share_url": null,
+      "credit": {
+        "creator": "ChatBot.com",
+        "creator_url": "https://www.chatbot.com/",
+        "source_url": "https://www.chatbot.com/chatbot-templates/discount-template/",
+        "found_via": "https://www.chatbot.com/chatbot-templates/discount-template/",
+        "text": "Discount Chatbot Template by ChatBot.com. Original source: https://www.chatbot.com/chatbot-templates/discount-template/. Listed on Money With AI: https://moneywithai.net/bots/discount-chatbot-template/"
       }
     },
     {
@@ -8418,6 +8525,44 @@
         "source_url": "https://x.ai/bot/1vDU_ekPGWy7UztJhp2yK",
         "found_via": null,
         "text": "First Customers Finder by fabian_thepulse. Original source: https://x.ai/bot/1vDU_ekPGWy7UztJhp2yK. Listed on Money With AI: https://moneywithai.net/bots/first-customers-finder/"
+      }
+    },
+    {
+      "slug": "flower-shop-chatbot-template",
+      "name": "Flower Shop Chatbot Template",
+      "category": "E-Commerce",
+      "sub_use_case": "Store operations",
+      "summary": "A florist chatbot template that takes bouquet orders, books delivery slots and answers flower and occasion questions on WhatsApp, your website, Facebook and Instagram.",
+      "tools": [
+        "Chat app",
+        "WhatsApp",
+        "Facebook",
+        "Instagram",
+        "Calendar"
+      ],
+      "creator": {
+        "handle": "BotPenguin",
+        "url": "https://botpenguin.com/"
+      },
+      "scouted_by": null,
+      "source": {
+        "kind": "web",
+        "url": "https://botpenguin.com/chatbot-templates/flower-shop"
+      },
+      "official_share_url": null,
+      "found_via": "https://botpenguin.com/chatbot-templates/flower-shop",
+      "prompt_included": false,
+      "proof_level": "source_verified",
+      "last_checked": "2026-12-14",
+      "url": "https://moneywithai.net/bots/flower-shop-chatbot-template/",
+      "json_url": "https://moneywithai.net/api/bots/flower-shop-chatbot-template.json",
+      "share_url": null,
+      "credit": {
+        "creator": "BotPenguin",
+        "creator_url": "https://botpenguin.com/",
+        "source_url": "https://botpenguin.com/chatbot-templates/flower-shop",
+        "found_via": "https://botpenguin.com/chatbot-templates/flower-shop",
+        "text": "Flower Shop Chatbot Template by BotPenguin. Original source: https://botpenguin.com/chatbot-templates/flower-shop. Listed on Money With AI: https://moneywithai.net/bots/flower-shop-chatbot-template/"
       }
     },
     {
@@ -10351,6 +10496,40 @@
       }
     },
     {
+      "slug": "house-cleaning-estimate-ai-agent",
+      "name": "House Cleaning Estimate AI Agent",
+      "category": "Client Services",
+      "sub_use_case": "Quotes",
+      "summary": "A Jotform AI agent template that collects cleaning job details in a conversation, such as address, rooms, frequency and services, so a cleaning business can send a quote.",
+      "tools": [
+        "Chat app"
+      ],
+      "creator": {
+        "handle": "Jotform",
+        "url": "https://www.jotform.com/"
+      },
+      "scouted_by": null,
+      "source": {
+        "kind": "web",
+        "url": "https://www.jotform.com/agent-templates/house-cleaning-estimate-ai-agent"
+      },
+      "official_share_url": null,
+      "found_via": "https://www.jotform.com/agent-templates/house-cleaning-estimate-ai-agent",
+      "prompt_included": false,
+      "proof_level": "source_verified",
+      "last_checked": "2026-12-14",
+      "url": "https://moneywithai.net/bots/house-cleaning-estimate-ai-agent/",
+      "json_url": "https://moneywithai.net/api/bots/house-cleaning-estimate-ai-agent.json",
+      "share_url": null,
+      "credit": {
+        "creator": "Jotform",
+        "creator_url": "https://www.jotform.com/",
+        "source_url": "https://www.jotform.com/agent-templates/house-cleaning-estimate-ai-agent",
+        "found_via": "https://www.jotform.com/agent-templates/house-cleaning-estimate-ai-agent",
+        "text": "House Cleaning Estimate AI Agent by Jotform. Original source: https://www.jotform.com/agent-templates/house-cleaning-estimate-ai-agent. Listed on Money With AI: https://moneywithai.net/bots/house-cleaning-estimate-ai-agent/"
+      }
+    },
+    {
       "slug": "hugging-face-expert",
       "name": "Hugging Face Expert",
       "category": "Research and Ops",
@@ -11113,6 +11292,44 @@
         "source_url": "https://x.ai/bot/in_PtzvudSXOJ178cNxv0",
         "found_via": "https://x.ai/bot/in_PtzvudSXOJ178cNxv0",
         "text": "Intake Desk by aaron creech. Original source: https://x.ai/bot/in_PtzvudSXOJ178cNxv0. Listed on Money With AI: https://moneywithai.net/bots/intake-desk/"
+      }
+    },
+    {
+      "slug": "interior-design-chatbot-template",
+      "name": "Interior Design Chatbot Template",
+      "category": "Leads and Sales",
+      "sub_use_case": "Inbound qualification",
+      "summary": "An interior design chatbot template that qualifies client inquiries by project type, space and budget, shares matching portfolio work and books site visits.",
+      "tools": [
+        "Chat app",
+        "WhatsApp",
+        "Facebook",
+        "Instagram",
+        "Calendar"
+      ],
+      "creator": {
+        "handle": "BotPenguin",
+        "url": "https://botpenguin.com/"
+      },
+      "scouted_by": null,
+      "source": {
+        "kind": "web",
+        "url": "https://botpenguin.com/chatbot-templates/interior-design"
+      },
+      "official_share_url": null,
+      "found_via": "https://botpenguin.com/chatbot-templates/interior-design",
+      "prompt_included": false,
+      "proof_level": "source_verified",
+      "last_checked": "2026-12-14",
+      "url": "https://moneywithai.net/bots/interior-design-chatbot-template/",
+      "json_url": "https://moneywithai.net/api/bots/interior-design-chatbot-template.json",
+      "share_url": null,
+      "credit": {
+        "creator": "BotPenguin",
+        "creator_url": "https://botpenguin.com/",
+        "source_url": "https://botpenguin.com/chatbot-templates/interior-design",
+        "found_via": "https://botpenguin.com/chatbot-templates/interior-design",
+        "text": "Interior Design Chatbot Template by BotPenguin. Original source: https://botpenguin.com/chatbot-templates/interior-design. Listed on Money With AI: https://moneywithai.net/bots/interior-design-chatbot-template/"
       }
     },
     {
@@ -12921,6 +13138,40 @@
         "source_url": "https://x.ai/bot/P1LmE76VG38Ui-XCmzAZE",
         "found_via": "https://x.ai/bot/P1LmE76VG38Ui-XCmzAZE",
         "text": "Lockdown by Claire. Original source: https://x.ai/bot/P1LmE76VG38Ui-XCmzAZE. Listed on Money With AI: https://moneywithai.net/bots/lockdown/"
+      }
+    },
+    {
+      "slug": "logo-design-request-ai-agent",
+      "name": "Logo Design Request AI Agent",
+      "category": "Client Services",
+      "sub_use_case": "Client delivery",
+      "summary": "A Jotform AI agent template that collects logo design briefs from clients in a conversation, including design preferences, color schemes and brand values.",
+      "tools": [
+        "Chat app"
+      ],
+      "creator": {
+        "handle": "Jotform",
+        "url": "https://www.jotform.com/"
+      },
+      "scouted_by": null,
+      "source": {
+        "kind": "web",
+        "url": "https://www.jotform.com/agent-templates/logo-design-request-ai-agent"
+      },
+      "official_share_url": null,
+      "found_via": "https://www.jotform.com/agent-templates/logo-design-request-ai-agent",
+      "prompt_included": false,
+      "proof_level": "source_verified",
+      "last_checked": "2026-12-14",
+      "url": "https://moneywithai.net/bots/logo-design-request-ai-agent/",
+      "json_url": "https://moneywithai.net/api/bots/logo-design-request-ai-agent.json",
+      "share_url": null,
+      "credit": {
+        "creator": "Jotform",
+        "creator_url": "https://www.jotform.com/",
+        "source_url": "https://www.jotform.com/agent-templates/logo-design-request-ai-agent",
+        "found_via": "https://www.jotform.com/agent-templates/logo-design-request-ai-agent",
+        "text": "Logo Design Request AI Agent by Jotform. Original source: https://www.jotform.com/agent-templates/logo-design-request-ai-agent. Listed on Money With AI: https://moneywithai.net/bots/logo-design-request-ai-agent/"
       }
     },
     {
@@ -15448,6 +15699,41 @@
         "source_url": "https://moneywithai.net/bots/ownphonebot/",
         "found_via": null,
         "text": "OwnPhoneBot by claudia_cardume. Listed on Money With AI: https://moneywithai.net/bots/ownphonebot/"
+      }
+    },
+    {
+      "slug": "package-tracking-template",
+      "name": "Package Tracking Template",
+      "category": "Customer Support",
+      "sub_use_case": "Chat and messaging support",
+      "summary": "A ChatBot.com template that lets customers check their delivery status in chat whenever they want, answering one of support's most common questions.",
+      "tools": [
+        "Chat app",
+        "Facebook"
+      ],
+      "creator": {
+        "handle": "ChatBot.com",
+        "url": "https://www.chatbot.com/"
+      },
+      "scouted_by": null,
+      "source": {
+        "kind": "web",
+        "url": "https://www.chatbot.com/chatbot-templates/package-tracking-template/"
+      },
+      "official_share_url": null,
+      "found_via": "https://www.chatbot.com/chatbot-templates/package-tracking-template/",
+      "prompt_included": false,
+      "proof_level": "source_verified",
+      "last_checked": "2026-12-14",
+      "url": "https://moneywithai.net/bots/package-tracking-template/",
+      "json_url": "https://moneywithai.net/api/bots/package-tracking-template.json",
+      "share_url": null,
+      "credit": {
+        "creator": "ChatBot.com",
+        "creator_url": "https://www.chatbot.com/",
+        "source_url": "https://www.chatbot.com/chatbot-templates/package-tracking-template/",
+        "found_via": "https://www.chatbot.com/chatbot-templates/package-tracking-template/",
+        "text": "Package Tracking Template by ChatBot.com. Original source: https://www.chatbot.com/chatbot-templates/package-tracking-template/. Listed on Money With AI: https://moneywithai.net/bots/package-tracking-template/"
       }
     },
     {
@@ -21745,6 +22031,43 @@
       }
     },
     {
+      "slug": "solar-panels-chatbot-template",
+      "name": "Solar Panels Chatbot Template",
+      "category": "Leads and Sales",
+      "sub_use_case": "Inbound qualification",
+      "summary": "A solar installer chatbot template that qualifies leads by roof, bill and location, shares indicative savings, books property surveys and follows up on quotes.",
+      "tools": [
+        "Chat app",
+        "WhatsApp",
+        "Facebook",
+        "Calendar"
+      ],
+      "creator": {
+        "handle": "BotPenguin",
+        "url": "https://botpenguin.com/"
+      },
+      "scouted_by": null,
+      "source": {
+        "kind": "web",
+        "url": "https://botpenguin.com/chatbot-templates/solar-panels"
+      },
+      "official_share_url": null,
+      "found_via": "https://botpenguin.com/chatbot-templates/solar-panels",
+      "prompt_included": false,
+      "proof_level": "source_verified",
+      "last_checked": "2026-12-14",
+      "url": "https://moneywithai.net/bots/solar-panels-chatbot-template/",
+      "json_url": "https://moneywithai.net/api/bots/solar-panels-chatbot-template.json",
+      "share_url": null,
+      "credit": {
+        "creator": "BotPenguin",
+        "creator_url": "https://botpenguin.com/",
+        "source_url": "https://botpenguin.com/chatbot-templates/solar-panels",
+        "found_via": "https://botpenguin.com/chatbot-templates/solar-panels",
+        "text": "Solar Panels Chatbot Template by BotPenguin. Original source: https://botpenguin.com/chatbot-templates/solar-panels. Listed on Money With AI: https://moneywithai.net/bots/solar-panels-chatbot-template/"
+      }
+    },
+    {
       "slug": "spaceship-hosting",
       "name": "Spaceship Hosting",
       "category": "Research and Ops",
@@ -22842,6 +23165,40 @@
         "source_url": "https://x.ai/bot/sac3a109dfe021c555c7c",
         "found_via": "https://x.ai/bot/sac3a109dfe021c555c7c",
         "text": "Talent Scout by SpaceX. Original source: https://x.ai/bot/sac3a109dfe021c555c7c. Listed on Money With AI: https://moneywithai.net/bots/talent-scout/"
+      }
+    },
+    {
+      "slug": "tattoo-studio-ai-agent",
+      "name": "Tattoo Studio AI Agent",
+      "category": "Client Services",
+      "sub_use_case": "Client confirmations",
+      "summary": "A Jotform AI agent template that turns tattoo studio paperwork into a conversation: it collects client details, appointment preferences and consent waivers.",
+      "tools": [
+        "Chat app"
+      ],
+      "creator": {
+        "handle": "Jotform",
+        "url": "https://www.jotform.com/"
+      },
+      "scouted_by": null,
+      "source": {
+        "kind": "web",
+        "url": "https://www.jotform.com/agent-templates/tattoo-studio-ai-agent"
+      },
+      "official_share_url": null,
+      "found_via": "https://www.jotform.com/agent-templates/tattoo-studio-ai-agent",
+      "prompt_included": false,
+      "proof_level": "source_verified",
+      "last_checked": "2026-12-14",
+      "url": "https://moneywithai.net/bots/tattoo-studio-ai-agent/",
+      "json_url": "https://moneywithai.net/api/bots/tattoo-studio-ai-agent.json",
+      "share_url": null,
+      "credit": {
+        "creator": "Jotform",
+        "creator_url": "https://www.jotform.com/",
+        "source_url": "https://www.jotform.com/agent-templates/tattoo-studio-ai-agent",
+        "found_via": "https://www.jotform.com/agent-templates/tattoo-studio-ai-agent",
+        "text": "Tattoo Studio AI Agent by Jotform. Original source: https://www.jotform.com/agent-templates/tattoo-studio-ai-agent. Listed on Money With AI: https://moneywithai.net/bots/tattoo-studio-ai-agent/"
       }
     },
     {

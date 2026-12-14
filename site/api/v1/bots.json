@@ -1,10 +1,417 @@
 {
-  "generated_at": "2026-12-14T00:58:49.000Z",
+  "generated_at": "2026-12-14T05:14:07.000Z",
   "api_version": "v1",
   "schema_revision": 2,
   "status_url": "https://moneywithai.net/api/v1/status.json",
-  "count": 764,
+  "count": 774,
   "items": [
+    {
+      "type": "bot",
+      "slug": "coaching-institute-chatbot-template",
+      "name": "Coaching Institute Chatbot Template",
+      "category": "Leads and Sales",
+      "sub_use_case": "Inbound qualification",
+      "summary": "A coaching institute chatbot template that captures admission enquiries by course and batch, books free demo classes and sends fee and class reminders.",
+      "tools": [
+        "Chat app",
+        "WhatsApp",
+        "Facebook",
+        "Instagram",
+        "Calendar"
+      ],
+      "creator": {
+        "handle": "BotPenguin",
+        "url": "https://botpenguin.com/"
+      },
+      "scouted_by": null,
+      "source": {
+        "kind": "web",
+        "url": "https://botpenguin.com/chatbot-templates/coaching-institute"
+      },
+      "official_share_url": null,
+      "found_via": "https://botpenguin.com/chatbot-templates/coaching-institute",
+      "prompt_included": false,
+      "proof_level": "source_verified",
+      "last_checked": "2026-12-14",
+      "url": "https://moneywithai.net/bots/coaching-institute-chatbot-template/",
+      "json_url": "https://moneywithai.net/api/v1/bots/coaching-institute-chatbot-template.json",
+      "use_cases": [],
+      "added_at": "2026-12-14T05:00:00.000Z",
+      "featured": {
+        "rank": 745,
+        "score": 36,
+        "money": 0,
+        "profile": 26,
+        "visuals": 10,
+        "difficulty": 0,
+        "override": null,
+        "rules": "https://moneywithai.net/llms.txt"
+      }
+    },
+    {
+      "type": "bot",
+      "slug": "customer-satisfaction-template",
+      "name": "Customer Satisfaction Template",
+      "category": "Customer Support",
+      "sub_use_case": "Feedback watch",
+      "summary": "A ChatBot.com template that asks customers to rate your service and leave feedback each time they finish a chat with a human agent.",
+      "tools": [
+        "Chat app",
+        "Facebook"
+      ],
+      "creator": {
+        "handle": "ChatBot.com",
+        "url": "https://www.chatbot.com/"
+      },
+      "scouted_by": null,
+      "source": {
+        "kind": "web",
+        "url": "https://www.chatbot.com/chatbot-templates/customer-satisfaction-template/"
+      },
+      "official_share_url": null,
+      "found_via": "https://www.chatbot.com/chatbot-templates/customer-satisfaction-template/",
+      "prompt_included": false,
+      "proof_level": "source_verified",
+      "last_checked": "2026-12-14",
+      "url": "https://moneywithai.net/bots/customer-satisfaction-template/",
+      "json_url": "https://moneywithai.net/api/v1/bots/customer-satisfaction-template.json",
+      "use_cases": [],
+      "added_at": "2026-12-14T05:00:00.000Z",
+      "featured": {
+        "rank": 747,
+        "score": 36,
+        "money": 0,
+        "profile": 26,
+        "visuals": 10,
+        "difficulty": 0,
+        "override": null,
+        "rules": "https://moneywithai.net/llms.txt"
+      }
+    },
+    {
+      "type": "bot",
+      "slug": "discount-chatbot-template",
+      "name": "Discount Chatbot Template",
+      "category": "E-Commerce",
+      "sub_use_case": "Store operations",
+      "summary": "A ChatBot.com template that shares a promo code or free-shipping offer you approved when a shopper raises price, explains the deal and tags the chat as a sales opportunity.",
+      "tools": [
+        "Chat app"
+      ],
+      "creator": {
+        "handle": "ChatBot.com",
+        "url": "https://www.chatbot.com/"
+      },
+      "scouted_by": null,
+      "source": {
+        "kind": "web",
+        "url": "https://www.chatbot.com/chatbot-templates/discount-template/"
+      },
+      "official_share_url": null,
+      "found_via": "https://www.chatbot.com/chatbot-templates/discount-template/",
+      "prompt_included": false,
+      "proof_level": "source_verified",
+      "last_checked": "2026-12-14",
+      "url": "https://moneywithai.net/bots/discount-chatbot-template/",
+      "json_url": "https://moneywithai.net/api/v1/bots/discount-chatbot-template.json",
+      "use_cases": [],
+      "added_at": "2026-12-14T05:00:00.000Z",
+      "featured": {
+        "rank": 749,
+        "score": 36,
+        "money": 0,
+        "profile": 26,
+        "visuals": 10,
+        "difficulty": 0,
+        "override": null,
+        "rules": "https://moneywithai.net/llms.txt"
+      }
+    },
+    {
+      "type": "bot",
+      "slug": "flower-shop-chatbot-template",
+      "name": "Flower Shop Chatbot Template",
+      "category": "E-Commerce",
+      "sub_use_case": "Store operations",
+      "summary": "A florist chatbot template that takes bouquet orders, books delivery slots and answers flower and occasion questions on WhatsApp, your website, Facebook and Instagram.",
+      "tools": [
+        "Chat app",
+        "WhatsApp",
+        "Facebook",
+        "Instagram",
+        "Calendar"
+      ],
+      "creator": {
+        "handle": "BotPenguin",
+        "url": "https://botpenguin.com/"
+      },
+      "scouted_by": null,
+      "source": {
+        "kind": "web",
+        "url": "https://botpenguin.com/chatbot-templates/flower-shop"
+      },
+      "official_share_url": null,
+      "found_via": "https://botpenguin.com/chatbot-templates/flower-shop",
+      "prompt_included": false,
+      "proof_level": "source_verified",
+      "last_checked": "2026-12-14",
+      "url": "https://moneywithai.net/bots/flower-shop-chatbot-template/",
+      "json_url": "https://moneywithai.net/api/v1/bots/flower-shop-chatbot-template.json",
+      "use_cases": [],
+      "added_at": "2026-12-14T05:00:00.000Z",
+      "featured": {
+        "rank": 750,
+        "score": 36,
+        "money": 0,
+        "profile": 26,
+        "visuals": 10,
+        "difficulty": 0,
+        "override": null,
+        "rules": "https://moneywithai.net/llms.txt"
+      }
+    },
+    {
+      "type": "bot",
+      "slug": "house-cleaning-estimate-ai-agent",
+      "name": "House Cleaning Estimate AI Agent",
+      "category": "Client Services",
+      "sub_use_case": "Quotes",
+      "summary": "A Jotform AI agent template that collects cleaning job details in a conversation, such as address, rooms, frequency and services, so a cleaning business can send a quote.",
+      "tools": [
+        "Chat app"
+      ],
+      "creator": {
+        "handle": "Jotform",
+        "url": "https://www.jotform.com/"
+      },
+      "scouted_by": null,
+      "source": {
+        "kind": "web",
+        "url": "https://www.jotform.com/agent-templates/house-cleaning-estimate-ai-agent"
+      },
+      "official_share_url": null,
+      "found_via": "https://www.jotform.com/agent-templates/house-cleaning-estimate-ai-agent",
+      "prompt_included": false,
+      "proof_level": "source_verified",
+      "last_checked": "2026-12-14",
+      "url": "https://moneywithai.net/bots/house-cleaning-estimate-ai-agent/",
+      "json_url": "https://moneywithai.net/api/v1/bots/house-cleaning-estimate-ai-agent.json",
+      "use_cases": [],
+      "added_at": "2026-12-14T05:00:00.000Z",
+      "featured": {
+        "rank": 751,
+        "score": 36,
+        "money": 0,
+        "profile": 26,
+        "visuals": 10,
+        "difficulty": 0,
+        "override": null,
+        "rules": "https://moneywithai.net/llms.txt"
+      }
+    },
+    {
+      "type": "bot",
+      "slug": "interior-design-chatbot-template",
+      "name": "Interior Design Chatbot Template",
+      "category": "Leads and Sales",
+      "sub_use_case": "Inbound qualification",
+      "summary": "An interior design chatbot template that qualifies client inquiries by project type, space and budget, shares matching portfolio work and books site visits.",
+      "tools": [
+        "Chat app",
+        "WhatsApp",
+        "Facebook",
+        "Instagram",
+        "Calendar"
+      ],
+      "creator": {
+        "handle": "BotPenguin",
+        "url": "https://botpenguin.com/"
+      },
+      "scouted_by": null,
+      "source": {
+        "kind": "web",
+        "url": "https://botpenguin.com/chatbot-templates/interior-design"
+      },
+      "official_share_url": null,
+      "found_via": "https://botpenguin.com/chatbot-templates/interior-design",
+      "prompt_included": false,
+      "proof_level": "source_verified",
+      "last_checked": "2026-12-14",
+      "url": "https://moneywithai.net/bots/interior-design-chatbot-template/",
+      "json_url": "https://moneywithai.net/api/v1/bots/interior-design-chatbot-template.json",
+      "use_cases": [],
+      "added_at": "2026-12-14T05:00:00.000Z",
+      "featured": {
+        "rank": 753,
+        "score": 36,
+        "money": 0,
+        "profile": 26,
+        "visuals": 10,
+        "difficulty": 0,
+        "override": null,
+        "rules": "https://moneywithai.net/llms.txt"
+      }
+    },
+    {
+      "type": "bot",
+      "slug": "logo-design-request-ai-agent",
+      "name": "Logo Design Request AI Agent",
+      "category": "Client Services",
+      "sub_use_case": "Client delivery",
+      "summary": "A Jotform AI agent template that collects logo design briefs from clients in a conversation, including design preferences, color schemes and brand values.",
+      "tools": [
+        "Chat app"
+      ],
+      "creator": {
+        "handle": "Jotform",
+        "url": "https://www.jotform.com/"
+      },
+      "scouted_by": null,
+      "source": {
+        "kind": "web",
+        "url": "https://www.jotform.com/agent-templates/logo-design-request-ai-agent"
+      },
+      "official_share_url": null,
+      "found_via": "https://www.jotform.com/agent-templates/logo-design-request-ai-agent",
+      "prompt_included": false,
+      "proof_level": "source_verified",
+      "last_checked": "2026-12-14",
+      "url": "https://moneywithai.net/bots/logo-design-request-ai-agent/",
+      "json_url": "https://moneywithai.net/api/v1/bots/logo-design-request-ai-agent.json",
+      "use_cases": [],
+      "added_at": "2026-12-14T05:00:00.000Z",
+      "featured": {
+        "rank": 757,
+        "score": 36,
+        "money": 0,
+        "profile": 26,
+        "visuals": 10,
+        "difficulty": 0,
+        "override": null,
+        "rules": "https://moneywithai.net/llms.txt"
+      }
+    },
+    {
+      "type": "bot",
+      "slug": "package-tracking-template",
+      "name": "Package Tracking Template",
+      "category": "Customer Support",
+      "sub_use_case": "Chat and messaging support",
+      "summary": "A ChatBot.com template that lets customers check their delivery status in chat whenever they want, answering one of support's most common questions.",
+      "tools": [
+        "Chat app",
+        "Facebook"
+      ],
+      "creator": {
+        "handle": "ChatBot.com",
+        "url": "https://www.chatbot.com/"
+      },
+      "scouted_by": null,
+      "source": {
+        "kind": "web",
+        "url": "https://www.chatbot.com/chatbot-templates/package-tracking-template/"
+      },
+      "official_share_url": null,
+      "found_via": "https://www.chatbot.com/chatbot-templates/package-tracking-template/",
+      "prompt_included": false,
+      "proof_level": "source_verified",
+      "last_checked": "2026-12-14",
+      "url": "https://moneywithai.net/bots/package-tracking-template/",
+      "json_url": "https://moneywithai.net/api/v1/bots/package-tracking-template.json",
+      "use_cases": [],
+      "added_at": "2026-12-14T05:00:00.000Z",
+      "featured": {
+        "rank": 758,
+        "score": 36,
+        "money": 0,
+        "profile": 26,
+        "visuals": 10,
+        "difficulty": 0,
+        "override": null,
+        "rules": "https://moneywithai.net/llms.txt"
+      }
+    },
+    {
+      "type": "bot",
+      "slug": "solar-panels-chatbot-template",
+      "name": "Solar Panels Chatbot Template",
+      "category": "Leads and Sales",
+      "sub_use_case": "Inbound qualification",
+      "summary": "A solar installer chatbot template that qualifies leads by roof, bill and location, shares indicative savings, books property surveys and follows up on quotes.",
+      "tools": [
+        "Chat app",
+        "WhatsApp",
+        "Facebook",
+        "Calendar"
+      ],
+      "creator": {
+        "handle": "BotPenguin",
+        "url": "https://botpenguin.com/"
+      },
+      "scouted_by": null,
+      "source": {
+        "kind": "web",
+        "url": "https://botpenguin.com/chatbot-templates/solar-panels"
+      },
+      "official_share_url": null,
+      "found_via": "https://botpenguin.com/chatbot-templates/solar-panels",
+      "prompt_included": false,
+      "proof_level": "source_verified",
+      "last_checked": "2026-12-14",
+      "url": "https://moneywithai.net/bots/solar-panels-chatbot-template/",
+      "json_url": "https://moneywithai.net/api/v1/bots/solar-panels-chatbot-template.json",
+      "use_cases": [],
+      "added_at": "2026-12-14T05:00:00.000Z",
+      "featured": {
+        "rank": 762,
+        "score": 36,
+        "money": 0,
+        "profile": 26,
+        "visuals": 10,
+        "difficulty": 0,
+        "override": null,
+        "rules": "https://moneywithai.net/llms.txt"
+      }
+    },
+    {
+      "type": "bot",
+      "slug": "tattoo-studio-ai-agent",
+      "name": "Tattoo Studio AI Agent",
+      "category": "Client Services",
+      "sub_use_case": "Client confirmations",
+      "summary": "A Jotform AI agent template that turns tattoo studio paperwork into a conversation: it collects client details, appointment preferences and consent waivers.",
+      "tools": [
+        "Chat app"
+      ],
+      "creator": {
+        "handle": "Jotform",
+        "url": "https://www.jotform.com/"
+      },
+      "scouted_by": null,
+      "source": {
+        "kind": "web",
+        "url": "https://www.jotform.com/agent-templates/tattoo-studio-ai-agent"
+      },
+      "official_share_url": null,
+      "found_via": "https://www.jotform.com/agent-templates/tattoo-studio-ai-agent",
+      "prompt_included": false,
+      "proof_level": "source_verified",
+      "last_checked": "2026-12-14",
+      "url": "https://moneywithai.net/bots/tattoo-studio-ai-agent/",
+      "json_url": "https://moneywithai.net/api/v1/bots/tattoo-studio-ai-agent.json",
+      "use_cases": [],
+      "added_at": "2026-12-14T05:00:00.000Z",
+      "featured": {
+        "rank": 764,
+        "score": 36,
+        "money": 0,
+        "profile": 26,
+        "visuals": 10,
+        "difficulty": 0,
+        "override": null,
+        "rules": "https://moneywithai.net/llms.txt"
+      }
+    },
     {
       "type": "bot",
       "slug": "community-operations-manager",
@@ -20046,7 +20453,7 @@
       "use_cases": [],
       "added_at": "2026-10-25T06:00:00.000Z",
       "featured": {
-        "rank": 745,
+        "rank": 746,
         "score": 36,
         "money": 0,
         "profile": 26,
@@ -21020,7 +21427,7 @@
       "use_cases": [],
       "added_at": "2026-10-25T06:00:00.000Z",
       "featured": {
-        "rank": 746,
+        "rank": 748,
         "score": 36,
         "money": 0,
         "profile": 26,
@@ -21838,7 +22245,7 @@
       "use_cases": [],
       "added_at": "2026-10-25T06:00:00.000Z",
       "featured": {
-        "rank": 758,
+        "rank": 768,
         "score": 34,
         "money": 0,
         "profile": 24,
@@ -22007,7 +22414,7 @@
       "use_cases": [],
       "added_at": "2026-10-25T06:00:00.000Z",
       "featured": {
-        "rank": 760,
+        "rank": 770,
         "score": 30,
         "money": 0,
         "profile": 20,
@@ -22256,7 +22663,7 @@
       "use_cases": [],
       "added_at": "2026-10-25T06:00:00.000Z",
       "featured": {
-        "rank": 761,
+        "rank": 771,
         "score": 30,
         "money": 0,
         "profile": 20,
@@ -22298,7 +22705,7 @@
       "use_cases": [],
       "added_at": "2026-10-25T06:00:00.000Z",
       "featured": {
-        "rank": 747,
+        "rank": 752,
         "score": 36,
         "money": 0,
         "profile": 26,
@@ -22848,7 +23255,7 @@
       "use_cases": [],
       "added_at": "2026-10-25T06:00:00.000Z",
       "featured": {
-        "rank": 748,
+        "rank": 754,
         "score": 36,
         "money": 0,
         "profile": 26,
@@ -22889,7 +23296,7 @@
       "use_cases": [],
       "added_at": "2026-10-25T06:00:00.000Z",
       "featured": {
-        "rank": 749,
+        "rank": 755,
         "score": 36,
         "money": 0,
         "profile": 26,
@@ -22930,7 +23337,7 @@
       "use_cases": [],
       "added_at": "2026-10-25T06:00:00.000Z",
       "featured": {
-        "rank": 750,
+        "rank": 756,
         "score": 36,
         "money": 0,
         "profile": 26,
@@ -23996,7 +24403,7 @@
       "use_cases": [],
       "added_at": "2026-10-25T06:00:00.000Z",
       "featured": {
-        "rank": 762,
+        "rank": 772,
         "score": 30,
         "money": 0,
         "profile": 20,
@@ -24036,7 +24443,7 @@
       "use_cases": [],
       "added_at": "2026-10-25T06:00:00.000Z",
       "featured": {
-        "rank": 759,
+        "rank": 769,
         "score": 34,
         "money": 0,
         "profile": 24,
@@ -24930,7 +25337,7 @@
       "use_cases": [],
       "added_at": "2026-10-25T06:00:00.000Z",
       "featured": {
-        "rank": 751,
+        "rank": 759,
         "score": 36,
         "money": 0,
         "profile": 26,
@@ -25907,7 +26314,7 @@
       "use_cases": [],
       "added_at": "2026-10-25T06:00:00.000Z",
       "featured": {
-        "rank": 752,
+        "rank": 760,
         "score": 36,
         "money": 0,
         "profile": 26,
@@ -25946,7 +26353,7 @@
       "use_cases": [],
       "added_at": "2026-10-25T06:00:00.000Z",
       "featured": {
-        "rank": 763,
+        "rank": 773,
         "score": 30,
         "money": 0,
         "profile": 20,
@@ -26199,7 +26606,7 @@
       "use_cases": [],
       "added_at": "2026-10-25T06:00:00.000Z",
       "featured": {
-        "rank": 753,
+        "rank": 761,
         "score": 36,
         "money": 0,
         "profile": 26,
@@ -27015,7 +27422,7 @@
       "use_cases": [],
       "added_at": "2026-10-25T06:00:00.000Z",
       "featured": {
-        "rank": 764,
+        "rank": 774,
         "score": 30,
         "money": 0,
         "profile": 20,
@@ -27565,7 +27972,7 @@
       "use_cases": [],
       "added_at": "2026-10-25T06:00:00.000Z",
       "featured": {
-        "rank": 754,
+        "rank": 763,
         "score": 36,
         "money": 0,
         "profile": 26,
@@ -27821,7 +28228,7 @@
       "use_cases": [],
       "added_at": "2026-10-25T06:00:00.000Z",
       "featured": {
-        "rank": 755,
+        "rank": 765,
         "score": 36,
         "money": 0,
         "profile": 26,
@@ -28774,7 +29181,7 @@
       "use_cases": [],
       "added_at": "2026-10-25T06:00:00.000Z",
       "featured": {
-        "rank": 756,
+        "rank": 766,
         "score": 36,
         "money": 0,
         "profile": 26,
@@ -29193,7 +29600,7 @@
       "use_cases": [],
       "added_at": "2026-10-25T06:00:00.000Z",
       "featured": {
-        "rank": 757,
+        "rank": 767,
         "score": 36,
         "money": 0,
         "profile": 26,
