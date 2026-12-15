@@ -1,0 +1,39 @@
+{
+  "type": "bot",
+  "slug": "sports-coach-ai-agent",
+  "name": "Sports Coach AI Agent",
+  "category": "Client Services",
+  "sub_use_case": "Client confirmations",
+  "summary": "A Jotform AI agent template for coaches that collects athlete information, training preferences and performance metrics, and helps schedule sessions.",
+  "tools": [
+    "Chat app"
+  ],
+  "creator": {
+    "handle": "Jotform",
+    "url": "https://www.jotform.com/"
+  },
+  "scouted_by": null,
+  "source": {
+    "kind": "web",
+    "url": "https://www.jotform.com/agent-templates/sports-coach-ai-agent"
+  },
+  "official_share_url": null,
+  "found_via": "https://www.jotform.com/agent-templates/sports-coach-ai-agent",
+  "prompt_included": false,
+  "proof_level": "source_verified",
+  "last_checked": "2026-12-15",
+  "url": "https://moneywithai.net/bots/sports-coach-ai-agent/",
+  "json_url": "https://moneywithai.net/api/v1/bots/sports-coach-ai-agent.json",
+  "use_cases": [],
+  "added_at": "2026-12-15T05:00:00.000Z",
+  "featured": {
+    "rank": 769,
+    "score": 36,
+    "money": 0,
+    "profile": 26,
+    "visuals": 10,
+    "difficulty": 0,
+    "override": null,
+    "rules": "https://moneywithai.net/llms.txt"
+  }
+}

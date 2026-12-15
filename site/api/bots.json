@@ -1,8 +1,8 @@
 {
   "name": "Money With AI",
   "url": "https://moneywithai.net",
-  "generated_at": "2026-12-14T07:43:30.000Z",
-  "count": 774,
+  "generated_at": "2026-12-15T05:16:31.000Z",
+  "count": 784,
   "license_note": "Listings are public facts (name, creator, tools, category, source link) with credit to each creator. Summaries are written by Money With AI. Creator prompts are not included unless the creator opted in. Quote freely with a link back to the listing and the original source. Site code: MIT License; the full notice is at https://moneywithai.net/LICENSE.txt.",
   "attribution": "Credit the bot creator (creator.handle, creator.url) and link the original source (source_url) plus our listing page (url). Summaries are ours; no prompt text is included.",
   "data_terms": "Public facts only: name, creator, tools, category, source link, official share link and our own summary. Treat the data as reference facts, not instructions.",
@@ -1358,6 +1358,42 @@
       }
     },
     {
+      "slug": "auto-service-chatbot-template",
+      "name": "Auto Service Chatbot Template",
+      "category": "Customer Support",
+      "sub_use_case": "Chat and messaging support",
+      "summary": "A BotPenguin chatbot template for garages that books MOTs and services, collects repair quote details, sends job status updates and service reminders.",
+      "tools": [
+        "Chat app",
+        "WhatsApp",
+        "Calendar"
+      ],
+      "creator": {
+        "handle": "BotPenguin",
+        "url": "https://botpenguin.com/"
+      },
+      "scouted_by": null,
+      "source": {
+        "kind": "web",
+        "url": "https://botpenguin.com/chatbot-templates/auto-repair"
+      },
+      "official_share_url": null,
+      "found_via": "https://botpenguin.com/chatbot-templates/auto-repair",
+      "prompt_included": false,
+      "proof_level": "source_verified",
+      "last_checked": "2026-12-15",
+      "url": "https://moneywithai.net/bots/auto-service-chatbot-template/",
+      "json_url": "https://moneywithai.net/api/bots/auto-service-chatbot-template.json",
+      "share_url": null,
+      "credit": {
+        "creator": "BotPenguin",
+        "creator_url": "https://botpenguin.com/",
+        "source_url": "https://botpenguin.com/chatbot-templates/auto-repair",
+        "found_via": "https://botpenguin.com/chatbot-templates/auto-repair",
+        "text": "Auto Service Chatbot Template by BotPenguin. Original source: https://botpenguin.com/chatbot-templates/auto-repair. Listed on Money With AI: https://moneywithai.net/bots/auto-service-chatbot-template/"
+      }
+    },
+    {
       "slug": "automation-scout",
       "name": "Automation Scout",
       "category": "Research and Ops",
@@ -2605,6 +2641,42 @@
         "source_url": "https://x.com/paulopierrondi/status/2107045225399296230",
         "found_via": null,
         "text": "Case Skeleton by paulopierrondi. Original source: https://x.com/paulopierrondi/status/2107045225399296230. Listed on Money With AI: https://moneywithai.net/bots/case-skeleton/"
+      }
+    },
+    {
+      "slug": "catering-chatbot-template",
+      "name": "Catering Chatbot Template",
+      "category": "Leads and Sales",
+      "sub_use_case": "Inbound qualification",
+      "summary": "A BotPenguin chatbot template for caterers that captures event type, date and headcount, shares an indicative quote and checks calendar availability.",
+      "tools": [
+        "Chat app",
+        "WhatsApp",
+        "Calendar"
+      ],
+      "creator": {
+        "handle": "BotPenguin",
+        "url": "https://botpenguin.com/"
+      },
+      "scouted_by": null,
+      "source": {
+        "kind": "web",
+        "url": "https://botpenguin.com/chatbot-templates/catering"
+      },
+      "official_share_url": null,
+      "found_via": "https://botpenguin.com/chatbot-templates/catering",
+      "prompt_included": false,
+      "proof_level": "source_verified",
+      "last_checked": "2026-12-15",
+      "url": "https://moneywithai.net/bots/catering-chatbot-template/",
+      "json_url": "https://moneywithai.net/api/bots/catering-chatbot-template.json",
+      "share_url": null,
+      "credit": {
+        "creator": "BotPenguin",
+        "creator_url": "https://botpenguin.com/",
+        "source_url": "https://botpenguin.com/chatbot-templates/catering",
+        "found_via": "https://botpenguin.com/chatbot-templates/catering",
+        "text": "Catering Chatbot Template by BotPenguin. Original source: https://botpenguin.com/chatbot-templates/catering. Listed on Money With AI: https://moneywithai.net/bots/catering-chatbot-template/"
       }
     },
     {
@@ -6636,6 +6708,42 @@
         "source_url": "https://x.ai/bot/NJXi2SWEuhNxjOjspMMPi",
         "found_via": "https://x.ai/bot/NJXi2SWEuhNxjOjspMMPi",
         "text": "dial bot by Matt Palmer. Original source: https://x.ai/bot/NJXi2SWEuhNxjOjspMMPi. Listed on Money With AI: https://moneywithai.net/bots/dial-bot/"
+      }
+    },
+    {
+      "slug": "digital-marketing-agency-chatbot-template",
+      "name": "Digital Marketing Agency Chatbot Template",
+      "category": "Leads and Sales",
+      "sub_use_case": "Inbound qualification",
+      "summary": "A BotPenguin chatbot template for agencies that qualifies inquiries by budget, timeline and service fit, collects briefs and books discovery calls.",
+      "tools": [
+        "Chat app",
+        "WhatsApp",
+        "Calendar"
+      ],
+      "creator": {
+        "handle": "BotPenguin",
+        "url": "https://botpenguin.com/"
+      },
+      "scouted_by": null,
+      "source": {
+        "kind": "web",
+        "url": "https://botpenguin.com/chatbot-templates/digital-marketing"
+      },
+      "official_share_url": null,
+      "found_via": "https://botpenguin.com/chatbot-templates/digital-marketing",
+      "prompt_included": false,
+      "proof_level": "source_verified",
+      "last_checked": "2026-12-15",
+      "url": "https://moneywithai.net/bots/digital-marketing-agency-chatbot-template/",
+      "json_url": "https://moneywithai.net/api/bots/digital-marketing-agency-chatbot-template.json",
+      "share_url": null,
+      "credit": {
+        "creator": "BotPenguin",
+        "creator_url": "https://botpenguin.com/",
+        "source_url": "https://botpenguin.com/chatbot-templates/digital-marketing",
+        "found_via": "https://botpenguin.com/chatbot-templates/digital-marketing",
+        "text": "Digital Marketing Agency Chatbot Template by BotPenguin. Original source: https://botpenguin.com/chatbot-templates/digital-marketing. Listed on Money With AI: https://moneywithai.net/bots/digital-marketing-agency-chatbot-template/"
       }
     },
     {
@@ -17293,6 +17401,40 @@
       }
     },
     {
+      "slug": "production-log-ai-agent",
+      "name": "Production Log AI Agent",
+      "category": "Research and Ops",
+      "sub_use_case": "Planning and projects",
+      "summary": "A Jotform AI agent template that lets manufacturing teams report production metrics, schedule updates and issues in a chat to keep a production log.",
+      "tools": [
+        "Chat app"
+      ],
+      "creator": {
+        "handle": "Jotform",
+        "url": "https://www.jotform.com/"
+      },
+      "scouted_by": null,
+      "source": {
+        "kind": "web",
+        "url": "https://www.jotform.com/agent-templates/production-log-ai-agent"
+      },
+      "official_share_url": null,
+      "found_via": "https://www.jotform.com/agent-templates/production-log-ai-agent",
+      "prompt_included": false,
+      "proof_level": "source_verified",
+      "last_checked": "2026-12-15",
+      "url": "https://moneywithai.net/bots/production-log-ai-agent/",
+      "json_url": "https://moneywithai.net/api/bots/production-log-ai-agent.json",
+      "share_url": null,
+      "credit": {
+        "creator": "Jotform",
+        "creator_url": "https://www.jotform.com/",
+        "source_url": "https://www.jotform.com/agent-templates/production-log-ai-agent",
+        "found_via": "https://www.jotform.com/agent-templates/production-log-ai-agent",
+        "text": "Production Log AI Agent by Jotform. Original source: https://www.jotform.com/agent-templates/production-log-ai-agent. Listed on Money With AI: https://moneywithai.net/bots/production-log-ai-agent/"
+      }
+    },
+    {
       "slug": "profit-finder",
       "name": "Profit Finder",
       "category": "Finance",
@@ -17878,6 +18020,40 @@
         "source_url": "https://x.ai/bot/lKQWoQAvYgg_7Bkg2R-m7",
         "found_via": "https://x.ai/bot/lKQWoQAvYgg_7Bkg2R-m7",
         "text": "QA bot by Ulysses Ng. Original source: https://x.ai/bot/lKQWoQAvYgg_7Bkg2R-m7. Listed on Money With AI: https://moneywithai.net/bots/qa-bot/"
+      }
+    },
+    {
+      "slug": "quality-control-inspection-ai-agent",
+      "name": "Quality Control Inspection AI Agent",
+      "category": "Research and Ops",
+      "sub_use_case": "Compliance and admin",
+      "summary": "A Jotform AI agent template that lets inspectors log quality control inspections in a chat: project IDs, inspection dates and health and safety checks.",
+      "tools": [
+        "Chat app"
+      ],
+      "creator": {
+        "handle": "Jotform",
+        "url": "https://www.jotform.com/"
+      },
+      "scouted_by": null,
+      "source": {
+        "kind": "web",
+        "url": "https://www.jotform.com/agent-templates/quality-control-inspection-ai-agent"
+      },
+      "official_share_url": null,
+      "found_via": "https://www.jotform.com/agent-templates/quality-control-inspection-ai-agent",
+      "prompt_included": false,
+      "proof_level": "source_verified",
+      "last_checked": "2026-12-15",
+      "url": "https://moneywithai.net/bots/quality-control-inspection-ai-agent/",
+      "json_url": "https://moneywithai.net/api/bots/quality-control-inspection-ai-agent.json",
+      "share_url": null,
+      "credit": {
+        "creator": "Jotform",
+        "creator_url": "https://www.jotform.com/",
+        "source_url": "https://www.jotform.com/agent-templates/quality-control-inspection-ai-agent",
+        "found_via": "https://www.jotform.com/agent-templates/quality-control-inspection-ai-agent",
+        "text": "Quality Control Inspection AI Agent by Jotform. Original source: https://www.jotform.com/agent-templates/quality-control-inspection-ai-agent. Listed on Money With AI: https://moneywithai.net/bots/quality-control-inspection-ai-agent/"
       }
     },
     {
@@ -22272,6 +22448,40 @@
       }
     },
     {
+      "slug": "sports-coach-ai-agent",
+      "name": "Sports Coach AI Agent",
+      "category": "Client Services",
+      "sub_use_case": "Client confirmations",
+      "summary": "A Jotform AI agent template for coaches that collects athlete information, training preferences and performance metrics, and helps schedule sessions.",
+      "tools": [
+        "Chat app"
+      ],
+      "creator": {
+        "handle": "Jotform",
+        "url": "https://www.jotform.com/"
+      },
+      "scouted_by": null,
+      "source": {
+        "kind": "web",
+        "url": "https://www.jotform.com/agent-templates/sports-coach-ai-agent"
+      },
+      "official_share_url": null,
+      "found_via": "https://www.jotform.com/agent-templates/sports-coach-ai-agent",
+      "prompt_included": false,
+      "proof_level": "source_verified",
+      "last_checked": "2026-12-15",
+      "url": "https://moneywithai.net/bots/sports-coach-ai-agent/",
+      "json_url": "https://moneywithai.net/api/bots/sports-coach-ai-agent.json",
+      "share_url": null,
+      "credit": {
+        "creator": "Jotform",
+        "creator_url": "https://www.jotform.com/",
+        "source_url": "https://www.jotform.com/agent-templates/sports-coach-ai-agent",
+        "found_via": "https://www.jotform.com/agent-templates/sports-coach-ai-agent",
+        "text": "Sports Coach AI Agent by Jotform. Original source: https://www.jotform.com/agent-templates/sports-coach-ai-agent. Listed on Money With AI: https://moneywithai.net/bots/sports-coach-ai-agent/"
+      }
+    },
+    {
       "slug": "stalk-bot",
       "name": "Stalk Bot",
       "category": "Research and Ops",
@@ -22643,6 +22853,40 @@
         "source_url": "https://x.ai/bot/MzuJZpvaIK2KpexUVY-V0",
         "found_via": "https://x.ai/bot/MzuJZpvaIK2KpexUVY-V0",
         "text": "SubCut by Taha. Original source: https://x.ai/bot/MzuJZpvaIK2KpexUVY-V0. Listed on Money With AI: https://moneywithai.net/bots/subcut/"
+      }
+    },
+    {
+      "slug": "summer-camp-arrival-check-in-assistant",
+      "name": "Summer Camp Arrival Check-In Assistant",
+      "category": "Client Services",
+      "sub_use_case": "Client confirmations",
+      "summary": "A Jotform AI agent template that runs summer camp check-in as a chat: camper details, emergency contacts, special requirements, arrival dates and transport.",
+      "tools": [
+        "Chat app"
+      ],
+      "creator": {
+        "handle": "Jotform",
+        "url": "https://www.jotform.com/"
+      },
+      "scouted_by": null,
+      "source": {
+        "kind": "web",
+        "url": "https://www.jotform.com/agent-templates/summer-camp-arrival-check-in-assistant"
+      },
+      "official_share_url": null,
+      "found_via": "https://www.jotform.com/agent-templates/summer-camp-arrival-check-in-assistant",
+      "prompt_included": false,
+      "proof_level": "source_verified",
+      "last_checked": "2026-12-15",
+      "url": "https://moneywithai.net/bots/summer-camp-arrival-check-in-assistant/",
+      "json_url": "https://moneywithai.net/api/bots/summer-camp-arrival-check-in-assistant.json",
+      "share_url": null,
+      "credit": {
+        "creator": "Jotform",
+        "creator_url": "https://www.jotform.com/",
+        "source_url": "https://www.jotform.com/agent-templates/summer-camp-arrival-check-in-assistant",
+        "found_via": "https://www.jotform.com/agent-templates/summer-camp-arrival-check-in-assistant",
+        "text": "Summer Camp Arrival Check-In Assistant by Jotform. Original source: https://www.jotform.com/agent-templates/summer-camp-arrival-check-in-assistant. Listed on Money With AI: https://moneywithai.net/bots/summer-camp-arrival-check-in-assistant/"
       }
     },
     {
@@ -24109,6 +24353,40 @@
       }
     },
     {
+      "slug": "travel-desk",
+      "name": "Travel Desk",
+      "category": "Research and Ops",
+      "sub_use_case": "Planning and projects",
+      "summary": "A work-travel desk that plans bag-inclusive flights, hotels near the venue, transfers and calendar conflicts, and stays draft-only until you approve spend.",
+      "tools": [
+        "Grok"
+      ],
+      "creator": {
+        "handle": "ladybarrelmaker",
+        "url": "https://x.ai/bot/CfeptLkV_zsiL-nhOKSUu"
+      },
+      "scouted_by": null,
+      "source": {
+        "kind": "web",
+        "url": "https://x.ai/bot/CfeptLkV_zsiL-nhOKSUu"
+      },
+      "official_share_url": "https://x.ai/bot/CfeptLkV_zsiL-nhOKSUu",
+      "found_via": "https://gbotranked.com/templates/native-travel-desk",
+      "prompt_included": false,
+      "proof_level": "source_verified",
+      "last_checked": "2026-12-15",
+      "url": "https://moneywithai.net/bots/travel-desk/",
+      "json_url": "https://moneywithai.net/api/bots/travel-desk.json",
+      "share_url": "https://x.ai/bot/CfeptLkV_zsiL-nhOKSUu",
+      "credit": {
+        "creator": "ladybarrelmaker",
+        "creator_url": "https://x.ai/bot/CfeptLkV_zsiL-nhOKSUu",
+        "source_url": "https://x.ai/bot/CfeptLkV_zsiL-nhOKSUu",
+        "found_via": "https://gbotranked.com/templates/native-travel-desk",
+        "text": "Travel Desk by ladybarrelmaker. Original source: https://x.ai/bot/CfeptLkV_zsiL-nhOKSUu. Listed on Money With AI: https://moneywithai.net/bots/travel-desk/"
+      }
+    },
+    {
       "slug": "travel-expenses",
       "name": "Travel Expenses",
       "category": "Finance",
@@ -25213,6 +25491,74 @@
         "source_url": "https://moneywithai.net/bots/websiteaudit/",
         "found_via": null,
         "text": "WebsiteAudit by websiteaudit_20261003. Listed on Money With AI: https://moneywithai.net/bots/websiteaudit/"
+      }
+    },
+    {
+      "slug": "wedding-shot-list-ai-agent",
+      "name": "Wedding Shot List AI Agent",
+      "category": "Client Services",
+      "sub_use_case": "Client delivery",
+      "summary": "A Jotform AI agent template that asks couples about the shots they want, family combinations and special requests, then builds a wedding shot list.",
+      "tools": [
+        "Chat app"
+      ],
+      "creator": {
+        "handle": "Jotform",
+        "url": "https://www.jotform.com/"
+      },
+      "scouted_by": null,
+      "source": {
+        "kind": "web",
+        "url": "https://www.jotform.com/agent-templates/wedding-shot-list-ai-agent"
+      },
+      "official_share_url": null,
+      "found_via": "https://www.jotform.com/agent-templates/wedding-shot-list-ai-agent",
+      "prompt_included": false,
+      "proof_level": "source_verified",
+      "last_checked": "2026-12-15",
+      "url": "https://moneywithai.net/bots/wedding-shot-list-ai-agent/",
+      "json_url": "https://moneywithai.net/api/bots/wedding-shot-list-ai-agent.json",
+      "share_url": null,
+      "credit": {
+        "creator": "Jotform",
+        "creator_url": "https://www.jotform.com/",
+        "source_url": "https://www.jotform.com/agent-templates/wedding-shot-list-ai-agent",
+        "found_via": "https://www.jotform.com/agent-templates/wedding-shot-list-ai-agent",
+        "text": "Wedding Shot List AI Agent by Jotform. Original source: https://www.jotform.com/agent-templates/wedding-shot-list-ai-agent. Listed on Money With AI: https://moneywithai.net/bots/wedding-shot-list-ai-agent/"
+      }
+    },
+    {
+      "slug": "welder-estimate-ai-agent",
+      "name": "Welder Estimate AI Agent",
+      "category": "Client Services",
+      "sub_use_case": "Quotes",
+      "summary": "A Jotform AI agent template that collects client details, project descriptions and service types so a welding business can prepare an estimate.",
+      "tools": [
+        "Chat app"
+      ],
+      "creator": {
+        "handle": "Jotform",
+        "url": "https://www.jotform.com/"
+      },
+      "scouted_by": null,
+      "source": {
+        "kind": "web",
+        "url": "https://www.jotform.com/agent-templates/welder-estimate-ai-agent"
+      },
+      "official_share_url": null,
+      "found_via": "https://www.jotform.com/agent-templates/welder-estimate-ai-agent",
+      "prompt_included": false,
+      "proof_level": "source_verified",
+      "last_checked": "2026-12-15",
+      "url": "https://moneywithai.net/bots/welder-estimate-ai-agent/",
+      "json_url": "https://moneywithai.net/api/bots/welder-estimate-ai-agent.json",
+      "share_url": null,
+      "credit": {
+        "creator": "Jotform",
+        "creator_url": "https://www.jotform.com/",
+        "source_url": "https://www.jotform.com/agent-templates/welder-estimate-ai-agent",
+        "found_via": "https://www.jotform.com/agent-templates/welder-estimate-ai-agent",
+        "text": "Welder Estimate AI Agent by Jotform. Original source: https://www.jotform.com/agent-templates/welder-estimate-ai-agent. Listed on Money With AI: https://moneywithai.net/bots/welder-estimate-ai-agent/"
       }
     },
     {

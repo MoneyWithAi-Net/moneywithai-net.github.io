@@ -1,0 +1,39 @@
+{
+  "type": "bot",
+  "slug": "travel-desk",
+  "name": "Travel Desk",
+  "category": "Research and Ops",
+  "sub_use_case": "Planning and projects",
+  "summary": "A work-travel desk that plans bag-inclusive flights, hotels near the venue, transfers and calendar conflicts, and stays draft-only until you approve spend.",
+  "tools": [
+    "Grok"
+  ],
+  "creator": {
+    "handle": "ladybarrelmaker",
+    "url": "https://x.ai/bot/CfeptLkV_zsiL-nhOKSUu"
+  },
+  "scouted_by": null,
+  "source": {
+    "kind": "web",
+    "url": "https://x.ai/bot/CfeptLkV_zsiL-nhOKSUu"
+  },
+  "official_share_url": "https://x.ai/bot/CfeptLkV_zsiL-nhOKSUu",
+  "found_via": "https://gbotranked.com/templates/native-travel-desk",
+  "prompt_included": false,
+  "proof_level": "source_verified",
+  "last_checked": "2026-12-15",
+  "url": "https://moneywithai.net/bots/travel-desk/",
+  "json_url": "https://moneywithai.net/api/v1/bots/travel-desk.json",
+  "use_cases": [],
+  "added_at": "2026-12-15T05:00:00.000Z",
+  "featured": {
+    "rank": 712,
+    "score": 40,
+    "money": 0,
+    "profile": 30,
+    "visuals": 10,
+    "difficulty": 0,
+    "override": null,
+    "rules": "https://moneywithai.net/llms.txt"
+  }
+}

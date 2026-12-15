@@ -1,0 +1,29 @@
+{
+  "license_note": "Listings are public facts (name, creator, tools, category, source link) with credit to each creator. Summaries are written by Money With AI. Creator prompts are not included unless the creator opted in. Quote freely with a link back to the listing and the original source. Site code: MIT License; the full notice is at https://moneywithai.net/LICENSE.txt.",
+  "bot": {
+    "slug": "travel-desk",
+    "name": "Travel Desk",
+    "category": "Research and Ops",
+    "sub_use_case": "Planning and projects",
+    "summary": "A work-travel desk that plans bag-inclusive flights, hotels near the venue, transfers and calendar conflicts, and stays draft-only until you approve spend.",
+    "tools": [
+      "Grok"
+    ],
+    "creator": {
+      "handle": "ladybarrelmaker",
+      "url": "https://x.ai/bot/CfeptLkV_zsiL-nhOKSUu"
+    },
+    "scouted_by": null,
+    "source": {
+      "kind": "web",
+      "url": "https://x.ai/bot/CfeptLkV_zsiL-nhOKSUu"
+    },
+    "official_share_url": "https://x.ai/bot/CfeptLkV_zsiL-nhOKSUu",
+    "found_via": "https://gbotranked.com/templates/native-travel-desk",
+    "prompt_included": false,
+    "proof_level": "source_verified",
+    "last_checked": "2026-12-15",
+    "url": "https://moneywithai.net/bots/travel-desk/",
+    "json_url": "https://moneywithai.net/api/bots/travel-desk.json"
+  }
+}

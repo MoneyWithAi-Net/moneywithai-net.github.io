@@ -1,0 +1,39 @@
+{
+  "type": "bot",
+  "slug": "summer-camp-arrival-check-in-assistant",
+  "name": "Summer Camp Arrival Check-In Assistant",
+  "category": "Client Services",
+  "sub_use_case": "Client confirmations",
+  "summary": "A Jotform AI agent template that runs summer camp check-in as a chat: camper details, emergency contacts, special requirements, arrival dates and transport.",
+  "tools": [
+    "Chat app"
+  ],
+  "creator": {
+    "handle": "Jotform",
+    "url": "https://www.jotform.com/"
+  },
+  "scouted_by": null,
+  "source": {
+    "kind": "web",
+    "url": "https://www.jotform.com/agent-templates/summer-camp-arrival-check-in-assistant"
+  },
+  "official_share_url": null,
+  "found_via": "https://www.jotform.com/agent-templates/summer-camp-arrival-check-in-assistant",
+  "prompt_included": false,
+  "proof_level": "source_verified",
+  "last_checked": "2026-12-15",
+  "url": "https://moneywithai.net/bots/summer-camp-arrival-check-in-assistant/",
+  "json_url": "https://moneywithai.net/api/v1/bots/summer-camp-arrival-check-in-assistant.json",
+  "use_cases": [],
+  "added_at": "2026-12-15T05:00:00.000Z",
+  "featured": {
+    "rank": 770,
+    "score": 36,
+    "money": 0,
+    "profile": 26,
+    "visuals": 10,
+    "difficulty": 0,
+    "override": null,
+    "rules": "https://moneywithai.net/llms.txt"
+  }
+}

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T07:43:30.000Z",
+  "generated_at": "2026-12-15T05:16:31.000Z",
   "api_version": "v1",
   "schema_revision": 2,
   "status_url": "https://moneywithai.net/api/v1/status.json",
@@ -8,7 +8,7 @@
     {
       "slug": "leads-and-sales",
       "label": "Leads and Sales",
-      "bots": 136,
+      "bots": 138,
       "use_cases": 49,
       "sub_use_cases": [
         {
@@ -39,7 +39,7 @@
         {
           "slug": "inbound-qualification",
           "label": "Inbound qualification",
-          "bots": 7
+          "bots": 9
         },
         {
           "slug": "speed-to-lead-and-quotes",
@@ -200,23 +200,23 @@
     {
       "slug": "client-services",
       "label": "Client Services",
-      "bots": 49,
+      "bots": 53,
       "use_cases": 32,
       "sub_use_cases": [
         {
           "slug": "client-confirmations",
           "label": "Client confirmations",
-          "bots": 5
+          "bots": 7
         },
         {
           "slug": "quotes",
           "label": "Quotes",
-          "bots": 10
+          "bots": 11
         },
         {
           "slug": "client-delivery",
           "label": "Client delivery",
-          "bots": 23
+          "bots": 24
         },
         {
           "slug": "grant-packs",
@@ -278,7 +278,7 @@
     {
       "slug": "customer-support",
       "label": "Customer Support",
-      "bots": 56,
+      "bots": 57,
       "use_cases": 20,
       "sub_use_cases": [
         {
@@ -314,7 +314,7 @@
         {
           "slug": "chat-and-messaging-support",
           "label": "Chat and messaging support",
-          "bots": 11
+          "bots": 12
         }
       ],
       "url": "https://moneywithai.net/?category=customer-support"
@@ -322,7 +322,7 @@
     {
       "slug": "research-and-ops",
       "label": "Research and Ops",
-      "bots": 249,
+      "bots": 252,
       "use_cases": 58,
       "sub_use_cases": [
         {
@@ -373,7 +373,7 @@
         {
           "slug": "planning-and-projects",
           "label": "Planning and projects",
-          "bots": 43
+          "bots": 45
         },
         {
           "slug": "product-and-engineering",
@@ -383,7 +383,7 @@
         {
           "slug": "compliance-and-admin",
           "label": "Compliance and admin",
-          "bots": 20
+          "bots": 21
         },
         {
           "slug": "real-estate-analysis",

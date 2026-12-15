@@ -1,0 +1,41 @@
+{
+  "type": "bot",
+  "slug": "auto-service-chatbot-template",
+  "name": "Auto Service Chatbot Template",
+  "category": "Customer Support",
+  "sub_use_case": "Chat and messaging support",
+  "summary": "A BotPenguin chatbot template for garages that books MOTs and services, collects repair quote details, sends job status updates and service reminders.",
+  "tools": [
+    "Chat app",
+    "WhatsApp",
+    "Calendar"
+  ],
+  "creator": {
+    "handle": "BotPenguin",
+    "url": "https://botpenguin.com/"
+  },
+  "scouted_by": null,
+  "source": {
+    "kind": "web",
+    "url": "https://botpenguin.com/chatbot-templates/auto-repair"
+  },
+  "official_share_url": null,
+  "found_via": "https://botpenguin.com/chatbot-templates/auto-repair",
+  "prompt_included": false,
+  "proof_level": "source_verified",
+  "last_checked": "2026-12-15",
+  "url": "https://moneywithai.net/bots/auto-service-chatbot-template/",
+  "json_url": "https://moneywithai.net/api/v1/bots/auto-service-chatbot-template.json",
+  "use_cases": [],
+  "added_at": "2026-12-15T05:00:00.000Z",
+  "featured": {
+    "rank": 744,
+    "score": 36,
+    "money": 0,
+    "profile": 26,
+    "visuals": 10,
+    "difficulty": 0,
+    "override": null,
+    "rules": "https://moneywithai.net/llms.txt"
+  }
+}
