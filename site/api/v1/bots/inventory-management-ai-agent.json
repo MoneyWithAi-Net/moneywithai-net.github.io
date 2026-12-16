@@ -1,0 +1,39 @@
+{
+  "type": "bot",
+  "slug": "inventory-management-ai-agent",
+  "name": "Inventory Management AI Agent",
+  "category": "E-Commerce",
+  "sub_use_case": "Store operations",
+  "summary": "A Jotform AI agent template that collects inventory data in a conversation to help a business track stock levels and avoid shortages or overstock.",
+  "tools": [
+    "Chat app"
+  ],
+  "creator": {
+    "handle": "Jotform",
+    "url": "https://www.jotform.com/"
+  },
+  "scouted_by": null,
+  "source": {
+    "kind": "web",
+    "url": "https://www.jotform.com/agent-templates/inventory-management-ai-agent"
+  },
+  "official_share_url": null,
+  "found_via": "https://www.jotform.com/agent-templates/inventory-management-ai-agent",
+  "prompt_included": false,
+  "proof_level": "source_verified",
+  "last_checked": "2026-12-16",
+  "url": "https://moneywithai.net/bots/inventory-management-ai-agent/",
+  "json_url": "https://moneywithai.net/api/v1/bots/inventory-management-ai-agent.json",
+  "use_cases": [],
+  "added_at": "2026-12-16T05:00:00.000Z",
+  "featured": {
+    "rank": 761,
+    "score": 36,
+    "money": 0,
+    "profile": 26,
+    "visuals": 10,
+    "difficulty": 0,
+    "override": null,
+    "rules": "https://moneywithai.net/llms.txt"
+  }
+}

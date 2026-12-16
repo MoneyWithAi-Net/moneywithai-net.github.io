@@ -1,0 +1,39 @@
+{
+  "type": "bot",
+  "slug": "machine-guarding-checklist-ai-agent",
+  "name": "Machine Guarding Checklist AI Agent",
+  "category": "Research and Ops",
+  "sub_use_case": "Compliance and admin",
+  "summary": "A Jotform AI agent template that walks staff through a machine guarding checklist, recording guard condition, operator training and post-operation practices.",
+  "tools": [
+    "Chat app"
+  ],
+  "creator": {
+    "handle": "Jotform",
+    "url": "https://www.jotform.com/"
+  },
+  "scouted_by": null,
+  "source": {
+    "kind": "web",
+    "url": "https://www.jotform.com/agent-templates/machine-guarding-checklist-ai-agent"
+  },
+  "official_share_url": null,
+  "found_via": "https://www.jotform.com/agent-templates/machine-guarding-checklist-ai-agent",
+  "prompt_included": false,
+  "proof_level": "source_verified",
+  "last_checked": "2026-12-16",
+  "url": "https://moneywithai.net/bots/machine-guarding-checklist-ai-agent/",
+  "json_url": "https://moneywithai.net/api/v1/bots/machine-guarding-checklist-ai-agent.json",
+  "use_cases": [],
+  "added_at": "2026-12-16T05:00:00.000Z",
+  "featured": {
+    "rank": 766,
+    "score": 36,
+    "money": 0,
+    "profile": 26,
+    "visuals": 10,
+    "difficulty": 0,
+    "override": null,
+    "rules": "https://moneywithai.net/llms.txt"
+  }
+}

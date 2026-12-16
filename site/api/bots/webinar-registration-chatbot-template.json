@@ -1,0 +1,30 @@
+{
+  "license_note": "Listings are public facts (name, creator, tools, category, source link) with credit to each creator. Summaries are written by Money With AI. Creator prompts are not included unless the creator opted in. Quote freely with a link back to the listing and the original source. Site code: MIT License; the full notice is at https://moneywithai.net/LICENSE.txt.",
+  "bot": {
+    "slug": "webinar-registration-chatbot-template",
+    "name": "Webinar Registration Chatbot Template",
+    "category": "Client Services",
+    "sub_use_case": "Client confirmations",
+    "summary": "A BotPenguin chatbot template that registers webinar attendees, answers session questions, sends reminders and recordings, and follows up after the event.",
+    "tools": [
+      "Chat app",
+      "WhatsApp"
+    ],
+    "creator": {
+      "handle": "BotPenguin",
+      "url": "https://botpenguin.com/"
+    },
+    "scouted_by": null,
+    "source": {
+      "kind": "web",
+      "url": "https://botpenguin.com/chatbot-templates/webinar"
+    },
+    "official_share_url": null,
+    "found_via": "https://botpenguin.com/chatbot-templates/webinar",
+    "prompt_included": false,
+    "proof_level": "source_verified",
+    "last_checked": "2026-12-16",
+    "url": "https://moneywithai.net/bots/webinar-registration-chatbot-template/",
+    "json_url": "https://moneywithai.net/api/bots/webinar-registration-chatbot-template.json"
+  }
+}

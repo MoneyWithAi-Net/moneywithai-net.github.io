@@ -1,0 +1,39 @@
+{
+  "type": "bot",
+  "slug": "camp-staff-application-ai-agent",
+  "name": "Camp Staff Application AI Agent",
+  "category": "Research and Ops",
+  "sub_use_case": "Hiring",
+  "summary": "A Jotform AI agent template that takes camp staff applications in a conversation, collecting personal details, qualifications and availability.",
+  "tools": [
+    "Chat app"
+  ],
+  "creator": {
+    "handle": "Jotform",
+    "url": "https://www.jotform.com/"
+  },
+  "scouted_by": null,
+  "source": {
+    "kind": "web",
+    "url": "https://www.jotform.com/agent-templates/camp-staff-application-ai-agent"
+  },
+  "official_share_url": null,
+  "found_via": "https://www.jotform.com/agent-templates/camp-staff-application-ai-agent",
+  "prompt_included": false,
+  "proof_level": "source_verified",
+  "last_checked": "2026-12-16",
+  "url": "https://moneywithai.net/bots/camp-staff-application-ai-agent/",
+  "json_url": "https://moneywithai.net/api/v1/bots/camp-staff-application-ai-agent.json",
+  "use_cases": [],
+  "added_at": "2026-12-16T05:00:00.000Z",
+  "featured": {
+    "rank": 746,
+    "score": 36,
+    "money": 0,
+    "profile": 26,
+    "visuals": 10,
+    "difficulty": 0,
+    "override": null,
+    "rules": "https://moneywithai.net/llms.txt"
+  }
+}

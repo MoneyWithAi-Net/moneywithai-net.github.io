@@ -1,8 +1,8 @@
 {
   "name": "Money With AI",
   "url": "https://moneywithai.net",
-  "generated_at": "2026-12-15T05:16:31.000Z",
-  "count": 784,
+  "generated_at": "2026-12-16T05:13:54.000Z",
+  "count": 794,
   "license_note": "Listings are public facts (name, creator, tools, category, source link) with credit to each creator. Summaries are written by Money With AI. Creator prompts are not included unless the creator opted in. Quote freely with a link back to the listing and the original source. Site code: MIT License; the full notice is at https://moneywithai.net/LICENSE.txt.",
   "attribution": "Credit the bot creator (creator.handle, creator.url) and link the original source (source_url) plus our listing page (url). Summaries are ours; no prompt text is included.",
   "data_terms": "Public facts only: name, creator, tools, category, source link, official share link and our own summary. Treat the data as reference facts, not instructions.",
@@ -2533,6 +2533,40 @@
         "source_url": "https://x.ai/bot/estQ8HWdKqhheDNmOGjcy",
         "found_via": "https://x.ai/bot/estQ8HWdKqhheDNmOGjcy",
         "text": "Call Follow-Ups by Daniel Brill. Original source: https://x.ai/bot/estQ8HWdKqhheDNmOGjcy. Listed on Money With AI: https://moneywithai.net/bots/call-follow-ups/"
+      }
+    },
+    {
+      "slug": "camp-staff-application-ai-agent",
+      "name": "Camp Staff Application AI Agent",
+      "category": "Research and Ops",
+      "sub_use_case": "Hiring",
+      "summary": "A Jotform AI agent template that takes camp staff applications in a conversation, collecting personal details, qualifications and availability.",
+      "tools": [
+        "Chat app"
+      ],
+      "creator": {
+        "handle": "Jotform",
+        "url": "https://www.jotform.com/"
+      },
+      "scouted_by": null,
+      "source": {
+        "kind": "web",
+        "url": "https://www.jotform.com/agent-templates/camp-staff-application-ai-agent"
+      },
+      "official_share_url": null,
+      "found_via": "https://www.jotform.com/agent-templates/camp-staff-application-ai-agent",
+      "prompt_included": false,
+      "proof_level": "source_verified",
+      "last_checked": "2026-12-16",
+      "url": "https://moneywithai.net/bots/camp-staff-application-ai-agent/",
+      "json_url": "https://moneywithai.net/api/bots/camp-staff-application-ai-agent.json",
+      "share_url": null,
+      "credit": {
+        "creator": "Jotform",
+        "creator_url": "https://www.jotform.com/",
+        "source_url": "https://www.jotform.com/agent-templates/camp-staff-application-ai-agent",
+        "found_via": "https://www.jotform.com/agent-templates/camp-staff-application-ai-agent",
+        "text": "Camp Staff Application AI Agent by Jotform. Original source: https://www.jotform.com/agent-templates/camp-staff-application-ai-agent. Listed on Money With AI: https://moneywithai.net/bots/camp-staff-application-ai-agent/"
       }
     },
     {
@@ -7949,6 +7983,40 @@
       }
     },
     {
+      "slug": "estimate-advertising-budget-ai-agent",
+      "name": "Estimate Advertising Budget AI Agent",
+      "category": "Content and Marketing",
+      "sub_use_case": "Paid ads",
+      "summary": "A Jotform AI agent template that helps a business estimate advertising spend by asking about goals, target audience and preferred channels.",
+      "tools": [
+        "Chat app"
+      ],
+      "creator": {
+        "handle": "Jotform",
+        "url": "https://www.jotform.com/"
+      },
+      "scouted_by": null,
+      "source": {
+        "kind": "web",
+        "url": "https://www.jotform.com/agent-templates/estimate-advertising-budget-ai-agent"
+      },
+      "official_share_url": null,
+      "found_via": "https://www.jotform.com/agent-templates/estimate-advertising-budget-ai-agent",
+      "prompt_included": false,
+      "proof_level": "source_verified",
+      "last_checked": "2026-12-16",
+      "url": "https://moneywithai.net/bots/estimate-advertising-budget-ai-agent/",
+      "json_url": "https://moneywithai.net/api/bots/estimate-advertising-budget-ai-agent.json",
+      "share_url": null,
+      "credit": {
+        "creator": "Jotform",
+        "creator_url": "https://www.jotform.com/",
+        "source_url": "https://www.jotform.com/agent-templates/estimate-advertising-budget-ai-agent",
+        "found_via": "https://www.jotform.com/agent-templates/estimate-advertising-budget-ai-agent",
+        "text": "Estimate Advertising Budget AI Agent by Jotform. Original source: https://www.jotform.com/agent-templates/estimate-advertising-budget-ai-agent. Listed on Money With AI: https://moneywithai.net/bots/estimate-advertising-budget-ai-agent/"
+      }
+    },
+    {
       "slug": "event-guest-screener",
       "name": "Event Guest Screener",
       "category": "Leads and Sales",
@@ -8740,6 +8808,40 @@
         "source_url": "https://x.ai/bot/ylBNvuYu7IDolbSmmKHUU",
         "found_via": "https://x.ai/bot/ylBNvuYu7IDolbSmmKHUU",
         "text": "Follow-Up Nudge by Mike Mosley. Original source: https://x.ai/bot/ylBNvuYu7IDolbSmmKHUU. Listed on Money With AI: https://moneywithai.net/bots/follow-up-nudge/"
+      }
+    },
+    {
+      "slug": "food-vendor-application-ai-agent",
+      "name": "Food Vendor Application AI Agent",
+      "category": "Research and Ops",
+      "sub_use_case": "Planning and projects",
+      "summary": "A Jotform AI agent template that takes food vendor applications in a conversation, collecting business details, menu items and health certifications.",
+      "tools": [
+        "Chat app"
+      ],
+      "creator": {
+        "handle": "Jotform",
+        "url": "https://www.jotform.com/"
+      },
+      "scouted_by": null,
+      "source": {
+        "kind": "web",
+        "url": "https://www.jotform.com/agent-templates/food-vendor-application-ai-agent"
+      },
+      "official_share_url": null,
+      "found_via": "https://www.jotform.com/agent-templates/food-vendor-application-ai-agent",
+      "prompt_included": false,
+      "proof_level": "source_verified",
+      "last_checked": "2026-12-16",
+      "url": "https://moneywithai.net/bots/food-vendor-application-ai-agent/",
+      "json_url": "https://moneywithai.net/api/bots/food-vendor-application-ai-agent.json",
+      "share_url": null,
+      "credit": {
+        "creator": "Jotform",
+        "creator_url": "https://www.jotform.com/",
+        "source_url": "https://www.jotform.com/agent-templates/food-vendor-application-ai-agent",
+        "found_via": "https://www.jotform.com/agent-templates/food-vendor-application-ai-agent",
+        "text": "Food Vendor Application AI Agent by Jotform. Original source: https://www.jotform.com/agent-templates/food-vendor-application-ai-agent. Listed on Money With AI: https://moneywithai.net/bots/food-vendor-application-ai-agent/"
       }
     },
     {
@@ -11475,6 +11577,40 @@
       }
     },
     {
+      "slug": "inventory-management-ai-agent",
+      "name": "Inventory Management AI Agent",
+      "category": "E-Commerce",
+      "sub_use_case": "Store operations",
+      "summary": "A Jotform AI agent template that collects inventory data in a conversation to help a business track stock levels and avoid shortages or overstock.",
+      "tools": [
+        "Chat app"
+      ],
+      "creator": {
+        "handle": "Jotform",
+        "url": "https://www.jotform.com/"
+      },
+      "scouted_by": null,
+      "source": {
+        "kind": "web",
+        "url": "https://www.jotform.com/agent-templates/inventory-management-ai-agent"
+      },
+      "official_share_url": null,
+      "found_via": "https://www.jotform.com/agent-templates/inventory-management-ai-agent",
+      "prompt_included": false,
+      "proof_level": "source_verified",
+      "last_checked": "2026-12-16",
+      "url": "https://moneywithai.net/bots/inventory-management-ai-agent/",
+      "json_url": "https://moneywithai.net/api/bots/inventory-management-ai-agent.json",
+      "share_url": null,
+      "credit": {
+        "creator": "Jotform",
+        "creator_url": "https://www.jotform.com/",
+        "source_url": "https://www.jotform.com/agent-templates/inventory-management-ai-agent",
+        "found_via": "https://www.jotform.com/agent-templates/inventory-management-ai-agent",
+        "text": "Inventory Management AI Agent by Jotform. Original source: https://www.jotform.com/agent-templates/inventory-management-ai-agent. Listed on Money With AI: https://moneywithai.net/bots/inventory-management-ai-agent/"
+      }
+    },
+    {
       "slug": "invite-rsvp-desk",
       "name": "Invite RSVP Desk",
       "category": "Research and Ops",
@@ -13383,6 +13519,40 @@
         "source_url": "https://x.com/tinkerersanky/status/2093398451958489561",
         "found_via": null,
         "text": "Lurk (Reddit Researcher) by tinkerersanky. Original source: https://x.com/tinkerersanky/status/2093398451958489561. Listed on Money With AI: https://moneywithai.net/bots/lurk-reddit-researcher/"
+      }
+    },
+    {
+      "slug": "machine-guarding-checklist-ai-agent",
+      "name": "Machine Guarding Checklist AI Agent",
+      "category": "Research and Ops",
+      "sub_use_case": "Compliance and admin",
+      "summary": "A Jotform AI agent template that walks staff through a machine guarding checklist, recording guard condition, operator training and post-operation practices.",
+      "tools": [
+        "Chat app"
+      ],
+      "creator": {
+        "handle": "Jotform",
+        "url": "https://www.jotform.com/"
+      },
+      "scouted_by": null,
+      "source": {
+        "kind": "web",
+        "url": "https://www.jotform.com/agent-templates/machine-guarding-checklist-ai-agent"
+      },
+      "official_share_url": null,
+      "found_via": "https://www.jotform.com/agent-templates/machine-guarding-checklist-ai-agent",
+      "prompt_included": false,
+      "proof_level": "source_verified",
+      "last_checked": "2026-12-16",
+      "url": "https://moneywithai.net/bots/machine-guarding-checklist-ai-agent/",
+      "json_url": "https://moneywithai.net/api/bots/machine-guarding-checklist-ai-agent.json",
+      "share_url": null,
+      "credit": {
+        "creator": "Jotform",
+        "creator_url": "https://www.jotform.com/",
+        "source_url": "https://www.jotform.com/agent-templates/machine-guarding-checklist-ai-agent",
+        "found_via": "https://www.jotform.com/agent-templates/machine-guarding-checklist-ai-agent",
+        "text": "Machine Guarding Checklist AI Agent by Jotform. Original source: https://www.jotform.com/agent-templates/machine-guarding-checklist-ai-agent. Listed on Money With AI: https://moneywithai.net/bots/machine-guarding-checklist-ai-agent/"
       }
     },
     {
@@ -16053,6 +16223,40 @@
       }
     },
     {
+      "slug": "parts-request-ai-agent",
+      "name": "Parts Request AI Agent",
+      "category": "Client Services",
+      "sub_use_case": "Quotes",
+      "summary": "A Jotform AI agent template that collects parts requests in a conversation for automotive, manufacturing and repair businesses.",
+      "tools": [
+        "Chat app"
+      ],
+      "creator": {
+        "handle": "Jotform",
+        "url": "https://www.jotform.com/"
+      },
+      "scouted_by": null,
+      "source": {
+        "kind": "web",
+        "url": "https://www.jotform.com/agent-templates/parts-request-ai-agent"
+      },
+      "official_share_url": null,
+      "found_via": "https://www.jotform.com/agent-templates/parts-request-ai-agent",
+      "prompt_included": false,
+      "proof_level": "source_verified",
+      "last_checked": "2026-12-16",
+      "url": "https://moneywithai.net/bots/parts-request-ai-agent/",
+      "json_url": "https://moneywithai.net/api/bots/parts-request-ai-agent.json",
+      "share_url": null,
+      "credit": {
+        "creator": "Jotform",
+        "creator_url": "https://www.jotform.com/",
+        "source_url": "https://www.jotform.com/agent-templates/parts-request-ai-agent",
+        "found_via": "https://www.jotform.com/agent-templates/parts-request-ai-agent",
+        "text": "Parts Request AI Agent by Jotform. Original source: https://www.jotform.com/agent-templates/parts-request-ai-agent. Listed on Money With AI: https://moneywithai.net/bots/parts-request-ai-agent/"
+      }
+    },
+    {
       "slug": "paste-ready",
       "name": "Paste Ready",
       "category": "Content and Marketing",
@@ -16501,6 +16705,40 @@
         "source_url": "https://x.com/MarsHomestead/status/2103576228821364833",
         "found_via": null,
         "text": "PhotoFix by MarsHomestead. Original source: https://x.com/MarsHomestead/status/2103576228821364833. Listed on Money With AI: https://moneywithai.net/bots/photofix/"
+      }
+    },
+    {
+      "slug": "photoshoot-request-ai-agent",
+      "name": "Photoshoot Request AI Agent",
+      "category": "Leads and Sales",
+      "sub_use_case": "Inbound qualification",
+      "summary": "A Jotform AI agent template that collects photography service requests, gathering preferred dates, locations and the type of shoot a client needs.",
+      "tools": [
+        "Chat app"
+      ],
+      "creator": {
+        "handle": "Jotform",
+        "url": "https://www.jotform.com/"
+      },
+      "scouted_by": null,
+      "source": {
+        "kind": "web",
+        "url": "https://www.jotform.com/agent-templates/photoshoot-request-ai-agent"
+      },
+      "official_share_url": null,
+      "found_via": "https://www.jotform.com/agent-templates/photoshoot-request-ai-agent",
+      "prompt_included": false,
+      "proof_level": "source_verified",
+      "last_checked": "2026-12-16",
+      "url": "https://moneywithai.net/bots/photoshoot-request-ai-agent/",
+      "json_url": "https://moneywithai.net/api/bots/photoshoot-request-ai-agent.json",
+      "share_url": null,
+      "credit": {
+        "creator": "Jotform",
+        "creator_url": "https://www.jotform.com/",
+        "source_url": "https://www.jotform.com/agent-templates/photoshoot-request-ai-agent",
+        "found_via": "https://www.jotform.com/agent-templates/photoshoot-request-ai-agent",
+        "text": "Photoshoot Request AI Agent by Jotform. Original source: https://www.jotform.com/agent-templates/photoshoot-request-ai-agent. Listed on Money With AI: https://moneywithai.net/bots/photoshoot-request-ai-agent/"
       }
     },
     {
@@ -24319,6 +24557,40 @@
       }
     },
     {
+      "slug": "tournament-registration-ai-agent",
+      "name": "Tournament Registration AI Agent",
+      "category": "Client Services",
+      "sub_use_case": "Client confirmations",
+      "summary": "A Jotform AI agent template that registers tournament participants in a conversation, collecting player names, team information and contact details.",
+      "tools": [
+        "Chat app"
+      ],
+      "creator": {
+        "handle": "Jotform",
+        "url": "https://www.jotform.com/"
+      },
+      "scouted_by": null,
+      "source": {
+        "kind": "web",
+        "url": "https://www.jotform.com/agent-templates/tournament-registration-ai-agent"
+      },
+      "official_share_url": null,
+      "found_via": "https://www.jotform.com/agent-templates/tournament-registration-ai-agent",
+      "prompt_included": false,
+      "proof_level": "source_verified",
+      "last_checked": "2026-12-16",
+      "url": "https://moneywithai.net/bots/tournament-registration-ai-agent/",
+      "json_url": "https://moneywithai.net/api/bots/tournament-registration-ai-agent.json",
+      "share_url": null,
+      "credit": {
+        "creator": "Jotform",
+        "creator_url": "https://www.jotform.com/",
+        "source_url": "https://www.jotform.com/agent-templates/tournament-registration-ai-agent",
+        "found_via": "https://www.jotform.com/agent-templates/tournament-registration-ai-agent",
+        "text": "Tournament Registration AI Agent by Jotform. Original source: https://www.jotform.com/agent-templates/tournament-registration-ai-agent. Listed on Money With AI: https://moneywithai.net/bots/tournament-registration-ai-agent/"
+      }
+    },
+    {
       "slug": "travel-influencer-outreach",
       "name": "Travel Bot by Lovable",
       "category": "Leads and Sales",
@@ -25392,6 +25664,41 @@
       }
     },
     {
+      "slug": "webinar-registration-chatbot-template",
+      "name": "Webinar Registration Chatbot Template",
+      "category": "Client Services",
+      "sub_use_case": "Client confirmations",
+      "summary": "A BotPenguin chatbot template that registers webinar attendees, answers session questions, sends reminders and recordings, and follows up after the event.",
+      "tools": [
+        "Chat app",
+        "WhatsApp"
+      ],
+      "creator": {
+        "handle": "BotPenguin",
+        "url": "https://botpenguin.com/"
+      },
+      "scouted_by": null,
+      "source": {
+        "kind": "web",
+        "url": "https://botpenguin.com/chatbot-templates/webinar"
+      },
+      "official_share_url": null,
+      "found_via": "https://botpenguin.com/chatbot-templates/webinar",
+      "prompt_included": false,
+      "proof_level": "source_verified",
+      "last_checked": "2026-12-16",
+      "url": "https://moneywithai.net/bots/webinar-registration-chatbot-template/",
+      "json_url": "https://moneywithai.net/api/bots/webinar-registration-chatbot-template.json",
+      "share_url": null,
+      "credit": {
+        "creator": "BotPenguin",
+        "creator_url": "https://botpenguin.com/",
+        "source_url": "https://botpenguin.com/chatbot-templates/webinar",
+        "found_via": "https://botpenguin.com/chatbot-templates/webinar",
+        "text": "Webinar Registration Chatbot Template by BotPenguin. Original source: https://botpenguin.com/chatbot-templates/webinar. Listed on Money With AI: https://moneywithai.net/bots/webinar-registration-chatbot-template/"
+      }
+    },
+    {
       "slug": "website-highlight-video-maker",
       "name": "Website Highlight Video Maker",
       "category": "Content and Marketing",
@@ -25559,6 +25866,40 @@
         "source_url": "https://www.jotform.com/agent-templates/welder-estimate-ai-agent",
         "found_via": "https://www.jotform.com/agent-templates/welder-estimate-ai-agent",
         "text": "Welder Estimate AI Agent by Jotform. Original source: https://www.jotform.com/agent-templates/welder-estimate-ai-agent. Listed on Money With AI: https://moneywithai.net/bots/welder-estimate-ai-agent/"
+      }
+    },
+    {
+      "slug": "welding-machine-preventive-maintenance-ai-agent",
+      "name": "Welding Machine Preventive Maintenance AI Agent",
+      "category": "Research and Ops",
+      "sub_use_case": "Compliance and admin",
+      "summary": "A Jotform AI agent template that helps technicians record welding machine status, maintenance actions and corrective measures in a conversation.",
+      "tools": [
+        "Chat app"
+      ],
+      "creator": {
+        "handle": "Jotform",
+        "url": "https://www.jotform.com/"
+      },
+      "scouted_by": null,
+      "source": {
+        "kind": "web",
+        "url": "https://www.jotform.com/agent-templates/welding-machine-preventive-maintenance-ai-agent"
+      },
+      "official_share_url": null,
+      "found_via": "https://www.jotform.com/agent-templates/welding-machine-preventive-maintenance-ai-agent",
+      "prompt_included": false,
+      "proof_level": "source_verified",
+      "last_checked": "2026-12-16",
+      "url": "https://moneywithai.net/bots/welding-machine-preventive-maintenance-ai-agent/",
+      "json_url": "https://moneywithai.net/api/bots/welding-machine-preventive-maintenance-ai-agent.json",
+      "share_url": null,
+      "credit": {
+        "creator": "Jotform",
+        "creator_url": "https://www.jotform.com/",
+        "source_url": "https://www.jotform.com/agent-templates/welding-machine-preventive-maintenance-ai-agent",
+        "found_via": "https://www.jotform.com/agent-templates/welding-machine-preventive-maintenance-ai-agent",
+        "text": "Welding Machine Preventive Maintenance AI Agent by Jotform. Original source: https://www.jotform.com/agent-templates/welding-machine-preventive-maintenance-ai-agent. Listed on Money With AI: https://moneywithai.net/bots/welding-machine-preventive-maintenance-ai-agent/"
       }
     },
     {

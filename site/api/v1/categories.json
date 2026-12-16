@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T05:16:31.000Z",
+  "generated_at": "2026-12-16T05:13:54.000Z",
   "api_version": "v1",
   "schema_revision": 2,
   "status_url": "https://moneywithai.net/api/v1/status.json",
@@ -8,7 +8,7 @@
     {
       "slug": "leads-and-sales",
       "label": "Leads and Sales",
-      "bots": 138,
+      "bots": 139,
       "use_cases": 49,
       "sub_use_cases": [
         {
@@ -39,7 +39,7 @@
         {
           "slug": "inbound-qualification",
           "label": "Inbound qualification",
-          "bots": 9
+          "bots": 10
         },
         {
           "slug": "speed-to-lead-and-quotes",
@@ -82,7 +82,7 @@
     {
       "slug": "content-and-marketing",
       "label": "Content and Marketing",
-      "bots": 189,
+      "bots": 190,
       "use_cases": 55,
       "sub_use_cases": [
         {
@@ -128,7 +128,7 @@
         {
           "slug": "paid-ads",
           "label": "Paid ads",
-          "bots": 17
+          "bots": 18
         },
         {
           "slug": "seo-and-ai-search",
@@ -166,13 +166,13 @@
     {
       "slug": "e-commerce",
       "label": "E-Commerce",
-      "bots": 45,
+      "bots": 46,
       "use_cases": 27,
       "sub_use_cases": [
         {
           "slug": "store-operations",
           "label": "Store operations",
-          "bots": 27
+          "bots": 28
         },
         {
           "slug": "store-chief-of-staff",
@@ -200,18 +200,18 @@
     {
       "slug": "client-services",
       "label": "Client Services",
-      "bots": 53,
+      "bots": 56,
       "use_cases": 32,
       "sub_use_cases": [
         {
           "slug": "client-confirmations",
           "label": "Client confirmations",
-          "bots": 7
+          "bots": 9
         },
         {
           "slug": "quotes",
           "label": "Quotes",
-          "bots": 11
+          "bots": 12
         },
         {
           "slug": "client-delivery",
@@ -322,7 +322,7 @@
     {
       "slug": "research-and-ops",
       "label": "Research and Ops",
-      "bots": 252,
+      "bots": 256,
       "use_cases": 58,
       "sub_use_cases": [
         {
@@ -368,12 +368,12 @@
         {
           "slug": "hiring",
           "label": "Hiring",
-          "bots": 12
+          "bots": 13
         },
         {
           "slug": "planning-and-projects",
           "label": "Planning and projects",
-          "bots": 45
+          "bots": 46
         },
         {
           "slug": "product-and-engineering",
@@ -383,7 +383,7 @@
         {
           "slug": "compliance-and-admin",
           "label": "Compliance and admin",
-          "bots": 21
+          "bots": 23
         },
         {
           "slug": "real-estate-analysis",
