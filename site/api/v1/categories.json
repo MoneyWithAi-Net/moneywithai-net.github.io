@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T05:13:54.000Z",
+  "generated_at": "2026-12-17T05:11:29.000Z",
   "api_version": "v1",
   "schema_revision": 2,
   "status_url": "https://moneywithai.net/api/v1/status.json",
@@ -8,7 +8,7 @@
     {
       "slug": "leads-and-sales",
       "label": "Leads and Sales",
-      "bots": 139,
+      "bots": 146,
       "use_cases": 49,
       "sub_use_cases": [
         {
@@ -39,7 +39,7 @@
         {
           "slug": "inbound-qualification",
           "label": "Inbound qualification",
-          "bots": 10
+          "bots": 17
         },
         {
           "slug": "speed-to-lead-and-quotes",
@@ -200,13 +200,13 @@
     {
       "slug": "client-services",
       "label": "Client Services",
-      "bots": 56,
+      "bots": 58,
       "use_cases": 32,
       "sub_use_cases": [
         {
           "slug": "client-confirmations",
           "label": "Client confirmations",
-          "bots": 9
+          "bots": 11
         },
         {
           "slug": "quotes",
@@ -322,7 +322,7 @@
     {
       "slug": "research-and-ops",
       "label": "Research and Ops",
-      "bots": 256,
+      "bots": 257,
       "use_cases": 58,
       "sub_use_cases": [
         {
@@ -358,7 +358,7 @@
         {
           "slug": "construction-office",
           "label": "Construction office",
-          "bots": 7
+          "bots": 8
         },
         {
           "slug": "tender-bids",

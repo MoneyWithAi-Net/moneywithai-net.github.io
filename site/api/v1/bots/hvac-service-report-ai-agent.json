@@ -1,0 +1,39 @@
+{
+  "type": "bot",
+  "slug": "hvac-service-report-ai-agent",
+  "name": "HVAC Service Report AI Agent",
+  "category": "Research and Ops",
+  "sub_use_case": "Construction office",
+  "summary": "A Jotform AI agent template that helps HVAC technicians record service reports in a chat, covering checks, materials used, labor cost and follow-ups.",
+  "tools": [
+    "Chat app"
+  ],
+  "creator": {
+    "handle": "Jotform",
+    "url": "https://www.jotform.com/"
+  },
+  "scouted_by": null,
+  "source": {
+    "kind": "web",
+    "url": "https://www.jotform.com/agent-templates/hvac-service-report-ai-agent"
+  },
+  "official_share_url": null,
+  "found_via": "https://www.jotform.com/agent-templates/hvac-service-report-ai-agent",
+  "prompt_included": false,
+  "proof_level": "source_verified",
+  "last_checked": "2026-12-17",
+  "url": "https://moneywithai.net/bots/hvac-service-report-ai-agent/",
+  "json_url": "https://moneywithai.net/api/v1/bots/hvac-service-report-ai-agent.json",
+  "use_cases": [],
+  "added_at": "2026-12-17T05:00:00.000Z",
+  "featured": {
+    "rank": 766,
+    "score": 36,
+    "money": 0,
+    "profile": 26,
+    "visuals": 10,
+    "difficulty": 0,
+    "override": null,
+    "rules": "https://moneywithai.net/llms.txt"
+  }
+}

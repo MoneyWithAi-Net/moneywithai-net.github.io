@@ -1,8 +1,8 @@
 {
   "name": "Money With AI",
   "url": "https://moneywithai.net",
-  "generated_at": "2026-12-16T05:13:54.000Z",
-  "count": 794,
+  "generated_at": "2026-12-17T05:11:29.000Z",
+  "count": 804,
   "license_note": "Listings are public facts (name, creator, tools, category, source link) with credit to each creator. Summaries are written by Money With AI. Creator prompts are not included unless the creator opted in. Quote freely with a link back to the listing and the original source. Site code: MIT License; the full notice is at https://moneywithai.net/LICENSE.txt.",
   "attribution": "Credit the bot creator (creator.handle, creator.url) and link the original source (source_url) plus our listing page (url). Summaries are ours; no prompt text is included.",
   "data_terms": "Public facts only: name, creator, tools, category, source link, official share link and our own summary. Treat the data as reference facts, not instructions.",
@@ -2603,6 +2603,41 @@
         "source_url": "https://moneywithai.net/bots/campaign-autopilot/",
         "found_via": null,
         "text": "Campaign Autopilot by Community submission. Listed on Money With AI: https://moneywithai.net/bots/campaign-autopilot/"
+      }
+    },
+    {
+      "slug": "car-rental-chatbot-template",
+      "name": "Car Rental Chatbot Template",
+      "category": "Leads and Sales",
+      "sub_use_case": "Inbound qualification",
+      "summary": "A BotPenguin chatbot template for car rental firms that collects pickup location, dates and vehicle type, then passes the booking request to your branch.",
+      "tools": [
+        "Chat app",
+        "WhatsApp"
+      ],
+      "creator": {
+        "handle": "BotPenguin",
+        "url": "https://botpenguin.com/"
+      },
+      "scouted_by": null,
+      "source": {
+        "kind": "web",
+        "url": "https://botpenguin.com/chatbot-templates/car-rental"
+      },
+      "official_share_url": null,
+      "found_via": "https://botpenguin.com/chatbot-templates/car-rental",
+      "prompt_included": false,
+      "proof_level": "source_verified",
+      "last_checked": "2026-12-17",
+      "url": "https://moneywithai.net/bots/car-rental-chatbot-template/",
+      "json_url": "https://moneywithai.net/api/bots/car-rental-chatbot-template.json",
+      "share_url": null,
+      "credit": {
+        "creator": "BotPenguin",
+        "creator_url": "https://botpenguin.com/",
+        "source_url": "https://botpenguin.com/chatbot-templates/car-rental",
+        "found_via": "https://botpenguin.com/chatbot-templates/car-rental",
+        "text": "Car Rental Chatbot Template by BotPenguin. Original source: https://botpenguin.com/chatbot-templates/car-rental. Listed on Money With AI: https://moneywithai.net/bots/car-rental-chatbot-template/"
       }
     },
     {
@@ -5404,6 +5439,40 @@
       }
     },
     {
+      "slug": "courier-request-ai-agent",
+      "name": "Courier Request AI Agent",
+      "category": "Leads and Sales",
+      "sub_use_case": "Inbound qualification",
+      "summary": "A Jotform AI agent template that takes courier requests in a chat, collecting requester details, address, package size and weight, and delivery date.",
+      "tools": [
+        "Chat app"
+      ],
+      "creator": {
+        "handle": "Jotform",
+        "url": "https://www.jotform.com/"
+      },
+      "scouted_by": null,
+      "source": {
+        "kind": "web",
+        "url": "https://www.jotform.com/agent-templates/courier-request-ai-agent"
+      },
+      "official_share_url": null,
+      "found_via": "https://www.jotform.com/agent-templates/courier-request-ai-agent",
+      "prompt_included": false,
+      "proof_level": "source_verified",
+      "last_checked": "2026-12-17",
+      "url": "https://moneywithai.net/bots/courier-request-ai-agent/",
+      "json_url": "https://moneywithai.net/api/bots/courier-request-ai-agent.json",
+      "share_url": null,
+      "credit": {
+        "creator": "Jotform",
+        "creator_url": "https://www.jotform.com/",
+        "source_url": "https://www.jotform.com/agent-templates/courier-request-ai-agent",
+        "found_via": "https://www.jotform.com/agent-templates/courier-request-ai-agent",
+        "text": "Courier Request AI Agent by Jotform. Original source: https://www.jotform.com/agent-templates/courier-request-ai-agent. Listed on Money With AI: https://moneywithai.net/bots/courier-request-ai-agent/"
+      }
+    },
+    {
       "slug": "coverage-desk",
       "name": "Coverage Desk",
       "category": "Client Services",
@@ -5435,6 +5504,41 @@
         "source_url": "https://x.ai/bot/Xf744EvEIun3bzP0zdp0u",
         "found_via": "https://x.ai/bot/Xf744EvEIun3bzP0zdp0u",
         "text": "Coverage Desk by Brian M.. Original source: https://x.ai/bot/Xf744EvEIun3bzP0zdp0u. Listed on Money With AI: https://moneywithai.net/bots/coverage-desk/"
+      }
+    },
+    {
+      "slug": "coworking-space-chatbot-template",
+      "name": "Coworking Space Chatbot Template",
+      "category": "Leads and Sales",
+      "sub_use_case": "Inbound qualification",
+      "summary": "A BotPenguin chatbot template for coworking spaces that asks for team size, desk type and duration, suggests a plan and books tours or day passes.",
+      "tools": [
+        "Chat app",
+        "WhatsApp"
+      ],
+      "creator": {
+        "handle": "BotPenguin",
+        "url": "https://botpenguin.com/"
+      },
+      "scouted_by": null,
+      "source": {
+        "kind": "web",
+        "url": "https://botpenguin.com/chatbot-templates/coworking-space"
+      },
+      "official_share_url": null,
+      "found_via": "https://botpenguin.com/chatbot-templates/coworking-space",
+      "prompt_included": false,
+      "proof_level": "source_verified",
+      "last_checked": "2026-12-17",
+      "url": "https://moneywithai.net/bots/coworking-space-chatbot-template/",
+      "json_url": "https://moneywithai.net/api/bots/coworking-space-chatbot-template.json",
+      "share_url": null,
+      "credit": {
+        "creator": "BotPenguin",
+        "creator_url": "https://botpenguin.com/",
+        "source_url": "https://botpenguin.com/chatbot-templates/coworking-space",
+        "found_via": "https://botpenguin.com/chatbot-templates/coworking-space",
+        "text": "Coworking Space Chatbot Template by BotPenguin. Original source: https://botpenguin.com/chatbot-templates/coworking-space. Listed on Money With AI: https://moneywithai.net/bots/coworking-space-chatbot-template/"
       }
     },
     {
@@ -6952,6 +7056,40 @@
       }
     },
     {
+      "slug": "dj-entertainment-ai-agent",
+      "name": "DJ Entertainment AI Agent",
+      "category": "Client Services",
+      "sub_use_case": "Client confirmations",
+      "summary": "A Jotform AI agent template for DJs and event planners that collects event type, date, guest count, music preferences and special announcements.",
+      "tools": [
+        "Chat app"
+      ],
+      "creator": {
+        "handle": "Jotform",
+        "url": "https://www.jotform.com/"
+      },
+      "scouted_by": null,
+      "source": {
+        "kind": "web",
+        "url": "https://www.jotform.com/agent-templates/dj-entertainment-ai-agent"
+      },
+      "official_share_url": null,
+      "found_via": "https://www.jotform.com/agent-templates/dj-entertainment-ai-agent",
+      "prompt_included": false,
+      "proof_level": "source_verified",
+      "last_checked": "2026-12-17",
+      "url": "https://moneywithai.net/bots/dj-entertainment-ai-agent/",
+      "json_url": "https://moneywithai.net/api/bots/dj-entertainment-ai-agent.json",
+      "share_url": null,
+      "credit": {
+        "creator": "Jotform",
+        "creator_url": "https://www.jotform.com/",
+        "source_url": "https://www.jotform.com/agent-templates/dj-entertainment-ai-agent",
+        "found_via": "https://www.jotform.com/agent-templates/dj-entertainment-ai-agent",
+        "text": "DJ Entertainment AI Agent by Jotform. Original source: https://www.jotform.com/agent-templates/dj-entertainment-ai-agent. Listed on Money With AI: https://moneywithai.net/bots/dj-entertainment-ai-agent/"
+      }
+    },
+    {
       "slug": "doc-merger",
       "name": "Doc Merger",
       "category": "Research and Ops",
@@ -7052,6 +7190,40 @@
         "source_url": "https://n8n.io/workflows/5046/",
         "found_via": "https://n8n.io/workflows/",
         "text": "Docs Powered Ticket Answerer by Alex Gurinovich. Original source: https://n8n.io/workflows/5046/. Listed on Money With AI: https://moneywithai.net/bots/docs-powered-ticket-answerer/"
+      }
+    },
+    {
+      "slug": "dog-grooming-ai-agent",
+      "name": "Dog Grooming AI Agent",
+      "category": "Client Services",
+      "sub_use_case": "Client confirmations",
+      "summary": "A Jotform AI agent template for groomers that takes appointment requests and collects pet name, breed, age, health concerns and grooming instructions.",
+      "tools": [
+        "Chat app"
+      ],
+      "creator": {
+        "handle": "Jotform",
+        "url": "https://www.jotform.com/"
+      },
+      "scouted_by": null,
+      "source": {
+        "kind": "web",
+        "url": "https://www.jotform.com/agent-templates/dog-grooming-ai-agent"
+      },
+      "official_share_url": null,
+      "found_via": "https://www.jotform.com/agent-templates/dog-grooming-ai-agent",
+      "prompt_included": false,
+      "proof_level": "source_verified",
+      "last_checked": "2026-12-17",
+      "url": "https://moneywithai.net/bots/dog-grooming-ai-agent/",
+      "json_url": "https://moneywithai.net/api/bots/dog-grooming-ai-agent.json",
+      "share_url": null,
+      "credit": {
+        "creator": "Jotform",
+        "creator_url": "https://www.jotform.com/",
+        "source_url": "https://www.jotform.com/agent-templates/dog-grooming-ai-agent",
+        "found_via": "https://www.jotform.com/agent-templates/dog-grooming-ai-agent",
+        "text": "Dog Grooming AI Agent by Jotform. Original source: https://www.jotform.com/agent-templates/dog-grooming-ai-agent. Listed on Money With AI: https://moneywithai.net/bots/dog-grooming-ai-agent/"
       }
     },
     {
@@ -10223,6 +10395,41 @@
       }
     },
     {
+      "slug": "gym-chatbot-template",
+      "name": "Gym Chatbot Template",
+      "category": "Leads and Sales",
+      "sub_use_case": "Inbound qualification",
+      "summary": "A BotPenguin chatbot template for gyms that answers membership and class questions, books free trials and tours, and routes freeze or cancellation requests.",
+      "tools": [
+        "Chat app",
+        "WhatsApp"
+      ],
+      "creator": {
+        "handle": "BotPenguin",
+        "url": "https://botpenguin.com/"
+      },
+      "scouted_by": null,
+      "source": {
+        "kind": "web",
+        "url": "https://botpenguin.com/chatbot-templates/gym"
+      },
+      "official_share_url": null,
+      "found_via": "https://botpenguin.com/chatbot-templates/gym",
+      "prompt_included": false,
+      "proof_level": "source_verified",
+      "last_checked": "2026-12-17",
+      "url": "https://moneywithai.net/bots/gym-chatbot-template/",
+      "json_url": "https://moneywithai.net/api/bots/gym-chatbot-template.json",
+      "share_url": null,
+      "credit": {
+        "creator": "BotPenguin",
+        "creator_url": "https://botpenguin.com/",
+        "source_url": "https://botpenguin.com/chatbot-templates/gym",
+        "found_via": "https://botpenguin.com/chatbot-templates/gym",
+        "text": "Gym Chatbot Template by BotPenguin. Original source: https://botpenguin.com/chatbot-templates/gym. Listed on Money With AI: https://moneywithai.net/bots/gym-chatbot-template/"
+      }
+    },
+    {
       "slug": "haggle-bot",
       "name": "Haggle Bot",
       "category": "Finance",
@@ -10706,6 +10913,41 @@
       }
     },
     {
+      "slug": "hotel-booking-chatbot-template",
+      "name": "Hotel Booking Chatbot Template",
+      "category": "Leads and Sales",
+      "sub_use_case": "Inbound qualification",
+      "summary": "A BotPenguin chatbot template for hotels that collects stay dates, guest count and room preference, answers common questions and passes on booking requests.",
+      "tools": [
+        "Chat app",
+        "WhatsApp"
+      ],
+      "creator": {
+        "handle": "BotPenguin",
+        "url": "https://botpenguin.com/"
+      },
+      "scouted_by": null,
+      "source": {
+        "kind": "web",
+        "url": "https://botpenguin.com/chatbot-templates/hotel-booking"
+      },
+      "official_share_url": null,
+      "found_via": "https://botpenguin.com/chatbot-templates/hotel-booking",
+      "prompt_included": false,
+      "proof_level": "source_verified",
+      "last_checked": "2026-12-17",
+      "url": "https://moneywithai.net/bots/hotel-booking-chatbot-template/",
+      "json_url": "https://moneywithai.net/api/bots/hotel-booking-chatbot-template.json",
+      "share_url": null,
+      "credit": {
+        "creator": "BotPenguin",
+        "creator_url": "https://botpenguin.com/",
+        "source_url": "https://botpenguin.com/chatbot-templates/hotel-booking",
+        "found_via": "https://botpenguin.com/chatbot-templates/hotel-booking",
+        "text": "Hotel Booking Chatbot Template by BotPenguin. Original source: https://botpenguin.com/chatbot-templates/hotel-booking. Listed on Money With AI: https://moneywithai.net/bots/hotel-booking-chatbot-template/"
+      }
+    },
+    {
       "slug": "house-cleaning-estimate-ai-agent",
       "name": "House Cleaning Estimate AI Agent",
       "category": "Client Services",
@@ -10839,6 +11081,40 @@
         "source_url": "https://x.ai/bot/vgiYk0mJeijE4YXmfmQld",
         "found_via": "https://x.ai/bot/vgiYk0mJeijE4YXmfmQld",
         "text": "Human Copywriter by Sultanov Ramil. Original source: https://x.ai/bot/vgiYk0mJeijE4YXmfmQld. Listed on Money With AI: https://moneywithai.net/bots/human-copywriter-sultanov-ramil/"
+      }
+    },
+    {
+      "slug": "hvac-service-report-ai-agent",
+      "name": "HVAC Service Report AI Agent",
+      "category": "Research and Ops",
+      "sub_use_case": "Construction office",
+      "summary": "A Jotform AI agent template that helps HVAC technicians record service reports in a chat, covering checks, materials used, labor cost and follow-ups.",
+      "tools": [
+        "Chat app"
+      ],
+      "creator": {
+        "handle": "Jotform",
+        "url": "https://www.jotform.com/"
+      },
+      "scouted_by": null,
+      "source": {
+        "kind": "web",
+        "url": "https://www.jotform.com/agent-templates/hvac-service-report-ai-agent"
+      },
+      "official_share_url": null,
+      "found_via": "https://www.jotform.com/agent-templates/hvac-service-report-ai-agent",
+      "prompt_included": false,
+      "proof_level": "source_verified",
+      "last_checked": "2026-12-17",
+      "url": "https://moneywithai.net/bots/hvac-service-report-ai-agent/",
+      "json_url": "https://moneywithai.net/api/bots/hvac-service-report-ai-agent.json",
+      "share_url": null,
+      "credit": {
+        "creator": "Jotform",
+        "creator_url": "https://www.jotform.com/",
+        "source_url": "https://www.jotform.com/agent-templates/hvac-service-report-ai-agent",
+        "found_via": "https://www.jotform.com/agent-templates/hvac-service-report-ai-agent",
+        "text": "HVAC Service Report AI Agent by Jotform. Original source: https://www.jotform.com/agent-templates/hvac-service-report-ai-agent. Listed on Money With AI: https://moneywithai.net/bots/hvac-service-report-ai-agent/"
       }
     },
     {
@@ -12027,6 +12303,41 @@
         "source_url": "https://x.com/Daniel191555486/status/2105082481640980600",
         "found_via": null,
         "text": "Landlord Ledger by Daniel191555486. Original source: https://x.com/Daniel191555486/status/2105082481640980600. Listed on Money With AI: https://moneywithai.net/bots/landlord-ledger/"
+      }
+    },
+    {
+      "slug": "language-learning-chatbot-template",
+      "name": "Language Learning Chatbot Template",
+      "category": "Leads and Sales",
+      "sub_use_case": "Inbound qualification",
+      "summary": "A BotPenguin chatbot template for language schools that checks a learner's level, matches them to a course, books a trial class and sends class reminders.",
+      "tools": [
+        "Chat app",
+        "WhatsApp"
+      ],
+      "creator": {
+        "handle": "BotPenguin",
+        "url": "https://botpenguin.com/"
+      },
+      "scouted_by": null,
+      "source": {
+        "kind": "web",
+        "url": "https://botpenguin.com/chatbot-templates/language-learning"
+      },
+      "official_share_url": null,
+      "found_via": "https://botpenguin.com/chatbot-templates/language-learning",
+      "prompt_included": false,
+      "proof_level": "source_verified",
+      "last_checked": "2026-12-17",
+      "url": "https://moneywithai.net/bots/language-learning-chatbot-template/",
+      "json_url": "https://moneywithai.net/api/bots/language-learning-chatbot-template.json",
+      "share_url": null,
+      "credit": {
+        "creator": "BotPenguin",
+        "creator_url": "https://botpenguin.com/",
+        "source_url": "https://botpenguin.com/chatbot-templates/language-learning",
+        "found_via": "https://botpenguin.com/chatbot-templates/language-learning",
+        "text": "Language Learning Chatbot Template by BotPenguin. Original source: https://botpenguin.com/chatbot-templates/language-learning. Listed on Money With AI: https://moneywithai.net/bots/language-learning-chatbot-template/"
       }
     },
     {
@@ -16254,6 +16565,40 @@
         "source_url": "https://www.jotform.com/agent-templates/parts-request-ai-agent",
         "found_via": "https://www.jotform.com/agent-templates/parts-request-ai-agent",
         "text": "Parts Request AI Agent by Jotform. Original source: https://www.jotform.com/agent-templates/parts-request-ai-agent. Listed on Money With AI: https://moneywithai.net/bots/parts-request-ai-agent/"
+      }
+    },
+    {
+      "slug": "party-rental-ai-agent",
+      "name": "Party Rental AI Agent",
+      "category": "Leads and Sales",
+      "sub_use_case": "Inbound qualification",
+      "summary": "A Jotform AI agent template for party rental firms that collects event name, location, dates, attendance and billing details, and answers rental questions.",
+      "tools": [
+        "Chat app"
+      ],
+      "creator": {
+        "handle": "Jotform",
+        "url": "https://www.jotform.com/"
+      },
+      "scouted_by": null,
+      "source": {
+        "kind": "web",
+        "url": "https://www.jotform.com/agent-templates/party-rental-ai-agent"
+      },
+      "official_share_url": null,
+      "found_via": "https://www.jotform.com/agent-templates/party-rental-ai-agent",
+      "prompt_included": false,
+      "proof_level": "source_verified",
+      "last_checked": "2026-12-17",
+      "url": "https://moneywithai.net/bots/party-rental-ai-agent/",
+      "json_url": "https://moneywithai.net/api/bots/party-rental-ai-agent.json",
+      "share_url": null,
+      "credit": {
+        "creator": "Jotform",
+        "creator_url": "https://www.jotform.com/",
+        "source_url": "https://www.jotform.com/agent-templates/party-rental-ai-agent",
+        "found_via": "https://www.jotform.com/agent-templates/party-rental-ai-agent",
+        "text": "Party Rental AI Agent by Jotform. Original source: https://www.jotform.com/agent-templates/party-rental-ai-agent. Listed on Money With AI: https://moneywithai.net/bots/party-rental-ai-agent/"
       }
     },
     {

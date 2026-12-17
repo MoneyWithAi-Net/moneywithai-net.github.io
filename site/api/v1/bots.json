@@ -1,10 +1,405 @@
 {
-  "generated_at": "2026-12-16T05:13:54.000Z",
+  "generated_at": "2026-12-17T05:11:29.000Z",
   "api_version": "v1",
   "schema_revision": 2,
   "status_url": "https://moneywithai.net/api/v1/status.json",
-  "count": 794,
+  "count": 804,
   "items": [
+    {
+      "type": "bot",
+      "slug": "car-rental-chatbot-template",
+      "name": "Car Rental Chatbot Template",
+      "category": "Leads and Sales",
+      "sub_use_case": "Inbound qualification",
+      "summary": "A BotPenguin chatbot template for car rental firms that collects pickup location, dates and vehicle type, then passes the booking request to your branch.",
+      "tools": [
+        "Chat app",
+        "WhatsApp"
+      ],
+      "creator": {
+        "handle": "BotPenguin",
+        "url": "https://botpenguin.com/"
+      },
+      "scouted_by": null,
+      "source": {
+        "kind": "web",
+        "url": "https://botpenguin.com/chatbot-templates/car-rental"
+      },
+      "official_share_url": null,
+      "found_via": "https://botpenguin.com/chatbot-templates/car-rental",
+      "prompt_included": false,
+      "proof_level": "source_verified",
+      "last_checked": "2026-12-17",
+      "url": "https://moneywithai.net/bots/car-rental-chatbot-template/",
+      "json_url": "https://moneywithai.net/api/v1/bots/car-rental-chatbot-template.json",
+      "use_cases": [],
+      "added_at": "2026-12-17T05:00:00.000Z",
+      "featured": {
+        "rank": 747,
+        "score": 36,
+        "money": 0,
+        "profile": 26,
+        "visuals": 10,
+        "difficulty": 0,
+        "override": null,
+        "rules": "https://moneywithai.net/llms.txt"
+      }
+    },
+    {
+      "type": "bot",
+      "slug": "courier-request-ai-agent",
+      "name": "Courier Request AI Agent",
+      "category": "Leads and Sales",
+      "sub_use_case": "Inbound qualification",
+      "summary": "A Jotform AI agent template that takes courier requests in a chat, collecting requester details, address, package size and weight, and delivery date.",
+      "tools": [
+        "Chat app"
+      ],
+      "creator": {
+        "handle": "Jotform",
+        "url": "https://www.jotform.com/"
+      },
+      "scouted_by": null,
+      "source": {
+        "kind": "web",
+        "url": "https://www.jotform.com/agent-templates/courier-request-ai-agent"
+      },
+      "official_share_url": null,
+      "found_via": "https://www.jotform.com/agent-templates/courier-request-ai-agent",
+      "prompt_included": false,
+      "proof_level": "source_verified",
+      "last_checked": "2026-12-17",
+      "url": "https://moneywithai.net/bots/courier-request-ai-agent/",
+      "json_url": "https://moneywithai.net/api/v1/bots/courier-request-ai-agent.json",
+      "use_cases": [],
+      "added_at": "2026-12-17T05:00:00.000Z",
+      "featured": {
+        "rank": 752,
+        "score": 36,
+        "money": 0,
+        "profile": 26,
+        "visuals": 10,
+        "difficulty": 0,
+        "override": null,
+        "rules": "https://moneywithai.net/llms.txt"
+      }
+    },
+    {
+      "type": "bot",
+      "slug": "coworking-space-chatbot-template",
+      "name": "Coworking Space Chatbot Template",
+      "category": "Leads and Sales",
+      "sub_use_case": "Inbound qualification",
+      "summary": "A BotPenguin chatbot template for coworking spaces that asks for team size, desk type and duration, suggests a plan and books tours or day passes.",
+      "tools": [
+        "Chat app",
+        "WhatsApp"
+      ],
+      "creator": {
+        "handle": "BotPenguin",
+        "url": "https://botpenguin.com/"
+      },
+      "scouted_by": null,
+      "source": {
+        "kind": "web",
+        "url": "https://botpenguin.com/chatbot-templates/coworking-space"
+      },
+      "official_share_url": null,
+      "found_via": "https://botpenguin.com/chatbot-templates/coworking-space",
+      "prompt_included": false,
+      "proof_level": "source_verified",
+      "last_checked": "2026-12-17",
+      "url": "https://moneywithai.net/bots/coworking-space-chatbot-template/",
+      "json_url": "https://moneywithai.net/api/v1/bots/coworking-space-chatbot-template.json",
+      "use_cases": [],
+      "added_at": "2026-12-17T05:00:00.000Z",
+      "featured": {
+        "rank": 753,
+        "score": 36,
+        "money": 0,
+        "profile": 26,
+        "visuals": 10,
+        "difficulty": 0,
+        "override": null,
+        "rules": "https://moneywithai.net/llms.txt"
+      }
+    },
+    {
+      "type": "bot",
+      "slug": "dj-entertainment-ai-agent",
+      "name": "DJ Entertainment AI Agent",
+      "category": "Client Services",
+      "sub_use_case": "Client confirmations",
+      "summary": "A Jotform AI agent template for DJs and event planners that collects event type, date, guest count, music preferences and special announcements.",
+      "tools": [
+        "Chat app"
+      ],
+      "creator": {
+        "handle": "Jotform",
+        "url": "https://www.jotform.com/"
+      },
+      "scouted_by": null,
+      "source": {
+        "kind": "web",
+        "url": "https://www.jotform.com/agent-templates/dj-entertainment-ai-agent"
+      },
+      "official_share_url": null,
+      "found_via": "https://www.jotform.com/agent-templates/dj-entertainment-ai-agent",
+      "prompt_included": false,
+      "proof_level": "source_verified",
+      "last_checked": "2026-12-17",
+      "url": "https://moneywithai.net/bots/dj-entertainment-ai-agent/",
+      "json_url": "https://moneywithai.net/api/v1/bots/dj-entertainment-ai-agent.json",
+      "use_cases": [],
+      "added_at": "2026-12-17T05:00:00.000Z",
+      "featured": {
+        "rank": 758,
+        "score": 36,
+        "money": 0,
+        "profile": 26,
+        "visuals": 10,
+        "difficulty": 0,
+        "override": null,
+        "rules": "https://moneywithai.net/llms.txt"
+      }
+    },
+    {
+      "type": "bot",
+      "slug": "dog-grooming-ai-agent",
+      "name": "Dog Grooming AI Agent",
+      "category": "Client Services",
+      "sub_use_case": "Client confirmations",
+      "summary": "A Jotform AI agent template for groomers that takes appointment requests and collects pet name, breed, age, health concerns and grooming instructions.",
+      "tools": [
+        "Chat app"
+      ],
+      "creator": {
+        "handle": "Jotform",
+        "url": "https://www.jotform.com/"
+      },
+      "scouted_by": null,
+      "source": {
+        "kind": "web",
+        "url": "https://www.jotform.com/agent-templates/dog-grooming-ai-agent"
+      },
+      "official_share_url": null,
+      "found_via": "https://www.jotform.com/agent-templates/dog-grooming-ai-agent",
+      "prompt_included": false,
+      "proof_level": "source_verified",
+      "last_checked": "2026-12-17",
+      "url": "https://moneywithai.net/bots/dog-grooming-ai-agent/",
+      "json_url": "https://moneywithai.net/api/v1/bots/dog-grooming-ai-agent.json",
+      "use_cases": [],
+      "added_at": "2026-12-17T05:00:00.000Z",
+      "featured": {
+        "rank": 759,
+        "score": 36,
+        "money": 0,
+        "profile": 26,
+        "visuals": 10,
+        "difficulty": 0,
+        "override": null,
+        "rules": "https://moneywithai.net/llms.txt"
+      }
+    },
+    {
+      "type": "bot",
+      "slug": "gym-chatbot-template",
+      "name": "Gym Chatbot Template",
+      "category": "Leads and Sales",
+      "sub_use_case": "Inbound qualification",
+      "summary": "A BotPenguin chatbot template for gyms that answers membership and class questions, books free trials and tours, and routes freeze or cancellation requests.",
+      "tools": [
+        "Chat app",
+        "WhatsApp"
+      ],
+      "creator": {
+        "handle": "BotPenguin",
+        "url": "https://botpenguin.com/"
+      },
+      "scouted_by": null,
+      "source": {
+        "kind": "web",
+        "url": "https://botpenguin.com/chatbot-templates/gym"
+      },
+      "official_share_url": null,
+      "found_via": "https://botpenguin.com/chatbot-templates/gym",
+      "prompt_included": false,
+      "proof_level": "source_verified",
+      "last_checked": "2026-12-17",
+      "url": "https://moneywithai.net/bots/gym-chatbot-template/",
+      "json_url": "https://moneywithai.net/api/v1/bots/gym-chatbot-template.json",
+      "use_cases": [],
+      "added_at": "2026-12-17T05:00:00.000Z",
+      "featured": {
+        "rank": 763,
+        "score": 36,
+        "money": 0,
+        "profile": 26,
+        "visuals": 10,
+        "difficulty": 0,
+        "override": null,
+        "rules": "https://moneywithai.net/llms.txt"
+      }
+    },
+    {
+      "type": "bot",
+      "slug": "hotel-booking-chatbot-template",
+      "name": "Hotel Booking Chatbot Template",
+      "category": "Leads and Sales",
+      "sub_use_case": "Inbound qualification",
+      "summary": "A BotPenguin chatbot template for hotels that collects stay dates, guest count and room preference, answers common questions and passes on booking requests.",
+      "tools": [
+        "Chat app",
+        "WhatsApp"
+      ],
+      "creator": {
+        "handle": "BotPenguin",
+        "url": "https://botpenguin.com/"
+      },
+      "scouted_by": null,
+      "source": {
+        "kind": "web",
+        "url": "https://botpenguin.com/chatbot-templates/hotel-booking"
+      },
+      "official_share_url": null,
+      "found_via": "https://botpenguin.com/chatbot-templates/hotel-booking",
+      "prompt_included": false,
+      "proof_level": "source_verified",
+      "last_checked": "2026-12-17",
+      "url": "https://moneywithai.net/bots/hotel-booking-chatbot-template/",
+      "json_url": "https://moneywithai.net/api/v1/bots/hotel-booking-chatbot-template.json",
+      "use_cases": [],
+      "added_at": "2026-12-17T05:00:00.000Z",
+      "featured": {
+        "rank": 764,
+        "score": 36,
+        "money": 0,
+        "profile": 26,
+        "visuals": 10,
+        "difficulty": 0,
+        "override": null,
+        "rules": "https://moneywithai.net/llms.txt"
+      }
+    },
+    {
+      "type": "bot",
+      "slug": "hvac-service-report-ai-agent",
+      "name": "HVAC Service Report AI Agent",
+      "category": "Research and Ops",
+      "sub_use_case": "Construction office",
+      "summary": "A Jotform AI agent template that helps HVAC technicians record service reports in a chat, covering checks, materials used, labor cost and follow-ups.",
+      "tools": [
+        "Chat app"
+      ],
+      "creator": {
+        "handle": "Jotform",
+        "url": "https://www.jotform.com/"
+      },
+      "scouted_by": null,
+      "source": {
+        "kind": "web",
+        "url": "https://www.jotform.com/agent-templates/hvac-service-report-ai-agent"
+      },
+      "official_share_url": null,
+      "found_via": "https://www.jotform.com/agent-templates/hvac-service-report-ai-agent",
+      "prompt_included": false,
+      "proof_level": "source_verified",
+      "last_checked": "2026-12-17",
+      "url": "https://moneywithai.net/bots/hvac-service-report-ai-agent/",
+      "json_url": "https://moneywithai.net/api/v1/bots/hvac-service-report-ai-agent.json",
+      "use_cases": [],
+      "added_at": "2026-12-17T05:00:00.000Z",
+      "featured": {
+        "rank": 766,
+        "score": 36,
+        "money": 0,
+        "profile": 26,
+        "visuals": 10,
+        "difficulty": 0,
+        "override": null,
+        "rules": "https://moneywithai.net/llms.txt"
+      }
+    },
+    {
+      "type": "bot",
+      "slug": "language-learning-chatbot-template",
+      "name": "Language Learning Chatbot Template",
+      "category": "Leads and Sales",
+      "sub_use_case": "Inbound qualification",
+      "summary": "A BotPenguin chatbot template for language schools that checks a learner's level, matches them to a course, books a trial class and sends class reminders.",
+      "tools": [
+        "Chat app",
+        "WhatsApp"
+      ],
+      "creator": {
+        "handle": "BotPenguin",
+        "url": "https://botpenguin.com/"
+      },
+      "scouted_by": null,
+      "source": {
+        "kind": "web",
+        "url": "https://botpenguin.com/chatbot-templates/language-learning"
+      },
+      "official_share_url": null,
+      "found_via": "https://botpenguin.com/chatbot-templates/language-learning",
+      "prompt_included": false,
+      "proof_level": "source_verified",
+      "last_checked": "2026-12-17",
+      "url": "https://moneywithai.net/bots/language-learning-chatbot-template/",
+      "json_url": "https://moneywithai.net/api/v1/bots/language-learning-chatbot-template.json",
+      "use_cases": [],
+      "added_at": "2026-12-17T05:00:00.000Z",
+      "featured": {
+        "rank": 770,
+        "score": 36,
+        "money": 0,
+        "profile": 26,
+        "visuals": 10,
+        "difficulty": 0,
+        "override": null,
+        "rules": "https://moneywithai.net/llms.txt"
+      }
+    },
+    {
+      "type": "bot",
+      "slug": "party-rental-ai-agent",
+      "name": "Party Rental AI Agent",
+      "category": "Leads and Sales",
+      "sub_use_case": "Inbound qualification",
+      "summary": "A Jotform AI agent template for party rental firms that collects event name, location, dates, attendance and billing details, and answers rental questions.",
+      "tools": [
+        "Chat app"
+      ],
+      "creator": {
+        "handle": "Jotform",
+        "url": "https://www.jotform.com/"
+      },
+      "scouted_by": null,
+      "source": {
+        "kind": "web",
+        "url": "https://www.jotform.com/agent-templates/party-rental-ai-agent"
+      },
+      "official_share_url": null,
+      "found_via": "https://www.jotform.com/agent-templates/party-rental-ai-agent",
+      "prompt_included": false,
+      "proof_level": "source_verified",
+      "last_checked": "2026-12-17",
+      "url": "https://moneywithai.net/bots/party-rental-ai-agent/",
+      "json_url": "https://moneywithai.net/api/v1/bots/party-rental-ai-agent.json",
+      "use_cases": [],
+      "added_at": "2026-12-17T05:00:00.000Z",
+      "featured": {
+        "rank": 778,
+        "score": 36,
+        "money": 0,
+        "profile": 26,
+        "visuals": 10,
+        "difficulty": 0,
+        "override": null,
+        "rules": "https://moneywithai.net/llms.txt"
+      }
+    },
     {
       "type": "bot",
       "slug": "camp-staff-application-ai-agent",
@@ -73,7 +468,7 @@
       "use_cases": [],
       "added_at": "2026-12-16T05:00:00.000Z",
       "featured": {
-        "rank": 755,
+        "rank": 760,
         "score": 36,
         "money": 0,
         "profile": 26,
@@ -112,7 +507,7 @@
       "use_cases": [],
       "added_at": "2026-12-16T05:00:00.000Z",
       "featured": {
-        "rank": 757,
+        "rank": 762,
         "score": 36,
         "money": 0,
         "profile": 26,
@@ -151,7 +546,7 @@
       "use_cases": [],
       "added_at": "2026-12-16T05:00:00.000Z",
       "featured": {
-        "rank": 761,
+        "rank": 769,
         "score": 36,
         "money": 0,
         "profile": 26,
@@ -190,7 +585,7 @@
       "use_cases": [],
       "added_at": "2026-12-16T05:00:00.000Z",
       "featured": {
-        "rank": 766,
+        "rank": 775,
         "score": 36,
         "money": 0,
         "profile": 26,
@@ -229,7 +624,7 @@
       "use_cases": [],
       "added_at": "2026-12-16T05:00:00.000Z",
       "featured": {
-        "rank": 768,
+        "rank": 777,
         "score": 36,
         "money": 0,
         "profile": 26,
@@ -268,7 +663,7 @@
       "use_cases": [],
       "added_at": "2026-12-16T05:00:00.000Z",
       "featured": {
-        "rank": 769,
+        "rank": 779,
         "score": 36,
         "money": 0,
         "profile": 26,
@@ -307,7 +702,7 @@
       "use_cases": [],
       "added_at": "2026-12-16T05:00:00.000Z",
       "featured": {
-        "rank": 781,
+        "rank": 791,
         "score": 36,
         "money": 0,
         "profile": 26,
@@ -347,7 +742,7 @@
       "use_cases": [],
       "added_at": "2026-12-16T05:00:00.000Z",
       "featured": {
-        "rank": 782,
+        "rank": 792,
         "score": 36,
         "money": 0,
         "profile": 26,
@@ -386,7 +781,7 @@
       "use_cases": [],
       "added_at": "2026-12-16T05:00:00.000Z",
       "featured": {
-        "rank": 785,
+        "rank": 795,
         "score": 36,
         "money": 0,
         "profile": 26,
@@ -468,7 +863,7 @@
       "use_cases": [],
       "added_at": "2026-12-15T05:00:00.000Z",
       "featured": {
-        "rank": 747,
+        "rank": 748,
         "score": 36,
         "money": 0,
         "profile": 26,
@@ -509,7 +904,7 @@
       "use_cases": [],
       "added_at": "2026-12-15T05:00:00.000Z",
       "featured": {
-        "rank": 753,
+        "rank": 756,
         "score": 36,
         "money": 0,
         "profile": 26,
@@ -548,7 +943,7 @@
       "use_cases": [],
       "added_at": "2026-12-15T05:00:00.000Z",
       "featured": {
-        "rank": 770,
+        "rank": 780,
         "score": 36,
         "money": 0,
         "profile": 26,
@@ -587,7 +982,7 @@
       "use_cases": [],
       "added_at": "2026-12-15T05:00:00.000Z",
       "featured": {
-        "rank": 772,
+        "rank": 782,
         "score": 36,
         "money": 0,
         "profile": 26,
@@ -626,7 +1021,7 @@
       "use_cases": [],
       "added_at": "2026-12-15T05:00:00.000Z",
       "featured": {
-        "rank": 776,
+        "rank": 786,
         "score": 36,
         "money": 0,
         "profile": 26,
@@ -665,7 +1060,7 @@
       "use_cases": [],
       "added_at": "2026-12-15T05:00:00.000Z",
       "featured": {
-        "rank": 777,
+        "rank": 787,
         "score": 36,
         "money": 0,
         "profile": 26,
@@ -743,7 +1138,7 @@
       "use_cases": [],
       "added_at": "2026-12-15T05:00:00.000Z",
       "featured": {
-        "rank": 783,
+        "rank": 793,
         "score": 36,
         "money": 0,
         "profile": 26,
@@ -782,7 +1177,7 @@
       "use_cases": [],
       "added_at": "2026-12-15T05:00:00.000Z",
       "featured": {
-        "rank": 784,
+        "rank": 794,
         "score": 36,
         "money": 0,
         "profile": 26,
@@ -825,7 +1220,7 @@
       "use_cases": [],
       "added_at": "2026-12-14T05:00:00.000Z",
       "featured": {
-        "rank": 749,
+        "rank": 750,
         "score": 36,
         "money": 0,
         "profile": 26,
@@ -865,7 +1260,7 @@
       "use_cases": [],
       "added_at": "2026-12-14T05:00:00.000Z",
       "featured": {
-        "rank": 751,
+        "rank": 754,
         "score": 36,
         "money": 0,
         "profile": 26,
@@ -904,7 +1299,7 @@
       "use_cases": [],
       "added_at": "2026-12-14T05:00:00.000Z",
       "featured": {
-        "rank": 754,
+        "rank": 757,
         "score": 36,
         "money": 0,
         "profile": 26,
@@ -947,7 +1342,7 @@
       "use_cases": [],
       "added_at": "2026-12-14T05:00:00.000Z",
       "featured": {
-        "rank": 756,
+        "rank": 761,
         "score": 36,
         "money": 0,
         "profile": 26,
@@ -986,7 +1381,7 @@
       "use_cases": [],
       "added_at": "2026-12-14T05:00:00.000Z",
       "featured": {
-        "rank": 758,
+        "rank": 765,
         "score": 36,
         "money": 0,
         "profile": 26,
@@ -1029,7 +1424,7 @@
       "use_cases": [],
       "added_at": "2026-12-14T05:00:00.000Z",
       "featured": {
-        "rank": 760,
+        "rank": 768,
         "score": 36,
         "money": 0,
         "profile": 26,
@@ -1068,7 +1463,7 @@
       "use_cases": [],
       "added_at": "2026-12-14T05:00:00.000Z",
       "featured": {
-        "rank": 765,
+        "rank": 774,
         "score": 36,
         "money": 0,
         "profile": 26,
@@ -1108,7 +1503,7 @@
       "use_cases": [],
       "added_at": "2026-12-14T05:00:00.000Z",
       "featured": {
-        "rank": 767,
+        "rank": 776,
         "score": 36,
         "money": 0,
         "profile": 26,
@@ -1150,7 +1545,7 @@
       "use_cases": [],
       "added_at": "2026-12-14T05:00:00.000Z",
       "featured": {
-        "rank": 775,
+        "rank": 785,
         "score": 36,
         "money": 0,
         "profile": 26,
@@ -1189,7 +1584,7 @@
       "use_cases": [],
       "added_at": "2026-12-14T05:00:00.000Z",
       "featured": {
-        "rank": 779,
+        "rank": 789,
         "score": 36,
         "money": 0,
         "profile": 26,
@@ -20858,7 +21253,7 @@
       "use_cases": [],
       "added_at": "2026-10-25T06:00:00.000Z",
       "featured": {
-        "rank": 748,
+        "rank": 749,
         "score": 36,
         "money": 0,
         "profile": 26,
@@ -21240,7 +21635,7 @@
       "use_cases": [],
       "added_at": "2026-10-25T06:00:00.000Z",
       "featured": {
-        "rank": 750,
+        "rank": 751,
         "score": 36,
         "money": 0,
         "profile": 26,
@@ -22214,7 +22609,7 @@
       "use_cases": [],
       "added_at": "2026-10-25T06:00:00.000Z",
       "featured": {
-        "rank": 752,
+        "rank": 755,
         "score": 36,
         "money": 0,
         "profile": 26,
@@ -23032,7 +23427,7 @@
       "use_cases": [],
       "added_at": "2026-10-25T06:00:00.000Z",
       "featured": {
-        "rank": 788,
+        "rank": 798,
         "score": 34,
         "money": 0,
         "profile": 24,
@@ -23201,7 +23596,7 @@
       "use_cases": [],
       "added_at": "2026-10-25T06:00:00.000Z",
       "featured": {
-        "rank": 790,
+        "rank": 800,
         "score": 30,
         "money": 0,
         "profile": 20,
@@ -23450,7 +23845,7 @@
       "use_cases": [],
       "added_at": "2026-10-25T06:00:00.000Z",
       "featured": {
-        "rank": 791,
+        "rank": 801,
         "score": 30,
         "money": 0,
         "profile": 20,
@@ -23492,7 +23887,7 @@
       "use_cases": [],
       "added_at": "2026-10-25T06:00:00.000Z",
       "featured": {
-        "rank": 759,
+        "rank": 767,
         "score": 36,
         "money": 0,
         "profile": 26,
@@ -24042,7 +24437,7 @@
       "use_cases": [],
       "added_at": "2026-10-25T06:00:00.000Z",
       "featured": {
-        "rank": 762,
+        "rank": 771,
         "score": 36,
         "money": 0,
         "profile": 26,
@@ -24083,7 +24478,7 @@
       "use_cases": [],
       "added_at": "2026-10-25T06:00:00.000Z",
       "featured": {
-        "rank": 763,
+        "rank": 772,
         "score": 36,
         "money": 0,
         "profile": 26,
@@ -24124,7 +24519,7 @@
       "use_cases": [],
       "added_at": "2026-10-25T06:00:00.000Z",
       "featured": {
-        "rank": 764,
+        "rank": 773,
         "score": 36,
         "money": 0,
         "profile": 26,
@@ -25190,7 +25585,7 @@
       "use_cases": [],
       "added_at": "2026-10-25T06:00:00.000Z",
       "featured": {
-        "rank": 792,
+        "rank": 802,
         "score": 30,
         "money": 0,
         "profile": 20,
@@ -25230,7 +25625,7 @@
       "use_cases": [],
       "added_at": "2026-10-25T06:00:00.000Z",
       "featured": {
-        "rank": 789,
+        "rank": 799,
         "score": 34,
         "money": 0,
         "profile": 24,
@@ -26124,7 +26519,7 @@
       "use_cases": [],
       "added_at": "2026-10-25T06:00:00.000Z",
       "featured": {
-        "rank": 771,
+        "rank": 781,
         "score": 36,
         "money": 0,
         "profile": 26,
@@ -27101,7 +27496,7 @@
       "use_cases": [],
       "added_at": "2026-10-25T06:00:00.000Z",
       "featured": {
-        "rank": 773,
+        "rank": 783,
         "score": 36,
         "money": 0,
         "profile": 26,
@@ -27140,7 +27535,7 @@
       "use_cases": [],
       "added_at": "2026-10-25T06:00:00.000Z",
       "featured": {
-        "rank": 793,
+        "rank": 803,
         "score": 30,
         "money": 0,
         "profile": 20,
@@ -27393,7 +27788,7 @@
       "use_cases": [],
       "added_at": "2026-10-25T06:00:00.000Z",
       "featured": {
-        "rank": 774,
+        "rank": 784,
         "score": 36,
         "money": 0,
         "profile": 26,
@@ -28209,7 +28604,7 @@
       "use_cases": [],
       "added_at": "2026-10-25T06:00:00.000Z",
       "featured": {
-        "rank": 794,
+        "rank": 804,
         "score": 30,
         "money": 0,
         "profile": 20,
@@ -28759,7 +29154,7 @@
       "use_cases": [],
       "added_at": "2026-10-25T06:00:00.000Z",
       "featured": {
-        "rank": 778,
+        "rank": 788,
         "score": 36,
         "money": 0,
         "profile": 26,
@@ -29015,7 +29410,7 @@
       "use_cases": [],
       "added_at": "2026-10-25T06:00:00.000Z",
       "featured": {
-        "rank": 780,
+        "rank": 790,
         "score": 36,
         "money": 0,
         "profile": 26,
@@ -29968,7 +30363,7 @@
       "use_cases": [],
       "added_at": "2026-10-25T06:00:00.000Z",
       "featured": {
-        "rank": 786,
+        "rank": 796,
         "score": 36,
         "money": 0,
         "profile": 26,
@@ -30387,7 +30782,7 @@
       "use_cases": [],
       "added_at": "2026-10-25T06:00:00.000Z",
       "featured": {
-        "rank": 787,
+        "rank": 797,
         "score": 36,
         "money": 0,
         "profile": 26,

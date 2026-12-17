@@ -1,0 +1,40 @@
+{
+  "type": "bot",
+  "slug": "hotel-booking-chatbot-template",
+  "name": "Hotel Booking Chatbot Template",
+  "category": "Leads and Sales",
+  "sub_use_case": "Inbound qualification",
+  "summary": "A BotPenguin chatbot template for hotels that collects stay dates, guest count and room preference, answers common questions and passes on booking requests.",
+  "tools": [
+    "Chat app",
+    "WhatsApp"
+  ],
+  "creator": {
+    "handle": "BotPenguin",
+    "url": "https://botpenguin.com/"
+  },
+  "scouted_by": null,
+  "source": {
+    "kind": "web",
+    "url": "https://botpenguin.com/chatbot-templates/hotel-booking"
+  },
+  "official_share_url": null,
+  "found_via": "https://botpenguin.com/chatbot-templates/hotel-booking",
+  "prompt_included": false,
+  "proof_level": "source_verified",
+  "last_checked": "2026-12-17",
+  "url": "https://moneywithai.net/bots/hotel-booking-chatbot-template/",
+  "json_url": "https://moneywithai.net/api/v1/bots/hotel-booking-chatbot-template.json",
+  "use_cases": [],
+  "added_at": "2026-12-17T05:00:00.000Z",
+  "featured": {
+    "rank": 764,
+    "score": 36,
+    "money": 0,
+    "profile": 26,
+    "visuals": 10,
+    "difficulty": 0,
+    "override": null,
+    "rules": "https://moneywithai.net/llms.txt"
+  }
+}
