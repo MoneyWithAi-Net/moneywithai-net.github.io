@@ -1,0 +1,41 @@
+{
+  "type": "bot",
+  "slug": "backlink-specialist",
+  "name": "Backlink Specialist",
+  "category": "Content and Marketing",
+  "sub_use_case": "SEO and AI search",
+  "summary": "A Grok bot that finds backlink opportunities for your site, drafts personal outreach emails in Gmail, logs prospects in a Google Sheet and drafts one follow-up.",
+  "tools": [
+    "Grok",
+    "Gmail",
+    "Google Sheets"
+  ],
+  "creator": {
+    "handle": "John",
+    "url": "https://x.ai/bot/WDewD77F7LbUhoRElmbyK"
+  },
+  "scouted_by": null,
+  "source": {
+    "kind": "web",
+    "url": "https://x.ai/bot/WDewD77F7LbUhoRElmbyK"
+  },
+  "official_share_url": "https://x.ai/bot/WDewD77F7LbUhoRElmbyK",
+  "found_via": "https://gbotranked.com/templates/native-backlink-specialist",
+  "prompt_included": false,
+  "proof_level": "source_verified",
+  "last_checked": "2026-12-18",
+  "url": "https://moneywithai.net/bots/backlink-specialist/",
+  "json_url": "https://moneywithai.net/api/v1/bots/backlink-specialist.json",
+  "use_cases": [],
+  "added_at": "2026-12-18T05:00:00.000Z",
+  "featured": {
+    "rank": 434,
+    "score": 40,
+    "money": 0,
+    "profile": 30,
+    "visuals": 10,
+    "difficulty": 0,
+    "override": null,
+    "rules": "https://moneywithai.net/llms.txt"
+  }
+}

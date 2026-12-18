@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T05:11:29.000Z",
+  "generated_at": "2026-12-18T05:14:33.000Z",
   "api_version": "v1",
   "schema_revision": 2,
   "status_url": "https://moneywithai.net/api/v1/status.json",
@@ -8,7 +8,7 @@
     {
       "slug": "leads-and-sales",
       "label": "Leads and Sales",
-      "bots": 146,
+      "bots": 148,
       "use_cases": 49,
       "sub_use_cases": [
         {
@@ -39,7 +39,7 @@
         {
           "slug": "inbound-qualification",
           "label": "Inbound qualification",
-          "bots": 17
+          "bots": 19
         },
         {
           "slug": "speed-to-lead-and-quotes",
@@ -82,7 +82,7 @@
     {
       "slug": "content-and-marketing",
       "label": "Content and Marketing",
-      "bots": 190,
+      "bots": 191,
       "use_cases": 55,
       "sub_use_cases": [
         {
@@ -133,7 +133,7 @@
         {
           "slug": "seo-and-ai-search",
           "label": "SEO and AI search",
-          "bots": 20
+          "bots": 21
         },
         {
           "slug": "newsletters-and-email",
@@ -200,18 +200,18 @@
     {
       "slug": "client-services",
       "label": "Client Services",
-      "bots": 58,
+      "bots": 63,
       "use_cases": 32,
       "sub_use_cases": [
         {
           "slug": "client-confirmations",
           "label": "Client confirmations",
-          "bots": 11
+          "bots": 14
         },
         {
           "slug": "quotes",
           "label": "Quotes",
-          "bots": 12
+          "bots": 14
         },
         {
           "slug": "client-delivery",
@@ -278,7 +278,7 @@
     {
       "slug": "customer-support",
       "label": "Customer Support",
-      "bots": 57,
+      "bots": 58,
       "use_cases": 20,
       "sub_use_cases": [
         {
@@ -309,7 +309,7 @@
         {
           "slug": "support-triage",
           "label": "Support triage",
-          "bots": 10
+          "bots": 11
         },
         {
           "slug": "chat-and-messaging-support",
@@ -322,7 +322,7 @@
     {
       "slug": "research-and-ops",
       "label": "Research and Ops",
-      "bots": 257,
+      "bots": 258,
       "use_cases": 58,
       "sub_use_cases": [
         {
@@ -358,7 +358,7 @@
         {
           "slug": "construction-office",
           "label": "Construction office",
-          "bots": 8
+          "bots": 9
         },
         {
           "slug": "tender-bids",

@@ -1,0 +1,39 @@
+{
+  "type": "bot",
+  "slug": "translation-request-ai-agent",
+  "name": "Translation Request AI Agent",
+  "category": "Client Services",
+  "sub_use_case": "Quotes",
+  "summary": "A Jotform AI agent template that collects translation requests in a chat, covering the document, the languages and the project requirements.",
+  "tools": [
+    "Chat app"
+  ],
+  "creator": {
+    "handle": "Jotform",
+    "url": "https://www.jotform.com/"
+  },
+  "scouted_by": null,
+  "source": {
+    "kind": "web",
+    "url": "https://www.jotform.com/agent-templates/translation-request-ai-agent"
+  },
+  "official_share_url": null,
+  "found_via": "https://www.jotform.com/agent-templates/translation-request-ai-agent",
+  "prompt_included": false,
+  "proof_level": "source_verified",
+  "last_checked": "2026-12-18",
+  "url": "https://moneywithai.net/bots/translation-request-ai-agent/",
+  "json_url": "https://moneywithai.net/api/v1/bots/translation-request-ai-agent.json",
+  "use_cases": [],
+  "added_at": "2026-12-18T05:00:00.000Z",
+  "featured": {
+    "rank": 799,
+    "score": 36,
+    "money": 0,
+    "profile": 26,
+    "visuals": 10,
+    "difficulty": 0,
+    "override": null,
+    "rules": "https://moneywithai.net/llms.txt"
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "type": "bot",
+  "slug": "venue-booking-ai-agent",
+  "name": "Venue Booking AI Agent",
+  "category": "Leads and Sales",
+  "sub_use_case": "Inbound qualification",
+  "summary": "A Jotform AI agent template that collects venue booking requests in a chat, covering event details, guest counts, catering, audiovisual and setup needs.",
+  "tools": [
+    "Chat app"
+  ],
+  "creator": {
+    "handle": "Jotform",
+    "url": "https://www.jotform.com/"
+  },
+  "scouted_by": null,
+  "source": {
+    "kind": "web",
+    "url": "https://www.jotform.com/agent-templates/venue-booking-ai-agent"
+  },
+  "official_share_url": null,
+  "found_via": "https://www.jotform.com/agent-templates/venue-booking-ai-agent",
+  "prompt_included": false,
+  "proof_level": "source_verified",
+  "last_checked": "2026-12-18",
+  "url": "https://moneywithai.net/bots/venue-booking-ai-agent/",
+  "json_url": "https://moneywithai.net/api/v1/bots/venue-booking-ai-agent.json",
+  "use_cases": [],
+  "added_at": "2026-12-18T05:00:00.000Z",
+  "featured": {
+    "rank": 800,
+    "score": 36,
+    "money": 0,
+    "profile": 26,
+    "visuals": 10,
+    "difficulty": 0,
+    "override": null,
+    "rules": "https://moneywithai.net/llms.txt"
+  }
+}

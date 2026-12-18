@@ -1,0 +1,39 @@
+{
+  "type": "bot",
+  "slug": "taxi-booking-ai-agent",
+  "name": "Taxi Booking AI Agent",
+  "category": "Client Services",
+  "sub_use_case": "Client confirmations",
+  "summary": "A Jotform AI agent template that takes taxi bookings in a chat, such as airport transfers and event rides, and records the customer's ride preferences.",
+  "tools": [
+    "Chat app"
+  ],
+  "creator": {
+    "handle": "Jotform",
+    "url": "https://www.jotform.com/"
+  },
+  "scouted_by": null,
+  "source": {
+    "kind": "web",
+    "url": "https://www.jotform.com/agent-templates/taxi-booking-ai-agent"
+  },
+  "official_share_url": null,
+  "found_via": "https://www.jotform.com/agent-templates/taxi-booking-ai-agent",
+  "prompt_included": false,
+  "proof_level": "source_verified",
+  "last_checked": "2026-12-18",
+  "url": "https://moneywithai.net/bots/taxi-booking-ai-agent/",
+  "json_url": "https://moneywithai.net/api/v1/bots/taxi-booking-ai-agent.json",
+  "use_cases": [],
+  "added_at": "2026-12-18T05:00:00.000Z",
+  "featured": {
+    "rank": 796,
+    "score": 36,
+    "money": 0,
+    "profile": 26,
+    "visuals": 10,
+    "difficulty": 0,
+    "override": null,
+    "rules": "https://moneywithai.net/llms.txt"
+  }
+}
