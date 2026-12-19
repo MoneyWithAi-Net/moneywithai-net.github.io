@@ -1,0 +1,39 @@
+{
+  "type": "bot",
+  "slug": "dog-walking-client-ai-agent",
+  "name": "Dog Walking Client AI Agent",
+  "category": "Client Services",
+  "sub_use_case": "Client confirmations",
+  "summary": "A Jotform AI agent template for dog walkers that takes on new clients in a chat, collecting pet details, walking preferences, schedules and emergency contacts.",
+  "tools": [
+    "Chat app"
+  ],
+  "creator": {
+    "handle": "Jotform",
+    "url": "https://www.jotform.com/"
+  },
+  "scouted_by": null,
+  "source": {
+    "kind": "web",
+    "url": "https://www.jotform.com/agent-templates/dog-walking-client-ai-agent"
+  },
+  "official_share_url": null,
+  "found_via": "https://www.jotform.com/agent-templates/dog-walking-client-ai-agent",
+  "prompt_included": false,
+  "proof_level": "source_verified",
+  "last_checked": "2026-12-19",
+  "url": "https://moneywithai.net/bots/dog-walking-client-ai-agent/",
+  "json_url": "https://moneywithai.net/api/v1/bots/dog-walking-client-ai-agent.json",
+  "use_cases": [],
+  "added_at": "2026-12-19T05:00:00.000Z",
+  "featured": {
+    "rank": 764,
+    "score": 36,
+    "money": 0,
+    "profile": 26,
+    "visuals": 10,
+    "difficulty": 0,
+    "override": null,
+    "rules": "https://moneywithai.net/llms.txt"
+  }
+}

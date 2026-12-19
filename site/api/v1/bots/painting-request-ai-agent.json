@@ -1,0 +1,39 @@
+{
+  "type": "bot",
+  "slug": "painting-request-ai-agent",
+  "name": "Painting Request AI Agent",
+  "category": "Client Services",
+  "sub_use_case": "Quotes",
+  "summary": "A Jotform AI agent template that collects painting job requests in a chat, such as project details, preferred colors and surface area, so a painter can quote.",
+  "tools": [
+    "Chat app"
+  ],
+  "creator": {
+    "handle": "Jotform",
+    "url": "https://www.jotform.com/"
+  },
+  "scouted_by": null,
+  "source": {
+    "kind": "web",
+    "url": "https://www.jotform.com/agent-templates/painting-request-ai-agent"
+  },
+  "official_share_url": null,
+  "found_via": "https://www.jotform.com/agent-templates/painting-request-ai-agent",
+  "prompt_included": false,
+  "proof_level": "source_verified",
+  "last_checked": "2026-12-19",
+  "url": "https://moneywithai.net/bots/painting-request-ai-agent/",
+  "json_url": "https://moneywithai.net/api/v1/bots/painting-request-ai-agent.json",
+  "use_cases": [],
+  "added_at": "2026-12-19T05:00:00.000Z",
+  "featured": {
+    "rank": 786,
+    "score": 36,
+    "money": 0,
+    "profile": 26,
+    "visuals": 10,
+    "difficulty": 0,
+    "override": null,
+    "rules": "https://moneywithai.net/llms.txt"
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "type": "bot",
+  "slug": "dink-bot",
+  "name": "Dink Bot",
+  "category": "Client Services",
+  "sub_use_case": "Client delivery",
+  "summary": "A Grok bot that turns pickleball doubles score sheets (photos, PDFs or typed results) into a CSV for DUPR's club match importer and keeps stats from logged matches.",
+  "tools": [
+    "Grok"
+  ],
+  "creator": {
+    "handle": "Ryan",
+    "url": "https://x.ai/bot/aO8T9h4gksIpO1Xb6zRAh"
+  },
+  "scouted_by": null,
+  "source": {
+    "kind": "web",
+    "url": "https://x.ai/bot/aO8T9h4gksIpO1Xb6zRAh"
+  },
+  "official_share_url": "https://x.ai/bot/aO8T9h4gksIpO1Xb6zRAh",
+  "found_via": "https://gbotranked.com/templates/native-dink-bot",
+  "prompt_included": false,
+  "proof_level": "source_verified",
+  "last_checked": "2026-12-19",
+  "url": "https://moneywithai.net/bots/dink-bot/",
+  "json_url": "https://moneywithai.net/api/v1/bots/dink-bot.json",
+  "use_cases": [],
+  "added_at": "2026-12-19T05:00:00.000Z",
+  "featured": {
+    "rank": 498,
+    "score": 40,
+    "money": 0,
+    "profile": 30,
+    "visuals": 10,
+    "difficulty": 0,
+    "override": null,
+    "rules": "https://moneywithai.net/llms.txt"
+  }
+}
