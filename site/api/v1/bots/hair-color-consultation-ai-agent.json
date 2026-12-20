@@ -1,0 +1,39 @@
+{
+  "type": "bot",
+  "slug": "hair-color-consultation-ai-agent",
+  "name": "Hair Color Consultation AI Agent",
+  "category": "Client Services",
+  "sub_use_case": "Client confirmations",
+  "summary": "A Jotform AI agent template that runs hair color consultations in a chat, collecting contact details, color services, current hair condition and photos.",
+  "tools": [
+    "Chat app"
+  ],
+  "creator": {
+    "handle": "Jotform",
+    "url": "https://www.jotform.com/"
+  },
+  "scouted_by": null,
+  "source": {
+    "kind": "web",
+    "url": "https://www.jotform.com/agent-templates/hair-color-consultation-ai-agent"
+  },
+  "official_share_url": null,
+  "found_via": "https://www.jotform.com/agent-templates/hair-color-consultation-ai-agent",
+  "prompt_included": false,
+  "proof_level": "source_verified",
+  "last_checked": "2026-12-20",
+  "url": "https://moneywithai.net/bots/hair-color-consultation-ai-agent/",
+  "json_url": "https://moneywithai.net/api/v1/bots/hair-color-consultation-ai-agent.json",
+  "use_cases": [],
+  "added_at": "2026-12-20T05:00:00.000Z",
+  "featured": {
+    "rank": 777,
+    "score": 36,
+    "money": 0,
+    "profile": 26,
+    "visuals": 10,
+    "difficulty": 0,
+    "override": null,
+    "rules": "https://moneywithai.net/llms.txt"
+  }
+}

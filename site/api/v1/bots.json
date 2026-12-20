@@ -1,10 +1,400 @@
 {
-  "generated_at": "2026-12-20T04:11:53.000Z",
+  "generated_at": "2026-12-20T05:16:39.000Z",
   "api_version": "v1",
   "schema_revision": 2,
   "status_url": "https://moneywithai.net/api/v1/status.json",
-  "count": 824,
+  "count": 834,
   "items": [
+    {
+      "type": "bot",
+      "slug": "book-editing-scheduling-ai-agent",
+      "name": "Book Editing Scheduling AI Agent",
+      "category": "Client Services",
+      "sub_use_case": "Client confirmations",
+      "summary": "A Jotform AI agent template that books editing sessions with authors in a chat, collecting contact details, preferred times, project details and editing needs.",
+      "tools": [
+        "Chat app"
+      ],
+      "creator": {
+        "handle": "Jotform",
+        "url": "https://www.jotform.com/"
+      },
+      "scouted_by": null,
+      "source": {
+        "kind": "web",
+        "url": "https://www.jotform.com/agent-templates/book-editing-scheduling-ai-agent"
+      },
+      "official_share_url": null,
+      "found_via": "https://www.jotform.com/agent-templates/book-editing-scheduling-ai-agent",
+      "prompt_included": false,
+      "proof_level": "source_verified",
+      "last_checked": "2026-12-20",
+      "url": "https://moneywithai.net/bots/book-editing-scheduling-ai-agent/",
+      "json_url": "https://moneywithai.net/api/v1/bots/book-editing-scheduling-ai-agent.json",
+      "use_cases": [],
+      "added_at": "2026-12-20T05:00:00.000Z",
+      "featured": {
+        "rank": 750,
+        "score": 36,
+        "money": 0,
+        "profile": 26,
+        "visuals": 10,
+        "difficulty": 0,
+        "override": null,
+        "rules": "https://moneywithai.net/llms.txt"
+      }
+    },
+    {
+      "type": "bot",
+      "slug": "carrier-profile-intake-assistant",
+      "name": "Carrier Profile Intake Assistant",
+      "category": "Research and Ops",
+      "sub_use_case": "Compliance and admin",
+      "summary": "A Jotform AI agent template that onboards carriers in a chat, collecting carrier names, authority dates, contact information and vehicle details.",
+      "tools": [
+        "Chat app"
+      ],
+      "creator": {
+        "handle": "Jotform",
+        "url": "https://www.jotform.com/"
+      },
+      "scouted_by": null,
+      "source": {
+        "kind": "web",
+        "url": "https://www.jotform.com/agent-templates/carrier-profile-intake-assistant"
+      },
+      "official_share_url": null,
+      "found_via": "https://www.jotform.com/agent-templates/carrier-profile-intake-assistant",
+      "prompt_included": false,
+      "proof_level": "source_verified",
+      "last_checked": "2026-12-20",
+      "url": "https://moneywithai.net/bots/carrier-profile-intake-assistant/",
+      "json_url": "https://moneywithai.net/api/v1/bots/carrier-profile-intake-assistant.json",
+      "use_cases": [],
+      "added_at": "2026-12-20T05:00:00.000Z",
+      "featured": {
+        "rank": 753,
+        "score": 36,
+        "money": 0,
+        "profile": 26,
+        "visuals": 10,
+        "difficulty": 0,
+        "override": null,
+        "rules": "https://moneywithai.net/llms.txt"
+      }
+    },
+    {
+      "type": "bot",
+      "slug": "cleaning-report-ai-agent",
+      "name": "Cleaning Report AI Agent",
+      "category": "Research and Ops",
+      "sub_use_case": "Property maintenance",
+      "summary": "A Jotform AI agent template that lets cleaning staff report finished jobs in a chat: work order, date, address, service type, photos and property issues.",
+      "tools": [
+        "Chat app"
+      ],
+      "creator": {
+        "handle": "Jotform",
+        "url": "https://www.jotform.com/"
+      },
+      "scouted_by": null,
+      "source": {
+        "kind": "web",
+        "url": "https://www.jotform.com/agent-templates/cleaning-report-ai-agent"
+      },
+      "official_share_url": null,
+      "found_via": "https://www.jotform.com/agent-templates/cleaning-report-ai-agent",
+      "prompt_included": false,
+      "proof_level": "source_verified",
+      "last_checked": "2026-12-20",
+      "url": "https://moneywithai.net/bots/cleaning-report-ai-agent/",
+      "json_url": "https://moneywithai.net/api/v1/bots/cleaning-report-ai-agent.json",
+      "use_cases": [],
+      "added_at": "2026-12-20T05:00:00.000Z",
+      "featured": {
+        "rank": 756,
+        "score": 36,
+        "money": 0,
+        "profile": 26,
+        "visuals": 10,
+        "difficulty": 0,
+        "override": null,
+        "rules": "https://moneywithai.net/llms.txt"
+      }
+    },
+    {
+      "type": "bot",
+      "slug": "course-waitlist",
+      "name": "Course Waitlist",
+      "category": "Leads and Sales",
+      "sub_use_case": "Social engagement leads",
+      "summary": "A Chatfuel template for course creators that turns story replies into a waitlist, confirms each place, sends the doors date and answers course questions.",
+      "tools": [
+        "Chat app"
+      ],
+      "creator": {
+        "handle": "Chatfuel team",
+        "url": "https://chatfuel.com/"
+      },
+      "scouted_by": null,
+      "source": {
+        "kind": "web",
+        "url": "https://chatfuel.com/templates/online-course-waitlist-story-replies"
+      },
+      "official_share_url": null,
+      "found_via": "https://chatfuel.com/templates/online-course-waitlist-story-replies",
+      "prompt_included": false,
+      "proof_level": "source_verified",
+      "last_checked": "2026-12-20",
+      "url": "https://moneywithai.net/bots/course-waitlist/",
+      "json_url": "https://moneywithai.net/api/v1/bots/course-waitlist.json",
+      "use_cases": [],
+      "added_at": "2026-12-20T05:00:00.000Z",
+      "featured": {
+        "rank": 761,
+        "score": 36,
+        "money": 0,
+        "profile": 26,
+        "visuals": 10,
+        "difficulty": 0,
+        "override": null,
+        "rules": "https://moneywithai.net/llms.txt"
+      }
+    },
+    {
+      "type": "bot",
+      "slug": "driving-lesson-booking",
+      "name": "Driving Lesson Booking",
+      "category": "Client Services",
+      "sub_use_case": "Client confirmations",
+      "summary": "A Chatfuel template for driving instructors that answers package and test questions, books lessons around the learner's availability and sends what-to-bring reminders.",
+      "tools": [
+        "Chat app"
+      ],
+      "creator": {
+        "handle": "Chatfuel team",
+        "url": "https://chatfuel.com/"
+      },
+      "scouted_by": null,
+      "source": {
+        "kind": "web",
+        "url": "https://chatfuel.com/templates/driving-school-lesson-booking-whatsapp"
+      },
+      "official_share_url": null,
+      "found_via": "https://chatfuel.com/templates/driving-school-lesson-booking-whatsapp",
+      "prompt_included": false,
+      "proof_level": "source_verified",
+      "last_checked": "2026-12-20",
+      "url": "https://moneywithai.net/bots/driving-lesson-booking/",
+      "json_url": "https://moneywithai.net/api/v1/bots/driving-lesson-booking.json",
+      "use_cases": [],
+      "added_at": "2026-12-20T05:00:00.000Z",
+      "featured": {
+        "rank": 770,
+        "score": 36,
+        "money": 0,
+        "profile": 26,
+        "visuals": 10,
+        "difficulty": 0,
+        "override": null,
+        "rules": "https://moneywithai.net/llms.txt"
+      }
+    },
+    {
+      "type": "bot",
+      "slug": "equipment-repair-request-assistant",
+      "name": "Equipment Repair Request Assistant",
+      "category": "Customer Support",
+      "sub_use_case": "Support triage",
+      "summary": "A Jotform AI agent template that takes equipment repair requests in a chat, collecting contact details, equipment details, the problem and photos.",
+      "tools": [
+        "Chat app"
+      ],
+      "creator": {
+        "handle": "Jotform",
+        "url": "https://www.jotform.com/"
+      },
+      "scouted_by": null,
+      "source": {
+        "kind": "web",
+        "url": "https://www.jotform.com/agent-templates/equipment-repair-request-assistant"
+      },
+      "official_share_url": null,
+      "found_via": "https://www.jotform.com/agent-templates/equipment-repair-request-assistant",
+      "prompt_included": false,
+      "proof_level": "source_verified",
+      "last_checked": "2026-12-20",
+      "url": "https://moneywithai.net/bots/equipment-repair-request-assistant/",
+      "json_url": "https://moneywithai.net/api/v1/bots/equipment-repair-request-assistant.json",
+      "use_cases": [],
+      "added_at": "2026-12-20T05:00:00.000Z",
+      "featured": {
+        "rank": 772,
+        "score": 36,
+        "money": 0,
+        "profile": 26,
+        "visuals": 10,
+        "difficulty": 0,
+        "override": null,
+        "rules": "https://moneywithai.net/llms.txt"
+      }
+    },
+    {
+      "type": "bot",
+      "slug": "hair-color-consultation-ai-agent",
+      "name": "Hair Color Consultation AI Agent",
+      "category": "Client Services",
+      "sub_use_case": "Client confirmations",
+      "summary": "A Jotform AI agent template that runs hair color consultations in a chat, collecting contact details, color services, current hair condition and photos.",
+      "tools": [
+        "Chat app"
+      ],
+      "creator": {
+        "handle": "Jotform",
+        "url": "https://www.jotform.com/"
+      },
+      "scouted_by": null,
+      "source": {
+        "kind": "web",
+        "url": "https://www.jotform.com/agent-templates/hair-color-consultation-ai-agent"
+      },
+      "official_share_url": null,
+      "found_via": "https://www.jotform.com/agent-templates/hair-color-consultation-ai-agent",
+      "prompt_included": false,
+      "proof_level": "source_verified",
+      "last_checked": "2026-12-20",
+      "url": "https://moneywithai.net/bots/hair-color-consultation-ai-agent/",
+      "json_url": "https://moneywithai.net/api/v1/bots/hair-color-consultation-ai-agent.json",
+      "use_cases": [],
+      "added_at": "2026-12-20T05:00:00.000Z",
+      "featured": {
+        "rank": 777,
+        "score": 36,
+        "money": 0,
+        "profile": 26,
+        "visuals": 10,
+        "difficulty": 0,
+        "override": null,
+        "rules": "https://moneywithai.net/llms.txt"
+      }
+    },
+    {
+      "type": "bot",
+      "slug": "lapsed-member-win-back",
+      "name": "Lapsed Member Win-Back",
+      "category": "Finance",
+      "sub_use_case": "Revenue recovery",
+      "summary": "A Chatfuel template for gyms that messages lapsed members once, asks what got in the way, answers practical blockers and offers a way back in.",
+      "tools": [
+        "Chat app"
+      ],
+      "creator": {
+        "handle": "Chatfuel team",
+        "url": "https://chatfuel.com/"
+      },
+      "scouted_by": null,
+      "source": {
+        "kind": "web",
+        "url": "https://chatfuel.com/templates/gym-lapsed-member-winback-whatsapp"
+      },
+      "official_share_url": null,
+      "found_via": "https://chatfuel.com/templates/gym-lapsed-member-winback-whatsapp",
+      "prompt_included": false,
+      "proof_level": "source_verified",
+      "last_checked": "2026-12-20",
+      "url": "https://moneywithai.net/bots/lapsed-member-win-back/",
+      "json_url": "https://moneywithai.net/api/v1/bots/lapsed-member-win-back.json",
+      "use_cases": [],
+      "added_at": "2026-12-20T05:00:00.000Z",
+      "featured": {
+        "rank": 787,
+        "score": 36,
+        "money": 0,
+        "profile": 26,
+        "visuals": 10,
+        "difficulty": 0,
+        "override": null,
+        "rules": "https://moneywithai.net/llms.txt"
+      }
+    },
+    {
+      "type": "bot",
+      "slug": "testimonial-request-ai-agent",
+      "name": "Testimonial Request AI Agent",
+      "category": "Customer Support",
+      "sub_use_case": "Feedback watch",
+      "summary": "A Jotform AI agent template that asks clients for a testimonial in a chat, collecting their name, email, testimonial, a service rating and permission to publish it.",
+      "tools": [
+        "Chat app"
+      ],
+      "creator": {
+        "handle": "Jotform",
+        "url": "https://www.jotform.com/"
+      },
+      "scouted_by": null,
+      "source": {
+        "kind": "web",
+        "url": "https://www.jotform.com/agent-templates/testimonial-request-ai-agent"
+      },
+      "official_share_url": null,
+      "found_via": "https://www.jotform.com/agent-templates/testimonial-request-ai-agent",
+      "prompt_included": false,
+      "proof_level": "source_verified",
+      "last_checked": "2026-12-20",
+      "url": "https://moneywithai.net/bots/testimonial-request-ai-agent/",
+      "json_url": "https://moneywithai.net/api/v1/bots/testimonial-request-ai-agent.json",
+      "use_cases": [],
+      "added_at": "2026-12-20T05:00:00.000Z",
+      "featured": {
+        "rank": 816,
+        "score": 36,
+        "money": 0,
+        "profile": 26,
+        "visuals": 10,
+        "difficulty": 0,
+        "override": null,
+        "rules": "https://moneywithai.net/llms.txt"
+      }
+    },
+    {
+      "type": "bot",
+      "slug": "thumbs",
+      "name": "Thumbs",
+      "category": "Content and Marketing",
+      "sub_use_case": "Video production",
+      "summary": "Builds consistent 1280x720 video covers and opening slides with your real photo composited untouched, never AI-generated faces.",
+      "tools": [
+        "Grok"
+      ],
+      "creator": {
+        "handle": "Wayne",
+        "url": "https://x.ai/bot/9F6v_TeHcioiD9uiP6VG5"
+      },
+      "scouted_by": null,
+      "source": {
+        "kind": "web",
+        "url": "https://x.ai/bot/9F6v_TeHcioiD9uiP6VG5"
+      },
+      "official_share_url": "https://x.ai/bot/9F6v_TeHcioiD9uiP6VG5",
+      "found_via": "https://gbotranked.com/templates/native-thumbs",
+      "prompt_included": false,
+      "proof_level": "source_verified",
+      "last_checked": "2026-12-20",
+      "url": "https://moneywithai.net/bots/thumbs/",
+      "json_url": "https://moneywithai.net/api/v1/bots/thumbs.json",
+      "use_cases": [],
+      "added_at": "2026-12-20T05:00:00.000Z",
+      "featured": {
+        "rank": 707,
+        "score": 40,
+        "money": 0,
+        "profile": 30,
+        "visuals": 10,
+        "difficulty": 0,
+        "override": null,
+        "rules": "https://moneywithai.net/llms.txt"
+      }
+    },
     {
       "type": "bot",
       "slug": "barbershop-appointment-ai-agent",
@@ -34,7 +424,7 @@
       "use_cases": [],
       "added_at": "2026-12-19T05:00:00.000Z",
       "featured": {
-        "rank": 748,
+        "rank": 749,
         "score": 36,
         "money": 0,
         "profile": 26,
@@ -73,7 +463,7 @@
       "use_cases": [],
       "added_at": "2026-12-19T05:00:00.000Z",
       "featured": {
-        "rank": 755,
+        "rank": 759,
         "score": 36,
         "money": 0,
         "profile": 26,
@@ -151,7 +541,7 @@
       "use_cases": [],
       "added_at": "2026-12-19T05:00:00.000Z",
       "featured": {
-        "rank": 764,
+        "rank": 769,
         "score": 36,
         "money": 0,
         "profile": 26,
@@ -190,7 +580,7 @@
       "use_cases": [],
       "added_at": "2026-12-19T05:00:00.000Z",
       "featured": {
-        "rank": 765,
+        "rank": 771,
         "score": 36,
         "money": 0,
         "profile": 26,
@@ -229,7 +619,7 @@
       "use_cases": [],
       "added_at": "2026-12-19T05:00:00.000Z",
       "featured": {
-        "rank": 777,
+        "rank": 785,
         "score": 36,
         "money": 0,
         "profile": 26,
@@ -268,7 +658,7 @@
       "use_cases": [],
       "added_at": "2026-12-19T05:00:00.000Z",
       "featured": {
-        "rank": 779,
+        "rank": 788,
         "score": 36,
         "money": 0,
         "profile": 26,
@@ -307,7 +697,7 @@
       "use_cases": [],
       "added_at": "2026-12-19T05:00:00.000Z",
       "featured": {
-        "rank": 786,
+        "rank": 795,
         "score": 36,
         "money": 0,
         "profile": 26,
@@ -346,7 +736,7 @@
       "use_cases": [],
       "added_at": "2026-12-19T05:00:00.000Z",
       "featured": {
-        "rank": 796,
+        "rank": 805,
         "score": 36,
         "money": 0,
         "profile": 26,
@@ -385,7 +775,7 @@
       "use_cases": [],
       "added_at": "2026-12-19T05:00:00.000Z",
       "featured": {
-        "rank": 809,
+        "rank": 819,
         "score": 36,
         "money": 0,
         "profile": 26,
@@ -466,7 +856,7 @@
       "use_cases": [],
       "added_at": "2026-12-18T05:00:00.000Z",
       "featured": {
-        "rank": 776,
+        "rank": 784,
         "score": 36,
         "money": 0,
         "profile": 26,
@@ -505,7 +895,7 @@
       "use_cases": [],
       "added_at": "2026-12-18T05:00:00.000Z",
       "featured": {
-        "rank": 789,
+        "rank": 798,
         "score": 36,
         "money": 0,
         "profile": 26,
@@ -544,7 +934,7 @@
       "use_cases": [],
       "added_at": "2026-12-18T05:00:00.000Z",
       "featured": {
-        "rank": 790,
+        "rank": 799,
         "score": 36,
         "money": 0,
         "profile": 26,
@@ -583,7 +973,7 @@
       "use_cases": [],
       "added_at": "2026-12-18T05:00:00.000Z",
       "featured": {
-        "rank": 792,
+        "rank": 801,
         "score": 36,
         "money": 0,
         "profile": 26,
@@ -622,7 +1012,7 @@
       "use_cases": [],
       "added_at": "2026-12-18T05:00:00.000Z",
       "featured": {
-        "rank": 803,
+        "rank": 812,
         "score": 36,
         "money": 0,
         "profile": 26,
@@ -661,7 +1051,7 @@
       "use_cases": [],
       "added_at": "2026-12-18T05:00:00.000Z",
       "featured": {
-        "rank": 805,
+        "rank": 814,
         "score": 36,
         "money": 0,
         "profile": 26,
@@ -700,7 +1090,7 @@
       "use_cases": [],
       "added_at": "2026-12-18T05:00:00.000Z",
       "featured": {
-        "rank": 808,
+        "rank": 818,
         "score": 36,
         "money": 0,
         "profile": 26,
@@ -739,7 +1129,7 @@
       "use_cases": [],
       "added_at": "2026-12-18T05:00:00.000Z",
       "featured": {
-        "rank": 810,
+        "rank": 820,
         "score": 36,
         "money": 0,
         "profile": 26,
@@ -778,7 +1168,7 @@
       "use_cases": [],
       "added_at": "2026-12-18T05:00:00.000Z",
       "featured": {
-        "rank": 812,
+        "rank": 822,
         "score": 36,
         "money": 0,
         "profile": 26,
@@ -818,7 +1208,7 @@
       "use_cases": [],
       "added_at": "2026-12-17T05:00:00.000Z",
       "featured": {
-        "rank": 750,
+        "rank": 752,
         "score": 36,
         "money": 0,
         "profile": 26,
@@ -857,7 +1247,7 @@
       "use_cases": [],
       "added_at": "2026-12-17T05:00:00.000Z",
       "featured": {
-        "rank": 756,
+        "rank": 760,
         "score": 36,
         "money": 0,
         "profile": 26,
@@ -897,7 +1287,7 @@
       "use_cases": [],
       "added_at": "2026-12-17T05:00:00.000Z",
       "featured": {
-        "rank": 757,
+        "rank": 762,
         "score": 36,
         "money": 0,
         "profile": 26,
@@ -936,7 +1326,7 @@
       "use_cases": [],
       "added_at": "2026-12-17T05:00:00.000Z",
       "featured": {
-        "rank": 762,
+        "rank": 767,
         "score": 36,
         "money": 0,
         "profile": 26,
@@ -975,7 +1365,7 @@
       "use_cases": [],
       "added_at": "2026-12-17T05:00:00.000Z",
       "featured": {
-        "rank": 763,
+        "rank": 768,
         "score": 36,
         "money": 0,
         "profile": 26,
@@ -1015,7 +1405,7 @@
       "use_cases": [],
       "added_at": "2026-12-17T05:00:00.000Z",
       "featured": {
-        "rank": 769,
+        "rank": 776,
         "score": 36,
         "money": 0,
         "profile": 26,
@@ -1055,7 +1445,7 @@
       "use_cases": [],
       "added_at": "2026-12-17T05:00:00.000Z",
       "featured": {
-        "rank": 770,
+        "rank": 778,
         "score": 36,
         "money": 0,
         "profile": 26,
@@ -1094,7 +1484,7 @@
       "use_cases": [],
       "added_at": "2026-12-17T05:00:00.000Z",
       "featured": {
-        "rank": 772,
+        "rank": 780,
         "score": 36,
         "money": 0,
         "profile": 26,
@@ -1134,7 +1524,7 @@
       "use_cases": [],
       "added_at": "2026-12-17T05:00:00.000Z",
       "featured": {
-        "rank": 778,
+        "rank": 786,
         "score": 36,
         "money": 0,
         "profile": 26,
@@ -1173,7 +1563,7 @@
       "use_cases": [],
       "added_at": "2026-12-17T05:00:00.000Z",
       "featured": {
-        "rank": 788,
+        "rank": 797,
         "score": 36,
         "money": 0,
         "profile": 26,
@@ -1212,7 +1602,7 @@
       "use_cases": [],
       "added_at": "2026-12-16T05:00:00.000Z",
       "featured": {
-        "rank": 749,
+        "rank": 751,
         "score": 36,
         "money": 0,
         "profile": 26,
@@ -1251,7 +1641,7 @@
       "use_cases": [],
       "added_at": "2026-12-16T05:00:00.000Z",
       "featured": {
-        "rank": 766,
+        "rank": 773,
         "score": 36,
         "money": 0,
         "profile": 26,
@@ -1290,7 +1680,7 @@
       "use_cases": [],
       "added_at": "2026-12-16T05:00:00.000Z",
       "featured": {
-        "rank": 768,
+        "rank": 775,
         "score": 36,
         "money": 0,
         "profile": 26,
@@ -1329,7 +1719,7 @@
       "use_cases": [],
       "added_at": "2026-12-16T05:00:00.000Z",
       "featured": {
-        "rank": 775,
+        "rank": 783,
         "score": 36,
         "money": 0,
         "profile": 26,
@@ -1368,7 +1758,7 @@
       "use_cases": [],
       "added_at": "2026-12-16T05:00:00.000Z",
       "featured": {
-        "rank": 784,
+        "rank": 793,
         "score": 36,
         "money": 0,
         "profile": 26,
@@ -1407,7 +1797,7 @@
       "use_cases": [],
       "added_at": "2026-12-16T05:00:00.000Z",
       "featured": {
-        "rank": 787,
+        "rank": 796,
         "score": 36,
         "money": 0,
         "profile": 26,
@@ -1446,7 +1836,7 @@
       "use_cases": [],
       "added_at": "2026-12-16T05:00:00.000Z",
       "featured": {
-        "rank": 791,
+        "rank": 800,
         "score": 36,
         "money": 0,
         "profile": 26,
@@ -1485,7 +1875,7 @@
       "use_cases": [],
       "added_at": "2026-12-16T05:00:00.000Z",
       "featured": {
-        "rank": 807,
+        "rank": 817,
         "score": 36,
         "money": 0,
         "profile": 26,
@@ -1525,7 +1915,7 @@
       "use_cases": [],
       "added_at": "2026-12-16T05:00:00.000Z",
       "featured": {
-        "rank": 811,
+        "rank": 821,
         "score": 36,
         "money": 0,
         "profile": 26,
@@ -1564,7 +1954,7 @@
       "use_cases": [],
       "added_at": "2026-12-16T05:00:00.000Z",
       "featured": {
-        "rank": 815,
+        "rank": 825,
         "score": 36,
         "money": 0,
         "profile": 26,
@@ -1605,7 +1995,7 @@
       "use_cases": [],
       "added_at": "2026-12-15T05:00:00.000Z",
       "featured": {
-        "rank": 746,
+        "rank": 747,
         "score": 36,
         "money": 0,
         "profile": 26,
@@ -1646,7 +2036,7 @@
       "use_cases": [],
       "added_at": "2026-12-15T05:00:00.000Z",
       "featured": {
-        "rank": 751,
+        "rank": 754,
         "score": 36,
         "money": 0,
         "profile": 26,
@@ -1687,7 +2077,7 @@
       "use_cases": [],
       "added_at": "2026-12-15T05:00:00.000Z",
       "featured": {
-        "rank": 760,
+        "rank": 765,
         "score": 36,
         "money": 0,
         "profile": 26,
@@ -1726,7 +2116,7 @@
       "use_cases": [],
       "added_at": "2026-12-15T05:00:00.000Z",
       "featured": {
-        "rank": 793,
+        "rank": 802,
         "score": 36,
         "money": 0,
         "profile": 26,
@@ -1765,7 +2155,7 @@
       "use_cases": [],
       "added_at": "2026-12-15T05:00:00.000Z",
       "featured": {
-        "rank": 795,
+        "rank": 804,
         "score": 36,
         "money": 0,
         "profile": 26,
@@ -1804,7 +2194,7 @@
       "use_cases": [],
       "added_at": "2026-12-15T05:00:00.000Z",
       "featured": {
-        "rank": 800,
+        "rank": 809,
         "score": 36,
         "money": 0,
         "profile": 26,
@@ -1843,7 +2233,7 @@
       "use_cases": [],
       "added_at": "2026-12-15T05:00:00.000Z",
       "featured": {
-        "rank": 801,
+        "rank": 810,
         "score": 36,
         "money": 0,
         "profile": 26,
@@ -1882,7 +2272,7 @@
       "use_cases": [],
       "added_at": "2026-12-15T05:00:00.000Z",
       "featured": {
-        "rank": 714,
+        "rank": 715,
         "score": 40,
         "money": 0,
         "profile": 30,
@@ -1921,7 +2311,7 @@
       "use_cases": [],
       "added_at": "2026-12-15T05:00:00.000Z",
       "featured": {
-        "rank": 813,
+        "rank": 823,
         "score": 36,
         "money": 0,
         "profile": 26,
@@ -1960,7 +2350,7 @@
       "use_cases": [],
       "added_at": "2026-12-15T05:00:00.000Z",
       "featured": {
-        "rank": 814,
+        "rank": 824,
         "score": 36,
         "money": 0,
         "profile": 26,
@@ -2003,7 +2393,7 @@
       "use_cases": [],
       "added_at": "2026-12-14T05:00:00.000Z",
       "featured": {
-        "rank": 753,
+        "rank": 757,
         "score": 36,
         "money": 0,
         "profile": 26,
@@ -2043,7 +2433,7 @@
       "use_cases": [],
       "added_at": "2026-12-14T05:00:00.000Z",
       "featured": {
-        "rank": 758,
+        "rank": 763,
         "score": 36,
         "money": 0,
         "profile": 26,
@@ -2082,7 +2472,7 @@
       "use_cases": [],
       "added_at": "2026-12-14T05:00:00.000Z",
       "featured": {
-        "rank": 761,
+        "rank": 766,
         "score": 36,
         "money": 0,
         "profile": 26,
@@ -2125,7 +2515,7 @@
       "use_cases": [],
       "added_at": "2026-12-14T05:00:00.000Z",
       "featured": {
-        "rank": 767,
+        "rank": 774,
         "score": 36,
         "money": 0,
         "profile": 26,
@@ -2164,7 +2554,7 @@
       "use_cases": [],
       "added_at": "2026-12-14T05:00:00.000Z",
       "featured": {
-        "rank": 771,
+        "rank": 779,
         "score": 36,
         "money": 0,
         "profile": 26,
@@ -2207,7 +2597,7 @@
       "use_cases": [],
       "added_at": "2026-12-14T05:00:00.000Z",
       "featured": {
-        "rank": 774,
+        "rank": 782,
         "score": 36,
         "money": 0,
         "profile": 26,
@@ -2246,7 +2636,7 @@
       "use_cases": [],
       "added_at": "2026-12-14T05:00:00.000Z",
       "featured": {
-        "rank": 783,
+        "rank": 792,
         "score": 36,
         "money": 0,
         "profile": 26,
@@ -2286,7 +2676,7 @@
       "use_cases": [],
       "added_at": "2026-12-14T05:00:00.000Z",
       "featured": {
-        "rank": 785,
+        "rank": 794,
         "score": 36,
         "money": 0,
         "profile": 26,
@@ -2328,7 +2718,7 @@
       "use_cases": [],
       "added_at": "2026-12-14T05:00:00.000Z",
       "featured": {
-        "rank": 799,
+        "rank": 808,
         "score": 36,
         "money": 0,
         "profile": 26,
@@ -2367,7 +2757,7 @@
       "use_cases": [],
       "added_at": "2026-12-14T05:00:00.000Z",
       "featured": {
-        "rank": 804,
+        "rank": 813,
         "score": 36,
         "money": 0,
         "profile": 26,
@@ -2601,7 +2991,7 @@
       "use_cases": [],
       "added_at": "2026-12-13T05:30:00.000Z",
       "featured": {
-        "rank": 719,
+        "rank": 720,
         "score": 40,
         "money": 0,
         "profile": 30,
@@ -2994,7 +3384,7 @@
       "use_cases": [],
       "added_at": "2026-12-11T05:30:00.000Z",
       "featured": {
-        "rank": 715,
+        "rank": 716,
         "score": 40,
         "money": 0,
         "profile": 30,
@@ -3390,7 +3780,7 @@
       "use_cases": [],
       "added_at": "2026-12-09T05:10:00.000Z",
       "featured": {
-        "rank": 716,
+        "rank": 717,
         "score": 40,
         "money": 0,
         "profile": 30,
@@ -4506,7 +4896,7 @@
       "use_cases": [],
       "added_at": "2026-12-02T14:30:00.000Z",
       "featured": {
-        "rank": 729,
+        "rank": 730,
         "score": 40,
         "money": 0,
         "profile": 30,
@@ -12139,7 +12529,7 @@
       "use_cases": [],
       "added_at": "2026-10-31T17:00:00.000Z",
       "featured": {
-        "rank": 709,
+        "rank": 710,
         "score": 40,
         "money": 0,
         "profile": 30,
@@ -12179,7 +12569,7 @@
       "use_cases": [],
       "added_at": "2026-10-31T17:00:00.000Z",
       "featured": {
-        "rank": 710,
+        "rank": 711,
         "score": 40,
         "money": 0,
         "profile": 30,
@@ -12218,7 +12608,7 @@
       "use_cases": [],
       "added_at": "2026-10-31T17:00:00.000Z",
       "featured": {
-        "rank": 711,
+        "rank": 712,
         "score": 40,
         "money": 0,
         "profile": 30,
@@ -12257,7 +12647,7 @@
       "use_cases": [],
       "added_at": "2026-10-31T17:00:00.000Z",
       "featured": {
-        "rank": 712,
+        "rank": 713,
         "score": 40,
         "money": 0,
         "profile": 30,
@@ -12296,7 +12686,7 @@
       "use_cases": [],
       "added_at": "2026-10-31T17:00:00.000Z",
       "featured": {
-        "rank": 717,
+        "rank": 718,
         "score": 40,
         "money": 0,
         "profile": 30,
@@ -12337,7 +12727,7 @@
       "use_cases": [],
       "added_at": "2026-10-31T17:00:00.000Z",
       "featured": {
-        "rank": 718,
+        "rank": 719,
         "score": 40,
         "money": 0,
         "profile": 30,
@@ -12376,7 +12766,7 @@
       "use_cases": [],
       "added_at": "2026-10-31T17:00:00.000Z",
       "featured": {
-        "rank": 723,
+        "rank": 724,
         "score": 40,
         "money": 0,
         "profile": 30,
@@ -12415,7 +12805,7 @@
       "use_cases": [],
       "added_at": "2026-10-31T17:00:00.000Z",
       "featured": {
-        "rank": 724,
+        "rank": 725,
         "score": 40,
         "money": 0,
         "profile": 30,
@@ -12454,7 +12844,7 @@
       "use_cases": [],
       "added_at": "2026-10-31T17:00:00.000Z",
       "featured": {
-        "rank": 725,
+        "rank": 726,
         "score": 40,
         "money": 0,
         "profile": 30,
@@ -12494,7 +12884,7 @@
       "use_cases": [],
       "added_at": "2026-10-31T17:00:00.000Z",
       "featured": {
-        "rank": 730,
+        "rank": 731,
         "score": 40,
         "money": 0,
         "profile": 30,
@@ -12534,7 +12924,7 @@
       "use_cases": [],
       "added_at": "2026-10-31T17:00:00.000Z",
       "featured": {
-        "rank": 735,
+        "rank": 736,
         "score": 40,
         "money": 0,
         "profile": 30,
@@ -12574,7 +12964,7 @@
       "use_cases": [],
       "added_at": "2026-10-31T17:00:00.000Z",
       "featured": {
-        "rank": 736,
+        "rank": 737,
         "score": 40,
         "money": 0,
         "profile": 30,
@@ -12614,7 +13004,7 @@
       "use_cases": [],
       "added_at": "2026-10-31T17:00:00.000Z",
       "featured": {
-        "rank": 738,
+        "rank": 739,
         "score": 40,
         "money": 0,
         "profile": 30,
@@ -12654,7 +13044,7 @@
       "use_cases": [],
       "added_at": "2026-10-31T17:00:00.000Z",
       "featured": {
-        "rank": 739,
+        "rank": 740,
         "score": 40,
         "money": 0,
         "profile": 30,
@@ -12695,7 +13085,7 @@
       "use_cases": [],
       "added_at": "2026-10-31T17:00:00.000Z",
       "featured": {
-        "rank": 740,
+        "rank": 741,
         "score": 40,
         "money": 0,
         "profile": 30,
@@ -12734,7 +13124,7 @@
       "use_cases": [],
       "added_at": "2026-10-31T17:00:00.000Z",
       "featured": {
-        "rank": 742,
+        "rank": 743,
         "score": 40,
         "money": 0,
         "profile": 30,
@@ -12773,7 +13163,7 @@
       "use_cases": [],
       "added_at": "2026-10-31T17:00:00.000Z",
       "featured": {
-        "rank": 743,
+        "rank": 744,
         "score": 40,
         "money": 0,
         "profile": 30,
@@ -19226,7 +19616,7 @@
       "use_cases": [],
       "added_at": "2026-10-31T16:00:00.000Z",
       "featured": {
-        "rank": 707,
+        "rank": 708,
         "score": 40,
         "money": 0,
         "profile": 30,
@@ -19266,7 +19656,7 @@
       "use_cases": [],
       "added_at": "2026-10-31T16:00:00.000Z",
       "featured": {
-        "rank": 708,
+        "rank": 709,
         "score": 40,
         "money": 0,
         "profile": 30,
@@ -19347,7 +19737,7 @@
       "use_cases": [],
       "added_at": "2026-10-31T16:00:00.000Z",
       "featured": {
-        "rank": 720,
+        "rank": 721,
         "score": 40,
         "money": 0,
         "profile": 30,
@@ -19386,7 +19776,7 @@
       "use_cases": [],
       "added_at": "2026-10-31T16:00:00.000Z",
       "featured": {
-        "rank": 721,
+        "rank": 722,
         "score": 40,
         "money": 0,
         "profile": 30,
@@ -19427,7 +19817,7 @@
       "use_cases": [],
       "added_at": "2026-10-31T16:00:00.000Z",
       "featured": {
-        "rank": 722,
+        "rank": 723,
         "score": 40,
         "money": 0,
         "profile": 30,
@@ -19508,7 +19898,7 @@
       "use_cases": [],
       "added_at": "2026-10-31T16:00:00.000Z",
       "featured": {
-        "rank": 726,
+        "rank": 727,
         "score": 40,
         "money": 0,
         "profile": 30,
@@ -19548,7 +19938,7 @@
       "use_cases": [],
       "added_at": "2026-10-31T16:00:00.000Z",
       "featured": {
-        "rank": 727,
+        "rank": 728,
         "score": 40,
         "money": 0,
         "profile": 30,
@@ -19588,7 +19978,7 @@
       "use_cases": [],
       "added_at": "2026-10-31T16:00:00.000Z",
       "featured": {
-        "rank": 728,
+        "rank": 729,
         "score": 40,
         "money": 0,
         "profile": 30,
@@ -19628,7 +20018,7 @@
       "use_cases": [],
       "added_at": "2026-10-31T16:00:00.000Z",
       "featured": {
-        "rank": 731,
+        "rank": 732,
         "score": 40,
         "money": 0,
         "profile": 30,
@@ -19668,7 +20058,7 @@
       "use_cases": [],
       "added_at": "2026-10-31T16:00:00.000Z",
       "featured": {
-        "rank": 732,
+        "rank": 733,
         "score": 40,
         "money": 0,
         "profile": 30,
@@ -19708,7 +20098,7 @@
       "use_cases": [],
       "added_at": "2026-10-31T16:00:00.000Z",
       "featured": {
-        "rank": 733,
+        "rank": 734,
         "score": 40,
         "money": 0,
         "profile": 30,
@@ -19748,7 +20138,7 @@
       "use_cases": [],
       "added_at": "2026-10-31T16:00:00.000Z",
       "featured": {
-        "rank": 734,
+        "rank": 735,
         "score": 40,
         "money": 0,
         "profile": 30,
@@ -19788,7 +20178,7 @@
       "use_cases": [],
       "added_at": "2026-10-31T16:00:00.000Z",
       "featured": {
-        "rank": 737,
+        "rank": 738,
         "score": 40,
         "money": 0,
         "profile": 30,
@@ -19828,7 +20218,7 @@
       "use_cases": [],
       "added_at": "2026-10-31T16:00:00.000Z",
       "featured": {
-        "rank": 741,
+        "rank": 742,
         "score": 40,
         "money": 0,
         "profile": 30,
@@ -19867,7 +20257,7 @@
       "use_cases": [],
       "added_at": "2026-10-31T16:00:00.000Z",
       "featured": {
-        "rank": 744,
+        "rank": 745,
         "score": 40,
         "money": 0,
         "profile": 30,
@@ -20744,7 +21134,7 @@
       "use_cases": [],
       "added_at": "2026-10-25T06:00:00.000Z",
       "featured": {
-        "rank": 745,
+        "rank": 746,
         "score": 36,
         "money": 0,
         "profile": 26,
@@ -21302,7 +21692,7 @@
       "use_cases": [],
       "added_at": "2026-10-25T06:00:00.000Z",
       "featured": {
-        "rank": 747,
+        "rank": 748,
         "score": 36,
         "money": 0,
         "profile": 26,
@@ -22036,7 +22426,7 @@
       "use_cases": [],
       "added_at": "2026-10-25T06:00:00.000Z",
       "featured": {
-        "rank": 752,
+        "rank": 755,
         "score": 36,
         "money": 0,
         "profile": 26,
@@ -22418,7 +22808,7 @@
       "use_cases": [],
       "added_at": "2026-10-25T06:00:00.000Z",
       "featured": {
-        "rank": 754,
+        "rank": 758,
         "score": 36,
         "money": 0,
         "profile": 26,
@@ -23392,7 +23782,7 @@
       "use_cases": [],
       "added_at": "2026-10-25T06:00:00.000Z",
       "featured": {
-        "rank": 759,
+        "rank": 764,
         "score": 36,
         "money": 0,
         "profile": 26,
@@ -24210,7 +24600,7 @@
       "use_cases": [],
       "added_at": "2026-10-25T06:00:00.000Z",
       "featured": {
-        "rank": 818,
+        "rank": 828,
         "score": 34,
         "money": 0,
         "profile": 24,
@@ -24379,7 +24769,7 @@
       "use_cases": [],
       "added_at": "2026-10-25T06:00:00.000Z",
       "featured": {
-        "rank": 820,
+        "rank": 830,
         "score": 30,
         "money": 0,
         "profile": 20,
@@ -24628,7 +25018,7 @@
       "use_cases": [],
       "added_at": "2026-10-25T06:00:00.000Z",
       "featured": {
-        "rank": 821,
+        "rank": 831,
         "score": 30,
         "money": 0,
         "profile": 20,
@@ -24670,7 +25060,7 @@
       "use_cases": [],
       "added_at": "2026-10-25T06:00:00.000Z",
       "featured": {
-        "rank": 773,
+        "rank": 781,
         "score": 36,
         "money": 0,
         "profile": 26,
@@ -25220,7 +25610,7 @@
       "use_cases": [],
       "added_at": "2026-10-25T06:00:00.000Z",
       "featured": {
-        "rank": 780,
+        "rank": 789,
         "score": 36,
         "money": 0,
         "profile": 26,
@@ -25261,7 +25651,7 @@
       "use_cases": [],
       "added_at": "2026-10-25T06:00:00.000Z",
       "featured": {
-        "rank": 781,
+        "rank": 790,
         "score": 36,
         "money": 0,
         "profile": 26,
@@ -25302,7 +25692,7 @@
       "use_cases": [],
       "added_at": "2026-10-25T06:00:00.000Z",
       "featured": {
-        "rank": 782,
+        "rank": 791,
         "score": 36,
         "money": 0,
         "profile": 26,
@@ -26368,7 +26758,7 @@
       "use_cases": [],
       "added_at": "2026-10-25T06:00:00.000Z",
       "featured": {
-        "rank": 822,
+        "rank": 832,
         "score": 30,
         "money": 0,
         "profile": 20,
@@ -26408,7 +26798,7 @@
       "use_cases": [],
       "added_at": "2026-10-25T06:00:00.000Z",
       "featured": {
-        "rank": 819,
+        "rank": 829,
         "score": 34,
         "money": 0,
         "profile": 24,
@@ -27302,7 +27692,7 @@
       "use_cases": [],
       "added_at": "2026-10-25T06:00:00.000Z",
       "featured": {
-        "rank": 794,
+        "rank": 803,
         "score": 36,
         "money": 0,
         "profile": 26,
@@ -28279,7 +28669,7 @@
       "use_cases": [],
       "added_at": "2026-10-25T06:00:00.000Z",
       "featured": {
-        "rank": 797,
+        "rank": 806,
         "score": 36,
         "money": 0,
         "profile": 26,
@@ -28318,7 +28708,7 @@
       "use_cases": [],
       "added_at": "2026-10-25T06:00:00.000Z",
       "featured": {
-        "rank": 823,
+        "rank": 833,
         "score": 30,
         "money": 0,
         "profile": 20,
@@ -28571,7 +28961,7 @@
       "use_cases": [],
       "added_at": "2026-10-25T06:00:00.000Z",
       "featured": {
-        "rank": 798,
+        "rank": 807,
         "score": 36,
         "money": 0,
         "profile": 26,
@@ -29387,7 +29777,7 @@
       "use_cases": [],
       "added_at": "2026-10-25T06:00:00.000Z",
       "featured": {
-        "rank": 824,
+        "rank": 834,
         "score": 30,
         "money": 0,
         "profile": 20,
@@ -29937,7 +30327,7 @@
       "use_cases": [],
       "added_at": "2026-10-25T06:00:00.000Z",
       "featured": {
-        "rank": 802,
+        "rank": 811,
         "score": 36,
         "money": 0,
         "profile": 26,
@@ -30193,7 +30583,7 @@
       "use_cases": [],
       "added_at": "2026-10-25T06:00:00.000Z",
       "featured": {
-        "rank": 806,
+        "rank": 815,
         "score": 36,
         "money": 0,
         "profile": 26,
@@ -30364,7 +30754,7 @@
       "use_cases": [],
       "added_at": "2026-10-25T06:00:00.000Z",
       "featured": {
-        "rank": 713,
+        "rank": 714,
         "score": 40,
         "money": 0,
         "profile": 30,
@@ -31146,7 +31536,7 @@
       "use_cases": [],
       "added_at": "2026-10-25T06:00:00.000Z",
       "featured": {
-        "rank": 816,
+        "rank": 826,
         "score": 36,
         "money": 0,
         "profile": 26,
@@ -31565,7 +31955,7 @@
       "use_cases": [],
       "added_at": "2026-10-25T06:00:00.000Z",
       "featured": {
-        "rank": 817,
+        "rank": 827,
         "score": 36,
         "money": 0,
         "profile": 26,

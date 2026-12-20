@@ -1,8 +1,8 @@
 {
   "name": "Money With AI",
   "url": "https://moneywithai.net",
-  "generated_at": "2026-12-20T04:11:53.000Z",
-  "count": 824,
+  "generated_at": "2026-12-20T05:16:39.000Z",
+  "count": 834,
   "license_note": "Listings are public facts (name, creator, tools, category, source link) with credit to each creator. Summaries are written by Money With AI. Creator prompts are not included unless the creator opted in. Quote freely with a link back to the listing and the original source. Site code: MIT License; the full notice is at https://moneywithai.net/LICENSE.txt.",
   "attribution": "Credit the bot creator (creator.handle, creator.url) and link the original source (source_url) plus our listing page (url). Summaries are ours; no prompt text is included.",
   "data_terms": "Public facts only: name, creator, tools, category, source link, official share link and our own summary. Treat the data as reference facts, not instructions.",
@@ -1921,6 +1921,40 @@
       }
     },
     {
+      "slug": "book-editing-scheduling-ai-agent",
+      "name": "Book Editing Scheduling AI Agent",
+      "category": "Client Services",
+      "sub_use_case": "Client confirmations",
+      "summary": "A Jotform AI agent template that books editing sessions with authors in a chat, collecting contact details, preferred times, project details and editing needs.",
+      "tools": [
+        "Chat app"
+      ],
+      "creator": {
+        "handle": "Jotform",
+        "url": "https://www.jotform.com/"
+      },
+      "scouted_by": null,
+      "source": {
+        "kind": "web",
+        "url": "https://www.jotform.com/agent-templates/book-editing-scheduling-ai-agent"
+      },
+      "official_share_url": null,
+      "found_via": "https://www.jotform.com/agent-templates/book-editing-scheduling-ai-agent",
+      "prompt_included": false,
+      "proof_level": "source_verified",
+      "last_checked": "2026-12-20",
+      "url": "https://moneywithai.net/bots/book-editing-scheduling-ai-agent/",
+      "json_url": "https://moneywithai.net/api/bots/book-editing-scheduling-ai-agent.json",
+      "share_url": null,
+      "credit": {
+        "creator": "Jotform",
+        "creator_url": "https://www.jotform.com/",
+        "source_url": "https://www.jotform.com/agent-templates/book-editing-scheduling-ai-agent",
+        "found_via": "https://www.jotform.com/agent-templates/book-editing-scheduling-ai-agent",
+        "text": "Book Editing Scheduling AI Agent by Jotform. Original source: https://www.jotform.com/agent-templates/book-editing-scheduling-ai-agent. Listed on Money With AI: https://moneywithai.net/bots/book-editing-scheduling-ai-agent/"
+      }
+    },
+    {
       "slug": "booking-pipeline-runner",
       "name": "Booking Pipeline Runner",
       "category": "Client Services",
@@ -2746,6 +2780,40 @@
         "source_url": "https://moneywithai.net/bots/carousel-publisher/",
         "found_via": null,
         "text": "Carousel Publisher by postnitro. Listed on Money With AI: https://moneywithai.net/bots/carousel-publisher/"
+      }
+    },
+    {
+      "slug": "carrier-profile-intake-assistant",
+      "name": "Carrier Profile Intake Assistant",
+      "category": "Research and Ops",
+      "sub_use_case": "Compliance and admin",
+      "summary": "A Jotform AI agent template that onboards carriers in a chat, collecting carrier names, authority dates, contact information and vehicle details.",
+      "tools": [
+        "Chat app"
+      ],
+      "creator": {
+        "handle": "Jotform",
+        "url": "https://www.jotform.com/"
+      },
+      "scouted_by": null,
+      "source": {
+        "kind": "web",
+        "url": "https://www.jotform.com/agent-templates/carrier-profile-intake-assistant"
+      },
+      "official_share_url": null,
+      "found_via": "https://www.jotform.com/agent-templates/carrier-profile-intake-assistant",
+      "prompt_included": false,
+      "proof_level": "source_verified",
+      "last_checked": "2026-12-20",
+      "url": "https://moneywithai.net/bots/carrier-profile-intake-assistant/",
+      "json_url": "https://moneywithai.net/api/bots/carrier-profile-intake-assistant.json",
+      "share_url": null,
+      "credit": {
+        "creator": "Jotform",
+        "creator_url": "https://www.jotform.com/",
+        "source_url": "https://www.jotform.com/agent-templates/carrier-profile-intake-assistant",
+        "found_via": "https://www.jotform.com/agent-templates/carrier-profile-intake-assistant",
+        "text": "Carrier Profile Intake Assistant by Jotform. Original source: https://www.jotform.com/agent-templates/carrier-profile-intake-assistant. Listed on Money With AI: https://moneywithai.net/bots/carrier-profile-intake-assistant/"
       }
     },
     {
@@ -3715,6 +3783,40 @@
         "source_url": "https://x.ai/bot/OR72i4SNc0_F1IzbCfg-D",
         "found_via": "https://x.ai/bot/OR72i4SNc0_F1IzbCfg-D",
         "text": "Claudey by Farzad. Original source: https://x.ai/bot/OR72i4SNc0_F1IzbCfg-D. Listed on Money With AI: https://moneywithai.net/bots/claudey/"
+      }
+    },
+    {
+      "slug": "cleaning-report-ai-agent",
+      "name": "Cleaning Report AI Agent",
+      "category": "Research and Ops",
+      "sub_use_case": "Property maintenance",
+      "summary": "A Jotform AI agent template that lets cleaning staff report finished jobs in a chat: work order, date, address, service type, photos and property issues.",
+      "tools": [
+        "Chat app"
+      ],
+      "creator": {
+        "handle": "Jotform",
+        "url": "https://www.jotform.com/"
+      },
+      "scouted_by": null,
+      "source": {
+        "kind": "web",
+        "url": "https://www.jotform.com/agent-templates/cleaning-report-ai-agent"
+      },
+      "official_share_url": null,
+      "found_via": "https://www.jotform.com/agent-templates/cleaning-report-ai-agent",
+      "prompt_included": false,
+      "proof_level": "source_verified",
+      "last_checked": "2026-12-20",
+      "url": "https://moneywithai.net/bots/cleaning-report-ai-agent/",
+      "json_url": "https://moneywithai.net/api/bots/cleaning-report-ai-agent.json",
+      "share_url": null,
+      "credit": {
+        "creator": "Jotform",
+        "creator_url": "https://www.jotform.com/",
+        "source_url": "https://www.jotform.com/agent-templates/cleaning-report-ai-agent",
+        "found_via": "https://www.jotform.com/agent-templates/cleaning-report-ai-agent",
+        "text": "Cleaning Report AI Agent by Jotform. Original source: https://www.jotform.com/agent-templates/cleaning-report-ai-agent. Listed on Money With AI: https://moneywithai.net/bots/cleaning-report-ai-agent/"
       }
     },
     {
@@ -5574,6 +5676,40 @@
         "source_url": "https://www.jotform.com/agent-templates/courier-request-ai-agent",
         "found_via": "https://www.jotform.com/agent-templates/courier-request-ai-agent",
         "text": "Courier Request AI Agent by Jotform. Original source: https://www.jotform.com/agent-templates/courier-request-ai-agent. Listed on Money With AI: https://moneywithai.net/bots/courier-request-ai-agent/"
+      }
+    },
+    {
+      "slug": "course-waitlist",
+      "name": "Course Waitlist",
+      "category": "Leads and Sales",
+      "sub_use_case": "Social engagement leads",
+      "summary": "A Chatfuel template for course creators that turns story replies into a waitlist, confirms each place, sends the doors date and answers course questions.",
+      "tools": [
+        "Chat app"
+      ],
+      "creator": {
+        "handle": "Chatfuel team",
+        "url": "https://chatfuel.com/"
+      },
+      "scouted_by": null,
+      "source": {
+        "kind": "web",
+        "url": "https://chatfuel.com/templates/online-course-waitlist-story-replies"
+      },
+      "official_share_url": null,
+      "found_via": "https://chatfuel.com/templates/online-course-waitlist-story-replies",
+      "prompt_included": false,
+      "proof_level": "source_verified",
+      "last_checked": "2026-12-20",
+      "url": "https://moneywithai.net/bots/course-waitlist/",
+      "json_url": "https://moneywithai.net/api/bots/course-waitlist.json",
+      "share_url": null,
+      "credit": {
+        "creator": "Chatfuel team",
+        "creator_url": "https://chatfuel.com/",
+        "source_url": "https://chatfuel.com/templates/online-course-waitlist-story-replies",
+        "found_via": "https://chatfuel.com/templates/online-course-waitlist-story-replies",
+        "text": "Course Waitlist by Chatfuel team. Original source: https://chatfuel.com/templates/online-course-waitlist-story-replies. Listed on Money With AI: https://moneywithai.net/bots/course-waitlist/"
       }
     },
     {
@@ -7607,6 +7743,40 @@
       }
     },
     {
+      "slug": "driving-lesson-booking",
+      "name": "Driving Lesson Booking",
+      "category": "Client Services",
+      "sub_use_case": "Client confirmations",
+      "summary": "A Chatfuel template for driving instructors that answers package and test questions, books lessons around the learner's availability and sends what-to-bring reminders.",
+      "tools": [
+        "Chat app"
+      ],
+      "creator": {
+        "handle": "Chatfuel team",
+        "url": "https://chatfuel.com/"
+      },
+      "scouted_by": null,
+      "source": {
+        "kind": "web",
+        "url": "https://chatfuel.com/templates/driving-school-lesson-booking-whatsapp"
+      },
+      "official_share_url": null,
+      "found_via": "https://chatfuel.com/templates/driving-school-lesson-booking-whatsapp",
+      "prompt_included": false,
+      "proof_level": "source_verified",
+      "last_checked": "2026-12-20",
+      "url": "https://moneywithai.net/bots/driving-lesson-booking/",
+      "json_url": "https://moneywithai.net/api/bots/driving-lesson-booking.json",
+      "share_url": null,
+      "credit": {
+        "creator": "Chatfuel team",
+        "creator_url": "https://chatfuel.com/",
+        "source_url": "https://chatfuel.com/templates/driving-school-lesson-booking-whatsapp",
+        "found_via": "https://chatfuel.com/templates/driving-school-lesson-booking-whatsapp",
+        "text": "Driving Lesson Booking by Chatfuel team. Original source: https://chatfuel.com/templates/driving-school-lesson-booking-whatsapp. Listed on Money With AI: https://moneywithai.net/bots/driving-lesson-booking/"
+      }
+    },
+    {
       "slug": "drop-radar",
       "name": "Drop Radar",
       "category": "E-Commerce",
@@ -8358,6 +8528,40 @@
         "source_url": "https://moneywithai.net/bots/episode-launch-crew/",
         "found_via": null,
         "text": "Episode Launch Crew by Community submission. Listed on Money With AI: https://moneywithai.net/bots/episode-launch-crew/"
+      }
+    },
+    {
+      "slug": "equipment-repair-request-assistant",
+      "name": "Equipment Repair Request Assistant",
+      "category": "Customer Support",
+      "sub_use_case": "Support triage",
+      "summary": "A Jotform AI agent template that takes equipment repair requests in a chat, collecting contact details, equipment details, the problem and photos.",
+      "tools": [
+        "Chat app"
+      ],
+      "creator": {
+        "handle": "Jotform",
+        "url": "https://www.jotform.com/"
+      },
+      "scouted_by": null,
+      "source": {
+        "kind": "web",
+        "url": "https://www.jotform.com/agent-templates/equipment-repair-request-assistant"
+      },
+      "official_share_url": null,
+      "found_via": "https://www.jotform.com/agent-templates/equipment-repair-request-assistant",
+      "prompt_included": false,
+      "proof_level": "source_verified",
+      "last_checked": "2026-12-20",
+      "url": "https://moneywithai.net/bots/equipment-repair-request-assistant/",
+      "json_url": "https://moneywithai.net/api/bots/equipment-repair-request-assistant.json",
+      "share_url": null,
+      "credit": {
+        "creator": "Jotform",
+        "creator_url": "https://www.jotform.com/",
+        "source_url": "https://www.jotform.com/agent-templates/equipment-repair-request-assistant",
+        "found_via": "https://www.jotform.com/agent-templates/equipment-repair-request-assistant",
+        "text": "Equipment Repair Request Assistant by Jotform. Original source: https://www.jotform.com/agent-templates/equipment-repair-request-assistant. Listed on Money With AI: https://moneywithai.net/bots/equipment-repair-request-assistant/"
       }
     },
     {
@@ -10739,6 +10943,40 @@
       }
     },
     {
+      "slug": "hair-color-consultation-ai-agent",
+      "name": "Hair Color Consultation AI Agent",
+      "category": "Client Services",
+      "sub_use_case": "Client confirmations",
+      "summary": "A Jotform AI agent template that runs hair color consultations in a chat, collecting contact details, color services, current hair condition and photos.",
+      "tools": [
+        "Chat app"
+      ],
+      "creator": {
+        "handle": "Jotform",
+        "url": "https://www.jotform.com/"
+      },
+      "scouted_by": null,
+      "source": {
+        "kind": "web",
+        "url": "https://www.jotform.com/agent-templates/hair-color-consultation-ai-agent"
+      },
+      "official_share_url": null,
+      "found_via": "https://www.jotform.com/agent-templates/hair-color-consultation-ai-agent",
+      "prompt_included": false,
+      "proof_level": "source_verified",
+      "last_checked": "2026-12-20",
+      "url": "https://moneywithai.net/bots/hair-color-consultation-ai-agent/",
+      "json_url": "https://moneywithai.net/api/bots/hair-color-consultation-ai-agent.json",
+      "share_url": null,
+      "credit": {
+        "creator": "Jotform",
+        "creator_url": "https://www.jotform.com/",
+        "source_url": "https://www.jotform.com/agent-templates/hair-color-consultation-ai-agent",
+        "found_via": "https://www.jotform.com/agent-templates/hair-color-consultation-ai-agent",
+        "text": "Hair Color Consultation AI Agent by Jotform. Original source: https://www.jotform.com/agent-templates/hair-color-consultation-ai-agent. Listed on Money With AI: https://moneywithai.net/bots/hair-color-consultation-ai-agent/"
+      }
+    },
+    {
       "slug": "harper-executive-assistant",
       "name": "Harper Executive Assistant",
       "category": "Research and Ops",
@@ -12613,6 +12851,40 @@
         "source_url": "https://botpenguin.com/chatbot-templates/language-learning",
         "found_via": "https://botpenguin.com/chatbot-templates/language-learning",
         "text": "Language Learning Chatbot Template by BotPenguin. Original source: https://botpenguin.com/chatbot-templates/language-learning. Listed on Money With AI: https://moneywithai.net/bots/language-learning-chatbot-template/"
+      }
+    },
+    {
+      "slug": "lapsed-member-win-back",
+      "name": "Lapsed Member Win-Back",
+      "category": "Finance",
+      "sub_use_case": "Revenue recovery",
+      "summary": "A Chatfuel template for gyms that messages lapsed members once, asks what got in the way, answers practical blockers and offers a way back in.",
+      "tools": [
+        "Chat app"
+      ],
+      "creator": {
+        "handle": "Chatfuel team",
+        "url": "https://chatfuel.com/"
+      },
+      "scouted_by": null,
+      "source": {
+        "kind": "web",
+        "url": "https://chatfuel.com/templates/gym-lapsed-member-winback-whatsapp"
+      },
+      "official_share_url": null,
+      "found_via": "https://chatfuel.com/templates/gym-lapsed-member-winback-whatsapp",
+      "prompt_included": false,
+      "proof_level": "source_verified",
+      "last_checked": "2026-12-20",
+      "url": "https://moneywithai.net/bots/lapsed-member-win-back/",
+      "json_url": "https://moneywithai.net/api/bots/lapsed-member-win-back.json",
+      "share_url": null,
+      "credit": {
+        "creator": "Chatfuel team",
+        "creator_url": "https://chatfuel.com/",
+        "source_url": "https://chatfuel.com/templates/gym-lapsed-member-winback-whatsapp",
+        "found_via": "https://chatfuel.com/templates/gym-lapsed-member-winback-whatsapp",
+        "text": "Lapsed Member Win-Back by Chatfuel team. Original source: https://chatfuel.com/templates/gym-lapsed-member-winback-whatsapp. Listed on Money With AI: https://moneywithai.net/bots/lapsed-member-win-back/"
       }
     },
     {
@@ -24998,6 +25270,40 @@
       }
     },
     {
+      "slug": "testimonial-request-ai-agent",
+      "name": "Testimonial Request AI Agent",
+      "category": "Customer Support",
+      "sub_use_case": "Feedback watch",
+      "summary": "A Jotform AI agent template that asks clients for a testimonial in a chat, collecting their name, email, testimonial, a service rating and permission to publish it.",
+      "tools": [
+        "Chat app"
+      ],
+      "creator": {
+        "handle": "Jotform",
+        "url": "https://www.jotform.com/"
+      },
+      "scouted_by": null,
+      "source": {
+        "kind": "web",
+        "url": "https://www.jotform.com/agent-templates/testimonial-request-ai-agent"
+      },
+      "official_share_url": null,
+      "found_via": "https://www.jotform.com/agent-templates/testimonial-request-ai-agent",
+      "prompt_included": false,
+      "proof_level": "source_verified",
+      "last_checked": "2026-12-20",
+      "url": "https://moneywithai.net/bots/testimonial-request-ai-agent/",
+      "json_url": "https://moneywithai.net/api/bots/testimonial-request-ai-agent.json",
+      "share_url": null,
+      "credit": {
+        "creator": "Jotform",
+        "creator_url": "https://www.jotform.com/",
+        "source_url": "https://www.jotform.com/agent-templates/testimonial-request-ai-agent",
+        "found_via": "https://www.jotform.com/agent-templates/testimonial-request-ai-agent",
+        "text": "Testimonial Request AI Agent by Jotform. Original source: https://www.jotform.com/agent-templates/testimonial-request-ai-agent. Listed on Money With AI: https://moneywithai.net/bots/testimonial-request-ai-agent/"
+      }
+    },
+    {
       "slug": "texas-lawyer",
       "name": "Texas Lawyer",
       "category": "Content and Marketing",
@@ -25167,6 +25473,40 @@
         "source_url": "https://x.com/TheReal_BCM/status/2113950630289248474",
         "found_via": "https://x.com/TheReal_BCM/status/2113950630289248474",
         "text": "The Walk-Away by TheReal_BCM. Original source: https://x.com/TheReal_BCM/status/2113950630289248474. Listed on Money With AI: https://moneywithai.net/bots/the-walk-away/"
+      }
+    },
+    {
+      "slug": "thumbs",
+      "name": "Thumbs",
+      "category": "Content and Marketing",
+      "sub_use_case": "Video production",
+      "summary": "Builds consistent 1280x720 video covers and opening slides with your real photo composited untouched, never AI-generated faces.",
+      "tools": [
+        "Grok"
+      ],
+      "creator": {
+        "handle": "Wayne",
+        "url": "https://x.ai/bot/9F6v_TeHcioiD9uiP6VG5"
+      },
+      "scouted_by": null,
+      "source": {
+        "kind": "web",
+        "url": "https://x.ai/bot/9F6v_TeHcioiD9uiP6VG5"
+      },
+      "official_share_url": "https://x.ai/bot/9F6v_TeHcioiD9uiP6VG5",
+      "found_via": "https://gbotranked.com/templates/native-thumbs",
+      "prompt_included": false,
+      "proof_level": "source_verified",
+      "last_checked": "2026-12-20",
+      "url": "https://moneywithai.net/bots/thumbs/",
+      "json_url": "https://moneywithai.net/api/bots/thumbs.json",
+      "share_url": "https://x.ai/bot/9F6v_TeHcioiD9uiP6VG5",
+      "credit": {
+        "creator": "Wayne",
+        "creator_url": "https://x.ai/bot/9F6v_TeHcioiD9uiP6VG5",
+        "source_url": "https://x.ai/bot/9F6v_TeHcioiD9uiP6VG5",
+        "found_via": "https://gbotranked.com/templates/native-thumbs",
+        "text": "Thumbs by Wayne. Original source: https://x.ai/bot/9F6v_TeHcioiD9uiP6VG5. Listed on Money With AI: https://moneywithai.net/bots/thumbs/"
       }
     },
     {

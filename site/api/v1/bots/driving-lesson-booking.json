@@ -1,0 +1,39 @@
+{
+  "type": "bot",
+  "slug": "driving-lesson-booking",
+  "name": "Driving Lesson Booking",
+  "category": "Client Services",
+  "sub_use_case": "Client confirmations",
+  "summary": "A Chatfuel template for driving instructors that answers package and test questions, books lessons around the learner's availability and sends what-to-bring reminders.",
+  "tools": [
+    "Chat app"
+  ],
+  "creator": {
+    "handle": "Chatfuel team",
+    "url": "https://chatfuel.com/"
+  },
+  "scouted_by": null,
+  "source": {
+    "kind": "web",
+    "url": "https://chatfuel.com/templates/driving-school-lesson-booking-whatsapp"
+  },
+  "official_share_url": null,
+  "found_via": "https://chatfuel.com/templates/driving-school-lesson-booking-whatsapp",
+  "prompt_included": false,
+  "proof_level": "source_verified",
+  "last_checked": "2026-12-20",
+  "url": "https://moneywithai.net/bots/driving-lesson-booking/",
+  "json_url": "https://moneywithai.net/api/v1/bots/driving-lesson-booking.json",
+  "use_cases": [],
+  "added_at": "2026-12-20T05:00:00.000Z",
+  "featured": {
+    "rank": 770,
+    "score": 36,
+    "money": 0,
+    "profile": 26,
+    "visuals": 10,
+    "difficulty": 0,
+    "override": null,
+    "rules": "https://moneywithai.net/llms.txt"
+  }
+}

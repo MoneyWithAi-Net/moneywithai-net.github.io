@@ -1,0 +1,39 @@
+{
+  "type": "bot",
+  "slug": "cleaning-report-ai-agent",
+  "name": "Cleaning Report AI Agent",
+  "category": "Research and Ops",
+  "sub_use_case": "Property maintenance",
+  "summary": "A Jotform AI agent template that lets cleaning staff report finished jobs in a chat: work order, date, address, service type, photos and property issues.",
+  "tools": [
+    "Chat app"
+  ],
+  "creator": {
+    "handle": "Jotform",
+    "url": "https://www.jotform.com/"
+  },
+  "scouted_by": null,
+  "source": {
+    "kind": "web",
+    "url": "https://www.jotform.com/agent-templates/cleaning-report-ai-agent"
+  },
+  "official_share_url": null,
+  "found_via": "https://www.jotform.com/agent-templates/cleaning-report-ai-agent",
+  "prompt_included": false,
+  "proof_level": "source_verified",
+  "last_checked": "2026-12-20",
+  "url": "https://moneywithai.net/bots/cleaning-report-ai-agent/",
+  "json_url": "https://moneywithai.net/api/v1/bots/cleaning-report-ai-agent.json",
+  "use_cases": [],
+  "added_at": "2026-12-20T05:00:00.000Z",
+  "featured": {
+    "rank": 756,
+    "score": 36,
+    "money": 0,
+    "profile": 26,
+    "visuals": 10,
+    "difficulty": 0,
+    "override": null,
+    "rules": "https://moneywithai.net/llms.txt"
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "type": "bot",
+  "slug": "equipment-repair-request-assistant",
+  "name": "Equipment Repair Request Assistant",
+  "category": "Customer Support",
+  "sub_use_case": "Support triage",
+  "summary": "A Jotform AI agent template that takes equipment repair requests in a chat, collecting contact details, equipment details, the problem and photos.",
+  "tools": [
+    "Chat app"
+  ],
+  "creator": {
+    "handle": "Jotform",
+    "url": "https://www.jotform.com/"
+  },
+  "scouted_by": null,
+  "source": {
+    "kind": "web",
+    "url": "https://www.jotform.com/agent-templates/equipment-repair-request-assistant"
+  },
+  "official_share_url": null,
+  "found_via": "https://www.jotform.com/agent-templates/equipment-repair-request-assistant",
+  "prompt_included": false,
+  "proof_level": "source_verified",
+  "last_checked": "2026-12-20",
+  "url": "https://moneywithai.net/bots/equipment-repair-request-assistant/",
+  "json_url": "https://moneywithai.net/api/v1/bots/equipment-repair-request-assistant.json",
+  "use_cases": [],
+  "added_at": "2026-12-20T05:00:00.000Z",
+  "featured": {
+    "rank": 772,
+    "score": 36,
+    "money": 0,
+    "profile": 26,
+    "visuals": 10,
+    "difficulty": 0,
+    "override": null,
+    "rules": "https://moneywithai.net/llms.txt"
+  }
+}

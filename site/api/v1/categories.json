@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T04:11:53.000Z",
+  "generated_at": "2026-12-20T05:16:39.000Z",
   "api_version": "v1",
   "schema_revision": 2,
   "status_url": "https://moneywithai.net/api/v1/status.json",
@@ -8,7 +8,7 @@
     {
       "slug": "leads-and-sales",
       "label": "Leads and Sales",
-      "bots": 149,
+      "bots": 150,
       "use_cases": 49,
       "sub_use_cases": [
         {
@@ -24,7 +24,7 @@
         {
           "slug": "social-engagement-leads",
           "label": "Social engagement leads",
-          "bots": 9
+          "bots": 10
         },
         {
           "slug": "linkedin-funnels",
@@ -82,7 +82,7 @@
     {
       "slug": "content-and-marketing",
       "label": "Content and Marketing",
-      "bots": 191,
+      "bots": 192,
       "use_cases": 55,
       "sub_use_cases": [
         {
@@ -148,7 +148,7 @@
         {
           "slug": "video-production",
           "label": "Video production",
-          "bots": 28
+          "bots": 29
         },
         {
           "slug": "podcasts",
@@ -200,13 +200,13 @@
     {
       "slug": "client-services",
       "label": "Client Services",
-      "bots": 70,
+      "bots": 73,
       "use_cases": 32,
       "sub_use_cases": [
         {
           "slug": "client-confirmations",
           "label": "Client confirmations",
-          "bots": 19
+          "bots": 22
         },
         {
           "slug": "quotes",
@@ -234,7 +234,7 @@
     {
       "slug": "finance",
       "label": "Finance",
-      "bots": 50,
+      "bots": 51,
       "use_cases": 29,
       "sub_use_cases": [
         {
@@ -260,7 +260,7 @@
         {
           "slug": "revenue-recovery",
           "label": "Revenue recovery",
-          "bots": 7
+          "bots": 8
         },
         {
           "slug": "saas-spend",
@@ -278,7 +278,7 @@
     {
       "slug": "customer-support",
       "label": "Customer Support",
-      "bots": 58,
+      "bots": 60,
       "use_cases": 20,
       "sub_use_cases": [
         {
@@ -294,7 +294,7 @@
         {
           "slug": "feedback-watch",
           "label": "Feedback watch",
-          "bots": 8
+          "bots": 9
         },
         {
           "slug": "review-replies",
@@ -309,7 +309,7 @@
         {
           "slug": "support-triage",
           "label": "Support triage",
-          "bots": 11
+          "bots": 12
         },
         {
           "slug": "chat-and-messaging-support",
@@ -322,7 +322,7 @@
     {
       "slug": "research-and-ops",
       "label": "Research and Ops",
-      "bots": 260,
+      "bots": 262,
       "use_cases": 58,
       "sub_use_cases": [
         {
@@ -353,7 +353,7 @@
         {
           "slug": "property-maintenance",
           "label": "Property maintenance",
-          "bots": 2
+          "bots": 3
         },
         {
           "slug": "construction-office",
@@ -383,7 +383,7 @@
         {
           "slug": "compliance-and-admin",
           "label": "Compliance and admin",
-          "bots": 23
+          "bots": 24
         },
         {
           "slug": "real-estate-analysis",

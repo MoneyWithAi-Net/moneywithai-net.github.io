@@ -1,0 +1,39 @@
+{
+  "type": "bot",
+  "slug": "testimonial-request-ai-agent",
+  "name": "Testimonial Request AI Agent",
+  "category": "Customer Support",
+  "sub_use_case": "Feedback watch",
+  "summary": "A Jotform AI agent template that asks clients for a testimonial in a chat, collecting their name, email, testimonial, a service rating and permission to publish it.",
+  "tools": [
+    "Chat app"
+  ],
+  "creator": {
+    "handle": "Jotform",
+    "url": "https://www.jotform.com/"
+  },
+  "scouted_by": null,
+  "source": {
+    "kind": "web",
+    "url": "https://www.jotform.com/agent-templates/testimonial-request-ai-agent"
+  },
+  "official_share_url": null,
+  "found_via": "https://www.jotform.com/agent-templates/testimonial-request-ai-agent",
+  "prompt_included": false,
+  "proof_level": "source_verified",
+  "last_checked": "2026-12-20",
+  "url": "https://moneywithai.net/bots/testimonial-request-ai-agent/",
+  "json_url": "https://moneywithai.net/api/v1/bots/testimonial-request-ai-agent.json",
+  "use_cases": [],
+  "added_at": "2026-12-20T05:00:00.000Z",
+  "featured": {
+    "rank": 816,
+    "score": 36,
+    "money": 0,
+    "profile": 26,
+    "visuals": 10,
+    "difficulty": 0,
+    "override": null,
+    "rules": "https://moneywithai.net/llms.txt"
+  }
+}
