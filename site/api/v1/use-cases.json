@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T08:20:33.000Z",
+  "generated_at": "2026-12-20T08:38:09.000Z",
   "api_version": "v1",
   "schema_revision": 2,
   "status_url": "https://moneywithai.net/api/v1/status.json",
@@ -3937,18 +3937,15 @@
       ],
       "stack": [
         {
-          "bot": "maps-lead-list-builder",
-          "name": "Maps Lead List Builder",
-          "role": "Pulls businesses for one niche and city into a sheet.",
-          "creator": "Dr. Firas",
+          "bot": "lead-scout",
+          "name": "Lead Scout",
+          "role": "Builds a list of local businesses for one niche and city.",
+          "creator": "itsryanlenk",
           "tools": [
-            "n8n",
-            "Google Sheets",
-            "OpenAI",
-            "SerpApi"
+            "Grok"
           ],
-          "url": "https://moneywithai.net/bots/maps-lead-list-builder/",
-          "official_share_url": null
+          "url": "https://moneywithai.net/bots/lead-scout/",
+          "official_share_url": "https://x.ai/bot/j3Qule6BFplSpVqgLpVnV"
         },
         {
           "bot": "websiteaudit",
@@ -3999,14 +3996,11 @@
         }
       ],
       "tools": [
-        "n8n",
-        "Google Sheets",
-        "OpenAI",
-        "SerpApi",
-        "WebsiteAudit",
         "Grok",
+        "WebsiteAudit",
         "Weft",
         "OneShot Agent",
+        "Google Sheets",
         "Gmail",
         "Google Calendar",
         "Google Maps"
@@ -4026,14 +4020,11 @@
         "steps": [
           {
             "order": 1,
-            "by": "maps-lead-list-builder",
-            "name": "Maps Lead List Builder",
-            "does": "Pulls local businesses into a sheet",
+            "by": "lead-scout",
+            "name": "Lead Scout",
+            "does": "Builds a local business list",
             "tools": [
-              "n8n",
-              "Google Sheets",
-              "OpenAI",
-              "SerpApi"
+              "Grok"
             ]
           },
           {
@@ -13004,19 +12995,6 @@
       ],
       "stack": [
         {
-          "bot": "restaurant-order-chatbot",
-          "name": "Restaurant Order Chatbot",
-          "role": "Turns chat orders into POS tickets.",
-          "creator": "Kumar Shivam",
-          "tools": [
-            "n8n",
-            "Google Sheets",
-            "OpenAI"
-          ],
-          "url": "https://moneywithai.net/bots/restaurant-order-chatbot/",
-          "official_share_url": null
-        },
-        {
           "bot": "restaurant-phone-table-booker",
           "name": "Restaurant Phone Table Booker",
           "role": "Answers calls and books tables.",
@@ -13053,8 +13031,6 @@
       ],
       "tools": [
         "n8n",
-        "Google Sheets",
-        "OpenAI",
         "Postgres",
         "Grok",
         "Email"
@@ -13074,17 +13050,6 @@
         "steps": [
           {
             "order": 1,
-            "by": "restaurant-order-chatbot",
-            "name": "Restaurant Order Chatbot",
-            "does": "Takes chat orders",
-            "tools": [
-              "n8n",
-              "Google Sheets",
-              "OpenAI"
-            ]
-          },
-          {
-            "order": 2,
             "by": "restaurant-phone-table-booker",
             "name": "Restaurant Phone Table Booker",
             "does": "Books tables",
@@ -13094,7 +13059,7 @@
             ]
           },
           {
-            "order": 3,
+            "order": 2,
             "by": "restaurant-order-recovery",
             "name": "Restaurant Order Recovery",
             "does": "Recovers lost orders",
@@ -13103,7 +13068,7 @@
             ]
           },
           {
-            "order": 4,
+            "order": 3,
             "by": "reply-desk",
             "name": "Reply Desk",
             "does": "Drafts review replies",
@@ -13112,7 +13077,7 @@
             ]
           },
           {
-            "order": 5,
+            "order": 4,
             "by": "you",
             "name": "You",
             "does": "Approve and serve",
@@ -14082,34 +14047,6 @@
       ],
       "stack": [
         {
-          "bot": "whatsapp-help-desk-assistant",
-          "name": "WhatsApp Help Desk Assistant",
-          "role": "General WhatsApp support assistant.",
-          "creator": "Matt F.",
-          "tools": [
-            "n8n",
-            "OpenAI",
-            "WhatsApp"
-          ],
-          "url": "https://moneywithai.net/bots/whatsapp-help-desk-assistant/",
-          "official_share_url": null
-        },
-        {
-          "bot": "whatsapp-docs-answer-bot",
-          "name": "WhatsApp Docs Answer Bot",
-          "role": "Answers from the client's Drive documents.",
-          "creator": "Davide Boizza",
-          "tools": [
-            "n8n",
-            "Google Drive",
-            "OpenAI",
-            "Qdrant",
-            "WhatsApp"
-          ],
-          "url": "https://moneywithai.net/bots/whatsapp-docs-answer-bot/",
-          "official_share_url": null
-        },
-        {
           "bot": "whatsapp-product-coach",
           "name": "WhatsApp Product Coach",
           "role": "Answers product questions from a sheet.",
@@ -14148,11 +14085,9 @@
       ],
       "tools": [
         "n8n",
+        "Google Sheets",
         "OpenAI",
         "WhatsApp",
-        "Google Drive",
-        "Qdrant",
-        "Google Sheets",
         "Grok"
       ],
       "diagram": {
@@ -14170,30 +14105,6 @@
         "steps": [
           {
             "order": 1,
-            "by": "whatsapp-help-desk-assistant",
-            "name": "WhatsApp Help Desk Assistant",
-            "does": "Answers questions",
-            "tools": [
-              "n8n",
-              "OpenAI",
-              "WhatsApp"
-            ]
-          },
-          {
-            "order": 2,
-            "by": "whatsapp-docs-answer-bot",
-            "name": "WhatsApp Docs Answer Bot",
-            "does": "Answers from documents",
-            "tools": [
-              "n8n",
-              "Google Drive",
-              "OpenAI",
-              "Qdrant",
-              "WhatsApp"
-            ]
-          },
-          {
-            "order": 3,
             "by": "whatsapp-product-coach",
             "name": "WhatsApp Product Coach",
             "does": "Answers product questions",
@@ -14205,7 +14116,7 @@
             ]
           },
           {
-            "order": 4,
+            "order": 2,
             "by": "case-skeleton",
             "name": "Case Skeleton",
             "does": "Outlines case study",
@@ -14214,7 +14125,7 @@
             ]
           },
           {
-            "order": 5,
+            "order": 3,
             "by": "invoice-hunter",
             "name": "Invoice Hunter",
             "does": "Chases invoices",
@@ -14223,7 +14134,7 @@
             ]
           },
           {
-            "order": 6,
+            "order": 4,
             "by": "you",
             "name": "You",
             "does": "Sell and maintain",
@@ -18905,21 +18816,6 @@
       ],
       "stack": [
         {
-          "bot": "chat-voice-and-phone-agent",
-          "name": "Chat Voice and Phone Agent",
-          "role": "Answers chat and phone from your docs and books.",
-          "creator": "Davide Boizza",
-          "tools": [
-            "n8n",
-            "Google Calendar",
-            "Google Drive",
-            "OpenAI",
-            "Qdrant"
-          ],
-          "url": "https://moneywithai.net/bots/chat-voice-and-phone-agent/",
-          "official_share_url": null
-        },
-        {
           "bot": "cosvoice-bot-phone-line",
           "name": "CosVoice Bot Phone Line",
           "role": "Gives your bot a phone number and summaries.",
@@ -18957,13 +18853,10 @@
         }
       ],
       "tools": [
-        "n8n",
-        "Google Calendar",
-        "Google Drive",
-        "OpenAI",
-        "Qdrant",
         "Grok",
         "Gmail",
+        "n8n",
+        "OpenAI",
         "Telegram",
         "Slack"
       ],
@@ -18986,19 +18879,6 @@
         "steps": [
           {
             "order": 1,
-            "by": "chat-voice-and-phone-agent",
-            "name": "Chat Voice and Phone Agent",
-            "does": "Answers and books",
-            "tools": [
-              "n8n",
-              "Google Calendar",
-              "Google Drive",
-              "OpenAI",
-              "Qdrant"
-            ]
-          },
-          {
-            "order": 2,
             "by": "cosvoice-bot-phone-line",
             "name": "CosVoice Bot Phone Line",
             "does": "Takes calls",
@@ -19008,7 +18888,7 @@
             ]
           },
           {
-            "order": 3,
+            "order": 2,
             "by": "telegram-docs-support-bot",
             "name": "Telegram Docs Support Bot",
             "does": "Answers on Telegram",
@@ -19019,7 +18899,7 @@
             ]
           },
           {
-            "order": 4,
+            "order": 3,
             "by": "slack-stand-in",
             "name": "Slack Stand-In",
             "does": "Covers staff channel",
@@ -19028,7 +18908,7 @@
             ]
           },
           {
-            "order": 5,
+            "order": 4,
             "by": "you",
             "name": "You",
             "does": "Handle urgent cases",
@@ -29057,19 +28937,6 @@
           "official_share_url": "https://x.ai/bot/Lr1qQk4Csgtz127NJPpQ2"
         },
         {
-          "bot": "whatsapp-help-desk-assistant",
-          "name": "WhatsApp Help Desk Assistant",
-          "role": "Answers common questions with memory of each customer chat.",
-          "creator": "Matt F.",
-          "tools": [
-            "n8n",
-            "OpenAI",
-            "WhatsApp"
-          ],
-          "url": "https://moneywithai.net/bots/whatsapp-help-desk-assistant/",
-          "official_share_url": null
-        },
-        {
           "bot": "multilingual-support-inbox",
           "name": "Multilingual Support Inbox",
           "role": "Helps when customers write in other languages.",
@@ -29090,7 +28957,6 @@
         "GitHub",
         "Google Drive",
         "n8n",
-        "OpenAI",
         "Google Sheets",
         "Google Translate"
       ],
@@ -29121,17 +28987,6 @@
           },
           {
             "order": 2,
-            "by": "whatsapp-help-desk-assistant",
-            "name": "WhatsApp Help Desk Assistant",
-            "does": "Answers common questions",
-            "tools": [
-              "n8n",
-              "OpenAI",
-              "WhatsApp"
-            ]
-          },
-          {
-            "order": 3,
             "by": "multilingual-support-inbox",
             "name": "Multilingual Support Inbox",
             "does": "Helps with other languages",
@@ -29143,7 +28998,7 @@
             ]
           },
           {
-            "order": 4,
+            "order": 3,
             "by": "you",
             "name": "You",
             "does": "Approve each reply",

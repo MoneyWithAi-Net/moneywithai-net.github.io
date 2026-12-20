@@ -24,34 +24,6 @@
   ],
   "stack": [
     {
-      "bot": "whatsapp-help-desk-assistant",
-      "name": "WhatsApp Help Desk Assistant",
-      "role": "General WhatsApp support assistant.",
-      "creator": "Matt F.",
-      "tools": [
-        "n8n",
-        "OpenAI",
-        "WhatsApp"
-      ],
-      "url": "https://moneywithai.net/bots/whatsapp-help-desk-assistant/",
-      "official_share_url": null
-    },
-    {
-      "bot": "whatsapp-docs-answer-bot",
-      "name": "WhatsApp Docs Answer Bot",
-      "role": "Answers from the client's Drive documents.",
-      "creator": "Davide Boizza",
-      "tools": [
-        "n8n",
-        "Google Drive",
-        "OpenAI",
-        "Qdrant",
-        "WhatsApp"
-      ],
-      "url": "https://moneywithai.net/bots/whatsapp-docs-answer-bot/",
-      "official_share_url": null
-    },
-    {
       "bot": "whatsapp-product-coach",
       "name": "WhatsApp Product Coach",
       "role": "Answers product questions from a sheet.",
@@ -90,11 +62,9 @@
   ],
   "tools": [
     "n8n",
+    "Google Sheets",
     "OpenAI",
     "WhatsApp",
-    "Google Drive",
-    "Qdrant",
-    "Google Sheets",
     "Grok"
   ],
   "diagram": {
@@ -112,30 +82,6 @@
     "steps": [
       {
         "order": 1,
-        "by": "whatsapp-help-desk-assistant",
-        "name": "WhatsApp Help Desk Assistant",
-        "does": "Answers questions",
-        "tools": [
-          "n8n",
-          "OpenAI",
-          "WhatsApp"
-        ]
-      },
-      {
-        "order": 2,
-        "by": "whatsapp-docs-answer-bot",
-        "name": "WhatsApp Docs Answer Bot",
-        "does": "Answers from documents",
-        "tools": [
-          "n8n",
-          "Google Drive",
-          "OpenAI",
-          "Qdrant",
-          "WhatsApp"
-        ]
-      },
-      {
-        "order": 3,
         "by": "whatsapp-product-coach",
         "name": "WhatsApp Product Coach",
         "does": "Answers product questions",
@@ -147,7 +93,7 @@
         ]
       },
       {
-        "order": 4,
+        "order": 2,
         "by": "case-skeleton",
         "name": "Case Skeleton",
         "does": "Outlines case study",
@@ -156,7 +102,7 @@
         ]
       },
       {
-        "order": 5,
+        "order": 3,
         "by": "invoice-hunter",
         "name": "Invoice Hunter",
         "does": "Chases invoices",
@@ -165,7 +111,7 @@
         ]
       },
       {
-        "order": 6,
+        "order": 4,
         "by": "you",
         "name": "You",
         "does": "Sell and maintain",

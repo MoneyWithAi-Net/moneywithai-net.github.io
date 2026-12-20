@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-20T08:20:33.000Z",
+  "generated_at": "2026-12-20T08:38:09.000Z",
   "api_version": "v1",
   "schema_revision": 2,
   "status_url": "https://moneywithai.net/api/v1/status.json",
-  "count": 1104,
+  "count": 1097,
   "items": [
     {
       "type": "bot",
@@ -7261,32 +7261,6 @@
     },
     {
       "type": "bot",
-      "slug": "chat-to-apollo-lead-finder",
-      "title": "Chat to Apollo Lead Finder",
-      "category": "Leads and Sales",
-      "sub_use_case": "Outbound prospecting",
-      "summary": "Finds leads from a chat request, enriches them and saves them to a database.",
-      "creator": "Paul",
-      "url": "https://moneywithai.net/bots/chat-to-apollo-lead-finder/",
-      "detail_url": "https://moneywithai.net/api/v1/bots/chat-to-apollo-lead-finder.json",
-      "official_share_url": null,
-      "added_at": "2026-10-25T06:00:00.000Z"
-    },
-    {
-      "type": "bot",
-      "slug": "chat-voice-and-phone-agent",
-      "title": "Chat Voice and Phone Agent",
-      "category": "Customer Support",
-      "sub_use_case": "Phone answering",
-      "summary": "A chat, voice and phone agent built on a no-code agent builder that answers from your documents and books on your calendar.",
-      "creator": "Davide Boizza",
-      "url": "https://moneywithai.net/bots/chat-voice-and-phone-agent/",
-      "detail_url": "https://moneywithai.net/api/v1/bots/chat-voice-and-phone-agent.json",
-      "official_share_url": null,
-      "added_at": "2026-10-25T06:00:00.000Z"
-    },
-    {
-      "type": "bot",
       "slug": "chief-of-staff-aryaman",
       "title": "Chief of Staff (Aryaman)",
       "category": "Research and Ops",
@@ -8262,19 +8236,6 @@
     },
     {
       "type": "bot",
-      "slug": "linkedin-lead-scorer",
-      "title": "LinkedIn Lead Scorer",
-      "category": "Leads and Sales",
-      "sub_use_case": "LinkedIn funnels",
-      "summary": "Scores leads from a professional network against your criteria and drafts tailored first messages, tracked in a spreadsheet.",
-      "creator": "Andrey",
-      "url": "https://moneywithai.net/bots/linkedin-lead-scorer/",
-      "detail_url": "https://moneywithai.net/api/v1/bots/linkedin-lead-scorer.json",
-      "official_share_url": null,
-      "added_at": "2026-10-25T06:00:00.000Z"
-    },
-    {
-      "type": "bot",
       "slug": "linkedin-leads",
       "title": "Linkedin Leads",
       "category": "Leads and Sales",
@@ -8362,19 +8323,6 @@
       "url": "https://moneywithai.net/bots/mappy-talent-map/",
       "detail_url": "https://moneywithai.net/api/v1/bots/mappy-talent-map.json",
       "official_share_url": "https://x.ai/bot/spIXb6rwPJq_iFlu1L-_l",
-      "added_at": "2026-10-25T06:00:00.000Z"
-    },
-    {
-      "type": "bot",
-      "slug": "maps-lead-list-builder",
-      "title": "Maps Lead List Builder",
-      "category": "Leads and Sales",
-      "sub_use_case": "Local SEO prospect lists",
-      "summary": "Pulls local businesses from map listings for a niche and city, then cleans and stores them in a spreadsheet.",
-      "creator": "Dr. Firas",
-      "url": "https://moneywithai.net/bots/maps-lead-list-builder/",
-      "detail_url": "https://moneywithai.net/api/v1/bots/maps-lead-list-builder.json",
-      "official_share_url": null,
       "added_at": "2026-10-25T06:00:00.000Z"
     },
     {
@@ -9038,19 +8986,6 @@
       "url": "https://moneywithai.net/bots/requirement-engineer-bot/",
       "detail_url": "https://moneywithai.net/api/v1/bots/requirement-engineer-bot.json",
       "official_share_url": "https://x.ai/bot/5KADFS8AIIDOlow5tS34Z",
-      "added_at": "2026-10-25T06:00:00.000Z"
-    },
-    {
-      "type": "bot",
-      "slug": "restaurant-order-chatbot",
-      "title": "Restaurant Order Chatbot",
-      "category": "E-Commerce",
-      "sub_use_case": "Store operations",
-      "summary": "A restaurant ordering chatbot that turns chat orders into structured tickets for your point-of-sale.",
-      "creator": "Kumar Shivam",
-      "url": "https://moneywithai.net/bots/restaurant-order-chatbot/",
-      "detail_url": "https://moneywithai.net/api/v1/bots/restaurant-order-chatbot.json",
-      "official_share_url": null,
       "added_at": "2026-10-25T06:00:00.000Z"
     },
     {
@@ -10004,32 +9939,6 @@
     },
     {
       "type": "bot",
-      "slug": "whatsapp-docs-answer-bot",
-      "title": "WhatsApp Docs Answer Bot",
-      "category": "Customer Support",
-      "sub_use_case": "Chat and messaging support",
-      "summary": "A messaging chatbot that answers from your own documents for a business help line.",
-      "creator": "Davide Boizza",
-      "url": "https://moneywithai.net/bots/whatsapp-docs-answer-bot/",
-      "detail_url": "https://moneywithai.net/api/v1/bots/whatsapp-docs-answer-bot.json",
-      "official_share_url": null,
-      "added_at": "2026-10-25T06:00:00.000Z"
-    },
-    {
-      "type": "bot",
-      "slug": "whatsapp-help-desk-assistant",
-      "title": "WhatsApp Help Desk Assistant",
-      "category": "Customer Support",
-      "sub_use_case": "Chat and messaging support",
-      "summary": "A messaging support assistant for any small business that answers common questions with memory of each chat.",
-      "creator": "Matt F.",
-      "url": "https://moneywithai.net/bots/whatsapp-help-desk-assistant/",
-      "detail_url": "https://moneywithai.net/api/v1/bots/whatsapp-help-desk-assistant.json",
-      "official_share_url": null,
-      "added_at": "2026-10-25T06:00:00.000Z"
-    },
-    {
-      "type": "bot",
       "slug": "whatsapp-product-coach",
       "title": "WhatsApp Product Coach",
       "category": "Customer Support",
@@ -10917,7 +10826,6 @@
       "category": "Customer Support",
       "summary": "A phone line and chat agent answer from your documents, book appointments and pass on urgent cases.",
       "bots": [
-        "chat-voice-and-phone-agent",
         "cosvoice-bot-phone-line",
         "telegram-docs-support-bot",
         "slack-stand-in"
@@ -11182,7 +11090,6 @@
       "summary": "Clear your WhatsApp chats every day with replies drafted in your voice, so buyers get an answer before they go to a competitor.",
       "bots": [
         "whatsapper",
-        "whatsapp-help-desk-assistant",
         "multilingual-support-inbox"
       ],
       "url": "https://moneywithai.net/use-cases/answer-whatsapp-customers-same-day/",
@@ -12807,7 +12714,7 @@
       "category": "Leads and Sales",
       "summary": "Pull local businesses from the map, audit their sites, enrich the contacts and book calls with the ones that need help.",
       "bots": [
-        "maps-lead-list-builder",
+        "lead-scout",
         "websiteaudit",
         "site-research",
         "lead-enricher",
@@ -13558,7 +13465,6 @@
       "category": "E-Commerce",
       "summary": "Chat ordering, a voice booking line, delivery-error recovery and review replies for one restaurant.",
       "bots": [
-        "restaurant-order-chatbot",
         "restaurant-phone-table-booker",
         "restaurant-order-recovery",
         "reply-desk"
@@ -14708,8 +14614,6 @@
       "category": "Client Services",
       "summary": "Set up a WhatsApp assistant that answers from the business's own documents, then bill a monthly fee.",
       "bots": [
-        "whatsapp-help-desk-assistant",
-        "whatsapp-docs-answer-bot",
         "whatsapp-product-coach",
         "case-skeleton",
         "invoice-hunter"

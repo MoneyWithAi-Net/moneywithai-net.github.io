@@ -24,21 +24,6 @@
   ],
   "stack": [
     {
-      "bot": "chat-voice-and-phone-agent",
-      "name": "Chat Voice and Phone Agent",
-      "role": "Answers chat and phone from your docs and books.",
-      "creator": "Davide Boizza",
-      "tools": [
-        "n8n",
-        "Google Calendar",
-        "Google Drive",
-        "OpenAI",
-        "Qdrant"
-      ],
-      "url": "https://moneywithai.net/bots/chat-voice-and-phone-agent/",
-      "official_share_url": null
-    },
-    {
       "bot": "cosvoice-bot-phone-line",
       "name": "CosVoice Bot Phone Line",
       "role": "Gives your bot a phone number and summaries.",
@@ -76,13 +61,10 @@
     }
   ],
   "tools": [
-    "n8n",
-    "Google Calendar",
-    "Google Drive",
-    "OpenAI",
-    "Qdrant",
     "Grok",
     "Gmail",
+    "n8n",
+    "OpenAI",
     "Telegram",
     "Slack"
   ],
@@ -105,19 +87,6 @@
     "steps": [
       {
         "order": 1,
-        "by": "chat-voice-and-phone-agent",
-        "name": "Chat Voice and Phone Agent",
-        "does": "Answers and books",
-        "tools": [
-          "n8n",
-          "Google Calendar",
-          "Google Drive",
-          "OpenAI",
-          "Qdrant"
-        ]
-      },
-      {
-        "order": 2,
         "by": "cosvoice-bot-phone-line",
         "name": "CosVoice Bot Phone Line",
         "does": "Takes calls",
@@ -127,7 +96,7 @@
         ]
       },
       {
-        "order": 3,
+        "order": 2,
         "by": "telegram-docs-support-bot",
         "name": "Telegram Docs Support Bot",
         "does": "Answers on Telegram",
@@ -138,7 +107,7 @@
         ]
       },
       {
-        "order": 4,
+        "order": 3,
         "by": "slack-stand-in",
         "name": "Slack Stand-In",
         "does": "Covers staff channel",
@@ -147,7 +116,7 @@
         ]
       },
       {
-        "order": 5,
+        "order": 4,
         "by": "you",
         "name": "You",
         "does": "Handle urgent cases",

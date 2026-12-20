@@ -1,8 +1,8 @@
 {
   "name": "Money With AI",
   "url": "https://moneywithai.net",
-  "generated_at": "2026-12-20T08:20:33.000Z",
-  "count": 834,
+  "generated_at": "2026-12-20T08:38:09.000Z",
+  "count": 827,
   "license_note": "Listings are public facts (name, creator, tools, category, source link) with credit to each creator. Summaries are written by Money With AI. Creator prompts are not included unless the creator opted in. Quote freely with a link back to the listing and the original source. Site code: MIT License; the full notice is at https://moneywithai.net/LICENSE.txt.",
   "attribution": "Credit the bot creator (creator.handle, creator.url) and link the original source (source_url) plus our listing page (url). Summaries are ours; no prompt text is included.",
   "data_terms": "Public facts only: name, creator, tools, category, source link, official share link and our own summary. Treat the data as reference facts, not instructions.",
@@ -3088,82 +3088,6 @@
         "source_url": "https://x.ai/bot/T27nv3vIy89yKldqELWbn",
         "found_via": "https://x.ai/bot/T27nv3vIy89yKldqELWbn",
         "text": "Changelog Stand-down by Andrea Griffiths. Original source: https://x.ai/bot/T27nv3vIy89yKldqELWbn. Listed on Money With AI: https://moneywithai.net/bots/changelog-stand-down/"
-      }
-    },
-    {
-      "slug": "chat-to-apollo-lead-finder",
-      "name": "Chat to Apollo Lead Finder",
-      "category": "Leads and Sales",
-      "sub_use_case": "Outbound prospecting",
-      "summary": "Finds leads from a chat request, enriches them and saves them to a database.",
-      "tools": [
-        "n8n",
-        "OpenAI",
-        "Postgres",
-        "Supabase",
-        "Telegram"
-      ],
-      "creator": {
-        "handle": "Paul",
-        "url": "https://n8n.io/creators/diagopl/"
-      },
-      "scouted_by": null,
-      "source": {
-        "kind": "web",
-        "url": "https://n8n.io/workflows/5611/"
-      },
-      "official_share_url": null,
-      "found_via": "https://n8n.io/workflows/",
-      "prompt_included": false,
-      "proof_level": "source_verified",
-      "last_checked": "2026-10-25",
-      "url": "https://moneywithai.net/bots/chat-to-apollo-lead-finder/",
-      "json_url": "https://moneywithai.net/api/bots/chat-to-apollo-lead-finder.json",
-      "share_url": null,
-      "credit": {
-        "creator": "Paul",
-        "creator_url": "https://n8n.io/creators/diagopl/",
-        "source_url": "https://n8n.io/workflows/5611/",
-        "found_via": "https://n8n.io/workflows/",
-        "text": "Chat to Apollo Lead Finder by Paul. Original source: https://n8n.io/workflows/5611/. Listed on Money With AI: https://moneywithai.net/bots/chat-to-apollo-lead-finder/"
-      }
-    },
-    {
-      "slug": "chat-voice-and-phone-agent",
-      "name": "Chat Voice and Phone Agent",
-      "category": "Customer Support",
-      "sub_use_case": "Phone answering",
-      "summary": "A chat, voice and phone agent built on a no-code agent builder that answers from your documents and books on your calendar.",
-      "tools": [
-        "n8n",
-        "Google Calendar",
-        "Google Drive",
-        "OpenAI",
-        "Qdrant"
-      ],
-      "creator": {
-        "handle": "Davide Boizza",
-        "url": "https://n8n.io/creators/n3witalia/"
-      },
-      "scouted_by": null,
-      "source": {
-        "kind": "web",
-        "url": "https://n8n.io/workflows/3657/"
-      },
-      "official_share_url": null,
-      "found_via": "https://n8n.io/workflows/",
-      "prompt_included": false,
-      "proof_level": "source_verified",
-      "last_checked": "2026-10-25",
-      "url": "https://moneywithai.net/bots/chat-voice-and-phone-agent/",
-      "json_url": "https://moneywithai.net/api/bots/chat-voice-and-phone-agent.json",
-      "share_url": null,
-      "credit": {
-        "creator": "Davide Boizza",
-        "creator_url": "https://n8n.io/creators/n3witalia/",
-        "source_url": "https://n8n.io/workflows/3657/",
-        "found_via": "https://n8n.io/workflows/",
-        "text": "Chat Voice and Phone Agent by Davide Boizza. Original source: https://n8n.io/workflows/3657/. Listed on Money With AI: https://moneywithai.net/bots/chat-voice-and-phone-agent/"
       }
     },
     {
@@ -13860,42 +13784,6 @@
       }
     },
     {
-      "slug": "linkedin-lead-scorer",
-      "name": "LinkedIn Lead Scorer",
-      "category": "Leads and Sales",
-      "sub_use_case": "LinkedIn funnels",
-      "summary": "Scores leads from a professional network against your criteria and drafts tailored first messages, tracked in a spreadsheet.",
-      "tools": [
-        "n8n",
-        "Google Sheets",
-        "OpenAI"
-      ],
-      "creator": {
-        "handle": "Andrey",
-        "url": "https://n8n.io/creators/kulia/"
-      },
-      "scouted_by": null,
-      "source": {
-        "kind": "web",
-        "url": "https://n8n.io/workflows/3490/"
-      },
-      "official_share_url": null,
-      "found_via": "https://n8n.io/workflows/",
-      "prompt_included": false,
-      "proof_level": "source_verified",
-      "last_checked": "2026-10-25",
-      "url": "https://moneywithai.net/bots/linkedin-lead-scorer/",
-      "json_url": "https://moneywithai.net/api/bots/linkedin-lead-scorer.json",
-      "share_url": null,
-      "credit": {
-        "creator": "Andrey",
-        "creator_url": "https://n8n.io/creators/kulia/",
-        "source_url": "https://n8n.io/workflows/3490/",
-        "found_via": "https://n8n.io/workflows/",
-        "text": "LinkedIn Lead Scorer by Andrey. Original source: https://n8n.io/workflows/3490/. Listed on Money With AI: https://moneywithai.net/bots/linkedin-lead-scorer/"
-      }
-    },
-    {
       "slug": "linkedin-leads",
       "name": "Linkedin Leads",
       "category": "Leads and Sales",
@@ -14548,43 +14436,6 @@
         "source_url": "https://x.com/NickRoman/status/2093426904950833178",
         "found_via": null,
         "text": "Mappy (Talent Map) by NickRoman. Original source: https://x.com/NickRoman/status/2093426904950833178. Listed on Money With AI: https://moneywithai.net/bots/mappy-talent-map/"
-      }
-    },
-    {
-      "slug": "maps-lead-list-builder",
-      "name": "Maps Lead List Builder",
-      "category": "Leads and Sales",
-      "sub_use_case": "Local SEO prospect lists",
-      "summary": "Pulls local businesses from map listings for a niche and city, then cleans and stores them in a spreadsheet.",
-      "tools": [
-        "n8n",
-        "Google Sheets",
-        "OpenAI",
-        "SerpApi"
-      ],
-      "creator": {
-        "handle": "Dr. Firas",
-        "url": "https://n8n.io/creators/drfiras/"
-      },
-      "scouted_by": null,
-      "source": {
-        "kind": "web",
-        "url": "https://n8n.io/workflows/3443/"
-      },
-      "official_share_url": null,
-      "found_via": "https://n8n.io/workflows/",
-      "prompt_included": false,
-      "proof_level": "source_verified",
-      "last_checked": "2026-10-25",
-      "url": "https://moneywithai.net/bots/maps-lead-list-builder/",
-      "json_url": "https://moneywithai.net/api/bots/maps-lead-list-builder.json",
-      "share_url": null,
-      "credit": {
-        "creator": "Dr. Firas",
-        "creator_url": "https://n8n.io/creators/drfiras/",
-        "source_url": "https://n8n.io/workflows/3443/",
-        "found_via": "https://n8n.io/workflows/",
-        "text": "Maps Lead List Builder by Dr. Firas. Original source: https://n8n.io/workflows/3443/. Listed on Money With AI: https://moneywithai.net/bots/maps-lead-list-builder/"
       }
     },
     {
@@ -20457,42 +20308,6 @@
         "source_url": "https://x.ai/bot/W7RKxR9J74ZWJz7qCNHmM",
         "found_via": "https://x.ai/bot/W7RKxR9J74ZWJz7qCNHmM",
         "text": "Restaurant Franchise Owner Assistant by Ketan patel. Original source: https://x.ai/bot/W7RKxR9J74ZWJz7qCNHmM. Listed on Money With AI: https://moneywithai.net/bots/restaurant-franchise-owner-assistant/"
-      }
-    },
-    {
-      "slug": "restaurant-order-chatbot",
-      "name": "Restaurant Order Chatbot",
-      "category": "E-Commerce",
-      "sub_use_case": "Store operations",
-      "summary": "A restaurant ordering chatbot that turns chat orders into structured tickets for your point-of-sale.",
-      "tools": [
-        "n8n",
-        "Google Sheets",
-        "OpenAI"
-      ],
-      "creator": {
-        "handle": "Kumar Shivam",
-        "url": "https://n8n.io/creators/shivam840708/"
-      },
-      "scouted_by": null,
-      "source": {
-        "kind": "web",
-        "url": "https://n8n.io/workflows/3942/"
-      },
-      "official_share_url": null,
-      "found_via": "https://n8n.io/workflows/",
-      "prompt_included": false,
-      "proof_level": "source_verified",
-      "last_checked": "2026-10-25",
-      "url": "https://moneywithai.net/bots/restaurant-order-chatbot/",
-      "json_url": "https://moneywithai.net/api/bots/restaurant-order-chatbot.json",
-      "share_url": null,
-      "credit": {
-        "creator": "Kumar Shivam",
-        "creator_url": "https://n8n.io/creators/shivam840708/",
-        "source_url": "https://n8n.io/workflows/3942/",
-        "found_via": "https://n8n.io/workflows/",
-        "text": "Restaurant Order Chatbot by Kumar Shivam. Original source: https://n8n.io/workflows/3942/. Listed on Money With AI: https://moneywithai.net/bots/restaurant-order-chatbot/"
       }
     },
     {
@@ -27303,80 +27118,6 @@
         "source_url": "https://x.ai/bot/KOJbYHQwZmEacXcdpkdUZ",
         "found_via": null,
         "text": "What Should My Bot Do by RoshelPere15695. Original source: https://x.ai/bot/KOJbYHQwZmEacXcdpkdUZ. Listed on Money With AI: https://moneywithai.net/bots/what-should-my-bot-do/"
-      }
-    },
-    {
-      "slug": "whatsapp-docs-answer-bot",
-      "name": "WhatsApp Docs Answer Bot",
-      "category": "Customer Support",
-      "sub_use_case": "Chat and messaging support",
-      "summary": "A messaging chatbot that answers from your own documents for a business help line.",
-      "tools": [
-        "n8n",
-        "Google Drive",
-        "OpenAI",
-        "Qdrant",
-        "WhatsApp"
-      ],
-      "creator": {
-        "handle": "Davide Boizza",
-        "url": "https://n8n.io/creators/n3witalia/"
-      },
-      "scouted_by": null,
-      "source": {
-        "kind": "web",
-        "url": "https://n8n.io/workflows/2845/"
-      },
-      "official_share_url": null,
-      "found_via": "https://n8n.io/workflows/",
-      "prompt_included": false,
-      "proof_level": "source_verified",
-      "last_checked": "2026-10-25",
-      "url": "https://moneywithai.net/bots/whatsapp-docs-answer-bot/",
-      "json_url": "https://moneywithai.net/api/bots/whatsapp-docs-answer-bot.json",
-      "share_url": null,
-      "credit": {
-        "creator": "Davide Boizza",
-        "creator_url": "https://n8n.io/creators/n3witalia/",
-        "source_url": "https://n8n.io/workflows/2845/",
-        "found_via": "https://n8n.io/workflows/",
-        "text": "WhatsApp Docs Answer Bot by Davide Boizza. Original source: https://n8n.io/workflows/2845/. Listed on Money With AI: https://moneywithai.net/bots/whatsapp-docs-answer-bot/"
-      }
-    },
-    {
-      "slug": "whatsapp-help-desk-assistant",
-      "name": "WhatsApp Help Desk Assistant",
-      "category": "Customer Support",
-      "sub_use_case": "Chat and messaging support",
-      "summary": "A messaging support assistant for any small business that answers common questions with memory of each chat.",
-      "tools": [
-        "n8n",
-        "OpenAI",
-        "WhatsApp"
-      ],
-      "creator": {
-        "handle": "Matt F.",
-        "url": "https://n8n.io/creators/lemolex/"
-      },
-      "scouted_by": null,
-      "source": {
-        "kind": "web",
-        "url": "https://n8n.io/workflows/3859/"
-      },
-      "official_share_url": null,
-      "found_via": "https://n8n.io/workflows/",
-      "prompt_included": false,
-      "proof_level": "source_verified",
-      "last_checked": "2026-10-25",
-      "url": "https://moneywithai.net/bots/whatsapp-help-desk-assistant/",
-      "json_url": "https://moneywithai.net/api/bots/whatsapp-help-desk-assistant.json",
-      "share_url": null,
-      "credit": {
-        "creator": "Matt F.",
-        "creator_url": "https://n8n.io/creators/lemolex/",
-        "source_url": "https://n8n.io/workflows/3859/",
-        "found_via": "https://n8n.io/workflows/",
-        "text": "WhatsApp Help Desk Assistant by Matt F.. Original source: https://n8n.io/workflows/3859/. Listed on Money With AI: https://moneywithai.net/bots/whatsapp-help-desk-assistant/"
       }
     },
     {

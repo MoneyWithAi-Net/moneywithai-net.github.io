@@ -24,18 +24,15 @@
   ],
   "stack": [
     {
-      "bot": "maps-lead-list-builder",
-      "name": "Maps Lead List Builder",
-      "role": "Pulls businesses for one niche and city into a sheet.",
-      "creator": "Dr. Firas",
+      "bot": "lead-scout",
+      "name": "Lead Scout",
+      "role": "Builds a list of local businesses for one niche and city.",
+      "creator": "itsryanlenk",
       "tools": [
-        "n8n",
-        "Google Sheets",
-        "OpenAI",
-        "SerpApi"
+        "Grok"
       ],
-      "url": "https://moneywithai.net/bots/maps-lead-list-builder/",
-      "official_share_url": null
+      "url": "https://moneywithai.net/bots/lead-scout/",
+      "official_share_url": "https://x.ai/bot/j3Qule6BFplSpVqgLpVnV"
     },
     {
       "bot": "websiteaudit",
@@ -86,14 +83,11 @@
     }
   ],
   "tools": [
-    "n8n",
-    "Google Sheets",
-    "OpenAI",
-    "SerpApi",
-    "WebsiteAudit",
     "Grok",
+    "WebsiteAudit",
     "Weft",
     "OneShot Agent",
+    "Google Sheets",
     "Gmail",
     "Google Calendar",
     "Google Maps"
@@ -113,14 +107,11 @@
     "steps": [
       {
         "order": 1,
-        "by": "maps-lead-list-builder",
-        "name": "Maps Lead List Builder",
-        "does": "Pulls local businesses into a sheet",
+        "by": "lead-scout",
+        "name": "Lead Scout",
+        "does": "Builds a local business list",
         "tools": [
-          "n8n",
-          "Google Sheets",
-          "OpenAI",
-          "SerpApi"
+          "Grok"
         ]
       },
       {

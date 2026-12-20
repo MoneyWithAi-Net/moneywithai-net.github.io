@@ -24,19 +24,6 @@
   ],
   "stack": [
     {
-      "bot": "restaurant-order-chatbot",
-      "name": "Restaurant Order Chatbot",
-      "role": "Turns chat orders into POS tickets.",
-      "creator": "Kumar Shivam",
-      "tools": [
-        "n8n",
-        "Google Sheets",
-        "OpenAI"
-      ],
-      "url": "https://moneywithai.net/bots/restaurant-order-chatbot/",
-      "official_share_url": null
-    },
-    {
       "bot": "restaurant-phone-table-booker",
       "name": "Restaurant Phone Table Booker",
       "role": "Answers calls and books tables.",
@@ -73,8 +60,6 @@
   ],
   "tools": [
     "n8n",
-    "Google Sheets",
-    "OpenAI",
     "Postgres",
     "Grok",
     "Email"
@@ -94,17 +79,6 @@
     "steps": [
       {
         "order": 1,
-        "by": "restaurant-order-chatbot",
-        "name": "Restaurant Order Chatbot",
-        "does": "Takes chat orders",
-        "tools": [
-          "n8n",
-          "Google Sheets",
-          "OpenAI"
-        ]
-      },
-      {
-        "order": 2,
         "by": "restaurant-phone-table-booker",
         "name": "Restaurant Phone Table Booker",
         "does": "Books tables",
@@ -114,7 +88,7 @@
         ]
       },
       {
-        "order": 3,
+        "order": 2,
         "by": "restaurant-order-recovery",
         "name": "Restaurant Order Recovery",
         "does": "Recovers lost orders",
@@ -123,7 +97,7 @@
         ]
       },
       {
-        "order": 4,
+        "order": 3,
         "by": "reply-desk",
         "name": "Reply Desk",
         "does": "Drafts review replies",
@@ -132,7 +106,7 @@
         ]
       },
       {
-        "order": 5,
+        "order": 4,
         "by": "you",
         "name": "You",
         "does": "Approve and serve",

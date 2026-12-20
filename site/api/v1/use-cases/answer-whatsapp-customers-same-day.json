@@ -39,19 +39,6 @@
       "official_share_url": "https://x.ai/bot/Lr1qQk4Csgtz127NJPpQ2"
     },
     {
-      "bot": "whatsapp-help-desk-assistant",
-      "name": "WhatsApp Help Desk Assistant",
-      "role": "Answers common questions with memory of each customer chat.",
-      "creator": "Matt F.",
-      "tools": [
-        "n8n",
-        "OpenAI",
-        "WhatsApp"
-      ],
-      "url": "https://moneywithai.net/bots/whatsapp-help-desk-assistant/",
-      "official_share_url": null
-    },
-    {
       "bot": "multilingual-support-inbox",
       "name": "Multilingual Support Inbox",
       "role": "Helps when customers write in other languages.",
@@ -72,7 +59,6 @@
     "GitHub",
     "Google Drive",
     "n8n",
-    "OpenAI",
     "Google Sheets",
     "Google Translate"
   ],
@@ -103,17 +89,6 @@
       },
       {
         "order": 2,
-        "by": "whatsapp-help-desk-assistant",
-        "name": "WhatsApp Help Desk Assistant",
-        "does": "Answers common questions",
-        "tools": [
-          "n8n",
-          "OpenAI",
-          "WhatsApp"
-        ]
-      },
-      {
-        "order": 3,
         "by": "multilingual-support-inbox",
         "name": "Multilingual Support Inbox",
         "does": "Helps with other languages",
@@ -125,7 +100,7 @@
         ]
       },
       {
-        "order": 4,
+        "order": 3,
         "by": "you",
         "name": "You",
         "does": "Approve each reply",

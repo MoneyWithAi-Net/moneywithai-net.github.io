@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T08:20:33.000Z",
+  "generated_at": "2026-12-20T08:38:09.000Z",
   "api_version": "v1",
   "schema_revision": 2,
   "status_url": "https://moneywithai.net/api/v1/status.json",
@@ -8,13 +8,13 @@
     {
       "slug": "leads-and-sales",
       "label": "Leads and Sales",
-      "bots": 150,
+      "bots": 147,
       "use_cases": 49,
       "sub_use_cases": [
         {
           "slug": "local-seo-prospect-lists",
           "label": "Local SEO prospect lists",
-          "bots": 3
+          "bots": 2
         },
         {
           "slug": "no-website-prospects",
@@ -29,7 +29,7 @@
         {
           "slug": "linkedin-funnels",
           "label": "LinkedIn funnels",
-          "bots": 10
+          "bots": 9
         },
         {
           "slug": "x-prospecting",
@@ -64,7 +64,7 @@
         {
           "slug": "outbound-prospecting",
           "label": "Outbound prospecting",
-          "bots": 39
+          "bots": 38
         },
         {
           "slug": "real-estate-leads",
@@ -166,13 +166,13 @@
     {
       "slug": "e-commerce",
       "label": "E-Commerce",
-      "bots": 46,
+      "bots": 45,
       "use_cases": 27,
       "sub_use_cases": [
         {
           "slug": "store-operations",
           "label": "Store operations",
-          "bots": 28
+          "bots": 27
         },
         {
           "slug": "store-chief-of-staff",
@@ -278,7 +278,7 @@
     {
       "slug": "customer-support",
       "label": "Customer Support",
-      "bots": 60,
+      "bots": 57,
       "use_cases": 20,
       "sub_use_cases": [
         {
@@ -304,7 +304,7 @@
         {
           "slug": "phone-answering",
           "label": "Phone answering",
-          "bots": 13
+          "bots": 12
         },
         {
           "slug": "support-triage",
@@ -314,7 +314,7 @@
         {
           "slug": "chat-and-messaging-support",
           "label": "Chat and messaging support",
-          "bots": 12
+          "bots": 10
         }
       ],
       "url": "https://moneywithai.net/?category=customer-support"
