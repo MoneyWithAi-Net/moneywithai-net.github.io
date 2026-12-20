@@ -6,11 +6,11 @@
   "sub_use_case": "Store operations",
   "summary": "A florist chatbot template that takes bouquet orders, books delivery slots and answers flower and occasion questions on WhatsApp, your website, Facebook and Instagram.",
   "tools": [
-    "Chat app",
+    "BotPenguin",
     "WhatsApp",
     "Facebook",
     "Instagram",
-    "Calendar"
+    "Google Calendar"
   ],
   "creator": {
     "handle": "BotPenguin",

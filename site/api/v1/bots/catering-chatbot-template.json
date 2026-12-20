@@ -6,9 +6,9 @@
   "sub_use_case": "Inbound qualification",
   "summary": "A BotPenguin chatbot template for caterers that captures event type, date and headcount, shares an indicative quote and checks calendar availability.",
   "tools": [
-    "Chat app",
+    "BotPenguin",
     "WhatsApp",
-    "Calendar"
+    "Google Calendar"
   ],
   "creator": {
     "handle": "BotPenguin",

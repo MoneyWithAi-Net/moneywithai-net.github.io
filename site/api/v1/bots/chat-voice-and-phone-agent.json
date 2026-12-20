@@ -6,11 +6,11 @@
   "sub_use_case": "Phone answering",
   "summary": "A chat, voice and phone agent built on a no-code agent builder that answers from your documents and books on your calendar.",
   "tools": [
-    "Workflow tool",
-    "Calendar",
-    "File storage",
-    "AI model",
-    "Search index"
+    "n8n",
+    "Google Calendar",
+    "Google Drive",
+    "OpenAI",
+    "Qdrant"
   ],
   "creator": {
     "handle": "Davide Boizza",

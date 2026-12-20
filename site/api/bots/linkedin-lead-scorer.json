@@ -7,9 +7,9 @@
     "sub_use_case": "LinkedIn funnels",
     "summary": "Scores leads from a professional network against your criteria and drafts tailored first messages, tracked in a spreadsheet.",
     "tools": [
-      "Workflow tool",
-      "Spreadsheet",
-      "AI model"
+      "n8n",
+      "Google Sheets",
+      "OpenAI"
     ],
     "creator": {
       "handle": "Andrey",

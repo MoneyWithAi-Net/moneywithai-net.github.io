@@ -6,7 +6,7 @@
   "sub_use_case": "Inbound qualification",
   "summary": "A Jotform AI agent template that takes courier requests in a chat, collecting requester details, address, package size and weight, and delivery date.",
   "tools": [
-    "Chat app"
+    "Jotform"
   ],
   "creator": {
     "handle": "Jotform",

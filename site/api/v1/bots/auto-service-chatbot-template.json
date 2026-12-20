@@ -6,9 +6,9 @@
   "sub_use_case": "Chat and messaging support",
   "summary": "A BotPenguin chatbot template for garages that books MOTs and services, collects repair quote details, sends job status updates and service reminders.",
   "tools": [
-    "Chat app",
+    "BotPenguin",
     "WhatsApp",
-    "Calendar"
+    "Google Calendar"
   ],
   "creator": {
     "handle": "BotPenguin",

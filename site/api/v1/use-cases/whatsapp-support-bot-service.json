@@ -29,9 +29,9 @@
       "role": "General WhatsApp support assistant.",
       "creator": "Matt F.",
       "tools": [
-        "Workflow tool",
-        "AI model",
-        "Messaging app"
+        "n8n",
+        "OpenAI",
+        "WhatsApp"
       ],
       "url": "https://moneywithai.net/bots/whatsapp-help-desk-assistant/",
       "official_share_url": null
@@ -42,11 +42,11 @@
       "role": "Answers from the client's Drive documents.",
       "creator": "Davide Boizza",
       "tools": [
-        "Workflow tool",
-        "File storage",
-        "AI model",
-        "Search index",
-        "Messaging app"
+        "n8n",
+        "Google Drive",
+        "OpenAI",
+        "Qdrant",
+        "WhatsApp"
       ],
       "url": "https://moneywithai.net/bots/whatsapp-docs-answer-bot/",
       "official_share_url": null
@@ -89,15 +89,12 @@
     }
   ],
   "tools": [
-    "Workflow tool",
-    "AI model",
-    "Messaging app",
-    "File storage",
-    "Search index",
     "n8n",
-    "Google Sheets",
     "OpenAI",
     "WhatsApp",
+    "Google Drive",
+    "Qdrant",
+    "Google Sheets",
     "Grok"
   ],
   "diagram": {
@@ -119,9 +116,9 @@
         "name": "WhatsApp Help Desk Assistant",
         "does": "Answers questions",
         "tools": [
-          "Workflow tool",
-          "AI model",
-          "Messaging app"
+          "n8n",
+          "OpenAI",
+          "WhatsApp"
         ]
       },
       {
@@ -130,11 +127,11 @@
         "name": "WhatsApp Docs Answer Bot",
         "does": "Answers from documents",
         "tools": [
-          "Workflow tool",
-          "File storage",
-          "AI model",
-          "Search index",
-          "Messaging app"
+          "n8n",
+          "Google Drive",
+          "OpenAI",
+          "Qdrant",
+          "WhatsApp"
         ]
       },
       {

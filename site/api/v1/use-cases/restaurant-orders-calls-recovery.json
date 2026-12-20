@@ -29,9 +29,9 @@
       "role": "Turns chat orders into POS tickets.",
       "creator": "Kumar Shivam",
       "tools": [
-        "Workflow tool",
-        "Spreadsheet",
-        "AI model"
+        "n8n",
+        "Google Sheets",
+        "OpenAI"
       ],
       "url": "https://moneywithai.net/bots/restaurant-order-chatbot/",
       "official_share_url": null
@@ -72,10 +72,9 @@
     }
   ],
   "tools": [
-    "Workflow tool",
-    "Spreadsheet",
-    "AI model",
     "n8n",
+    "Google Sheets",
+    "OpenAI",
     "Postgres",
     "Grok",
     "Email"
@@ -99,9 +98,9 @@
         "name": "Restaurant Order Chatbot",
         "does": "Takes chat orders",
         "tools": [
-          "Workflow tool",
-          "Spreadsheet",
-          "AI model"
+          "n8n",
+          "Google Sheets",
+          "OpenAI"
         ]
       },
       {

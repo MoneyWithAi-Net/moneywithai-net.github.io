@@ -6,9 +6,9 @@
   "sub_use_case": "Chat and messaging support",
   "summary": "A messaging support assistant for any small business that answers common questions with memory of each chat.",
   "tools": [
-    "Workflow tool",
-    "AI model",
-    "Messaging app"
+    "n8n",
+    "OpenAI",
+    "WhatsApp"
   ],
   "creator": {
     "handle": "Matt F.",

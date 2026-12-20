@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T05:16:39.000Z",
+  "generated_at": "2026-12-20T08:20:33.000Z",
   "api_version": "v1",
   "schema_revision": 2,
   "status_url": "https://moneywithai.net/api/v1/status.json",
@@ -3942,10 +3942,10 @@
           "role": "Pulls businesses for one niche and city into a sheet.",
           "creator": "Dr. Firas",
           "tools": [
-            "Workflow tool",
-            "Spreadsheet",
-            "AI model",
-            "Search API"
+            "n8n",
+            "Google Sheets",
+            "OpenAI",
+            "SerpApi"
           ],
           "url": "https://moneywithai.net/bots/maps-lead-list-builder/",
           "official_share_url": null
@@ -3999,15 +3999,14 @@
         }
       ],
       "tools": [
-        "Workflow tool",
-        "Spreadsheet",
-        "AI model",
-        "Search API",
+        "n8n",
+        "Google Sheets",
+        "OpenAI",
+        "SerpApi",
         "WebsiteAudit",
         "Grok",
         "Weft",
         "OneShot Agent",
-        "Google Sheets",
         "Gmail",
         "Google Calendar",
         "Google Maps"
@@ -4031,10 +4030,10 @@
             "name": "Maps Lead List Builder",
             "does": "Pulls local businesses into a sheet",
             "tools": [
-              "Workflow tool",
-              "Spreadsheet",
-              "AI model",
-              "Search API"
+              "n8n",
+              "Google Sheets",
+              "OpenAI",
+              "SerpApi"
             ]
           },
           {
@@ -5233,7 +5232,7 @@
           "tools": [
             "n8n",
             "Google Sheets",
-            "AI model",
+            "OpenAI",
             "Postgres",
             "Twilio"
           ],
@@ -5258,7 +5257,7 @@
         "n8n",
         "HubSpot",
         "Google Sheets",
-        "AI model",
+        "OpenAI",
         "Postgres",
         "Twilio",
         "StayingAPI"
@@ -5307,7 +5306,7 @@
             "tools": [
               "n8n",
               "Google Sheets",
-              "AI model",
+              "OpenAI",
               "Postgres",
               "Twilio"
             ]
@@ -11944,7 +11943,7 @@
           "creator": "deAPI Team",
           "tools": [
             "n8n",
-            "AI model",
+            "Claude",
             "Shopify"
           ],
           "url": "https://moneywithai.net/bots/shopify-product-image-maker/",
@@ -11982,7 +11981,7 @@
         "Shopify",
         "Google Drive",
         "n8n",
-        "AI model",
+        "Claude",
         "PostNitro",
         "LinkedIn",
         "Instagram",
@@ -12030,7 +12029,7 @@
             "does": "Makes product images",
             "tools": [
               "n8n",
-              "AI model",
+              "Claude",
               "Shopify"
             ]
           },
@@ -12289,7 +12288,7 @@
           "creator": "Yaron Been",
           "tools": [
             "n8n",
-            "Email",
+            "Gmail",
             "Google Sheets"
           ],
           "url": "https://moneywithai.net/bots/competitor-price-alert/",
@@ -12333,7 +12332,7 @@
       ],
       "tools": [
         "n8n",
-        "Email",
+        "Gmail",
         "Google Sheets",
         "Amazon",
         "TikTok Shop",
@@ -12360,7 +12359,7 @@
             "does": "Watches prices",
             "tools": [
               "n8n",
-              "Email",
+              "Gmail",
               "Google Sheets"
             ]
           },
@@ -12477,7 +12476,7 @@
           "creator": "deAPI Team",
           "tools": [
             "n8n",
-            "AI model",
+            "Claude",
             "Shopify"
           ],
           "url": "https://moneywithai.net/bots/shopify-product-image-maker/",
@@ -12515,7 +12514,7 @@
         "n8n",
         "OpenAI",
         "Shopify",
-        "AI model",
+        "Claude",
         "Gmail",
         "Google Drive",
         "Google Sheets",
@@ -12554,7 +12553,7 @@
             "does": "Makes images",
             "tools": [
               "n8n",
-              "AI model",
+              "Claude",
               "Shopify"
             ]
           },
@@ -13010,9 +13009,9 @@
           "role": "Turns chat orders into POS tickets.",
           "creator": "Kumar Shivam",
           "tools": [
-            "Workflow tool",
-            "Spreadsheet",
-            "AI model"
+            "n8n",
+            "Google Sheets",
+            "OpenAI"
           ],
           "url": "https://moneywithai.net/bots/restaurant-order-chatbot/",
           "official_share_url": null
@@ -13053,10 +13052,9 @@
         }
       ],
       "tools": [
-        "Workflow tool",
-        "Spreadsheet",
-        "AI model",
         "n8n",
+        "Google Sheets",
+        "OpenAI",
         "Postgres",
         "Grok",
         "Email"
@@ -13080,9 +13078,9 @@
             "name": "Restaurant Order Chatbot",
             "does": "Takes chat orders",
             "tools": [
-              "Workflow tool",
-              "Spreadsheet",
-              "AI model"
+              "n8n",
+              "Google Sheets",
+              "OpenAI"
             ]
           },
           {
@@ -13702,7 +13700,7 @@
           "creator": "deAPI Team",
           "tools": [
             "n8n",
-            "AI model",
+            "Claude",
             "Shopify"
           ],
           "url": "https://moneywithai.net/bots/shopify-product-image-maker/",
@@ -13751,7 +13749,7 @@
       ],
       "tools": [
         "n8n",
-        "AI model",
+        "Claude",
         "Shopify",
         "Gmail",
         "Google Drive",
@@ -13783,7 +13781,7 @@
             "does": "Makes images",
             "tools": [
               "n8n",
-              "AI model",
+              "Claude",
               "Shopify"
             ]
           },
@@ -14089,9 +14087,9 @@
           "role": "General WhatsApp support assistant.",
           "creator": "Matt F.",
           "tools": [
-            "Workflow tool",
-            "AI model",
-            "Messaging app"
+            "n8n",
+            "OpenAI",
+            "WhatsApp"
           ],
           "url": "https://moneywithai.net/bots/whatsapp-help-desk-assistant/",
           "official_share_url": null
@@ -14102,11 +14100,11 @@
           "role": "Answers from the client's Drive documents.",
           "creator": "Davide Boizza",
           "tools": [
-            "Workflow tool",
-            "File storage",
-            "AI model",
-            "Search index",
-            "Messaging app"
+            "n8n",
+            "Google Drive",
+            "OpenAI",
+            "Qdrant",
+            "WhatsApp"
           ],
           "url": "https://moneywithai.net/bots/whatsapp-docs-answer-bot/",
           "official_share_url": null
@@ -14149,15 +14147,12 @@
         }
       ],
       "tools": [
-        "Workflow tool",
-        "AI model",
-        "Messaging app",
-        "File storage",
-        "Search index",
         "n8n",
-        "Google Sheets",
         "OpenAI",
         "WhatsApp",
+        "Google Drive",
+        "Qdrant",
+        "Google Sheets",
         "Grok"
       ],
       "diagram": {
@@ -14179,9 +14174,9 @@
             "name": "WhatsApp Help Desk Assistant",
             "does": "Answers questions",
             "tools": [
-              "Workflow tool",
-              "AI model",
-              "Messaging app"
+              "n8n",
+              "OpenAI",
+              "WhatsApp"
             ]
           },
           {
@@ -14190,11 +14185,11 @@
             "name": "WhatsApp Docs Answer Bot",
             "does": "Answers from documents",
             "tools": [
-              "Workflow tool",
-              "File storage",
-              "AI model",
-              "Search index",
-              "Messaging app"
+              "n8n",
+              "Google Drive",
+              "OpenAI",
+              "Qdrant",
+              "WhatsApp"
             ]
           },
           {
@@ -16132,7 +16127,7 @@
           "tools": [
             "n8n",
             "Google Sheets",
-            "AI model"
+            "OpenRouter"
           ],
           "url": "https://moneywithai.net/bots/invoice-ocr-checker/",
           "official_share_url": null
@@ -16175,7 +16170,7 @@
         "QuickBooks",
         "n8n",
         "Google Sheets",
-        "AI model",
+        "OpenRouter",
         "Grok"
       ],
       "diagram": {
@@ -16208,7 +16203,7 @@
             "tools": [
               "n8n",
               "Google Sheets",
-              "AI model"
+              "OpenRouter"
             ]
           },
           {
@@ -16325,7 +16320,7 @@
           "tools": [
             "n8n",
             "Google Sheets",
-            "AI model"
+            "OpenRouter"
           ],
           "url": "https://moneywithai.net/bots/invoice-ocr-checker/",
           "official_share_url": null
@@ -16362,7 +16357,7 @@
         "Google Drive",
         "Google Sheets",
         "OpenAI",
-        "AI model"
+        "OpenRouter"
       ],
       "diagram": {
         "engine": "Grok Bot",
@@ -16398,7 +16393,7 @@
             "tools": [
               "n8n",
               "Google Sheets",
-              "AI model"
+              "OpenRouter"
             ]
           },
           {
@@ -18065,7 +18060,7 @@
           "creator": "Alex Gurinovich",
           "tools": [
             "n8n",
-            "AI model"
+            "OpenRouter"
           ],
           "url": "https://moneywithai.net/bots/docs-powered-ticket-answerer/",
           "official_share_url": null
@@ -18097,7 +18092,7 @@
       "tools": [
         "Zendesk",
         "n8n",
-        "AI model",
+        "OpenRouter",
         "Notion",
         "Plain",
         "Mintlify"
@@ -18131,7 +18126,7 @@
             "does": "Answers from docs",
             "tools": [
               "n8n",
-              "AI model"
+              "OpenRouter"
             ]
           },
           {
@@ -18915,11 +18910,11 @@
           "role": "Answers chat and phone from your docs and books.",
           "creator": "Davide Boizza",
           "tools": [
-            "Workflow tool",
-            "Calendar",
-            "File storage",
-            "AI model",
-            "Search index"
+            "n8n",
+            "Google Calendar",
+            "Google Drive",
+            "OpenAI",
+            "Qdrant"
           ],
           "url": "https://moneywithai.net/bots/chat-voice-and-phone-agent/",
           "official_share_url": null
@@ -18962,15 +18957,13 @@
         }
       ],
       "tools": [
-        "Workflow tool",
-        "Calendar",
-        "File storage",
-        "AI model",
-        "Search index",
+        "n8n",
+        "Google Calendar",
+        "Google Drive",
+        "OpenAI",
+        "Qdrant",
         "Grok",
         "Gmail",
-        "n8n",
-        "OpenAI",
         "Telegram",
         "Slack"
       ],
@@ -18997,11 +18990,11 @@
             "name": "Chat Voice and Phone Agent",
             "does": "Answers and books",
             "tools": [
-              "Workflow tool",
-              "Calendar",
-              "File storage",
-              "AI model",
-              "Search index"
+              "n8n",
+              "Google Calendar",
+              "Google Drive",
+              "OpenAI",
+              "Qdrant"
             ]
           },
           {
@@ -19649,7 +19642,7 @@
           "tools": [
             "n8n",
             "Airtable",
-            "AI model",
+            "Claude",
             "OpenAI"
           ],
           "url": "https://moneywithai.net/bots/job-to-shortlist-recruiter/",
@@ -19710,7 +19703,7 @@
       "tools": [
         "n8n",
         "Airtable",
-        "AI model",
+        "Claude",
         "OpenAI",
         "Grok",
         "Google Drive",
@@ -19739,7 +19732,7 @@
             "tools": [
               "n8n",
               "Airtable",
-              "AI model",
+              "Claude",
               "OpenAI"
             ]
           },
@@ -21635,7 +21628,7 @@
           "tools": [
             "n8n",
             "Airtable",
-            "Email",
+            "Gmail",
             "OpenAI"
           ],
           "url": "https://moneywithai.net/bots/listing-video-maker/",
@@ -21675,7 +21668,7 @@
           "tools": [
             "n8n",
             "Google Sheets",
-            "AI model",
+            "OpenAI",
             "Postgres",
             "Twilio"
           ],
@@ -21686,7 +21679,7 @@
       "tools": [
         "n8n",
         "Airtable",
-        "Email",
+        "Gmail",
         "OpenAI",
         "PostNitro",
         "LinkedIn",
@@ -21695,7 +21688,6 @@
         "TikTok",
         "Grok",
         "Google Sheets",
-        "AI model",
         "Postgres",
         "Twilio"
       ],
@@ -21720,7 +21712,7 @@
             "tools": [
               "n8n",
               "Airtable",
-              "Email",
+              "Gmail",
               "OpenAI"
             ]
           },
@@ -21754,7 +21746,7 @@
             "tools": [
               "n8n",
               "Google Sheets",
-              "AI model",
+              "OpenAI",
               "Postgres",
               "Twilio"
             ]
@@ -22259,7 +22251,7 @@
           "tools": [
             "n8n",
             "Airtable",
-            "AI model",
+            "Claude",
             "OpenAI"
           ],
           "url": "https://moneywithai.net/bots/job-to-shortlist-recruiter/",
@@ -22283,7 +22275,7 @@
       "tools": [
         "n8n",
         "Airtable",
-        "AI model",
+        "Claude",
         "OpenAI",
         "Facebook",
         "X",
@@ -22311,7 +22303,7 @@
             "tools": [
               "n8n",
               "Airtable",
-              "AI model",
+              "Claude",
               "OpenAI"
             ]
           },
@@ -22508,7 +22500,7 @@
           "tools": [
             "n8n",
             "Google Sheets",
-            "AI model"
+            "OpenRouter"
           ],
           "url": "https://moneywithai.net/bots/invoice-ocr-checker/",
           "official_share_url": null
@@ -22517,7 +22509,7 @@
       "tools": [
         "n8n",
         "Google Sheets",
-        "AI model"
+        "OpenRouter"
       ],
       "diagram": {
         "engine": "Grok Bot",
@@ -22540,7 +22532,7 @@
             "tools": [
               "n8n",
               "Google Sheets",
-              "AI model"
+              "OpenRouter"
             ]
           },
           {
@@ -27731,7 +27723,7 @@
           "creator": "deAPI Team",
           "tools": [
             "n8n",
-            "AI model",
+            "Claude",
             "Shopify"
           ],
           "url": "https://moneywithai.net/bots/shopify-product-image-maker/",
@@ -27741,7 +27733,7 @@
       "tools": [
         "Grok",
         "n8n",
-        "AI model",
+        "Claude",
         "Shopify"
       ],
       "diagram": {
@@ -27764,7 +27756,7 @@
             "does": "Makes clean product images",
             "tools": [
               "n8n",
-              "AI model",
+              "Claude",
               "Shopify"
             ]
           },
@@ -29070,9 +29062,9 @@
           "role": "Answers common questions with memory of each customer chat.",
           "creator": "Matt F.",
           "tools": [
-            "Workflow tool",
-            "AI model",
-            "Messaging app"
+            "n8n",
+            "OpenAI",
+            "WhatsApp"
           ],
           "url": "https://moneywithai.net/bots/whatsapp-help-desk-assistant/",
           "official_share_url": null
@@ -29097,10 +29089,8 @@
         "Grok",
         "GitHub",
         "Google Drive",
-        "Workflow tool",
-        "AI model",
-        "Messaging app",
         "n8n",
+        "OpenAI",
         "Google Sheets",
         "Google Translate"
       ],
@@ -29135,9 +29125,9 @@
             "name": "WhatsApp Help Desk Assistant",
             "does": "Answers common questions",
             "tools": [
-              "Workflow tool",
-              "AI model",
-              "Messaging app"
+              "n8n",
+              "OpenAI",
+              "WhatsApp"
             ]
           },
           {
@@ -29366,7 +29356,7 @@
           "creator": "Yaron Been",
           "tools": [
             "n8n",
-            "Email",
+            "Gmail",
             "Google Sheets"
           ],
           "url": "https://moneywithai.net/bots/competitor-price-alert/",
@@ -29377,7 +29367,7 @@
         "eBay",
         "Grok",
         "n8n",
-        "Email",
+        "Gmail",
         "Google Sheets"
       ],
       "diagram": {
@@ -29419,7 +29409,7 @@
             "does": "Flags competitor price changes",
             "tools": [
               "n8n",
-              "Email",
+              "Gmail",
               "Google Sheets"
             ]
           },
@@ -31777,7 +31767,7 @@
           "creator": "deAPI Team",
           "tools": [
             "n8n",
-            "AI model",
+            "Claude",
             "Shopify"
           ],
           "url": "https://moneywithai.net/bots/shopify-product-image-maker/",
@@ -31800,7 +31790,7 @@
         "Grok",
         "Shopify",
         "n8n",
-        "AI model",
+        "Claude",
         "Google Sheets"
       ],
       "diagram": {
@@ -31833,7 +31823,7 @@
             "does": "Makes clean listing images",
             "tools": [
               "n8n",
-              "AI model",
+              "Claude",
               "Shopify"
             ]
           },
@@ -32904,7 +32894,7 @@
           "creator": "deAPI Team",
           "tools": [
             "n8n",
-            "AI model",
+            "Claude",
             "Shopify"
           ],
           "url": "https://moneywithai.net/bots/shopify-product-image-maker/",
@@ -32915,7 +32905,7 @@
         "Grok",
         "FAL",
         "n8n",
-        "AI model",
+        "Claude",
         "Shopify"
       ],
       "diagram": {
@@ -32948,7 +32938,7 @@
             "does": "Makes product images for listings",
             "tools": [
               "n8n",
-              "AI model",
+              "Claude",
               "Shopify"
             ]
           },
@@ -33680,7 +33670,7 @@
           "creator": "Yaron Been",
           "tools": [
             "n8n",
-            "Email",
+            "Gmail",
             "Google Sheets"
           ],
           "url": "https://moneywithai.net/bots/competitor-price-alert/",
@@ -33701,7 +33691,7 @@
       ],
       "tools": [
         "n8n",
-        "Email",
+        "Gmail",
         "Google Sheets",
         "Shopify"
       ],
@@ -33729,7 +33719,7 @@
             "does": "Detects and emails price changes",
             "tools": [
               "n8n",
-              "Email",
+              "Gmail",
               "Google Sheets"
             ]
           },

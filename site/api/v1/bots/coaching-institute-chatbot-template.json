@@ -6,11 +6,11 @@
   "sub_use_case": "Inbound qualification",
   "summary": "A coaching institute chatbot template that captures admission enquiries by course and batch, books free demo classes and sends fee and class reminders.",
   "tools": [
-    "Chat app",
+    "BotPenguin",
     "WhatsApp",
     "Facebook",
     "Instagram",
-    "Calendar"
+    "Google Calendar"
   ],
   "creator": {
     "handle": "BotPenguin",

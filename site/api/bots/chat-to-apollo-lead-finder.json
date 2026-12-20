@@ -7,10 +7,11 @@
     "sub_use_case": "Outbound prospecting",
     "summary": "Finds leads from a chat request, enriches them and saves them to a database.",
     "tools": [
-      "Workflow tool",
-      "AI model",
-      "Database",
-      "Chat app"
+      "n8n",
+      "OpenAI",
+      "Postgres",
+      "Supabase",
+      "Telegram"
     ],
     "creator": {
       "handle": "Paul",

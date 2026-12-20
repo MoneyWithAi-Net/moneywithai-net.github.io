@@ -31,7 +31,7 @@
       "tools": [
         "n8n",
         "Airtable",
-        "Email",
+        "Gmail",
         "OpenAI"
       ],
       "url": "https://moneywithai.net/bots/listing-video-maker/",
@@ -71,7 +71,7 @@
       "tools": [
         "n8n",
         "Google Sheets",
-        "AI model",
+        "OpenAI",
         "Postgres",
         "Twilio"
       ],
@@ -82,7 +82,7 @@
   "tools": [
     "n8n",
     "Airtable",
-    "Email",
+    "Gmail",
     "OpenAI",
     "PostNitro",
     "LinkedIn",
@@ -91,7 +91,6 @@
     "TikTok",
     "Grok",
     "Google Sheets",
-    "AI model",
     "Postgres",
     "Twilio"
   ],
@@ -116,7 +115,7 @@
         "tools": [
           "n8n",
           "Airtable",
-          "Email",
+          "Gmail",
           "OpenAI"
         ]
       },
@@ -150,7 +149,7 @@
         "tools": [
           "n8n",
           "Google Sheets",
-          "AI model",
+          "OpenAI",
           "Postgres",
           "Twilio"
         ]

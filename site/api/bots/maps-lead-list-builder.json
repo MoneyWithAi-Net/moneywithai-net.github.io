@@ -7,10 +7,10 @@
     "sub_use_case": "Local SEO prospect lists",
     "summary": "Pulls local businesses from map listings for a niche and city, then cleans and stores them in a spreadsheet.",
     "tools": [
-      "Workflow tool",
-      "Spreadsheet",
-      "AI model",
-      "Search API"
+      "n8n",
+      "Google Sheets",
+      "OpenAI",
+      "SerpApi"
     ],
     "creator": {
       "handle": "Dr. Firas",

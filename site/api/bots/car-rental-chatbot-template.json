@@ -7,7 +7,7 @@
     "sub_use_case": "Inbound qualification",
     "summary": "A BotPenguin chatbot template for car rental firms that collects pickup location, dates and vehicle type, then passes the booking request to your branch.",
     "tools": [
-      "Chat app",
+      "BotPenguin",
       "WhatsApp"
     ],
     "creator": {

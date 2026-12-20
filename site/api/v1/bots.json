@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T05:16:39.000Z",
+  "generated_at": "2026-12-20T08:20:33.000Z",
   "api_version": "v1",
   "schema_revision": 2,
   "status_url": "https://moneywithai.net/api/v1/status.json",
@@ -13,7 +13,7 @@
       "sub_use_case": "Client confirmations",
       "summary": "A Jotform AI agent template that books editing sessions with authors in a chat, collecting contact details, preferred times, project details and editing needs.",
       "tools": [
-        "Chat app"
+        "Jotform"
       ],
       "creator": {
         "handle": "Jotform",
@@ -52,7 +52,7 @@
       "sub_use_case": "Compliance and admin",
       "summary": "A Jotform AI agent template that onboards carriers in a chat, collecting carrier names, authority dates, contact information and vehicle details.",
       "tools": [
-        "Chat app"
+        "Jotform"
       ],
       "creator": {
         "handle": "Jotform",
@@ -91,7 +91,7 @@
       "sub_use_case": "Property maintenance",
       "summary": "A Jotform AI agent template that lets cleaning staff report finished jobs in a chat: work order, date, address, service type, photos and property issues.",
       "tools": [
-        "Chat app"
+        "Jotform"
       ],
       "creator": {
         "handle": "Jotform",
@@ -130,7 +130,7 @@
       "sub_use_case": "Social engagement leads",
       "summary": "A Chatfuel template for course creators that turns story replies into a waitlist, confirms each place, sends the doors date and answers course questions.",
       "tools": [
-        "Chat app"
+        "Chatfuel"
       ],
       "creator": {
         "handle": "Chatfuel team",
@@ -169,7 +169,7 @@
       "sub_use_case": "Client confirmations",
       "summary": "A Chatfuel template for driving instructors that answers package and test questions, books lessons around the learner's availability and sends what-to-bring reminders.",
       "tools": [
-        "Chat app"
+        "Chatfuel"
       ],
       "creator": {
         "handle": "Chatfuel team",
@@ -208,7 +208,7 @@
       "sub_use_case": "Support triage",
       "summary": "A Jotform AI agent template that takes equipment repair requests in a chat, collecting contact details, equipment details, the problem and photos.",
       "tools": [
-        "Chat app"
+        "Jotform"
       ],
       "creator": {
         "handle": "Jotform",
@@ -247,7 +247,7 @@
       "sub_use_case": "Client confirmations",
       "summary": "A Jotform AI agent template that runs hair color consultations in a chat, collecting contact details, color services, current hair condition and photos.",
       "tools": [
-        "Chat app"
+        "Jotform"
       ],
       "creator": {
         "handle": "Jotform",
@@ -286,7 +286,7 @@
       "sub_use_case": "Revenue recovery",
       "summary": "A Chatfuel template for gyms that messages lapsed members once, asks what got in the way, answers practical blockers and offers a way back in.",
       "tools": [
-        "Chat app"
+        "Chatfuel"
       ],
       "creator": {
         "handle": "Chatfuel team",
@@ -325,7 +325,7 @@
       "sub_use_case": "Feedback watch",
       "summary": "A Jotform AI agent template that asks clients for a testimonial in a chat, collecting their name, email, testimonial, a service rating and permission to publish it.",
       "tools": [
-        "Chat app"
+        "Jotform"
       ],
       "creator": {
         "handle": "Jotform",
@@ -403,7 +403,7 @@
       "sub_use_case": "Client confirmations",
       "summary": "A Jotform AI agent template that books barbershop appointments in a chat, collecting client name, contact details, chosen services and preferred barber.",
       "tools": [
-        "Chat app"
+        "Jotform"
       ],
       "creator": {
         "handle": "Jotform",
@@ -442,7 +442,7 @@
       "sub_use_case": "Inbound qualification",
       "summary": "A Jotform AI agent template that collects construction project requests in a chat, such as project specs, timelines and budget, so the team can follow up.",
       "tools": [
-        "Chat app"
+        "Jotform"
       ],
       "creator": {
         "handle": "Jotform",
@@ -520,7 +520,7 @@
       "sub_use_case": "Client confirmations",
       "summary": "A Jotform AI agent template for dog walkers that takes on new clients in a chat, collecting pet details, walking preferences, schedules and emergency contacts.",
       "tools": [
-        "Chat app"
+        "Jotform"
       ],
       "creator": {
         "handle": "Jotform",
@@ -559,7 +559,7 @@
       "sub_use_case": "Construction office",
       "summary": "A Jotform AI agent template that turns electrical service requests into work orders in a chat, collecting job type, location, files and appointment times.",
       "tools": [
-        "Chat app"
+        "Jotform"
       ],
       "creator": {
         "handle": "Jotform",
@@ -598,7 +598,7 @@
       "sub_use_case": "Client confirmations",
       "summary": "A Jotform AI agent template that takes jewelry appraisal requests in a chat, collecting owner details and a description of each item before the appraisal.",
       "tools": [
-        "Chat app"
+        "Jotform"
       ],
       "creator": {
         "handle": "Jotform",
@@ -637,7 +637,7 @@
       "sub_use_case": "Client confirmations",
       "summary": "A Jotform AI agent template that books lawn care visits in a chat, collecting service type, preferred dates, frequency and special instructions.",
       "tools": [
-        "Chat app"
+        "Jotform"
       ],
       "creator": {
         "handle": "Jotform",
@@ -676,7 +676,7 @@
       "sub_use_case": "Quotes",
       "summary": "A Jotform AI agent template that collects painting job requests in a chat, such as project details, preferred colors and surface area, so a painter can quote.",
       "tools": [
-        "Chat app"
+        "Jotform"
       ],
       "creator": {
         "handle": "Jotform",
@@ -715,7 +715,7 @@
       "sub_use_case": "Construction office",
       "summary": "A Jotform AI agent template that collects roof inspection data in a conversation, such as roof type, condition, materials and repair needs, with photo uploads.",
       "tools": [
-        "Chat app"
+        "Jotform"
       ],
       "creator": {
         "handle": "Jotform",
@@ -754,7 +754,7 @@
       "sub_use_case": "Client confirmations",
       "summary": "A Jotform AI agent template that books tutoring sessions in a chat, collecting student names, parent contact details, subjects, grades and session type.",
       "tools": [
-        "Chat app"
+        "Jotform"
       ],
       "creator": {
         "handle": "Jotform",
@@ -834,7 +834,7 @@
       "sub_use_case": "Support triage",
       "summary": "A BotPenguin chatbot template for IT service providers that logs client support issues, sets priority and SLA tier, and hands engineers a complete ticket brief.",
       "tools": [
-        "Chat app",
+        "BotPenguin",
         "WhatsApp"
       ],
       "creator": {
@@ -874,7 +874,7 @@
       "sub_use_case": "Inbound qualification",
       "summary": "A Jotform AI agent template that collects pest control service requests in a chat, covering the pest issue, service location and a preferred appointment time.",
       "tools": [
-        "Chat app"
+        "Jotform"
       ],
       "creator": {
         "handle": "Jotform",
@@ -913,7 +913,7 @@
       "sub_use_case": "Client confirmations",
       "summary": "A Jotform AI agent template for phone repair shops that collects customer and device details in a chat, books repair appointments and shares repair status.",
       "tools": [
-        "Chat app"
+        "Jotform"
       ],
       "creator": {
         "handle": "Jotform",
@@ -952,7 +952,7 @@
       "sub_use_case": "Quotes",
       "summary": "A Jotform AI agent template that collects print job details in a chat, such as specifications, quantities and materials, so a print shop can prepare a quote.",
       "tools": [
-        "Chat app"
+        "Jotform"
       ],
       "creator": {
         "handle": "Jotform",
@@ -991,7 +991,7 @@
       "sub_use_case": "Construction office",
       "summary": "A Jotform AI agent template that helps pool inspectors record inspection data in a chat, covering pool conditions, safety checks and violations found.",
       "tools": [
-        "Chat app"
+        "Jotform"
       ],
       "creator": {
         "handle": "Jotform",
@@ -1030,7 +1030,7 @@
       "sub_use_case": "Client confirmations",
       "summary": "A Jotform AI agent template that takes taxi bookings in a chat, such as airport transfers and event rides, and records the customer's ride preferences.",
       "tools": [
-        "Chat app"
+        "Jotform"
       ],
       "creator": {
         "handle": "Jotform",
@@ -1069,7 +1069,7 @@
       "sub_use_case": "Quotes",
       "summary": "A Jotform AI agent template that collects translation requests in a chat, covering the document, the languages and the project requirements.",
       "tools": [
-        "Chat app"
+        "Jotform"
       ],
       "creator": {
         "handle": "Jotform",
@@ -1108,7 +1108,7 @@
       "sub_use_case": "Inbound qualification",
       "summary": "A Jotform AI agent template that collects venue booking requests in a chat, covering event details, guest counts, catering, audiovisual and setup needs.",
       "tools": [
-        "Chat app"
+        "Jotform"
       ],
       "creator": {
         "handle": "Jotform",
@@ -1147,7 +1147,7 @@
       "sub_use_case": "Client confirmations",
       "summary": "A Jotform AI agent template that takes bridal hair and makeup bookings in a chat and collects client preferences and special requests.",
       "tools": [
-        "Chat app"
+        "Jotform"
       ],
       "creator": {
         "handle": "Jotform",
@@ -1186,7 +1186,7 @@
       "sub_use_case": "Inbound qualification",
       "summary": "A BotPenguin chatbot template for car rental firms that collects pickup location, dates and vehicle type, then passes the booking request to your branch.",
       "tools": [
-        "Chat app",
+        "BotPenguin",
         "WhatsApp"
       ],
       "creator": {
@@ -1226,7 +1226,7 @@
       "sub_use_case": "Inbound qualification",
       "summary": "A Jotform AI agent template that takes courier requests in a chat, collecting requester details, address, package size and weight, and delivery date.",
       "tools": [
-        "Chat app"
+        "Jotform"
       ],
       "creator": {
         "handle": "Jotform",
@@ -1265,7 +1265,7 @@
       "sub_use_case": "Inbound qualification",
       "summary": "A BotPenguin chatbot template for coworking spaces that asks for team size, desk type and duration, suggests a plan and books tours or day passes.",
       "tools": [
-        "Chat app",
+        "BotPenguin",
         "WhatsApp"
       ],
       "creator": {
@@ -1305,7 +1305,7 @@
       "sub_use_case": "Client confirmations",
       "summary": "A Jotform AI agent template for DJs and event planners that collects event type, date, guest count, music preferences and special announcements.",
       "tools": [
-        "Chat app"
+        "Jotform"
       ],
       "creator": {
         "handle": "Jotform",
@@ -1344,7 +1344,7 @@
       "sub_use_case": "Client confirmations",
       "summary": "A Jotform AI agent template for groomers that takes appointment requests and collects pet name, breed, age, health concerns and grooming instructions.",
       "tools": [
-        "Chat app"
+        "Jotform"
       ],
       "creator": {
         "handle": "Jotform",
@@ -1383,7 +1383,7 @@
       "sub_use_case": "Inbound qualification",
       "summary": "A BotPenguin chatbot template for gyms that answers membership and class questions, books free trials and tours, and routes freeze or cancellation requests.",
       "tools": [
-        "Chat app",
+        "BotPenguin",
         "WhatsApp"
       ],
       "creator": {
@@ -1423,7 +1423,7 @@
       "sub_use_case": "Inbound qualification",
       "summary": "A BotPenguin chatbot template for hotels that collects stay dates, guest count and room preference, answers common questions and passes on booking requests.",
       "tools": [
-        "Chat app",
+        "BotPenguin",
         "WhatsApp"
       ],
       "creator": {
@@ -1463,7 +1463,7 @@
       "sub_use_case": "Construction office",
       "summary": "A Jotform AI agent template that helps HVAC technicians record service reports in a chat, covering checks, materials used, labor cost and follow-ups.",
       "tools": [
-        "Chat app"
+        "Jotform"
       ],
       "creator": {
         "handle": "Jotform",
@@ -1502,7 +1502,7 @@
       "sub_use_case": "Inbound qualification",
       "summary": "A BotPenguin chatbot template for language schools that checks a learner's level, matches them to a course, books a trial class and sends class reminders.",
       "tools": [
-        "Chat app",
+        "BotPenguin",
         "WhatsApp"
       ],
       "creator": {
@@ -1542,7 +1542,7 @@
       "sub_use_case": "Inbound qualification",
       "summary": "A Jotform AI agent template for party rental firms that collects event name, location, dates, attendance and billing details, and answers rental questions.",
       "tools": [
-        "Chat app"
+        "Jotform"
       ],
       "creator": {
         "handle": "Jotform",
@@ -1581,7 +1581,7 @@
       "sub_use_case": "Hiring",
       "summary": "A Jotform AI agent template that takes camp staff applications in a conversation, collecting personal details, qualifications and availability.",
       "tools": [
-        "Chat app"
+        "Jotform"
       ],
       "creator": {
         "handle": "Jotform",
@@ -1620,7 +1620,7 @@
       "sub_use_case": "Paid ads",
       "summary": "A Jotform AI agent template that helps a business estimate advertising spend by asking about goals, target audience and preferred channels.",
       "tools": [
-        "Chat app"
+        "Jotform"
       ],
       "creator": {
         "handle": "Jotform",
@@ -1659,7 +1659,7 @@
       "sub_use_case": "Planning and projects",
       "summary": "A Jotform AI agent template that takes food vendor applications in a conversation, collecting business details, menu items and health certifications.",
       "tools": [
-        "Chat app"
+        "Jotform"
       ],
       "creator": {
         "handle": "Jotform",
@@ -1698,7 +1698,7 @@
       "sub_use_case": "Store operations",
       "summary": "A Jotform AI agent template that collects inventory data in a conversation to help a business track stock levels and avoid shortages or overstock.",
       "tools": [
-        "Chat app"
+        "Jotform"
       ],
       "creator": {
         "handle": "Jotform",
@@ -1737,7 +1737,7 @@
       "sub_use_case": "Compliance and admin",
       "summary": "A Jotform AI agent template that walks staff through a machine guarding checklist, recording guard condition, operator training and post-operation practices.",
       "tools": [
-        "Chat app"
+        "Jotform"
       ],
       "creator": {
         "handle": "Jotform",
@@ -1776,7 +1776,7 @@
       "sub_use_case": "Quotes",
       "summary": "A Jotform AI agent template that collects parts requests in a conversation for automotive, manufacturing and repair businesses.",
       "tools": [
-        "Chat app"
+        "Jotform"
       ],
       "creator": {
         "handle": "Jotform",
@@ -1815,7 +1815,7 @@
       "sub_use_case": "Inbound qualification",
       "summary": "A Jotform AI agent template that collects photography service requests, gathering preferred dates, locations and the type of shoot a client needs.",
       "tools": [
-        "Chat app"
+        "Jotform"
       ],
       "creator": {
         "handle": "Jotform",
@@ -1854,7 +1854,7 @@
       "sub_use_case": "Client confirmations",
       "summary": "A Jotform AI agent template that registers tournament participants in a conversation, collecting player names, team information and contact details.",
       "tools": [
-        "Chat app"
+        "Jotform"
       ],
       "creator": {
         "handle": "Jotform",
@@ -1893,7 +1893,7 @@
       "sub_use_case": "Client confirmations",
       "summary": "A BotPenguin chatbot template that registers webinar attendees, answers session questions, sends reminders and recordings, and follows up after the event.",
       "tools": [
-        "Chat app",
+        "BotPenguin",
         "WhatsApp"
       ],
       "creator": {
@@ -1933,7 +1933,7 @@
       "sub_use_case": "Compliance and admin",
       "summary": "A Jotform AI agent template that helps technicians record welding machine status, maintenance actions and corrective measures in a conversation.",
       "tools": [
-        "Chat app"
+        "Jotform"
       ],
       "creator": {
         "handle": "Jotform",
@@ -1972,9 +1972,9 @@
       "sub_use_case": "Chat and messaging support",
       "summary": "A BotPenguin chatbot template for garages that books MOTs and services, collects repair quote details, sends job status updates and service reminders.",
       "tools": [
-        "Chat app",
+        "BotPenguin",
         "WhatsApp",
-        "Calendar"
+        "Google Calendar"
       ],
       "creator": {
         "handle": "BotPenguin",
@@ -2013,9 +2013,9 @@
       "sub_use_case": "Inbound qualification",
       "summary": "A BotPenguin chatbot template for caterers that captures event type, date and headcount, shares an indicative quote and checks calendar availability.",
       "tools": [
-        "Chat app",
+        "BotPenguin",
         "WhatsApp",
-        "Calendar"
+        "Google Calendar"
       ],
       "creator": {
         "handle": "BotPenguin",
@@ -2054,9 +2054,9 @@
       "sub_use_case": "Inbound qualification",
       "summary": "A BotPenguin chatbot template for agencies that qualifies inquiries by budget, timeline and service fit, collects briefs and books discovery calls.",
       "tools": [
-        "Chat app",
+        "BotPenguin",
         "WhatsApp",
-        "Calendar"
+        "Google Calendar"
       ],
       "creator": {
         "handle": "BotPenguin",
@@ -2095,7 +2095,7 @@
       "sub_use_case": "Planning and projects",
       "summary": "A Jotform AI agent template that lets manufacturing teams report production metrics, schedule updates and issues in a chat to keep a production log.",
       "tools": [
-        "Chat app"
+        "Jotform"
       ],
       "creator": {
         "handle": "Jotform",
@@ -2134,7 +2134,7 @@
       "sub_use_case": "Compliance and admin",
       "summary": "A Jotform AI agent template that lets inspectors log quality control inspections in a chat: project IDs, inspection dates and health and safety checks.",
       "tools": [
-        "Chat app"
+        "Jotform"
       ],
       "creator": {
         "handle": "Jotform",
@@ -2173,7 +2173,7 @@
       "sub_use_case": "Client confirmations",
       "summary": "A Jotform AI agent template for coaches that collects athlete information, training preferences and performance metrics, and helps schedule sessions.",
       "tools": [
-        "Chat app"
+        "Jotform"
       ],
       "creator": {
         "handle": "Jotform",
@@ -2212,7 +2212,7 @@
       "sub_use_case": "Client confirmations",
       "summary": "A Jotform AI agent template that runs summer camp check-in as a chat: camper details, emergency contacts, special requirements, arrival dates and transport.",
       "tools": [
-        "Chat app"
+        "Jotform"
       ],
       "creator": {
         "handle": "Jotform",
@@ -2290,7 +2290,7 @@
       "sub_use_case": "Client delivery",
       "summary": "A Jotform AI agent template that asks couples about the shots they want, family combinations and special requests, then builds a wedding shot list.",
       "tools": [
-        "Chat app"
+        "Jotform"
       ],
       "creator": {
         "handle": "Jotform",
@@ -2329,7 +2329,7 @@
       "sub_use_case": "Quotes",
       "summary": "A Jotform AI agent template that collects client details, project descriptions and service types so a welding business can prepare an estimate.",
       "tools": [
-        "Chat app"
+        "Jotform"
       ],
       "creator": {
         "handle": "Jotform",
@@ -2368,11 +2368,11 @@
       "sub_use_case": "Inbound qualification",
       "summary": "A coaching institute chatbot template that captures admission enquiries by course and batch, books free demo classes and sends fee and class reminders.",
       "tools": [
-        "Chat app",
+        "BotPenguin",
         "WhatsApp",
         "Facebook",
         "Instagram",
-        "Calendar"
+        "Google Calendar"
       ],
       "creator": {
         "handle": "BotPenguin",
@@ -2411,7 +2411,7 @@
       "sub_use_case": "Feedback watch",
       "summary": "A ChatBot.com template that asks customers to rate your service and leave feedback each time they finish a chat with a human agent.",
       "tools": [
-        "Chat app",
+        "ChatBot.com",
         "Facebook"
       ],
       "creator": {
@@ -2451,7 +2451,7 @@
       "sub_use_case": "Store operations",
       "summary": "A ChatBot.com template that shares a promo code or free-shipping offer you approved when a shopper raises price, explains the deal and tags the chat as a sales opportunity.",
       "tools": [
-        "Chat app"
+        "ChatBot.com"
       ],
       "creator": {
         "handle": "ChatBot.com",
@@ -2490,11 +2490,11 @@
       "sub_use_case": "Store operations",
       "summary": "A florist chatbot template that takes bouquet orders, books delivery slots and answers flower and occasion questions on WhatsApp, your website, Facebook and Instagram.",
       "tools": [
-        "Chat app",
+        "BotPenguin",
         "WhatsApp",
         "Facebook",
         "Instagram",
-        "Calendar"
+        "Google Calendar"
       ],
       "creator": {
         "handle": "BotPenguin",
@@ -2533,7 +2533,7 @@
       "sub_use_case": "Quotes",
       "summary": "A Jotform AI agent template that collects cleaning job details in a conversation, such as address, rooms, frequency and services, so a cleaning business can send a quote.",
       "tools": [
-        "Chat app"
+        "Jotform"
       ],
       "creator": {
         "handle": "Jotform",
@@ -2572,11 +2572,11 @@
       "sub_use_case": "Inbound qualification",
       "summary": "An interior design chatbot template that qualifies client inquiries by project type, space and budget, shares matching portfolio work and books site visits.",
       "tools": [
-        "Chat app",
+        "BotPenguin",
         "WhatsApp",
         "Facebook",
         "Instagram",
-        "Calendar"
+        "Google Calendar"
       ],
       "creator": {
         "handle": "BotPenguin",
@@ -2615,7 +2615,7 @@
       "sub_use_case": "Client delivery",
       "summary": "A Jotform AI agent template that collects logo design briefs from clients in a conversation, including design preferences, color schemes and brand values.",
       "tools": [
-        "Chat app"
+        "Jotform"
       ],
       "creator": {
         "handle": "Jotform",
@@ -2654,7 +2654,7 @@
       "sub_use_case": "Chat and messaging support",
       "summary": "A ChatBot.com template that lets customers check their delivery status in chat whenever they want, answering one of support's most common questions.",
       "tools": [
-        "Chat app",
+        "ChatBot.com",
         "Facebook"
       ],
       "creator": {
@@ -2694,10 +2694,10 @@
       "sub_use_case": "Inbound qualification",
       "summary": "A solar installer chatbot template that qualifies leads by roof, bill and location, shares indicative savings, books property surveys and follows up on quotes.",
       "tools": [
-        "Chat app",
+        "BotPenguin",
         "WhatsApp",
         "Facebook",
-        "Calendar"
+        "Google Calendar"
       ],
       "creator": {
         "handle": "BotPenguin",
@@ -2736,7 +2736,7 @@
       "sub_use_case": "Client confirmations",
       "summary": "A Jotform AI agent template that turns tattoo studio paperwork into a conversation: it collects client details, appointment preferences and consent waivers.",
       "tools": [
-        "Chat app"
+        "Jotform"
       ],
       "creator": {
         "handle": "Jotform",
@@ -22402,10 +22402,11 @@
       "sub_use_case": "Outbound prospecting",
       "summary": "Finds leads from a chat request, enriches them and saves them to a database.",
       "tools": [
-        "Workflow tool",
-        "AI model",
-        "Database",
-        "Chat app"
+        "n8n",
+        "OpenAI",
+        "Postgres",
+        "Supabase",
+        "Telegram"
       ],
       "creator": {
         "handle": "Paul",
@@ -22444,11 +22445,11 @@
       "sub_use_case": "Phone answering",
       "summary": "A chat, voice and phone agent built on a no-code agent builder that answers from your documents and books on your calendar.",
       "tools": [
-        "Workflow tool",
-        "Calendar",
-        "File storage",
-        "AI model",
-        "Search index"
+        "n8n",
+        "Google Calendar",
+        "Google Drive",
+        "OpenAI",
+        "Qdrant"
       ],
       "creator": {
         "handle": "Davide Boizza",
@@ -22911,7 +22912,7 @@
       "summary": "Monitors competitor product prices with Bright Data and emails you when they change.",
       "tools": [
         "n8n",
-        "Email",
+        "Gmail",
         "Google Sheets"
       ],
       "creator": {
@@ -23935,7 +23936,7 @@
       "summary": "Answers Zendesk tickets from your Mintlify documentation and leaves the rest for agents.",
       "tools": [
         "n8n",
-        "AI model"
+        "OpenRouter"
       ],
       "creator": {
         "handle": "Alex Gurinovich",
@@ -25170,7 +25171,7 @@
       "tools": [
         "n8n",
         "Google Sheets",
-        "AI model"
+        "OpenRouter"
       ],
       "creator": {
         "handle": "Dhrumil Patel",
@@ -25256,7 +25257,7 @@
       "tools": [
         "n8n",
         "Airtable",
-        "AI model",
+        "Claude",
         "OpenAI"
       ],
       "creator": {
@@ -25630,7 +25631,7 @@
       "tools": [
         "n8n",
         "Google Sheets",
-        "AI model"
+        "OpenAI"
       ],
       "creator": {
         "handle": "Krupal Patel",
@@ -25669,9 +25670,9 @@
       "sub_use_case": "LinkedIn funnels",
       "summary": "Scores leads from a professional network against your criteria and drafts tailored first messages, tracked in a spreadsheet.",
       "tools": [
-        "Workflow tool",
-        "Spreadsheet",
-        "AI model"
+        "n8n",
+        "Google Sheets",
+        "OpenAI"
       ],
       "creator": {
         "handle": "Andrey",
@@ -25797,7 +25798,7 @@
       "tools": [
         "n8n",
         "Airtable",
-        "Email",
+        "Gmail",
         "OpenAI"
       ],
       "creator": {
@@ -26009,10 +26010,10 @@
       "sub_use_case": "Local SEO prospect lists",
       "summary": "Pulls local businesses from map listings for a niche and city, then cleans and stores them in a spreadsheet.",
       "tools": [
-        "Workflow tool",
-        "Spreadsheet",
-        "AI model",
-        "Search API"
+        "n8n",
+        "Google Sheets",
+        "OpenAI",
+        "SerpApi"
       ],
       "creator": {
         "handle": "Dr. Firas",
@@ -28224,9 +28225,9 @@
       "sub_use_case": "Store operations",
       "summary": "A restaurant ordering chatbot that turns chat orders into structured tickets for your point-of-sale.",
       "tools": [
-        "Workflow tool",
-        "Spreadsheet",
-        "AI model"
+        "n8n",
+        "Google Sheets",
+        "OpenAI"
       ],
       "creator": {
         "handle": "Kumar Shivam",
@@ -29280,7 +29281,7 @@
       "summary": "Generates product images for Shopify listings with an AI agent.",
       "tools": [
         "n8n",
-        "AI model",
+        "Claude",
         "Shopify"
       ],
       "creator": {
@@ -29628,7 +29629,7 @@
       "tools": [
         "n8n",
         "Google Sheets",
-        "AI model",
+        "OpenAI",
         "Postgres",
         "Twilio"
       ],
@@ -31379,11 +31380,11 @@
       "sub_use_case": "Chat and messaging support",
       "summary": "A messaging chatbot that answers from your own documents for a business help line.",
       "tools": [
-        "Workflow tool",
-        "File storage",
-        "AI model",
-        "Search index",
-        "Messaging app"
+        "n8n",
+        "Google Drive",
+        "OpenAI",
+        "Qdrant",
+        "WhatsApp"
       ],
       "creator": {
         "handle": "Davide Boizza",
@@ -31424,9 +31425,9 @@
       "sub_use_case": "Chat and messaging support",
       "summary": "A messaging support assistant for any small business that answers common questions with memory of each chat.",
       "tools": [
-        "Workflow tool",
-        "AI model",
-        "Messaging app"
+        "n8n",
+        "OpenAI",
+        "WhatsApp"
       ],
       "creator": {
         "handle": "Matt F.",

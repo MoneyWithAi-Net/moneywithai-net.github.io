@@ -7,11 +7,11 @@
     "sub_use_case": "Inbound qualification",
     "summary": "An interior design chatbot template that qualifies client inquiries by project type, space and budget, shares matching portfolio work and books site visits.",
     "tools": [
-      "Chat app",
+      "BotPenguin",
       "WhatsApp",
       "Facebook",
       "Instagram",
-      "Calendar"
+      "Google Calendar"
     ],
     "creator": {
       "handle": "BotPenguin",

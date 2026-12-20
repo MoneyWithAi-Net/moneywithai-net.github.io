@@ -6,10 +6,10 @@
   "sub_use_case": "Inbound qualification",
   "summary": "A solar installer chatbot template that qualifies leads by roof, bill and location, shares indicative savings, books property surveys and follows up on quotes.",
   "tools": [
-    "Chat app",
+    "BotPenguin",
     "WhatsApp",
     "Facebook",
-    "Calendar"
+    "Google Calendar"
   ],
   "creator": {
     "handle": "BotPenguin",

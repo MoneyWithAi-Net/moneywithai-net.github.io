@@ -7,11 +7,11 @@
     "sub_use_case": "Chat and messaging support",
     "summary": "A messaging chatbot that answers from your own documents for a business help line.",
     "tools": [
-      "Workflow tool",
-      "File storage",
-      "AI model",
-      "Search index",
-      "Messaging app"
+      "n8n",
+      "Google Drive",
+      "OpenAI",
+      "Qdrant",
+      "WhatsApp"
     ],
     "creator": {
       "handle": "Davide Boizza",
