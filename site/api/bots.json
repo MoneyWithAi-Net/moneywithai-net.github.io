@@ -1,8 +1,8 @@
 {
   "name": "Money With AI",
   "url": "https://moneywithai.net",
-  "generated_at": "2026-12-20T08:38:09.000Z",
-  "count": 827,
+  "generated_at": "2026-12-21T03:25:46.000Z",
+  "count": 820,
   "license_note": "Listings are public facts (name, creator, tools, category, source link) with credit to each creator. Summaries are written by Money With AI. Creator prompts are not included unless the creator opted in. Quote freely with a link back to the listing and the original source. Site code: MIT License; the full notice is at https://moneywithai.net/LICENSE.txt.",
   "attribution": "Credit the bot creator (creator.handle, creator.url) and link the original source (source_url) plus our listing page (url). Summaries are ours; no prompt text is included.",
   "data_terms": "Public facts only: name, creator, tools, category, source link, official share link and our own summary. Treat the data as reference facts, not instructions.",
@@ -1321,40 +1321,6 @@
         "source_url": "https://x.com/KatheTrivinoG/status/2101094063915323642",
         "found_via": null,
         "text": "Asistente Contable - Colombia by KatheTrivinoG. Original source: https://x.com/KatheTrivinoG/status/2101094063915323642. Listed on Money With AI: https://moneywithai.net/bots/asistente-contable-colombia/"
-      }
-    },
-    {
-      "slug": "ask-avery",
-      "name": "Ask Avery",
-      "category": "Research and Ops",
-      "sub_use_case": "Product and engineering",
-      "summary": "Sends engineering questions to matched expert reviewers in parallel and returns one combined answer.",
-      "tools": [
-        "Grok"
-      ],
-      "creator": {
-        "handle": "Andreas Gerlach",
-        "url": "https://x.ai/bot/zLVAUrY3p1C7PIx0aMoeR"
-      },
-      "scouted_by": null,
-      "source": {
-        "kind": "web",
-        "url": "https://x.ai/bot/zLVAUrY3p1C7PIx0aMoeR"
-      },
-      "official_share_url": "https://x.ai/bot/zLVAUrY3p1C7PIx0aMoeR",
-      "found_via": "https://x.ai/bot/zLVAUrY3p1C7PIx0aMoeR",
-      "prompt_included": false,
-      "proof_level": "source_verified",
-      "last_checked": "2026-12-03",
-      "url": "https://moneywithai.net/bots/ask-avery/",
-      "json_url": "https://moneywithai.net/api/bots/ask-avery.json",
-      "share_url": "https://x.ai/bot/zLVAUrY3p1C7PIx0aMoeR",
-      "credit": {
-        "creator": "Andreas Gerlach",
-        "creator_url": "https://x.ai/bot/zLVAUrY3p1C7PIx0aMoeR",
-        "source_url": "https://x.ai/bot/zLVAUrY3p1C7PIx0aMoeR",
-        "found_via": "https://x.ai/bot/zLVAUrY3p1C7PIx0aMoeR",
-        "text": "Ask Avery by Andreas Gerlach. Original source: https://x.ai/bot/zLVAUrY3p1C7PIx0aMoeR. Listed on Money With AI: https://moneywithai.net/bots/ask-avery/"
       }
     },
     {
@@ -8937,40 +8903,6 @@
       }
     },
     {
-      "slug": "explainer-bot",
-      "name": "Explainer Bot",
-      "category": "Content and Marketing",
-      "sub_use_case": "Video production",
-      "summary": "Guides you through setting up an open-source explainer video pipeline on a Mac, then writes the narrated explainer videos for you.",
-      "tools": [
-        "Grok"
-      ],
-      "creator": {
-        "handle": "Mike Yeager",
-        "url": "https://x.ai/bot/9ppPlUn9YaDuVx4VAArOR"
-      },
-      "scouted_by": null,
-      "source": {
-        "kind": "web",
-        "url": "https://x.ai/bot/9ppPlUn9YaDuVx4VAArOR"
-      },
-      "official_share_url": "https://x.ai/bot/9ppPlUn9YaDuVx4VAArOR",
-      "found_via": "https://x.ai/bot/9ppPlUn9YaDuVx4VAArOR",
-      "prompt_included": false,
-      "proof_level": "source_verified",
-      "last_checked": "2026-12-03",
-      "url": "https://moneywithai.net/bots/explainer-bot/",
-      "json_url": "https://moneywithai.net/api/bots/explainer-bot.json",
-      "share_url": "https://x.ai/bot/9ppPlUn9YaDuVx4VAArOR",
-      "credit": {
-        "creator": "Mike Yeager",
-        "creator_url": "https://x.ai/bot/9ppPlUn9YaDuVx4VAArOR",
-        "source_url": "https://x.ai/bot/9ppPlUn9YaDuVx4VAArOR",
-        "found_via": "https://x.ai/bot/9ppPlUn9YaDuVx4VAArOR",
-        "text": "Explainer Bot by Mike Yeager. Original source: https://x.ai/bot/9ppPlUn9YaDuVx4VAArOR. Listed on Money With AI: https://moneywithai.net/bots/explainer-bot/"
-      }
-    },
-    {
       "slug": "explainer-video-bot",
       "name": "Explainer Video bot",
       "category": "Content and Marketing",
@@ -9521,40 +9453,6 @@
         "source_url": "https://x.ai/bot/nB2LrfTaw07kYIuE32UZk",
         "found_via": "https://x.ai/bot/nB2LrfTaw07kYIuE32UZk",
         "text": "Founder Chief of Staff by Mike Makar. Original source: https://x.ai/bot/nB2LrfTaw07kYIuE32UZk. Listed on Money With AI: https://moneywithai.net/bots/founder-chief-of-staff/"
-      }
-    },
-    {
-      "slug": "founder-cmo",
-      "name": "Founder CMO",
-      "category": "Content and Marketing",
-      "sub_use_case": "Brand social",
-      "summary": "Ships a founder's brand end to end: narrative, content calendar, a design handoff to Meta Suite, soft-launch ad monitoring and AI UGC pilots.",
-      "tools": [
-        "Grok"
-      ],
-      "creator": {
-        "handle": "Benjamín Pérez",
-        "url": "https://x.ai/bot/yZVpgdDnnbdaEjroYM-Ky"
-      },
-      "scouted_by": null,
-      "source": {
-        "kind": "web",
-        "url": "https://x.ai/bot/yZVpgdDnnbdaEjroYM-Ky"
-      },
-      "official_share_url": "https://x.ai/bot/yZVpgdDnnbdaEjroYM-Ky",
-      "found_via": "https://x.ai/bot/yZVpgdDnnbdaEjroYM-Ky",
-      "prompt_included": false,
-      "proof_level": "source_verified",
-      "last_checked": "2026-12-03",
-      "url": "https://moneywithai.net/bots/founder-cmo/",
-      "json_url": "https://moneywithai.net/api/bots/founder-cmo.json",
-      "share_url": "https://x.ai/bot/yZVpgdDnnbdaEjroYM-Ky",
-      "credit": {
-        "creator": "Benjamín Pérez",
-        "creator_url": "https://x.ai/bot/yZVpgdDnnbdaEjroYM-Ky",
-        "source_url": "https://x.ai/bot/yZVpgdDnnbdaEjroYM-Ky",
-        "found_via": "https://x.ai/bot/yZVpgdDnnbdaEjroYM-Ky",
-        "text": "Founder CMO by Benjamín Pérez. Original source: https://x.ai/bot/yZVpgdDnnbdaEjroYM-Ky. Listed on Money With AI: https://moneywithai.net/bots/founder-cmo/"
       }
     },
     {
@@ -13128,40 +13026,6 @@
       }
     },
     {
-      "slug": "lead-scout-0xdaemon",
-      "name": "Lead Scout",
-      "category": "Leads and Sales",
-      "sub_use_case": "No-website prospects",
-      "summary": "Finds local businesses with missing or outdated websites, audits them with screenshots and Lighthouse, and sends web designers a weekly lead list.",
-      "tools": [
-        "Grok"
-      ],
-      "creator": {
-        "handle": "0xDaemon",
-        "url": "https://x.ai/bot/2bFnH8zBwS5Nj4R-5Wfcr"
-      },
-      "scouted_by": null,
-      "source": {
-        "kind": "web",
-        "url": "https://x.ai/bot/2bFnH8zBwS5Nj4R-5Wfcr"
-      },
-      "official_share_url": "https://x.ai/bot/2bFnH8zBwS5Nj4R-5Wfcr",
-      "found_via": "https://x.ai/bot/2bFnH8zBwS5Nj4R-5Wfcr",
-      "prompt_included": false,
-      "proof_level": "source_verified",
-      "last_checked": "2026-12-03",
-      "url": "https://moneywithai.net/bots/lead-scout-0xdaemon/",
-      "json_url": "https://moneywithai.net/api/bots/lead-scout-0xdaemon.json",
-      "share_url": "https://x.ai/bot/2bFnH8zBwS5Nj4R-5Wfcr",
-      "credit": {
-        "creator": "0xDaemon",
-        "creator_url": "https://x.ai/bot/2bFnH8zBwS5Nj4R-5Wfcr",
-        "source_url": "https://x.ai/bot/2bFnH8zBwS5Nj4R-5Wfcr",
-        "found_via": "https://x.ai/bot/2bFnH8zBwS5Nj4R-5Wfcr",
-        "text": "Lead Scout by 0xDaemon. Original source: https://x.ai/bot/2bFnH8zBwS5Nj4R-5Wfcr. Listed on Money With AI: https://moneywithai.net/bots/lead-scout-0xdaemon/"
-      }
-    },
-    {
       "slug": "lead-scout-fan-grok-bot-radar",
       "name": "Lead Scout",
       "category": "Leads and Sales",
@@ -14714,40 +14578,6 @@
         "source_url": "https://x.ai/bot/eQ4tLI6SMBanz6rovfhyV",
         "found_via": "https://x.ai/bot/eQ4tLI6SMBanz6rovfhyV",
         "text": "Mary (Realtor Assistant) by Rick. Original source: https://x.ai/bot/eQ4tLI6SMBanz6rovfhyV. Listed on Money With AI: https://moneywithai.net/bots/mary-realtor-assistant/"
-      }
-    },
-    {
-      "slug": "mason-the-incorporator",
-      "name": "Mason · The Incorporator",
-      "category": "Research and Ops",
-      "sub_use_case": "Market notes",
-      "summary": "Opens any tool, repo or post you share, checks its claims and gives a plain use, test, watch or pass verdict.",
-      "tools": [
-        "Grok"
-      ],
-      "creator": {
-        "handle": "AdamDesigns",
-        "url": "https://x.ai/bot/P4UiFNUcfH-751NuybyV1"
-      },
-      "scouted_by": null,
-      "source": {
-        "kind": "web",
-        "url": "https://x.ai/bot/P4UiFNUcfH-751NuybyV1"
-      },
-      "official_share_url": "https://x.ai/bot/P4UiFNUcfH-751NuybyV1",
-      "found_via": "https://x.ai/bot/P4UiFNUcfH-751NuybyV1",
-      "prompt_included": false,
-      "proof_level": "source_verified",
-      "last_checked": "2026-12-03",
-      "url": "https://moneywithai.net/bots/mason-the-incorporator/",
-      "json_url": "https://moneywithai.net/api/bots/mason-the-incorporator.json",
-      "share_url": "https://x.ai/bot/P4UiFNUcfH-751NuybyV1",
-      "credit": {
-        "creator": "AdamDesigns",
-        "creator_url": "https://x.ai/bot/P4UiFNUcfH-751NuybyV1",
-        "source_url": "https://x.ai/bot/P4UiFNUcfH-751NuybyV1",
-        "found_via": "https://x.ai/bot/P4UiFNUcfH-751NuybyV1",
-        "text": "Mason · The Incorporator by AdamDesigns. Original source: https://x.ai/bot/P4UiFNUcfH-751NuybyV1. Listed on Money With AI: https://moneywithai.net/bots/mason-the-incorporator/"
       }
     },
     {
@@ -16443,41 +16273,6 @@
       }
     },
     {
-      "slug": "os-reviewer",
-      "name": "OS Reviewer",
-      "category": "Research and Ops",
-      "sub_use_case": "Product and engineering",
-      "summary": "Final reviewer for an open-source contribution crew: reads each diff and linked issue and runs checks before anything is pushed.",
-      "tools": [
-        "Grok",
-        "GitHub"
-      ],
-      "creator": {
-        "handle": "0xDaemon",
-        "url": "https://x.ai/bot/EDqq9TCA9F9EQ3XnStcKb"
-      },
-      "scouted_by": null,
-      "source": {
-        "kind": "web",
-        "url": "https://x.ai/bot/EDqq9TCA9F9EQ3XnStcKb"
-      },
-      "official_share_url": "https://x.ai/bot/EDqq9TCA9F9EQ3XnStcKb",
-      "found_via": "https://x.ai/bot/EDqq9TCA9F9EQ3XnStcKb",
-      "prompt_included": false,
-      "proof_level": "source_verified",
-      "last_checked": "2026-12-03",
-      "url": "https://moneywithai.net/bots/os-reviewer/",
-      "json_url": "https://moneywithai.net/api/bots/os-reviewer.json",
-      "share_url": "https://x.ai/bot/EDqq9TCA9F9EQ3XnStcKb",
-      "credit": {
-        "creator": "0xDaemon",
-        "creator_url": "https://x.ai/bot/EDqq9TCA9F9EQ3XnStcKb",
-        "source_url": "https://x.ai/bot/EDqq9TCA9F9EQ3XnStcKb",
-        "found_via": "https://x.ai/bot/EDqq9TCA9F9EQ3XnStcKb",
-        "text": "OS Reviewer by 0xDaemon. Original source: https://x.ai/bot/EDqq9TCA9F9EQ3XnStcKb. Listed on Money With AI: https://moneywithai.net/bots/os-reviewer/"
-      }
-    },
-    {
       "slug": "os-ontology-stack",
       "name": "OS: Ontology Stack",
       "category": "Research and Ops",
@@ -17410,41 +17205,6 @@
         "source_url": "https://www.jotform.com/agent-templates/phone-repair-ai-agent",
         "found_via": "https://www.jotform.com/agent-templates/phone-repair-ai-agent",
         "text": "Phone Repair AI Agent by Jotform. Original source: https://www.jotform.com/agent-templates/phone-repair-ai-agent. Listed on Money With AI: https://moneywithai.net/bots/phone-repair-ai-agent/"
-      }
-    },
-    {
-      "slug": "phonezero-operator",
-      "name": "PhoneZero Operator",
-      "category": "Leads and Sales",
-      "sub_use_case": "Outbound prospecting",
-      "summary": "Runs outbound phone calls through PhoneZero and Telnyx following the project's documented setup.",
-      "tools": [
-        "Grok",
-        "Telnyx"
-      ],
-      "creator": {
-        "handle": "ibelevy",
-        "url": "https://x.com/ibelevy"
-      },
-      "scouted_by": null,
-      "source": {
-        "kind": "x",
-        "url": "https://x.com/ibelevy/status/2093395583809785868"
-      },
-      "official_share_url": "https://x.ai/bot/vB2o6vvmHjDQRM5yFH9vn",
-      "found_via": null,
-      "prompt_included": false,
-      "proof_level": "source_verified",
-      "last_checked": "2026-12-03",
-      "url": "https://moneywithai.net/bots/phonezero-operator/",
-      "json_url": "https://moneywithai.net/api/bots/phonezero-operator.json",
-      "share_url": "https://x.ai/bot/vB2o6vvmHjDQRM5yFH9vn",
-      "credit": {
-        "creator": "ibelevy",
-        "creator_url": "https://x.com/ibelevy",
-        "source_url": "https://x.com/ibelevy/status/2093395583809785868",
-        "found_via": null,
-        "text": "PhoneZero Operator by ibelevy. Original source: https://x.com/ibelevy/status/2093395583809785868. Listed on Money With AI: https://moneywithai.net/bots/phonezero-operator/"
       }
     },
     {

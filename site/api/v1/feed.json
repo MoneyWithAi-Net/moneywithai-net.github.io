@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-20T08:38:09.000Z",
+  "generated_at": "2026-12-21T03:25:46.000Z",
   "api_version": "v1",
   "schema_revision": 2,
   "status_url": "https://moneywithai.net/api/v1/status.json",
-  "count": 1097,
+  "count": 1089,
   "items": [
     {
       "type": "bot",
@@ -1515,19 +1515,6 @@
     },
     {
       "type": "bot",
-      "slug": "founder-cmo",
-      "title": "Founder CMO",
-      "category": "Content and Marketing",
-      "sub_use_case": "Brand social",
-      "summary": "Ships a founder's brand end to end: narrative, content calendar, a design handoff to Meta Suite, soft-launch ad monitoring and AI UGC pilots.",
-      "creator": "Benjamín Pérez",
-      "url": "https://moneywithai.net/bots/founder-cmo/",
-      "detail_url": "https://moneywithai.net/api/v1/bots/founder-cmo.json",
-      "official_share_url": "https://x.ai/bot/yZVpgdDnnbdaEjroYM-Ky",
-      "added_at": "2026-12-02T14:30:00.000Z"
-    },
-    {
-      "type": "bot",
       "slug": "mia",
       "title": "Mia",
       "category": "Leads and Sales",
@@ -2672,19 +2659,6 @@
     },
     {
       "type": "bot",
-      "slug": "ask-avery",
-      "title": "Ask Avery",
-      "category": "Research and Ops",
-      "sub_use_case": "Product and engineering",
-      "summary": "Sends engineering questions to matched expert reviewers in parallel and returns one combined answer.",
-      "creator": "Andreas Gerlach",
-      "url": "https://moneywithai.net/bots/ask-avery/",
-      "detail_url": "https://moneywithai.net/api/v1/bots/ask-avery.json",
-      "official_share_url": "https://x.ai/bot/zLVAUrY3p1C7PIx0aMoeR",
-      "added_at": "2026-10-31T17:00:00.000Z"
-    },
-    {
-      "type": "bot",
       "slug": "backup-bot-andres-ruggiero",
       "title": "Backup Bot",
       "category": "Research and Ops",
@@ -3656,19 +3630,6 @@
       "url": "https://moneywithai.net/bots/orc/",
       "detail_url": "https://moneywithai.net/api/v1/bots/orc.json",
       "official_share_url": "https://x.ai/bot/9SQS0iMj0Ml8yvXnWNTVg",
-      "added_at": "2026-10-31T17:00:00.000Z"
-    },
-    {
-      "type": "bot",
-      "slug": "os-reviewer",
-      "title": "OS Reviewer",
-      "category": "Research and Ops",
-      "sub_use_case": "Product and engineering",
-      "summary": "Final reviewer for an open-source contribution crew: reads each diff and linked issue and runs checks before anything is pushed.",
-      "creator": "0xDaemon",
-      "url": "https://moneywithai.net/bots/os-reviewer/",
-      "detail_url": "https://moneywithai.net/api/v1/bots/os-reviewer.json",
-      "official_share_url": "https://x.ai/bot/EDqq9TCA9F9EQ3XnStcKb",
       "added_at": "2026-10-31T17:00:00.000Z"
     },
     {
@@ -5064,19 +5025,6 @@
     },
     {
       "type": "bot",
-      "slug": "explainer-bot",
-      "title": "Explainer Bot",
-      "category": "Content and Marketing",
-      "sub_use_case": "Video production",
-      "summary": "Guides you through setting up an open-source explainer video pipeline on a Mac, then writes the narrated explainer videos for you.",
-      "creator": "Mike Yeager",
-      "url": "https://moneywithai.net/bots/explainer-bot/",
-      "detail_url": "https://moneywithai.net/api/v1/bots/explainer-bot.json",
-      "official_share_url": "https://x.ai/bot/9ppPlUn9YaDuVx4VAArOR",
-      "added_at": "2026-10-31T16:00:00.000Z"
-    },
-    {
-      "type": "bot",
       "slug": "explainer-bot-farzad",
       "title": "Explainer bot",
       "category": "Content and Marketing",
@@ -5467,19 +5415,6 @@
     },
     {
       "type": "bot",
-      "slug": "lead-scout-0xdaemon",
-      "title": "Lead Scout",
-      "category": "Leads and Sales",
-      "sub_use_case": "No-website prospects",
-      "summary": "Finds local businesses with missing or outdated websites, audits them with screenshots and Lighthouse, and sends web designers a weekly lead list.",
-      "creator": "0xDaemon",
-      "url": "https://moneywithai.net/bots/lead-scout-0xdaemon/",
-      "detail_url": "https://moneywithai.net/api/v1/bots/lead-scout-0xdaemon.json",
-      "official_share_url": "https://x.ai/bot/2bFnH8zBwS5Nj4R-5Wfcr",
-      "added_at": "2026-10-31T16:00:00.000Z"
-    },
-    {
-      "type": "bot",
       "slug": "lead-scout-fan-grok-bot-radar",
       "title": "Lead Scout",
       "category": "Leads and Sales",
@@ -5593,19 +5528,6 @@
       "url": "https://moneywithai.net/bots/mary-realtor-assistant/",
       "detail_url": "https://moneywithai.net/api/v1/bots/mary-realtor-assistant.json",
       "official_share_url": "https://x.ai/bot/eQ4tLI6SMBanz6rovfhyV",
-      "added_at": "2026-10-31T16:00:00.000Z"
-    },
-    {
-      "type": "bot",
-      "slug": "mason-the-incorporator",
-      "title": "Mason · The Incorporator",
-      "category": "Research and Ops",
-      "sub_use_case": "Market notes",
-      "summary": "Opens any tool, repo or post you share, checks its claims and gives a plain use, test, watch or pass verdict.",
-      "creator": "AdamDesigns",
-      "url": "https://moneywithai.net/bots/mason-the-incorporator/",
-      "detail_url": "https://moneywithai.net/api/v1/bots/mason-the-incorporator.json",
-      "official_share_url": "https://x.ai/bot/P4UiFNUcfH-751NuybyV1",
       "added_at": "2026-10-31T16:00:00.000Z"
     },
     {
@@ -8609,19 +8531,6 @@
       "url": "https://moneywithai.net/bots/pg/",
       "detail_url": "https://moneywithai.net/api/v1/bots/pg.json",
       "official_share_url": "https://x.ai/bot/fcJJMM58AdXSTBdW3xWyW",
-      "added_at": "2026-10-25T06:00:00.000Z"
-    },
-    {
-      "type": "bot",
-      "slug": "phonezero-operator",
-      "title": "PhoneZero Operator",
-      "category": "Leads and Sales",
-      "sub_use_case": "Outbound prospecting",
-      "summary": "Runs outbound phone calls through PhoneZero and Telnyx following the project's documented setup.",
-      "creator": "ibelevy",
-      "url": "https://moneywithai.net/bots/phonezero-operator/",
-      "detail_url": "https://moneywithai.net/api/v1/bots/phonezero-operator.json",
-      "official_share_url": "https://x.ai/bot/vB2o6vvmHjDQRM5yFH9vn",
       "added_at": "2026-10-25T06:00:00.000Z"
     },
     {
@@ -12418,19 +12327,6 @@
       ],
       "url": "https://moneywithai.net/use-cases/know-when-rivals-change-prices/",
       "detail_url": "https://moneywithai.net/api/v1/use-cases/know-when-rivals-change-prices.json",
-      "added_at": "2026-10-24T00:00:00.000Z"
-    },
-    {
-      "type": "use-case",
-      "slug": "launch-a-founder-brand-without-putting-the-founder-on-camera",
-      "title": "Launch a Founder-Led Brand Without Putting the Founder on Camera",
-      "category": "Content and Marketing",
-      "summary": "Build a brand narrative and content calendar for a product, with ad monitoring during a soft launch, without using personal networks or putting the founder on camera.",
-      "bots": [
-        "founder-cmo"
-      ],
-      "url": "https://moneywithai.net/use-cases/launch-a-founder-brand-without-putting-the-founder-on-camera/",
-      "detail_url": "https://moneywithai.net/api/v1/use-cases/launch-a-founder-brand-without-putting-the-founder-on-camera.json",
       "added_at": "2026-10-24T00:00:00.000Z"
     },
     {

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T08:38:09.000Z",
+  "generated_at": "2026-12-21T03:25:46.000Z",
   "api_version": "v1",
   "schema_revision": 2,
   "status_url": "https://moneywithai.net/api/v1/status.json",
@@ -8,7 +8,7 @@
     {
       "slug": "leads-and-sales",
       "label": "Leads and Sales",
-      "bots": 147,
+      "bots": 145,
       "use_cases": 49,
       "sub_use_cases": [
         {
@@ -19,7 +19,7 @@
         {
           "slug": "no-website-prospects",
           "label": "No-website prospects",
-          "bots": 2
+          "bots": 1
         },
         {
           "slug": "social-engagement-leads",
@@ -64,7 +64,7 @@
         {
           "slug": "outbound-prospecting",
           "label": "Outbound prospecting",
-          "bots": 38
+          "bots": 37
         },
         {
           "slug": "real-estate-leads",
@@ -82,8 +82,8 @@
     {
       "slug": "content-and-marketing",
       "label": "Content and Marketing",
-      "bots": 192,
-      "use_cases": 55,
+      "bots": 190,
+      "use_cases": 54,
       "sub_use_cases": [
         {
           "slug": "x-posting",
@@ -113,7 +113,7 @@
         {
           "slug": "brand-social",
           "label": "Brand social",
-          "bots": 30
+          "bots": 29
         },
         {
           "slug": "compliance-review",
@@ -148,7 +148,7 @@
         {
           "slug": "video-production",
           "label": "Video production",
-          "bots": 29
+          "bots": 28
         },
         {
           "slug": "podcasts",
@@ -322,7 +322,7 @@
     {
       "slug": "research-and-ops",
       "label": "Research and Ops",
-      "bots": 262,
+      "bots": 259,
       "use_cases": 58,
       "sub_use_cases": [
         {
@@ -333,7 +333,7 @@
         {
           "slug": "market-notes",
           "label": "Market notes",
-          "bots": 24
+          "bots": 23
         },
         {
           "slug": "opportunity-scouting",
@@ -378,7 +378,7 @@
         {
           "slug": "product-and-engineering",
           "label": "Product and engineering",
-          "bots": 53
+          "bots": 51
         },
         {
           "slug": "compliance-and-admin",

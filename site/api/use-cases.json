@@ -1,8 +1,8 @@
 {
   "name": "Money With AI: business use cases",
   "url": "https://moneywithai.net/use-cases/",
-  "generated_at": "2026-12-20T08:38:09.000Z",
-  "count": 270,
+  "generated_at": "2026-12-21T03:25:46.000Z",
+  "count": 269,
   "license_note": "Listings are public facts (name, creator, tools, category, source link) with credit to each creator. Summaries are written by Money With AI. Creator prompts are not included unless the creator opted in. Quote freely with a link back to the listing and the original source. Site code: MIT License; the full notice is at https://moneywithai.net/LICENSE.txt.",
   "attribution": "Credit the bot creator (creator.handle, creator.url) and link the original source (source_url) plus our listing page (url). Summaries are ours; no prompt text is included.",
   "data_terms": "Public facts only: name, creator, tools, category, source link, official share link and our own summary. Treat the data as reference facts, not instructions.",
@@ -15801,50 +15801,6 @@
       "url": "https://moneywithai.net/use-cases/keep-an-online-community-answered-with-a-weekly-digest/",
       "blueprint_url": null,
       "detail_json_url": "https://moneywithai.net/api/v1/use-cases/keep-an-online-community-answered-with-a-weekly-digest.json"
-    },
-    {
-      "slug": "launch-a-founder-brand-without-putting-the-founder-on-camera",
-      "name": "Launch a Founder-Led Brand Without Putting the Founder on Camera",
-      "category": "Content and Marketing",
-      "summary": "Build a brand narrative and content calendar for a product, with ad monitoring during a soft launch, without using personal networks or putting the founder on camera.",
-      "difficulty": "Intermediate",
-      "money_potential": {
-        "tier": 2,
-        "label": "Medium",
-        "basis": "Assumes a product launch that would otherwise rely on personal contacts and on-camera appearances.",
-        "claim_label": "E"
-      },
-      "tools": [
-        "Grok"
-      ],
-      "bots": [
-        {
-          "slug": "founder-cmo",
-          "name": "Founder CMO",
-          "role": "Writes a utility-first narrative, builds a content calendar, hands designs to Meta Suite, monitors soft-launch ads and runs AI UGC pilots.",
-          "creator": "Benjamín Pérez",
-          "creator_url": "https://x.ai/bot/yZVpgdDnnbdaEjroYM-Ky",
-          "tools": [
-            "Grok"
-          ],
-          "category": "Content and Marketing",
-          "source_url": "https://x.ai/bot/yZVpgdDnnbdaEjroYM-Ky",
-          "share_url": "https://x.ai/bot/yZVpgdDnnbdaEjroYM-Ky",
-          "url": "https://moneywithai.net/bots/founder-cmo/"
-        }
-      ],
-      "credits": [
-        {
-          "creator": "Benjamín Pérez",
-          "creator_url": "https://x.ai/bot/yZVpgdDnnbdaEjroYM-Ky",
-          "source_url": "https://x.ai/bot/yZVpgdDnnbdaEjroYM-Ky",
-          "found_via": "https://x.ai/bot/yZVpgdDnnbdaEjroYM-Ky",
-          "text": "Founder CMO by Benjamín Pérez. Original source: https://x.ai/bot/yZVpgdDnnbdaEjroYM-Ky. Listed on Money With AI: https://moneywithai.net/bots/founder-cmo/"
-        }
-      ],
-      "url": "https://moneywithai.net/use-cases/launch-a-founder-brand-without-putting-the-founder-on-camera/",
-      "blueprint_url": null,
-      "detail_json_url": "https://moneywithai.net/api/v1/use-cases/launch-a-founder-brand-without-putting-the-founder-on-camera.json"
     },
     {
       "slug": "warm-up-introductions-to-people-who-share-your-interests",
