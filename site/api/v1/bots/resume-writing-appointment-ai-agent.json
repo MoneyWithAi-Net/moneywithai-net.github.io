@@ -1,0 +1,39 @@
+{
+  "type": "bot",
+  "slug": "resume-writing-appointment-ai-agent",
+  "name": "Resume Writing Appointment AI Agent",
+  "category": "Client Services",
+  "sub_use_case": "Client confirmations",
+  "summary": "A Jotform AI agent template that books resume writing appointments in a chat, collecting the client's name, contact details, preferred times and resume needs.",
+  "tools": [
+    "Jotform"
+  ],
+  "creator": {
+    "handle": "Jotform",
+    "url": "https://www.jotform.com/"
+  },
+  "scouted_by": null,
+  "source": {
+    "kind": "web",
+    "url": "https://www.jotform.com/agent-templates/resume-writing-appointment-ai-agent"
+  },
+  "official_share_url": null,
+  "found_via": "https://www.jotform.com/agent-templates/resume-writing-appointment-ai-agent",
+  "prompt_included": false,
+  "proof_level": "source_verified",
+  "last_checked": "2026-12-21",
+  "url": "https://moneywithai.net/bots/resume-writing-appointment-ai-agent/",
+  "json_url": "https://moneywithai.net/api/v1/bots/resume-writing-appointment-ai-agent.json",
+  "use_cases": [],
+  "added_at": "2026-12-21T05:00:00.000Z",
+  "featured": {
+    "rank": 798,
+    "score": 36,
+    "money": 0,
+    "profile": 26,
+    "visuals": 10,
+    "difficulty": 0,
+    "override": null,
+    "rules": "https://moneywithai.net/llms.txt"
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "type": "bot",
+  "slug": "dog-training-progress-ai-agent",
+  "name": "Dog Training Progress AI Agent",
+  "category": "Client Services",
+  "sub_use_case": "Client delivery",
+  "summary": "A Jotform AI agent template that logs a dog's training in a chat: pet name, training dates, activities, comments and a session rating, shared between trainer and owner.",
+  "tools": [
+    "Jotform"
+  ],
+  "creator": {
+    "handle": "Jotform",
+    "url": "https://www.jotform.com/"
+  },
+  "scouted_by": null,
+  "source": {
+    "kind": "web",
+    "url": "https://www.jotform.com/agent-templates/dog-training-progress-ai-agent"
+  },
+  "official_share_url": null,
+  "found_via": "https://www.jotform.com/agent-templates/dog-training-progress-ai-agent",
+  "prompt_included": false,
+  "proof_level": "source_verified",
+  "last_checked": "2026-12-21",
+  "url": "https://moneywithai.net/bots/dog-training-progress-ai-agent/",
+  "json_url": "https://moneywithai.net/api/v1/bots/dog-training-progress-ai-agent.json",
+  "use_cases": [],
+  "added_at": "2026-12-21T05:00:00.000Z",
+  "featured": {
+    "rank": 758,
+    "score": 36,
+    "money": 0,
+    "profile": 26,
+    "visuals": 10,
+    "difficulty": 0,
+    "override": null,
+    "rules": "https://moneywithai.net/llms.txt"
+  }
+}

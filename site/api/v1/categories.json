@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T03:25:46.000Z",
+  "generated_at": "2026-12-21T05:12:27.000Z",
   "api_version": "v1",
   "schema_revision": 2,
   "status_url": "https://moneywithai.net/api/v1/status.json",
@@ -200,23 +200,23 @@
     {
       "slug": "client-services",
       "label": "Client Services",
-      "bots": 73,
+      "bots": 78,
       "use_cases": 32,
       "sub_use_cases": [
         {
           "slug": "client-confirmations",
           "label": "Client confirmations",
-          "bots": 22
+          "bots": 24
         },
         {
           "slug": "quotes",
           "label": "Quotes",
-          "bots": 15
+          "bots": 17
         },
         {
           "slug": "client-delivery",
           "label": "Client delivery",
-          "bots": 25
+          "bots": 26
         },
         {
           "slug": "grant-packs",
@@ -322,7 +322,7 @@
     {
       "slug": "research-and-ops",
       "label": "Research and Ops",
-      "bots": 259,
+      "bots": 264,
       "use_cases": 58,
       "sub_use_cases": [
         {
@@ -353,12 +353,12 @@
         {
           "slug": "property-maintenance",
           "label": "Property maintenance",
-          "bots": 3
+          "bots": 4
         },
         {
           "slug": "construction-office",
           "label": "Construction office",
-          "bots": 11
+          "bots": 12
         },
         {
           "slug": "tender-bids",
@@ -383,7 +383,7 @@
         {
           "slug": "compliance-and-admin",
           "label": "Compliance and admin",
-          "bots": 24
+          "bots": 27
         },
         {
           "slug": "real-estate-analysis",

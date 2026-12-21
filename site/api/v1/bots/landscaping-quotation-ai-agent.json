@@ -1,0 +1,39 @@
+{
+  "type": "bot",
+  "slug": "landscaping-quotation-ai-agent",
+  "name": "Landscaping Quotation AI Agent",
+  "category": "Client Services",
+  "sub_use_case": "Quotes",
+  "summary": "A Jotform AI agent template that collects what a landscaper needs to quote in a chat: contact details, project description, preferences, budget, timeline and site visit times.",
+  "tools": [
+    "Jotform"
+  ],
+  "creator": {
+    "handle": "Jotform",
+    "url": "https://www.jotform.com/"
+  },
+  "scouted_by": null,
+  "source": {
+    "kind": "web",
+    "url": "https://www.jotform.com/agent-templates/landscaping-quotation-ai-agent"
+  },
+  "official_share_url": null,
+  "found_via": "https://www.jotform.com/agent-templates/landscaping-quotation-ai-agent",
+  "prompt_included": false,
+  "proof_level": "source_verified",
+  "last_checked": "2026-12-21",
+  "url": "https://moneywithai.net/bots/landscaping-quotation-ai-agent/",
+  "json_url": "https://moneywithai.net/api/v1/bots/landscaping-quotation-ai-agent.json",
+  "use_cases": [],
+  "added_at": "2026-12-21T05:00:00.000Z",
+  "featured": {
+    "rank": 778,
+    "score": 36,
+    "money": 0,
+    "profile": 26,
+    "visuals": 10,
+    "difficulty": 0,
+    "override": null,
+    "rules": "https://moneywithai.net/llms.txt"
+  }
+}

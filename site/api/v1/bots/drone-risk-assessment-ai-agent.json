@@ -1,0 +1,39 @@
+{
+  "type": "bot",
+  "slug": "drone-risk-assessment-ai-agent",
+  "name": "Drone Risk Assessment AI Agent",
+  "category": "Research and Ops",
+  "sub_use_case": "Compliance and admin",
+  "summary": "A Jotform AI agent template that collects drone flight risk assessment details in a chat: the purpose of the operation, operator qualifications, emergency procedures and mitigations.",
+  "tools": [
+    "Jotform"
+  ],
+  "creator": {
+    "handle": "Jotform",
+    "url": "https://www.jotform.com/"
+  },
+  "scouted_by": null,
+  "source": {
+    "kind": "web",
+    "url": "https://www.jotform.com/agent-templates/drone-risk-assessment-ai-agent"
+  },
+  "official_share_url": null,
+  "found_via": "https://www.jotform.com/agent-templates/drone-risk-assessment-ai-agent",
+  "prompt_included": false,
+  "proof_level": "source_verified",
+  "last_checked": "2026-12-21",
+  "url": "https://moneywithai.net/bots/drone-risk-assessment-ai-agent/",
+  "json_url": "https://moneywithai.net/api/v1/bots/drone-risk-assessment-ai-agent.json",
+  "use_cases": [],
+  "added_at": "2026-12-21T05:00:00.000Z",
+  "featured": {
+    "rank": 761,
+    "score": 36,
+    "money": 0,
+    "profile": 26,
+    "visuals": 10,
+    "difficulty": 0,
+    "override": null,
+    "rules": "https://moneywithai.net/llms.txt"
+  }
+}

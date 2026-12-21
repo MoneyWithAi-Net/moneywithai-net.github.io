@@ -1,0 +1,39 @@
+{
+  "type": "bot",
+  "slug": "subcontractor-work-order-ai-agent",
+  "name": "Subcontractor Work Order AI Agent",
+  "category": "Research and Ops",
+  "sub_use_case": "Construction office",
+  "summary": "A Jotform AI agent template that creates subcontractor work orders in a chat: company name and ID, contact details, project phase, work type, contract details and file uploads.",
+  "tools": [
+    "Jotform"
+  ],
+  "creator": {
+    "handle": "Jotform",
+    "url": "https://www.jotform.com/"
+  },
+  "scouted_by": null,
+  "source": {
+    "kind": "web",
+    "url": "https://www.jotform.com/agent-templates/subcontractor-work-order-ai-agent"
+  },
+  "official_share_url": null,
+  "found_via": "https://www.jotform.com/agent-templates/subcontractor-work-order-ai-agent",
+  "prompt_included": false,
+  "proof_level": "source_verified",
+  "last_checked": "2026-12-21",
+  "url": "https://moneywithai.net/bots/subcontractor-work-order-ai-agent/",
+  "json_url": "https://moneywithai.net/api/v1/bots/subcontractor-work-order-ai-agent.json",
+  "use_cases": [],
+  "added_at": "2026-12-21T05:00:00.000Z",
+  "featured": {
+    "rank": 804,
+    "score": 36,
+    "money": 0,
+    "profile": 26,
+    "visuals": 10,
+    "difficulty": 0,
+    "override": null,
+    "rules": "https://moneywithai.net/llms.txt"
+  }
+}

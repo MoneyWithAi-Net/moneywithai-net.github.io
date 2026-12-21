@@ -1,0 +1,29 @@
+{
+  "license_note": "Listings are public facts (name, creator, tools, category, source link) with credit to each creator. Summaries are written by Money With AI. Creator prompts are not included unless the creator opted in. Quote freely with a link back to the listing and the original source. Site code: MIT License; the full notice is at https://moneywithai.net/LICENSE.txt.",
+  "bot": {
+    "slug": "gym-cleaning-checklist-assistant",
+    "name": "Gym Cleaning Checklist Assistant",
+    "category": "Research and Ops",
+    "sub_use_case": "Property maintenance",
+    "summary": "A Jotform AI agent template that guides gym staff through cleaning tasks in a chat, from equipment to locker rooms, with completed tasks, comments, signature and date.",
+    "tools": [
+      "Jotform"
+    ],
+    "creator": {
+      "handle": "Jotform",
+      "url": "https://www.jotform.com/"
+    },
+    "scouted_by": null,
+    "source": {
+      "kind": "web",
+      "url": "https://www.jotform.com/agent-templates/gym-cleaning-checklist-assistant"
+    },
+    "official_share_url": null,
+    "found_via": "https://www.jotform.com/agent-templates/gym-cleaning-checklist-assistant",
+    "prompt_included": false,
+    "proof_level": "source_verified",
+    "last_checked": "2026-12-21",
+    "url": "https://moneywithai.net/bots/gym-cleaning-checklist-assistant/",
+    "json_url": "https://moneywithai.net/api/bots/gym-cleaning-checklist-assistant.json"
+  }
+}

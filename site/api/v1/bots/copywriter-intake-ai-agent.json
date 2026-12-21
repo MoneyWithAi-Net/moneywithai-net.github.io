@@ -1,0 +1,39 @@
+{
+  "type": "bot",
+  "slug": "copywriter-intake-ai-agent",
+  "name": "Copywriter Intake AI Agent",
+  "category": "Client Services",
+  "sub_use_case": "Client confirmations",
+  "summary": "A Jotform AI agent template for copywriters that collects a new client's brief in a chat: name, contact preference, project description, industry and uploaded brand files.",
+  "tools": [
+    "Jotform"
+  ],
+  "creator": {
+    "handle": "Jotform",
+    "url": "https://www.jotform.com/"
+  },
+  "scouted_by": null,
+  "source": {
+    "kind": "web",
+    "url": "https://www.jotform.com/agent-templates/copywriter-intake-ai-agent"
+  },
+  "official_share_url": null,
+  "found_via": "https://www.jotform.com/agent-templates/copywriter-intake-ai-agent",
+  "prompt_included": false,
+  "proof_level": "source_verified",
+  "last_checked": "2026-12-21",
+  "url": "https://moneywithai.net/bots/copywriter-intake-ai-agent/",
+  "json_url": "https://moneywithai.net/api/v1/bots/copywriter-intake-ai-agent.json",
+  "use_cases": [],
+  "added_at": "2026-12-21T05:00:00.000Z",
+  "featured": {
+    "rank": 748,
+    "score": 36,
+    "money": 0,
+    "profile": 26,
+    "visuals": 10,
+    "difficulty": 0,
+    "override": null,
+    "rules": "https://moneywithai.net/llms.txt"
+  }
+}

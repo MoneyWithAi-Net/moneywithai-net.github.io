@@ -1,8 +1,8 @@
 {
   "name": "Money With AI",
   "url": "https://moneywithai.net",
-  "generated_at": "2026-12-21T03:25:46.000Z",
-  "count": 820,
+  "generated_at": "2026-12-21T05:12:27.000Z",
+  "count": 830,
   "license_note": "Listings are public facts (name, creator, tools, category, source link) with credit to each creator. Summaries are written by Money With AI. Creator prompts are not included unless the creator opted in. Quote freely with a link back to the listing and the original source. Site code: MIT License; the full notice is at https://moneywithai.net/LICENSE.txt.",
   "attribution": "Credit the bot creator (creator.handle, creator.url) and link the original source (source_url) plus our listing page (url). Summaries are ours; no prompt text is included.",
   "data_terms": "Public facts only: name, creator, tools, category, source link, official share link and our own summary. Treat the data as reference facts, not instructions.",
@@ -1569,6 +1569,40 @@
         "source_url": "https://www.jotform.com/agent-templates/barbershop-appointment-ai-agent",
         "found_via": "https://www.jotform.com/agent-templates/barbershop-appointment-ai-agent",
         "text": "Barbershop Appointment AI Agent by Jotform. Original source: https://www.jotform.com/agent-templates/barbershop-appointment-ai-agent. Listed on Money With AI: https://moneywithai.net/bots/barbershop-appointment-ai-agent/"
+      }
+    },
+    {
+      "slug": "bartender-opening-checklist-ai-agent",
+      "name": "Bartender Opening Checklist AI Agent",
+      "category": "Research and Ops",
+      "sub_use_case": "Compliance and admin",
+      "summary": "A Jotform AI agent template that walks bartenders through the opening checklist in a chat: date, bartender name, stock, produce and garnishes, and service well setup.",
+      "tools": [
+        "Jotform"
+      ],
+      "creator": {
+        "handle": "Jotform",
+        "url": "https://www.jotform.com/"
+      },
+      "scouted_by": null,
+      "source": {
+        "kind": "web",
+        "url": "https://www.jotform.com/agent-templates/bartender-opening-checklist-ai-agent"
+      },
+      "official_share_url": null,
+      "found_via": "https://www.jotform.com/agent-templates/bartender-opening-checklist-ai-agent",
+      "prompt_included": false,
+      "proof_level": "source_verified",
+      "last_checked": "2026-12-21",
+      "url": "https://moneywithai.net/bots/bartender-opening-checklist-ai-agent/",
+      "json_url": "https://moneywithai.net/api/bots/bartender-opening-checklist-ai-agent.json",
+      "share_url": null,
+      "credit": {
+        "creator": "Jotform",
+        "creator_url": "https://www.jotform.com/",
+        "source_url": "https://www.jotform.com/agent-templates/bartender-opening-checklist-ai-agent",
+        "found_via": "https://www.jotform.com/agent-templates/bartender-opening-checklist-ai-agent",
+        "text": "Bartender Opening Checklist AI Agent by Jotform. Original source: https://www.jotform.com/agent-templates/bartender-opening-checklist-ai-agent. Listed on Money With AI: https://moneywithai.net/bots/bartender-opening-checklist-ai-agent/"
       }
     },
     {
@@ -5467,6 +5501,40 @@
       }
     },
     {
+      "slug": "copywriter-intake-ai-agent",
+      "name": "Copywriter Intake AI Agent",
+      "category": "Client Services",
+      "sub_use_case": "Client confirmations",
+      "summary": "A Jotform AI agent template for copywriters that collects a new client's brief in a chat: name, contact preference, project description, industry and uploaded brand files.",
+      "tools": [
+        "Jotform"
+      ],
+      "creator": {
+        "handle": "Jotform",
+        "url": "https://www.jotform.com/"
+      },
+      "scouted_by": null,
+      "source": {
+        "kind": "web",
+        "url": "https://www.jotform.com/agent-templates/copywriter-intake-ai-agent"
+      },
+      "official_share_url": null,
+      "found_via": "https://www.jotform.com/agent-templates/copywriter-intake-ai-agent",
+      "prompt_included": false,
+      "proof_level": "source_verified",
+      "last_checked": "2026-12-21",
+      "url": "https://moneywithai.net/bots/copywriter-intake-ai-agent/",
+      "json_url": "https://moneywithai.net/api/bots/copywriter-intake-ai-agent.json",
+      "share_url": null,
+      "credit": {
+        "creator": "Jotform",
+        "creator_url": "https://www.jotform.com/",
+        "source_url": "https://www.jotform.com/agent-templates/copywriter-intake-ai-agent",
+        "found_via": "https://www.jotform.com/agent-templates/copywriter-intake-ai-agent",
+        "text": "Copywriter Intake AI Agent by Jotform. Original source: https://www.jotform.com/agent-templates/copywriter-intake-ai-agent. Listed on Money With AI: https://moneywithai.net/bots/copywriter-intake-ai-agent/"
+      }
+    },
+    {
       "slug": "cosvoice-bot-phone-line",
       "name": "CosVoice Bot Phone Line",
       "category": "Customer Support",
@@ -7392,6 +7460,40 @@
       }
     },
     {
+      "slug": "dog-training-progress-ai-agent",
+      "name": "Dog Training Progress AI Agent",
+      "category": "Client Services",
+      "sub_use_case": "Client delivery",
+      "summary": "A Jotform AI agent template that logs a dog's training in a chat: pet name, training dates, activities, comments and a session rating, shared between trainer and owner.",
+      "tools": [
+        "Jotform"
+      ],
+      "creator": {
+        "handle": "Jotform",
+        "url": "https://www.jotform.com/"
+      },
+      "scouted_by": null,
+      "source": {
+        "kind": "web",
+        "url": "https://www.jotform.com/agent-templates/dog-training-progress-ai-agent"
+      },
+      "official_share_url": null,
+      "found_via": "https://www.jotform.com/agent-templates/dog-training-progress-ai-agent",
+      "prompt_included": false,
+      "proof_level": "source_verified",
+      "last_checked": "2026-12-21",
+      "url": "https://moneywithai.net/bots/dog-training-progress-ai-agent/",
+      "json_url": "https://moneywithai.net/api/bots/dog-training-progress-ai-agent.json",
+      "share_url": null,
+      "credit": {
+        "creator": "Jotform",
+        "creator_url": "https://www.jotform.com/",
+        "source_url": "https://www.jotform.com/agent-templates/dog-training-progress-ai-agent",
+        "found_via": "https://www.jotform.com/agent-templates/dog-training-progress-ai-agent",
+        "text": "Dog Training Progress AI Agent by Jotform. Original source: https://www.jotform.com/agent-templates/dog-training-progress-ai-agent. Listed on Money With AI: https://moneywithai.net/bots/dog-training-progress-ai-agent/"
+      }
+    },
+    {
       "slug": "dog-walking-client-ai-agent",
       "name": "Dog Walking Client AI Agent",
       "category": "Client Services",
@@ -7665,6 +7767,40 @@
         "source_url": "https://chatfuel.com/templates/driving-school-lesson-booking-whatsapp",
         "found_via": "https://chatfuel.com/templates/driving-school-lesson-booking-whatsapp",
         "text": "Driving Lesson Booking by Chatfuel team. Original source: https://chatfuel.com/templates/driving-school-lesson-booking-whatsapp. Listed on Money With AI: https://moneywithai.net/bots/driving-lesson-booking/"
+      }
+    },
+    {
+      "slug": "drone-risk-assessment-ai-agent",
+      "name": "Drone Risk Assessment AI Agent",
+      "category": "Research and Ops",
+      "sub_use_case": "Compliance and admin",
+      "summary": "A Jotform AI agent template that collects drone flight risk assessment details in a chat: the purpose of the operation, operator qualifications, emergency procedures and mitigations.",
+      "tools": [
+        "Jotform"
+      ],
+      "creator": {
+        "handle": "Jotform",
+        "url": "https://www.jotform.com/"
+      },
+      "scouted_by": null,
+      "source": {
+        "kind": "web",
+        "url": "https://www.jotform.com/agent-templates/drone-risk-assessment-ai-agent"
+      },
+      "official_share_url": null,
+      "found_via": "https://www.jotform.com/agent-templates/drone-risk-assessment-ai-agent",
+      "prompt_included": false,
+      "proof_level": "source_verified",
+      "last_checked": "2026-12-21",
+      "url": "https://moneywithai.net/bots/drone-risk-assessment-ai-agent/",
+      "json_url": "https://moneywithai.net/api/bots/drone-risk-assessment-ai-agent.json",
+      "share_url": null,
+      "credit": {
+        "creator": "Jotform",
+        "creator_url": "https://www.jotform.com/",
+        "source_url": "https://www.jotform.com/agent-templates/drone-risk-assessment-ai-agent",
+        "found_via": "https://www.jotform.com/agent-templates/drone-risk-assessment-ai-agent",
+        "text": "Drone Risk Assessment AI Agent by Jotform. Original source: https://www.jotform.com/agent-templates/drone-risk-assessment-ai-agent. Listed on Money With AI: https://moneywithai.net/bots/drone-risk-assessment-ai-agent/"
       }
     },
     {
@@ -10663,6 +10799,40 @@
       }
     },
     {
+      "slug": "gym-cleaning-checklist-assistant",
+      "name": "Gym Cleaning Checklist Assistant",
+      "category": "Research and Ops",
+      "sub_use_case": "Property maintenance",
+      "summary": "A Jotform AI agent template that guides gym staff through cleaning tasks in a chat, from equipment to locker rooms, with completed tasks, comments, signature and date.",
+      "tools": [
+        "Jotform"
+      ],
+      "creator": {
+        "handle": "Jotform",
+        "url": "https://www.jotform.com/"
+      },
+      "scouted_by": null,
+      "source": {
+        "kind": "web",
+        "url": "https://www.jotform.com/agent-templates/gym-cleaning-checklist-assistant"
+      },
+      "official_share_url": null,
+      "found_via": "https://www.jotform.com/agent-templates/gym-cleaning-checklist-assistant",
+      "prompt_included": false,
+      "proof_level": "source_verified",
+      "last_checked": "2026-12-21",
+      "url": "https://moneywithai.net/bots/gym-cleaning-checklist-assistant/",
+      "json_url": "https://moneywithai.net/api/bots/gym-cleaning-checklist-assistant.json",
+      "share_url": null,
+      "credit": {
+        "creator": "Jotform",
+        "creator_url": "https://www.jotform.com/",
+        "source_url": "https://www.jotform.com/agent-templates/gym-cleaning-checklist-assistant",
+        "found_via": "https://www.jotform.com/agent-templates/gym-cleaning-checklist-assistant",
+        "text": "Gym Cleaning Checklist Assistant by Jotform. Original source: https://www.jotform.com/agent-templates/gym-cleaning-checklist-assistant. Listed on Money With AI: https://moneywithai.net/bots/gym-cleaning-checklist-assistant/"
+      }
+    },
+    {
       "slug": "haggle-bot",
       "name": "Haggle Bot",
       "category": "Finance",
@@ -12639,6 +12809,40 @@
         "source_url": "https://x.com/Daniel191555486/status/2105082481640980600",
         "found_via": null,
         "text": "Landlord Ledger by Daniel191555486. Original source: https://x.com/Daniel191555486/status/2105082481640980600. Listed on Money With AI: https://moneywithai.net/bots/landlord-ledger/"
+      }
+    },
+    {
+      "slug": "landscaping-quotation-ai-agent",
+      "name": "Landscaping Quotation AI Agent",
+      "category": "Client Services",
+      "sub_use_case": "Quotes",
+      "summary": "A Jotform AI agent template that collects what a landscaper needs to quote in a chat: contact details, project description, preferences, budget, timeline and site visit times.",
+      "tools": [
+        "Jotform"
+      ],
+      "creator": {
+        "handle": "Jotform",
+        "url": "https://www.jotform.com/"
+      },
+      "scouted_by": null,
+      "source": {
+        "kind": "web",
+        "url": "https://www.jotform.com/agent-templates/landscaping-quotation-ai-agent"
+      },
+      "official_share_url": null,
+      "found_via": "https://www.jotform.com/agent-templates/landscaping-quotation-ai-agent",
+      "prompt_included": false,
+      "proof_level": "source_verified",
+      "last_checked": "2026-12-21",
+      "url": "https://moneywithai.net/bots/landscaping-quotation-ai-agent/",
+      "json_url": "https://moneywithai.net/api/bots/landscaping-quotation-ai-agent.json",
+      "share_url": null,
+      "credit": {
+        "creator": "Jotform",
+        "creator_url": "https://www.jotform.com/",
+        "source_url": "https://www.jotform.com/agent-templates/landscaping-quotation-ai-agent",
+        "found_via": "https://www.jotform.com/agent-templates/landscaping-quotation-ai-agent",
+        "text": "Landscaping Quotation AI Agent by Jotform. Original source: https://www.jotform.com/agent-templates/landscaping-quotation-ai-agent. Listed on Money With AI: https://moneywithai.net/bots/landscaping-quotation-ai-agent/"
       }
     },
     {
@@ -18552,6 +18756,40 @@
       }
     },
     {
+      "slug": "proofreader-estimate-ai-agent",
+      "name": "Proofreader Estimate AI Agent",
+      "category": "Client Services",
+      "sub_use_case": "Quotes",
+      "summary": "A Jotform AI agent template that collects what a proofreader needs to quote a job in a chat: client name, email, document type, word count, language and deadline.",
+      "tools": [
+        "Jotform"
+      ],
+      "creator": {
+        "handle": "Jotform",
+        "url": "https://www.jotform.com/"
+      },
+      "scouted_by": null,
+      "source": {
+        "kind": "web",
+        "url": "https://www.jotform.com/agent-templates/proofreader-estimate-ai-agent"
+      },
+      "official_share_url": null,
+      "found_via": "https://www.jotform.com/agent-templates/proofreader-estimate-ai-agent",
+      "prompt_included": false,
+      "proof_level": "source_verified",
+      "last_checked": "2026-12-21",
+      "url": "https://moneywithai.net/bots/proofreader-estimate-ai-agent/",
+      "json_url": "https://moneywithai.net/api/bots/proofreader-estimate-ai-agent.json",
+      "share_url": null,
+      "credit": {
+        "creator": "Jotform",
+        "creator_url": "https://www.jotform.com/",
+        "source_url": "https://www.jotform.com/agent-templates/proofreader-estimate-ai-agent",
+        "found_via": "https://www.jotform.com/agent-templates/proofreader-estimate-ai-agent",
+        "text": "Proofreader Estimate AI Agent by Jotform. Original source: https://www.jotform.com/agent-templates/proofreader-estimate-ai-agent. Listed on Money With AI: https://moneywithai.net/bots/proofreader-estimate-ai-agent/"
+      }
+    },
+    {
       "slug": "property-decision-os",
       "name": "Property Decision OS",
       "category": "Research and Ops",
@@ -20212,6 +20450,40 @@
         "source_url": "https://n8n.io/workflows/5453/",
         "found_via": "https://n8n.io/workflows/",
         "text": "Resume Ranking Sheet by Tharwat Mohamed. Original source: https://n8n.io/workflows/5453/. Listed on Money With AI: https://moneywithai.net/bots/resume-ranking-sheet/"
+      }
+    },
+    {
+      "slug": "resume-writing-appointment-ai-agent",
+      "name": "Resume Writing Appointment AI Agent",
+      "category": "Client Services",
+      "sub_use_case": "Client confirmations",
+      "summary": "A Jotform AI agent template that books resume writing appointments in a chat, collecting the client's name, contact details, preferred times and resume needs.",
+      "tools": [
+        "Jotform"
+      ],
+      "creator": {
+        "handle": "Jotform",
+        "url": "https://www.jotform.com/"
+      },
+      "scouted_by": null,
+      "source": {
+        "kind": "web",
+        "url": "https://www.jotform.com/agent-templates/resume-writing-appointment-ai-agent"
+      },
+      "official_share_url": null,
+      "found_via": "https://www.jotform.com/agent-templates/resume-writing-appointment-ai-agent",
+      "prompt_included": false,
+      "proof_level": "source_verified",
+      "last_checked": "2026-12-21",
+      "url": "https://moneywithai.net/bots/resume-writing-appointment-ai-agent/",
+      "json_url": "https://moneywithai.net/api/bots/resume-writing-appointment-ai-agent.json",
+      "share_url": null,
+      "credit": {
+        "creator": "Jotform",
+        "creator_url": "https://www.jotform.com/",
+        "source_url": "https://www.jotform.com/agent-templates/resume-writing-appointment-ai-agent",
+        "found_via": "https://www.jotform.com/agent-templates/resume-writing-appointment-ai-agent",
+        "text": "Resume Writing Appointment AI Agent by Jotform. Original source: https://www.jotform.com/agent-templates/resume-writing-appointment-ai-agent. Listed on Money With AI: https://moneywithai.net/bots/resume-writing-appointment-ai-agent/"
       }
     },
     {
@@ -23732,6 +24004,40 @@
       }
     },
     {
+      "slug": "subcontractor-work-order-ai-agent",
+      "name": "Subcontractor Work Order AI Agent",
+      "category": "Research and Ops",
+      "sub_use_case": "Construction office",
+      "summary": "A Jotform AI agent template that creates subcontractor work orders in a chat: company name and ID, contact details, project phase, work type, contract details and file uploads.",
+      "tools": [
+        "Jotform"
+      ],
+      "creator": {
+        "handle": "Jotform",
+        "url": "https://www.jotform.com/"
+      },
+      "scouted_by": null,
+      "source": {
+        "kind": "web",
+        "url": "https://www.jotform.com/agent-templates/subcontractor-work-order-ai-agent"
+      },
+      "official_share_url": null,
+      "found_via": "https://www.jotform.com/agent-templates/subcontractor-work-order-ai-agent",
+      "prompt_included": false,
+      "proof_level": "source_verified",
+      "last_checked": "2026-12-21",
+      "url": "https://moneywithai.net/bots/subcontractor-work-order-ai-agent/",
+      "json_url": "https://moneywithai.net/api/bots/subcontractor-work-order-ai-agent.json",
+      "share_url": null,
+      "credit": {
+        "creator": "Jotform",
+        "creator_url": "https://www.jotform.com/",
+        "source_url": "https://www.jotform.com/agent-templates/subcontractor-work-order-ai-agent",
+        "found_via": "https://www.jotform.com/agent-templates/subcontractor-work-order-ai-agent",
+        "text": "Subcontractor Work Order AI Agent by Jotform. Original source: https://www.jotform.com/agent-templates/subcontractor-work-order-ai-agent. Listed on Money With AI: https://moneywithai.net/bots/subcontractor-work-order-ai-agent/"
+      }
+    },
+    {
       "slug": "subcut",
       "name": "SubCut",
       "category": "Finance",
@@ -25913,6 +26219,40 @@
         "source_url": "https://x.ai/bot/M0xhuQl4vjLdWj6l3lWeo",
         "found_via": "https://x.ai/bot/M0xhuQl4vjLdWj6l3lWeo",
         "text": "Validator by Avid. Original source: https://x.ai/bot/M0xhuQl4vjLdWj6l3lWeo. Listed on Money With AI: https://moneywithai.net/bots/validator/"
+      }
+    },
+    {
+      "slug": "van-safety-checklist-assistant",
+      "name": "Van Safety Checklist Assistant",
+      "category": "Research and Ops",
+      "sub_use_case": "Compliance and admin",
+      "summary": "A Jotform AI agent template for fleet managers that runs a van safety check in a chat: vehicle make, model and license, exterior, tires, engine, interior, defects and safety equipment.",
+      "tools": [
+        "Jotform"
+      ],
+      "creator": {
+        "handle": "Jotform",
+        "url": "https://www.jotform.com/"
+      },
+      "scouted_by": null,
+      "source": {
+        "kind": "web",
+        "url": "https://www.jotform.com/agent-templates/van-safety-checklist-assistant"
+      },
+      "official_share_url": null,
+      "found_via": "https://www.jotform.com/agent-templates/van-safety-checklist-assistant",
+      "prompt_included": false,
+      "proof_level": "source_verified",
+      "last_checked": "2026-12-21",
+      "url": "https://moneywithai.net/bots/van-safety-checklist-assistant/",
+      "json_url": "https://moneywithai.net/api/bots/van-safety-checklist-assistant.json",
+      "share_url": null,
+      "credit": {
+        "creator": "Jotform",
+        "creator_url": "https://www.jotform.com/",
+        "source_url": "https://www.jotform.com/agent-templates/van-safety-checklist-assistant",
+        "found_via": "https://www.jotform.com/agent-templates/van-safety-checklist-assistant",
+        "text": "Van Safety Checklist Assistant by Jotform. Original source: https://www.jotform.com/agent-templates/van-safety-checklist-assistant. Listed on Money With AI: https://moneywithai.net/bots/van-safety-checklist-assistant/"
       }
     },
     {

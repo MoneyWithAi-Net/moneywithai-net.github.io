@@ -1,0 +1,39 @@
+{
+  "type": "bot",
+  "slug": "van-safety-checklist-assistant",
+  "name": "Van Safety Checklist Assistant",
+  "category": "Research and Ops",
+  "sub_use_case": "Compliance and admin",
+  "summary": "A Jotform AI agent template for fleet managers that runs a van safety check in a chat: vehicle make, model and license, exterior, tires, engine, interior, defects and safety equipment.",
+  "tools": [
+    "Jotform"
+  ],
+  "creator": {
+    "handle": "Jotform",
+    "url": "https://www.jotform.com/"
+  },
+  "scouted_by": null,
+  "source": {
+    "kind": "web",
+    "url": "https://www.jotform.com/agent-templates/van-safety-checklist-assistant"
+  },
+  "official_share_url": null,
+  "found_via": "https://www.jotform.com/agent-templates/van-safety-checklist-assistant",
+  "prompt_included": false,
+  "proof_level": "source_verified",
+  "last_checked": "2026-12-21",
+  "url": "https://moneywithai.net/bots/van-safety-checklist-assistant/",
+  "json_url": "https://moneywithai.net/api/v1/bots/van-safety-checklist-assistant.json",
+  "use_cases": [],
+  "added_at": "2026-12-21T05:00:00.000Z",
+  "featured": {
+    "rank": 815,
+    "score": 36,
+    "money": 0,
+    "profile": 26,
+    "visuals": 10,
+    "difficulty": 0,
+    "override": null,
+    "rules": "https://moneywithai.net/llms.txt"
+  }
+}
