@@ -1,0 +1,45 @@
+{
+  "type": "bot",
+  "slug": "your-2027-jumpstart-bot",
+  "name": "Your 2027 Jumpstart Bot",
+  "category": "Research and Ops",
+  "sub_use_case": "Planning and projects",
+  "summary": "Turns the work scattered across your apps into a five-slide plan for 2027, as an editable Google Slides deck and a click-through Page.",
+  "tools": [
+    "Google Slides",
+    "Gmail",
+    "Slack",
+    "Google Calendar",
+    "Google Drive",
+    "Google Sheets",
+    "Notion"
+  ],
+  "creator": {
+    "handle": "Grok Bot Team",
+    "url": "https://x.ai/bot"
+  },
+  "scouted_by": null,
+  "source": {
+    "kind": "web",
+    "url": "https://x.ai/bot/oeGn98NJEVnacwZfSLXvk"
+  },
+  "official_share_url": "https://x.ai/bot/oeGn98NJEVnacwZfSLXvk",
+  "found_via": "https://grok.com/marketplace/bots/2027-jumpstart-bot",
+  "prompt_included": false,
+  "proof_level": "source_verified",
+  "last_checked": "2026-12-22",
+  "url": "https://moneywithai.net/bots/your-2027-jumpstart-bot/",
+  "json_url": "https://moneywithai.net/api/v1/bots/your-2027-jumpstart-bot.json",
+  "use_cases": [],
+  "added_at": "2026-12-22T05:00:00.000Z",
+  "featured": {
+    "rank": 733,
+    "score": 40,
+    "money": 0,
+    "profile": 30,
+    "visuals": 10,
+    "difficulty": 0,
+    "override": null,
+    "rules": "https://moneywithai.net/llms.txt"
+  }
+}

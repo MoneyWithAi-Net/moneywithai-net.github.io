@@ -1,8 +1,8 @@
 {
   "name": "Money With AI",
   "url": "https://moneywithai.net",
-  "generated_at": "2026-12-22T03:21:40.000Z",
-  "count": 830,
+  "generated_at": "2026-12-22T05:14:08.000Z",
+  "count": 840,
   "license_note": "Listings are public facts (name, creator, tools, category, source link) with credit to each creator. Summaries are written by Money With AI. Creator prompts are not included unless the creator opted in. Quote freely with a link back to the listing and the original source. Site code: MIT License; the full notice is at https://moneywithai.net/LICENSE.txt.",
   "attribution": "Credit the bot creator (creator.handle, creator.url) and link the original source (source_url) plus our listing page (url). Summaries are ours; no prompt text is included.",
   "data_terms": "Public facts only: name, creator, tools, category, source link, official share link and our own summary. Treat the data as reference facts, not instructions.",
@@ -2363,6 +2363,74 @@
         "source_url": "https://x.com/nateherk/status/2089917020087210160",
         "found_via": null,
         "text": "Business Context Interviewer by nateherk. Original source: https://x.com/nateherk/status/2089917020087210160. Listed on Money With AI: https://moneywithai.net/bots/business-context-interviewer/"
+      }
+    },
+    {
+      "slug": "business-logo-submission-ai-agent",
+      "name": "Business Logo Submission AI Agent",
+      "category": "Client Services",
+      "sub_use_case": "Client delivery",
+      "summary": "A Jotform AI agent template that collects logo files, company names and contact details from sponsors, partners or clients in a chat.",
+      "tools": [
+        "Jotform"
+      ],
+      "creator": {
+        "handle": "Jotform",
+        "url": "https://www.jotform.com/"
+      },
+      "scouted_by": null,
+      "source": {
+        "kind": "web",
+        "url": "https://www.jotform.com/agent-templates/business-logo-submission-ai-agent"
+      },
+      "official_share_url": null,
+      "found_via": "https://www.jotform.com/agent-templates/business-logo-submission-ai-agent",
+      "prompt_included": false,
+      "proof_level": "source_verified",
+      "last_checked": "2026-12-22",
+      "url": "https://moneywithai.net/bots/business-logo-submission-ai-agent/",
+      "json_url": "https://moneywithai.net/api/bots/business-logo-submission-ai-agent.json",
+      "share_url": null,
+      "credit": {
+        "creator": "Jotform",
+        "creator_url": "https://www.jotform.com/",
+        "source_url": "https://www.jotform.com/agent-templates/business-logo-submission-ai-agent",
+        "found_via": "https://www.jotform.com/agent-templates/business-logo-submission-ai-agent",
+        "text": "Business Logo Submission AI Agent by Jotform. Original source: https://www.jotform.com/agent-templates/business-logo-submission-ai-agent. Listed on Money With AI: https://moneywithai.net/bots/business-logo-submission-ai-agent/"
+      }
+    },
+    {
+      "slug": "business-start-up-checklist-ai-agent",
+      "name": "Business Start-up Checklist AI Agent",
+      "category": "Research and Ops",
+      "sub_use_case": "Compliance and admin",
+      "summary": "A Jotform AI agent template that walks new owners through a start-up checklist and collects business name, owner details, structure and license information.",
+      "tools": [
+        "Jotform"
+      ],
+      "creator": {
+        "handle": "Jotform",
+        "url": "https://www.jotform.com/"
+      },
+      "scouted_by": null,
+      "source": {
+        "kind": "web",
+        "url": "https://www.jotform.com/agent-templates/business-start-up-checklist-ai-agent"
+      },
+      "official_share_url": null,
+      "found_via": "https://www.jotform.com/agent-templates/business-start-up-checklist-ai-agent",
+      "prompt_included": false,
+      "proof_level": "source_verified",
+      "last_checked": "2026-12-22",
+      "url": "https://moneywithai.net/bots/business-start-up-checklist-ai-agent/",
+      "json_url": "https://moneywithai.net/api/bots/business-start-up-checklist-ai-agent.json",
+      "share_url": null,
+      "credit": {
+        "creator": "Jotform",
+        "creator_url": "https://www.jotform.com/",
+        "source_url": "https://www.jotform.com/agent-templates/business-start-up-checklist-ai-agent",
+        "found_via": "https://www.jotform.com/agent-templates/business-start-up-checklist-ai-agent",
+        "text": "Business Start-up Checklist AI Agent by Jotform. Original source: https://www.jotform.com/agent-templates/business-start-up-checklist-ai-agent. Listed on Money With AI: https://moneywithai.net/bots/business-start-up-checklist-ai-agent/"
       }
     },
     {
@@ -9245,6 +9313,40 @@
       }
     },
     {
+      "slug": "fire-safety-inspection-ai-agent",
+      "name": "Fire Safety Inspection AI Agent",
+      "category": "Research and Ops",
+      "sub_use_case": "Compliance and admin",
+      "summary": "A Jotform AI agent template that guides an inspector through a fire safety check and records the area, hazards found, signatures and date.",
+      "tools": [
+        "Jotform"
+      ],
+      "creator": {
+        "handle": "Jotform",
+        "url": "https://www.jotform.com/"
+      },
+      "scouted_by": null,
+      "source": {
+        "kind": "web",
+        "url": "https://www.jotform.com/agent-templates/fire-safety-inspection-ai-agent"
+      },
+      "official_share_url": null,
+      "found_via": "https://www.jotform.com/agent-templates/fire-safety-inspection-ai-agent",
+      "prompt_included": false,
+      "proof_level": "source_verified",
+      "last_checked": "2026-12-22",
+      "url": "https://moneywithai.net/bots/fire-safety-inspection-ai-agent/",
+      "json_url": "https://moneywithai.net/api/bots/fire-safety-inspection-ai-agent.json",
+      "share_url": null,
+      "credit": {
+        "creator": "Jotform",
+        "creator_url": "https://www.jotform.com/",
+        "source_url": "https://www.jotform.com/agent-templates/fire-safety-inspection-ai-agent",
+        "found_via": "https://www.jotform.com/agent-templates/fire-safety-inspection-ai-agent",
+        "text": "Fire Safety Inspection AI Agent by Jotform. Original source: https://www.jotform.com/agent-templates/fire-safety-inspection-ai-agent. Listed on Money With AI: https://moneywithai.net/bots/fire-safety-inspection-ai-agent/"
+      }
+    },
+    {
       "slug": "first-customers-finder",
       "name": "First Customers Finder",
       "category": "Leads and Sales",
@@ -10970,6 +11072,40 @@
       }
     },
     {
+      "slug": "handyman-quote-request-ai-agent",
+      "name": "Handyman Quote Request AI Agent",
+      "category": "Client Services",
+      "sub_use_case": "Quotes",
+      "summary": "A Jotform AI agent template that asks homeowners about a repair or installation, collects photos and contact details, and gives the handyman a clear quote request.",
+      "tools": [
+        "Jotform"
+      ],
+      "creator": {
+        "handle": "Jotform",
+        "url": "https://www.jotform.com/"
+      },
+      "scouted_by": null,
+      "source": {
+        "kind": "web",
+        "url": "https://www.jotform.com/agent-templates/handyman-quote-request-ai-agent"
+      },
+      "official_share_url": null,
+      "found_via": "https://www.jotform.com/agent-templates/handyman-quote-request-ai-agent",
+      "prompt_included": false,
+      "proof_level": "source_verified",
+      "last_checked": "2026-12-22",
+      "url": "https://moneywithai.net/bots/handyman-quote-request-ai-agent/",
+      "json_url": "https://moneywithai.net/api/bots/handyman-quote-request-ai-agent.json",
+      "share_url": null,
+      "credit": {
+        "creator": "Jotform",
+        "creator_url": "https://www.jotform.com/",
+        "source_url": "https://www.jotform.com/agent-templates/handyman-quote-request-ai-agent",
+        "found_via": "https://www.jotform.com/agent-templates/handyman-quote-request-ai-agent",
+        "text": "Handyman Quote Request AI Agent by Jotform. Original source: https://www.jotform.com/agent-templates/handyman-quote-request-ai-agent. Listed on Money With AI: https://moneywithai.net/bots/handyman-quote-request-ai-agent/"
+      }
+    },
+    {
       "slug": "harper-executive-assistant",
       "name": "Harper Executive Assistant",
       "category": "Research and Ops",
@@ -11518,6 +11654,40 @@
         "source_url": "https://x.ai/bot/vgiYk0mJeijE4YXmfmQld",
         "found_via": "https://x.ai/bot/vgiYk0mJeijE4YXmfmQld",
         "text": "Human Copywriter by Sultanov Ramil. Original source: https://x.ai/bot/vgiYk0mJeijE4YXmfmQld. Listed on Money With AI: https://moneywithai.net/bots/human-copywriter-sultanov-ramil/"
+      }
+    },
+    {
+      "slug": "hvac-commissioning-ai-agent",
+      "name": "HVAC Commissioning AI Agent",
+      "category": "Research and Ops",
+      "sub_use_case": "Construction office",
+      "summary": "A Jotform AI agent template that guides HVAC technicians through a commissioning checklist and records unit specs, calibration dates and test results.",
+      "tools": [
+        "Jotform"
+      ],
+      "creator": {
+        "handle": "Jotform",
+        "url": "https://www.jotform.com/"
+      },
+      "scouted_by": null,
+      "source": {
+        "kind": "web",
+        "url": "https://www.jotform.com/agent-templates/hvac-commissioning-ai-agent"
+      },
+      "official_share_url": null,
+      "found_via": "https://www.jotform.com/agent-templates/hvac-commissioning-ai-agent",
+      "prompt_included": false,
+      "proof_level": "source_verified",
+      "last_checked": "2026-12-22",
+      "url": "https://moneywithai.net/bots/hvac-commissioning-ai-agent/",
+      "json_url": "https://moneywithai.net/api/bots/hvac-commissioning-ai-agent.json",
+      "share_url": null,
+      "credit": {
+        "creator": "Jotform",
+        "creator_url": "https://www.jotform.com/",
+        "source_url": "https://www.jotform.com/agent-templates/hvac-commissioning-ai-agent",
+        "found_via": "https://www.jotform.com/agent-templates/hvac-commissioning-ai-agent",
+        "text": "HVAC Commissioning AI Agent by Jotform. Original source: https://www.jotform.com/agent-templates/hvac-commissioning-ai-agent. Listed on Money With AI: https://moneywithai.net/bots/hvac-commissioning-ai-agent/"
       }
     },
     {
@@ -16755,6 +16925,40 @@
         "source_url": "https://www.chatbot.com/chatbot-templates/package-tracking-template/",
         "found_via": "https://www.chatbot.com/chatbot-templates/package-tracking-template/",
         "text": "Package Tracking Template by ChatBot.com. Original source: https://www.chatbot.com/chatbot-templates/package-tracking-template/. Listed on Money With AI: https://moneywithai.net/bots/package-tracking-template/"
+      }
+    },
+    {
+      "slug": "packaging-and-production-task-checklist-ai-agent",
+      "name": "Packaging and Production Task Checklist AI Agent",
+      "category": "Research and Ops",
+      "sub_use_case": "Planning and projects",
+      "summary": "A Jotform AI agent template that lets production teams report task status, the person responsible and completion dates for packaging and production work.",
+      "tools": [
+        "Jotform"
+      ],
+      "creator": {
+        "handle": "Jotform",
+        "url": "https://www.jotform.com/"
+      },
+      "scouted_by": null,
+      "source": {
+        "kind": "web",
+        "url": "https://www.jotform.com/agent-templates/packaging-and-production-task-checklist-ai-agent"
+      },
+      "official_share_url": null,
+      "found_via": "https://www.jotform.com/agent-templates/packaging-and-production-task-checklist-ai-agent",
+      "prompt_included": false,
+      "proof_level": "source_verified",
+      "last_checked": "2026-12-22",
+      "url": "https://moneywithai.net/bots/packaging-and-production-task-checklist-ai-agent/",
+      "json_url": "https://moneywithai.net/api/bots/packaging-and-production-task-checklist-ai-agent.json",
+      "share_url": null,
+      "credit": {
+        "creator": "Jotform",
+        "creator_url": "https://www.jotform.com/",
+        "source_url": "https://www.jotform.com/agent-templates/packaging-and-production-task-checklist-ai-agent",
+        "found_via": "https://www.jotform.com/agent-templates/packaging-and-production-task-checklist-ai-agent",
+        "text": "Packaging and Production Task Checklist AI Agent by Jotform. Original source: https://www.jotform.com/agent-templates/packaging-and-production-task-checklist-ai-agent. Listed on Money With AI: https://moneywithai.net/bots/packaging-and-production-task-checklist-ai-agent/"
       }
     },
     {
@@ -22628,6 +22832,40 @@
       }
     },
     {
+      "slug": "single-page-business-plan-ai-agent",
+      "name": "Single Page Business Plan AI Agent",
+      "category": "Research and Ops",
+      "sub_use_case": "Planning and projects",
+      "summary": "A Jotform AI agent template that asks for your company details, objectives and strategies in a chat and collects them for a one-page business plan.",
+      "tools": [
+        "Jotform"
+      ],
+      "creator": {
+        "handle": "Jotform",
+        "url": "https://www.jotform.com/"
+      },
+      "scouted_by": null,
+      "source": {
+        "kind": "web",
+        "url": "https://www.jotform.com/agent-templates/single-page-business-plan-ai-agent"
+      },
+      "official_share_url": null,
+      "found_via": "https://www.jotform.com/agent-templates/single-page-business-plan-ai-agent",
+      "prompt_included": false,
+      "proof_level": "source_verified",
+      "last_checked": "2026-12-22",
+      "url": "https://moneywithai.net/bots/single-page-business-plan-ai-agent/",
+      "json_url": "https://moneywithai.net/api/bots/single-page-business-plan-ai-agent.json",
+      "share_url": null,
+      "credit": {
+        "creator": "Jotform",
+        "creator_url": "https://www.jotform.com/",
+        "source_url": "https://www.jotform.com/agent-templates/single-page-business-plan-ai-agent",
+        "found_via": "https://www.jotform.com/agent-templates/single-page-business-plan-ai-agent",
+        "text": "Single Page Business Plan AI Agent by Jotform. Original source: https://www.jotform.com/agent-templates/single-page-business-plan-ai-agent. Listed on Money With AI: https://moneywithai.net/bots/single-page-business-plan-ai-agent/"
+      }
+    },
+    {
       "slug": "site-audit",
       "name": "Site Audit",
       "category": "Leads and Sales",
@@ -24523,6 +24761,40 @@
         "source_url": "https://x.ai/bot/_5NG_WsrOdQs2jtUhZeQH",
         "found_via": "https://x.ai/bot/_5NG_WsrOdQs2jtUhZeQH",
         "text": "T3 Code Bridge by Trevin Chow. Original source: https://x.ai/bot/_5NG_WsrOdQs2jtUhZeQH. Listed on Money With AI: https://moneywithai.net/bots/t3-code-bridge/"
+      }
+    },
+    {
+      "slug": "table-money",
+      "name": "Table Money",
+      "category": "Finance",
+      "sub_use_case": "Revenue recovery",
+      "summary": "Finds money you already earned or already paid that is not closed, puts it in a table and drafts the next message. Nothing sends unless you say so.",
+      "tools": [
+        "Grok"
+      ],
+      "creator": {
+        "handle": "Andrew",
+        "url": "https://x.com/Andrew51786"
+      },
+      "scouted_by": null,
+      "source": {
+        "kind": "web",
+        "url": "https://x.ai/bot/abfx0_FhJ8G_mue5YWQxM"
+      },
+      "official_share_url": "https://x.ai/bot/abfx0_FhJ8G_mue5YWQxM",
+      "found_via": "https://gbotranked.com/templates/native-table-money",
+      "prompt_included": false,
+      "proof_level": "source_verified",
+      "last_checked": "2026-12-22",
+      "url": "https://moneywithai.net/bots/table-money/",
+      "json_url": "https://moneywithai.net/api/bots/table-money.json",
+      "share_url": "https://x.ai/bot/abfx0_FhJ8G_mue5YWQxM",
+      "credit": {
+        "creator": "Andrew",
+        "creator_url": "https://x.com/Andrew51786",
+        "source_url": "https://x.ai/bot/abfx0_FhJ8G_mue5YWQxM",
+        "found_via": "https://gbotranked.com/templates/native-table-money",
+        "text": "Table Money by Andrew. Original source: https://x.ai/bot/abfx0_FhJ8G_mue5YWQxM. Listed on Money With AI: https://moneywithai.net/bots/table-money/"
       }
     },
     {
@@ -27469,6 +27741,40 @@
       }
     },
     {
+      "slug": "workflow-builder",
+      "name": "Workflow Builder",
+      "category": "Research and Ops",
+      "sub_use_case": "Team memory",
+      "summary": "Turns an expert's screen recording and your team's docs into a signed-off workflow doc, and drafts one skill per bot you may want to build.",
+      "tools": [
+        "Grok"
+      ],
+      "creator": {
+        "handle": "Grok Bot Team",
+        "url": "https://x.ai/bot"
+      },
+      "scouted_by": null,
+      "source": {
+        "kind": "web",
+        "url": "https://x.ai/bot/lBt_fVZ7ZxbzpszNs-UhQ"
+      },
+      "official_share_url": "https://x.ai/bot/lBt_fVZ7ZxbzpszNs-UhQ",
+      "found_via": "https://grok.com/marketplace/bots/apprentice",
+      "prompt_included": false,
+      "proof_level": "source_verified",
+      "last_checked": "2026-12-22",
+      "url": "https://moneywithai.net/bots/workflow-builder/",
+      "json_url": "https://moneywithai.net/api/bots/workflow-builder.json",
+      "share_url": "https://x.ai/bot/lBt_fVZ7ZxbzpszNs-UhQ",
+      "credit": {
+        "creator": "Grok Bot Team",
+        "creator_url": "https://x.ai/bot",
+        "source_url": "https://x.ai/bot/lBt_fVZ7ZxbzpszNs-UhQ",
+        "found_via": "https://grok.com/marketplace/bots/apprentice",
+        "text": "Workflow Builder by Grok Bot Team. Original source: https://x.ai/bot/lBt_fVZ7ZxbzpszNs-UhQ. Listed on Money With AI: https://moneywithai.net/bots/workflow-builder/"
+      }
+    },
+    {
       "slug": "writer",
       "name": "Writer",
       "category": "Content and Marketing",
@@ -28403,6 +28709,46 @@
         "source_url": "https://x.com/buuxbt",
         "found_via": null,
         "text": "YC Podcast Notes by buuxbt. Original source: https://x.com/buuxbt. Listed on Money With AI: https://moneywithai.net/bots/yc-podcast-notes/"
+      }
+    },
+    {
+      "slug": "your-2027-jumpstart-bot",
+      "name": "Your 2027 Jumpstart Bot",
+      "category": "Research and Ops",
+      "sub_use_case": "Planning and projects",
+      "summary": "Turns the work scattered across your apps into a five-slide plan for 2027, as an editable Google Slides deck and a click-through Page.",
+      "tools": [
+        "Google Slides",
+        "Gmail",
+        "Slack",
+        "Google Calendar",
+        "Google Drive",
+        "Google Sheets",
+        "Notion"
+      ],
+      "creator": {
+        "handle": "Grok Bot Team",
+        "url": "https://x.ai/bot"
+      },
+      "scouted_by": null,
+      "source": {
+        "kind": "web",
+        "url": "https://x.ai/bot/oeGn98NJEVnacwZfSLXvk"
+      },
+      "official_share_url": "https://x.ai/bot/oeGn98NJEVnacwZfSLXvk",
+      "found_via": "https://grok.com/marketplace/bots/2027-jumpstart-bot",
+      "prompt_included": false,
+      "proof_level": "source_verified",
+      "last_checked": "2026-12-22",
+      "url": "https://moneywithai.net/bots/your-2027-jumpstart-bot/",
+      "json_url": "https://moneywithai.net/api/bots/your-2027-jumpstart-bot.json",
+      "share_url": "https://x.ai/bot/oeGn98NJEVnacwZfSLXvk",
+      "credit": {
+        "creator": "Grok Bot Team",
+        "creator_url": "https://x.ai/bot",
+        "source_url": "https://x.ai/bot/oeGn98NJEVnacwZfSLXvk",
+        "found_via": "https://grok.com/marketplace/bots/2027-jumpstart-bot",
+        "text": "Your 2027 Jumpstart Bot by Grok Bot Team. Original source: https://x.ai/bot/oeGn98NJEVnacwZfSLXvk. Listed on Money With AI: https://moneywithai.net/bots/your-2027-jumpstart-bot/"
       }
     },
     {

@@ -1,0 +1,29 @@
+{
+  "license_note": "Listings are public facts (name, creator, tools, category, source link) with credit to each creator. Summaries are written by Money With AI. Creator prompts are not included unless the creator opted in. Quote freely with a link back to the listing and the original source. Site code: MIT License; the full notice is at https://moneywithai.net/LICENSE.txt.",
+  "bot": {
+    "slug": "table-money",
+    "name": "Table Money",
+    "category": "Finance",
+    "sub_use_case": "Revenue recovery",
+    "summary": "Finds money you already earned or already paid that is not closed, puts it in a table and drafts the next message. Nothing sends unless you say so.",
+    "tools": [
+      "Grok"
+    ],
+    "creator": {
+      "handle": "Andrew",
+      "url": "https://x.com/Andrew51786"
+    },
+    "scouted_by": null,
+    "source": {
+      "kind": "web",
+      "url": "https://x.ai/bot/abfx0_FhJ8G_mue5YWQxM"
+    },
+    "official_share_url": "https://x.ai/bot/abfx0_FhJ8G_mue5YWQxM",
+    "found_via": "https://gbotranked.com/templates/native-table-money",
+    "prompt_included": false,
+    "proof_level": "source_verified",
+    "last_checked": "2026-12-22",
+    "url": "https://moneywithai.net/bots/table-money/",
+    "json_url": "https://moneywithai.net/api/bots/table-money.json"
+  }
+}

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T03:21:40.000Z",
+  "generated_at": "2026-12-22T05:14:08.000Z",
   "api_version": "v1",
   "schema_revision": 2,
   "status_url": "https://moneywithai.net/api/v1/status.json",
@@ -200,7 +200,7 @@
     {
       "slug": "client-services",
       "label": "Client Services",
-      "bots": 78,
+      "bots": 80,
       "use_cases": 32,
       "sub_use_cases": [
         {
@@ -211,12 +211,12 @@
         {
           "slug": "quotes",
           "label": "Quotes",
-          "bots": 17
+          "bots": 18
         },
         {
           "slug": "client-delivery",
           "label": "Client delivery",
-          "bots": 26
+          "bots": 27
         },
         {
           "slug": "grant-packs",
@@ -234,7 +234,7 @@
     {
       "slug": "finance",
       "label": "Finance",
-      "bots": 51,
+      "bots": 52,
       "use_cases": 29,
       "sub_use_cases": [
         {
@@ -260,7 +260,7 @@
         {
           "slug": "revenue-recovery",
           "label": "Revenue recovery",
-          "bots": 8
+          "bots": 9
         },
         {
           "slug": "saas-spend",
@@ -322,7 +322,7 @@
     {
       "slug": "research-and-ops",
       "label": "Research and Ops",
-      "bots": 264,
+      "bots": 271,
       "use_cases": 58,
       "sub_use_cases": [
         {
@@ -348,7 +348,7 @@
         {
           "slug": "team-memory",
           "label": "Team memory",
-          "bots": 19
+          "bots": 20
         },
         {
           "slug": "property-maintenance",
@@ -358,7 +358,7 @@
         {
           "slug": "construction-office",
           "label": "Construction office",
-          "bots": 12
+          "bots": 13
         },
         {
           "slug": "tender-bids",
@@ -373,7 +373,7 @@
         {
           "slug": "planning-and-projects",
           "label": "Planning and projects",
-          "bots": 46
+          "bots": 49
         },
         {
           "slug": "product-and-engineering",
@@ -383,7 +383,7 @@
         {
           "slug": "compliance-and-admin",
           "label": "Compliance and admin",
-          "bots": 27
+          "bots": 29
         },
         {
           "slug": "real-estate-analysis",
