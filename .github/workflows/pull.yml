@@ -1,0 +1,47 @@
+# Lives in the PUBLIC mirror repo as .github/workflows/pull.yml (source: mirror/pull.yml in the private repo).
+# Pulls the static mirror that moneywithai.net publishes at /mirror/ and commits it to site/. No stored secret:
+# the package is public and the commit uses GitHub's own per-run token, so nothing here can expire (22 Dec 2026).
+# A push made with that token does not start other workflows, so this one starts Pages itself.
+# If the site is down or the package fails a check, the last good mirror stays online and this run fails.
+name: Mirror pull
+on:
+  schedule:
+    - cron: '27 * * * *' # hourly; does nothing when the site has not changed (counts refresh once a day)
+  push:
+    branches: [main]
+    paths: ['.github/workflows/pull.yml', 'scripts/resilience/pull-mirror.mjs']
+  workflow_dispatch:
+permissions:
+  contents: write
+  actions: write
+concurrency:
+  group: mirror-pull
+  cancel-in-progress: false
+jobs:
+  pull:
+    if: github.repository != 'anthonytoday/bots-directory'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Pull the mirror
+        id: pull
+        run: node scripts/resilience/pull-mirror.mjs
+      - name: Commit and deploy
+        if: steps.pull.outputs.changed == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          COMMIT: ${{ steps.pull.outputs.commit }}
+        run: |
+          set -euo pipefail
+          git config user.name "Money With AI mirror bot"
+          git config user.email "mirror-bot@users.noreply.github.com"
+          git add -A site
+          if git diff --cached --quiet; then echo "nothing to publish"; exit 0; fi
+          git commit -q -m "Mirror of ${COMMIT} ($(date -u +%Y-%m-%d))"
+          git pull -q --rebase origin main
+          git push -q origin HEAD:main
+          gh workflow run pages.yml --ref main
