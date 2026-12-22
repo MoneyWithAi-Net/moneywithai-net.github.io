@@ -7,6 +7,11 @@ name: Mirror pull
 on:
   schedule:
     - cron: '27 * * * *' # hourly; does nothing when the site has not changed (counts refresh once a day)
+  # GitHub skips many scheduled runs in this repo (Uptime: 1 to 6 a day instead of 96, Nov and Dec 2026), so every
+  # finished Uptime run starts a pull too. Uptime has run every day since 17 Nov 2026.
+  workflow_run:
+    workflows: [Uptime]
+    types: [completed]
   push:
     branches: [main]
     paths: ['.github/workflows/pull.yml', 'scripts/resilience/pull-mirror.mjs']
@@ -19,7 +24,8 @@ concurrency:
   cancel-in-progress: false
 jobs:
   pull:
-    if: github.repository != 'anthonytoday/bots-directory'
+    # When Uptime says the site is down there is nothing to pull, and Uptime has already reported it.
+    if: github.repository != 'anthonytoday/bots-directory' && (github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success')
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
