@@ -1,8 +1,8 @@
 {
   "name": "Money With AI",
   "url": "https://moneywithai.net",
-  "generated_at": "2026-12-23T02:21:54.000Z",
-  "count": 840,
+  "generated_at": "2026-12-23T07:20:11.000Z",
+  "count": 849,
   "license_note": "Listings are public facts (name, creator, tools, category, source link) with credit to each creator. Summaries are written by Money With AI. Creator prompts are not included unless the creator opted in. Quote freely with a link back to the listing and the original source. Site code: MIT License; the full notice is at https://moneywithai.net/LICENSE.txt.",
   "attribution": "Credit the bot creator (creator.handle, creator.url) and link the original source (source_url) plus our listing page (url). Summaries are ours; no prompt text is included.",
   "data_terms": "Public facts only: name, creator, tools, category, source link, official share link and our own summary. Treat the data as reference facts, not instructions.",
@@ -4744,6 +4744,40 @@
       }
     },
     {
+      "slug": "construction-change-order-ai-agent",
+      "name": "Construction Change Order AI Agent",
+      "category": "Research and Ops",
+      "sub_use_case": "Construction office",
+      "summary": "A Jotform AI agent template that collects change order details in a chat: what changes, the new contract amount and the effect on the timeline.",
+      "tools": [
+        "Jotform"
+      ],
+      "creator": {
+        "handle": "Jotform",
+        "url": "https://www.jotform.com/"
+      },
+      "scouted_by": null,
+      "source": {
+        "kind": "web",
+        "url": "https://www.jotform.com/agent-templates/construction-change-order-ai-agent"
+      },
+      "official_share_url": null,
+      "found_via": "https://www.jotform.com/agent-templates/construction-change-order-ai-agent",
+      "prompt_included": false,
+      "proof_level": "source_verified",
+      "last_checked": "2026-12-23",
+      "url": "https://moneywithai.net/bots/construction-change-order-ai-agent/",
+      "json_url": "https://moneywithai.net/api/bots/construction-change-order-ai-agent.json",
+      "share_url": null,
+      "credit": {
+        "creator": "Jotform",
+        "creator_url": "https://www.jotform.com/",
+        "source_url": "https://www.jotform.com/agent-templates/construction-change-order-ai-agent",
+        "found_via": "https://www.jotform.com/agent-templates/construction-change-order-ai-agent",
+        "text": "Construction Change Order AI Agent by Jotform. Original source: https://www.jotform.com/agent-templates/construction-change-order-ai-agent. Listed on Money With AI: https://moneywithai.net/bots/construction-change-order-ai-agent/"
+      }
+    },
+    {
       "slug": "construction-chief-of-staff",
       "name": "Construction Chief of Staff",
       "category": "Research and Ops",
@@ -6320,6 +6354,40 @@
         "source_url": "https://x.ai/bot/NIjIeUSpzESYUiJTmrAvm",
         "found_via": null,
         "text": "Customer Care by ColinMcDermott. Original source: https://x.ai/bot/NIjIeUSpzESYUiJTmrAvm. Listed on Money With AI: https://moneywithai.net/bots/customer-care/"
+      }
+    },
+    {
+      "slug": "customer-complaint-ai-agent",
+      "name": "Customer Complaint AI Agent",
+      "category": "Customer Support",
+      "sub_use_case": "Support triage",
+      "summary": "A Jotform AI agent template that takes a customer complaint in a chat, with the order number, the date, what went wrong and supporting files.",
+      "tools": [
+        "Jotform"
+      ],
+      "creator": {
+        "handle": "Jotform",
+        "url": "https://www.jotform.com/"
+      },
+      "scouted_by": null,
+      "source": {
+        "kind": "web",
+        "url": "https://www.jotform.com/agent-templates/customer-complaint-ai-agent"
+      },
+      "official_share_url": null,
+      "found_via": "https://www.jotform.com/agent-templates/customer-complaint-ai-agent",
+      "prompt_included": false,
+      "proof_level": "source_verified",
+      "last_checked": "2026-12-23",
+      "url": "https://moneywithai.net/bots/customer-complaint-ai-agent/",
+      "json_url": "https://moneywithai.net/api/bots/customer-complaint-ai-agent.json",
+      "share_url": null,
+      "credit": {
+        "creator": "Jotform",
+        "creator_url": "https://www.jotform.com/",
+        "source_url": "https://www.jotform.com/agent-templates/customer-complaint-ai-agent",
+        "found_via": "https://www.jotform.com/agent-templates/customer-complaint-ai-agent",
+        "text": "Customer Complaint AI Agent by Jotform. Original source: https://www.jotform.com/agent-templates/customer-complaint-ai-agent. Listed on Money With AI: https://moneywithai.net/bots/customer-complaint-ai-agent/"
       }
     },
     {
@@ -8417,6 +8485,40 @@
         "source_url": "https://x.ai/bot/0iuz7X3hVDGJhJIBWTTZ_",
         "found_via": "https://x.ai/bot/0iuz7X3hVDGJhJIBWTTZ_",
         "text": "Email Scam Filter by Brian. Original source: https://x.ai/bot/0iuz7X3hVDGJhJIBWTTZ_. Listed on Money With AI: https://moneywithai.net/bots/email-scam-filter/"
+      }
+    },
+    {
+      "slug": "employee-availability-ai-agent",
+      "name": "Employee Availability AI Agent",
+      "category": "Research and Ops",
+      "sub_use_case": "Planning and projects",
+      "summary": "A Jotform AI agent template that asks staff in a chat which days and hours they can work each week, so a manager can plan shifts.",
+      "tools": [
+        "Jotform"
+      ],
+      "creator": {
+        "handle": "Jotform",
+        "url": "https://www.jotform.com/"
+      },
+      "scouted_by": null,
+      "source": {
+        "kind": "web",
+        "url": "https://www.jotform.com/agent-templates/employee-availability-ai-agent"
+      },
+      "official_share_url": null,
+      "found_via": "https://www.jotform.com/agent-templates/employee-availability-ai-agent",
+      "prompt_included": false,
+      "proof_level": "source_verified",
+      "last_checked": "2026-12-23",
+      "url": "https://moneywithai.net/bots/employee-availability-ai-agent/",
+      "json_url": "https://moneywithai.net/api/bots/employee-availability-ai-agent.json",
+      "share_url": null,
+      "credit": {
+        "creator": "Jotform",
+        "creator_url": "https://www.jotform.com/",
+        "source_url": "https://www.jotform.com/agent-templates/employee-availability-ai-agent",
+        "found_via": "https://www.jotform.com/agent-templates/employee-availability-ai-agent",
+        "text": "Employee Availability AI Agent by Jotform. Original source: https://www.jotform.com/agent-templates/employee-availability-ai-agent. Listed on Money With AI: https://moneywithai.net/bots/employee-availability-ai-agent/"
       }
     },
     {
@@ -11521,6 +11623,40 @@
       }
     },
     {
+      "slug": "hotel-guest-preference-ai-agent",
+      "name": "Hotel Guest Preference AI Agent",
+      "category": "Client Services",
+      "sub_use_case": "Client confirmations",
+      "summary": "A Jotform AI agent template that asks hotel guests about room, pillow, meal and cleaning preferences before they arrive, so staff can prepare.",
+      "tools": [
+        "Jotform"
+      ],
+      "creator": {
+        "handle": "Jotform",
+        "url": "https://www.jotform.com/"
+      },
+      "scouted_by": null,
+      "source": {
+        "kind": "web",
+        "url": "https://www.jotform.com/agent-templates/hotel-guest-preference-ai-agent"
+      },
+      "official_share_url": null,
+      "found_via": "https://www.jotform.com/agent-templates/hotel-guest-preference-ai-agent",
+      "prompt_included": false,
+      "proof_level": "source_verified",
+      "last_checked": "2026-12-23",
+      "url": "https://moneywithai.net/bots/hotel-guest-preference-ai-agent/",
+      "json_url": "https://moneywithai.net/api/bots/hotel-guest-preference-ai-agent.json",
+      "share_url": null,
+      "credit": {
+        "creator": "Jotform",
+        "creator_url": "https://www.jotform.com/",
+        "source_url": "https://www.jotform.com/agent-templates/hotel-guest-preference-ai-agent",
+        "found_via": "https://www.jotform.com/agent-templates/hotel-guest-preference-ai-agent",
+        "text": "Hotel Guest Preference AI Agent by Jotform. Original source: https://www.jotform.com/agent-templates/hotel-guest-preference-ai-agent. Listed on Money With AI: https://moneywithai.net/bots/hotel-guest-preference-ai-agent/"
+      }
+    },
+    {
       "slug": "house-cleaning-estimate-ai-agent",
       "name": "House Cleaning Estimate AI Agent",
       "category": "Client Services",
@@ -12491,6 +12627,40 @@
         "source_url": "https://www.jotform.com/agent-templates/inventory-management-ai-agent",
         "found_via": "https://www.jotform.com/agent-templates/inventory-management-ai-agent",
         "text": "Inventory Management AI Agent by Jotform. Original source: https://www.jotform.com/agent-templates/inventory-management-ai-agent. Listed on Money With AI: https://moneywithai.net/bots/inventory-management-ai-agent/"
+      }
+    },
+    {
+      "slug": "inventory-transfer-ai-agent",
+      "name": "Inventory Transfer AI Agent",
+      "category": "E-Commerce",
+      "sub_use_case": "Store operations",
+      "summary": "A Jotform AI agent template that records stock or equipment moved between locations, with the people involved, photos and signatures.",
+      "tools": [
+        "Jotform"
+      ],
+      "creator": {
+        "handle": "Jotform",
+        "url": "https://www.jotform.com/"
+      },
+      "scouted_by": null,
+      "source": {
+        "kind": "web",
+        "url": "https://www.jotform.com/agent-templates/inventory-transfer-ai-agent"
+      },
+      "official_share_url": null,
+      "found_via": "https://www.jotform.com/agent-templates/inventory-transfer-ai-agent",
+      "prompt_included": false,
+      "proof_level": "source_verified",
+      "last_checked": "2026-12-23",
+      "url": "https://moneywithai.net/bots/inventory-transfer-ai-agent/",
+      "json_url": "https://moneywithai.net/api/bots/inventory-transfer-ai-agent.json",
+      "share_url": null,
+      "credit": {
+        "creator": "Jotform",
+        "creator_url": "https://www.jotform.com/",
+        "source_url": "https://www.jotform.com/agent-templates/inventory-transfer-ai-agent",
+        "found_via": "https://www.jotform.com/agent-templates/inventory-transfer-ai-agent",
+        "text": "Inventory Transfer AI Agent by Jotform. Original source: https://www.jotform.com/agent-templates/inventory-transfer-ai-agent. Listed on Money With AI: https://moneywithai.net/bots/inventory-transfer-ai-agent/"
       }
     },
     {
@@ -14333,6 +14503,40 @@
         "source_url": "https://x.com/NewLongMoney/status/2108069128846328185",
         "found_via": null,
         "text": "Local Business Website Hunter by NewLongMoney. Original source: https://x.com/NewLongMoney/status/2108069128846328185. Listed on Money With AI: https://moneywithai.net/bots/local-business-website-hunter/"
+      }
+    },
+    {
+      "slug": "local-visibility-desk",
+      "name": "Local Visibility Desk",
+      "category": "Content and Marketing",
+      "sub_use_case": "Local SEO content",
+      "summary": "Helps a local service business get found nearby with drafted Google Business Profile posts, a weekly profile tune-up and map-pack ranking snapshots. You approve every draft.",
+      "tools": [
+        "Grok"
+      ],
+      "creator": {
+        "handle": "Pablo",
+        "url": "https://x.ai/bot/Cu4ItHx73EHKlAkwxBGIV"
+      },
+      "scouted_by": null,
+      "source": {
+        "kind": "web",
+        "url": "https://x.ai/bot/Cu4ItHx73EHKlAkwxBGIV"
+      },
+      "official_share_url": "https://x.ai/bot/Cu4ItHx73EHKlAkwxBGIV",
+      "found_via": "https://x.ai/bot/Cu4ItHx73EHKlAkwxBGIV",
+      "prompt_included": false,
+      "proof_level": "source_verified",
+      "last_checked": "2026-12-23",
+      "url": "https://moneywithai.net/bots/local-visibility-desk/",
+      "json_url": "https://moneywithai.net/api/bots/local-visibility-desk.json",
+      "share_url": "https://x.ai/bot/Cu4ItHx73EHKlAkwxBGIV",
+      "credit": {
+        "creator": "Pablo",
+        "creator_url": "https://x.ai/bot/Cu4ItHx73EHKlAkwxBGIV",
+        "source_url": "https://x.ai/bot/Cu4ItHx73EHKlAkwxBGIV",
+        "found_via": "https://x.ai/bot/Cu4ItHx73EHKlAkwxBGIV",
+        "text": "Local Visibility Desk by Pablo. Original source: https://x.ai/bot/Cu4ItHx73EHKlAkwxBGIV. Listed on Money With AI: https://moneywithai.net/bots/local-visibility-desk/"
       }
     },
     {
@@ -20513,6 +20717,44 @@
       }
     },
     {
+      "slug": "restaurant-menu-margin-watch",
+      "name": "Restaurant Menu Margin Watch",
+      "category": "Finance",
+      "sub_use_case": "Bookkeeping and reporting",
+      "summary": "An n8n workflow that reads ingredient prices from supplier invoices and emails the owner each Monday when a dish loses margin, with a suggested menu price.",
+      "tools": [
+        "n8n",
+        "Google Drive",
+        "Google Sheets",
+        "Gmail",
+        "OpenAI"
+      ],
+      "creator": {
+        "handle": "Rahul Joshi",
+        "url": "https://n8n.io/creators/rahul08/"
+      },
+      "scouted_by": null,
+      "source": {
+        "kind": "web",
+        "url": "https://n8n.io/workflows/19886-optimize-restaurant-menu-margins-with-google-drive-sheets-and-gpt-4o/"
+      },
+      "official_share_url": null,
+      "found_via": "https://n8n.io/workflows/19886-optimize-restaurant-menu-margins-with-google-drive-sheets-and-gpt-4o/",
+      "prompt_included": false,
+      "proof_level": "source_verified",
+      "last_checked": "2026-12-23",
+      "url": "https://moneywithai.net/bots/restaurant-menu-margin-watch/",
+      "json_url": "https://moneywithai.net/api/bots/restaurant-menu-margin-watch.json",
+      "share_url": null,
+      "credit": {
+        "creator": "Rahul Joshi",
+        "creator_url": "https://n8n.io/creators/rahul08/",
+        "source_url": "https://n8n.io/workflows/19886-optimize-restaurant-menu-margins-with-google-drive-sheets-and-gpt-4o/",
+        "found_via": "https://n8n.io/workflows/19886-optimize-restaurant-menu-margins-with-google-drive-sheets-and-gpt-4o/",
+        "text": "Restaurant Menu Margin Watch by Rahul Joshi. Original source: https://n8n.io/workflows/19886-optimize-restaurant-menu-margins-with-google-drive-sheets-and-gpt-4o/. Listed on Money With AI: https://moneywithai.net/bots/restaurant-menu-margin-watch/"
+      }
+    },
+    {
       "slug": "restaurant-order-recovery",
       "name": "Restaurant Order Recovery",
       "category": "Finance",
@@ -22207,40 +22449,6 @@
       }
     },
     {
-      "slug": "serial-return-watch",
-      "name": "Serial Return Watch",
-      "category": "E-Commerce",
-      "sub_use_case": "Store operations",
-      "summary": "Catches repeat returners and wardrobing on Shopify, Etsy, eBay, WooCommerce and TikTok Shop before a refund goes out. Scores each return and drafts calm replies. It never acts without your tap.",
-      "tools": [
-        "Grok"
-      ],
-      "creator": {
-        "handle": "Mark",
-        "url": "https://x.ai/bot/XHt4xaX22jUw6aFrRu3JH"
-      },
-      "scouted_by": null,
-      "source": {
-        "kind": "web",
-        "url": "https://x.ai/bot/XHt4xaX22jUw6aFrRu3JH"
-      },
-      "official_share_url": "https://x.ai/bot/XHt4xaX22jUw6aFrRu3JH",
-      "found_via": "https://x.ai/bot/XHt4xaX22jUw6aFrRu3JH",
-      "prompt_included": false,
-      "proof_level": "source_verified",
-      "last_checked": "2026-12-07",
-      "url": "https://moneywithai.net/bots/serial-return-watch/",
-      "json_url": "https://moneywithai.net/api/bots/serial-return-watch.json",
-      "share_url": "https://x.ai/bot/XHt4xaX22jUw6aFrRu3JH",
-      "credit": {
-        "creator": "Mark",
-        "creator_url": "https://x.ai/bot/XHt4xaX22jUw6aFrRu3JH",
-        "source_url": "https://x.ai/bot/XHt4xaX22jUw6aFrRu3JH",
-        "found_via": "https://x.ai/bot/XHt4xaX22jUw6aFrRu3JH",
-        "text": "Serial Return Watch by Mark. Original source: https://x.ai/bot/XHt4xaX22jUw6aFrRu3JH. Listed on Money With AI: https://moneywithai.net/bots/serial-return-watch/"
-      }
-    },
-    {
       "slug": "sheet-to-instagram-publisher",
       "name": "Sheet to Instagram Publisher",
       "category": "Content and Marketing",
@@ -22344,6 +22552,40 @@
         "source_url": "https://x.com/MorganWKhan/status/2105256392256893076",
         "found_via": null,
         "text": "Sherpa Bot by MorganWKhan. Original source: https://x.com/MorganWKhan/status/2105256392256893076. Listed on Money With AI: https://moneywithai.net/bots/sherpa-bot/"
+      }
+    },
+    {
+      "slug": "shift-handover-ai-agent",
+      "name": "Shift Handover AI Agent",
+      "category": "Research and Ops",
+      "sub_use_case": "Planning and projects",
+      "summary": "A Jotform AI agent template that records what happened on a shift and what still needs doing, so the outgoing team can hand over to the next one.",
+      "tools": [
+        "Jotform"
+      ],
+      "creator": {
+        "handle": "Jotform",
+        "url": "https://www.jotform.com/"
+      },
+      "scouted_by": null,
+      "source": {
+        "kind": "web",
+        "url": "https://www.jotform.com/agent-templates/shift-handover-ai-agent"
+      },
+      "official_share_url": null,
+      "found_via": "https://www.jotform.com/agent-templates/shift-handover-ai-agent",
+      "prompt_included": false,
+      "proof_level": "source_verified",
+      "last_checked": "2026-12-23",
+      "url": "https://moneywithai.net/bots/shift-handover-ai-agent/",
+      "json_url": "https://moneywithai.net/api/bots/shift-handover-ai-agent.json",
+      "share_url": null,
+      "credit": {
+        "creator": "Jotform",
+        "creator_url": "https://www.jotform.com/",
+        "source_url": "https://www.jotform.com/agent-templates/shift-handover-ai-agent",
+        "found_via": "https://www.jotform.com/agent-templates/shift-handover-ai-agent",
+        "text": "Shift Handover AI Agent by Jotform. Original source: https://www.jotform.com/agent-templates/shift-handover-ai-agent. Listed on Money With AI: https://moneywithai.net/bots/shift-handover-ai-agent/"
       }
     },
     {
@@ -24344,6 +24586,40 @@
       }
     },
     {
+      "slug": "supplier-registration-ai-agent",
+      "name": "Supplier Registration AI Agent",
+      "category": "Research and Ops",
+      "sub_use_case": "Compliance and admin",
+      "summary": "A Jotform AI agent template that signs up new suppliers in a chat, collecting company details, contacts, registration numbers and documents.",
+      "tools": [
+        "Jotform"
+      ],
+      "creator": {
+        "handle": "Jotform",
+        "url": "https://www.jotform.com/"
+      },
+      "scouted_by": null,
+      "source": {
+        "kind": "web",
+        "url": "https://www.jotform.com/agent-templates/supplier-registration-ai-agent"
+      },
+      "official_share_url": null,
+      "found_via": "https://www.jotform.com/agent-templates/supplier-registration-ai-agent",
+      "prompt_included": false,
+      "proof_level": "source_verified",
+      "last_checked": "2026-12-23",
+      "url": "https://moneywithai.net/bots/supplier-registration-ai-agent/",
+      "json_url": "https://moneywithai.net/api/bots/supplier-registration-ai-agent.json",
+      "share_url": null,
+      "credit": {
+        "creator": "Jotform",
+        "creator_url": "https://www.jotform.com/",
+        "source_url": "https://www.jotform.com/agent-templates/supplier-registration-ai-agent",
+        "found_via": "https://www.jotform.com/agent-templates/supplier-registration-ai-agent",
+        "text": "Supplier Registration AI Agent by Jotform. Original source: https://www.jotform.com/agent-templates/supplier-registration-ai-agent. Listed on Money With AI: https://moneywithai.net/bots/supplier-registration-ai-agent/"
+      }
+    },
+    {
       "slug": "support-docs-sync",
       "name": "Support Docs Sync",
       "category": "Customer Support",
@@ -25799,6 +26075,40 @@
         "source_url": "https://x.ai/bot/7DlZjgLrcgPUNVkl_cC95",
         "found_via": "https://x.ai/bot/7DlZjgLrcgPUNVkl_cC95",
         "text": "Tiffany by Micah Watson. Original source: https://x.ai/bot/7DlZjgLrcgPUNVkl_cC95. Listed on Money With AI: https://moneywithai.net/bots/tiffany-micah-watson/"
+      }
+    },
+    {
+      "slug": "time-off-request-ai-agent",
+      "name": "Time Off Request AI Agent",
+      "category": "Research and Ops",
+      "sub_use_case": "Compliance and admin",
+      "summary": "A Jotform AI agent template that takes employee time off requests in a chat, with the leave dates, a reason and comments for the manager.",
+      "tools": [
+        "Jotform"
+      ],
+      "creator": {
+        "handle": "Jotform",
+        "url": "https://www.jotform.com/"
+      },
+      "scouted_by": null,
+      "source": {
+        "kind": "web",
+        "url": "https://www.jotform.com/agent-templates/time-off-request-ai-agent"
+      },
+      "official_share_url": null,
+      "found_via": "https://www.jotform.com/agent-templates/time-off-request-ai-agent",
+      "prompt_included": false,
+      "proof_level": "source_verified",
+      "last_checked": "2026-12-23",
+      "url": "https://moneywithai.net/bots/time-off-request-ai-agent/",
+      "json_url": "https://moneywithai.net/api/bots/time-off-request-ai-agent.json",
+      "share_url": null,
+      "credit": {
+        "creator": "Jotform",
+        "creator_url": "https://www.jotform.com/",
+        "source_url": "https://www.jotform.com/agent-templates/time-off-request-ai-agent",
+        "found_via": "https://www.jotform.com/agent-templates/time-off-request-ai-agent",
+        "text": "Time Off Request AI Agent by Jotform. Original source: https://www.jotform.com/agent-templates/time-off-request-ai-agent. Listed on Money With AI: https://moneywithai.net/bots/time-off-request-ai-agent/"
       }
     },
     {

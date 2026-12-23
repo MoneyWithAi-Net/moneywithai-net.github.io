@@ -1,0 +1,39 @@
+{
+  "type": "bot",
+  "slug": "customer-complaint-ai-agent",
+  "name": "Customer Complaint AI Agent",
+  "category": "Customer Support",
+  "sub_use_case": "Support triage",
+  "summary": "A Jotform AI agent template that takes a customer complaint in a chat, with the order number, the date, what went wrong and supporting files.",
+  "tools": [
+    "Jotform"
+  ],
+  "creator": {
+    "handle": "Jotform",
+    "url": "https://www.jotform.com/"
+  },
+  "scouted_by": null,
+  "source": {
+    "kind": "web",
+    "url": "https://www.jotform.com/agent-templates/customer-complaint-ai-agent"
+  },
+  "official_share_url": null,
+  "found_via": "https://www.jotform.com/agent-templates/customer-complaint-ai-agent",
+  "prompt_included": false,
+  "proof_level": "source_verified",
+  "last_checked": "2026-12-23",
+  "url": "https://moneywithai.net/bots/customer-complaint-ai-agent/",
+  "json_url": "https://moneywithai.net/api/v1/bots/customer-complaint-ai-agent.json",
+  "use_cases": [],
+  "added_at": "2026-12-23T05:00:00.000Z",
+  "featured": {
+    "rank": 758,
+    "score": 36,
+    "money": 0,
+    "profile": 26,
+    "visuals": 10,
+    "difficulty": 0,
+    "override": null,
+    "rules": "https://moneywithai.net/llms.txt"
+  }
+}

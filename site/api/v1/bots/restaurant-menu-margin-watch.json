@@ -1,0 +1,43 @@
+{
+  "type": "bot",
+  "slug": "restaurant-menu-margin-watch",
+  "name": "Restaurant Menu Margin Watch",
+  "category": "Finance",
+  "sub_use_case": "Bookkeeping and reporting",
+  "summary": "An n8n workflow that reads ingredient prices from supplier invoices and emails the owner each Monday when a dish loses margin, with a suggested menu price.",
+  "tools": [
+    "n8n",
+    "Google Drive",
+    "Google Sheets",
+    "Gmail",
+    "OpenAI"
+  ],
+  "creator": {
+    "handle": "Rahul Joshi",
+    "url": "https://n8n.io/creators/rahul08/"
+  },
+  "scouted_by": null,
+  "source": {
+    "kind": "web",
+    "url": "https://n8n.io/workflows/19886-optimize-restaurant-menu-margins-with-google-drive-sheets-and-gpt-4o/"
+  },
+  "official_share_url": null,
+  "found_via": "https://n8n.io/workflows/19886-optimize-restaurant-menu-margins-with-google-drive-sheets-and-gpt-4o/",
+  "prompt_included": false,
+  "proof_level": "source_verified",
+  "last_checked": "2026-12-23",
+  "url": "https://moneywithai.net/bots/restaurant-menu-margin-watch/",
+  "json_url": "https://moneywithai.net/api/v1/bots/restaurant-menu-margin-watch.json",
+  "use_cases": [],
+  "added_at": "2026-12-23T05:00:00.000Z",
+  "featured": {
+    "rank": 812,
+    "score": 36,
+    "money": 0,
+    "profile": 26,
+    "visuals": 10,
+    "difficulty": 0,
+    "override": null,
+    "rules": "https://moneywithai.net/llms.txt"
+  }
+}

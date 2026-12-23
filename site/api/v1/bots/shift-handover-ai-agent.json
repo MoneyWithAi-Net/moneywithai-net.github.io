@@ -1,0 +1,39 @@
+{
+  "type": "bot",
+  "slug": "shift-handover-ai-agent",
+  "name": "Shift Handover AI Agent",
+  "category": "Research and Ops",
+  "sub_use_case": "Planning and projects",
+  "summary": "A Jotform AI agent template that records what happened on a shift and what still needs doing, so the outgoing team can hand over to the next one.",
+  "tools": [
+    "Jotform"
+  ],
+  "creator": {
+    "handle": "Jotform",
+    "url": "https://www.jotform.com/"
+  },
+  "scouted_by": null,
+  "source": {
+    "kind": "web",
+    "url": "https://www.jotform.com/agent-templates/shift-handover-ai-agent"
+  },
+  "official_share_url": null,
+  "found_via": "https://www.jotform.com/agent-templates/shift-handover-ai-agent",
+  "prompt_included": false,
+  "proof_level": "source_verified",
+  "last_checked": "2026-12-23",
+  "url": "https://moneywithai.net/bots/shift-handover-ai-agent/",
+  "json_url": "https://moneywithai.net/api/v1/bots/shift-handover-ai-agent.json",
+  "use_cases": [],
+  "added_at": "2026-12-23T05:00:00.000Z",
+  "featured": {
+    "rank": 817,
+    "score": 36,
+    "money": 0,
+    "profile": 26,
+    "visuals": 10,
+    "difficulty": 0,
+    "override": null,
+    "rules": "https://moneywithai.net/llms.txt"
+  }
+}

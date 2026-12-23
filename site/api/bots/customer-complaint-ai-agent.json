@@ -1,0 +1,29 @@
+{
+  "license_note": "Listings are public facts (name, creator, tools, category, source link) with credit to each creator. Summaries are written by Money With AI. Creator prompts are not included unless the creator opted in. Quote freely with a link back to the listing and the original source. Site code: MIT License; the full notice is at https://moneywithai.net/LICENSE.txt.",
+  "bot": {
+    "slug": "customer-complaint-ai-agent",
+    "name": "Customer Complaint AI Agent",
+    "category": "Customer Support",
+    "sub_use_case": "Support triage",
+    "summary": "A Jotform AI agent template that takes a customer complaint in a chat, with the order number, the date, what went wrong and supporting files.",
+    "tools": [
+      "Jotform"
+    ],
+    "creator": {
+      "handle": "Jotform",
+      "url": "https://www.jotform.com/"
+    },
+    "scouted_by": null,
+    "source": {
+      "kind": "web",
+      "url": "https://www.jotform.com/agent-templates/customer-complaint-ai-agent"
+    },
+    "official_share_url": null,
+    "found_via": "https://www.jotform.com/agent-templates/customer-complaint-ai-agent",
+    "prompt_included": false,
+    "proof_level": "source_verified",
+    "last_checked": "2026-12-23",
+    "url": "https://moneywithai.net/bots/customer-complaint-ai-agent/",
+    "json_url": "https://moneywithai.net/api/bots/customer-complaint-ai-agent.json"
+  }
+}
