@@ -17,11 +17,18 @@
   "scouted_by": null,
   "source": {
     "kind": "web",
-    "url": "https://x.ai/bot/bFY4jZu-Wwf3LNencvnzD"
+    "url": "https://x.ai/bot/bFY4jZu-Wwf3LNencvnzD",
+    "published": null
   },
   "official_share_url": "https://x.ai/bot/bFY4jZu-Wwf3LNencvnzD",
   "found_via": "https://x.ai/bot/bFY4jZu-Wwf3LNencvnzD",
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Find people on X who may need my service: [service], for [kind of customer], in [area or language]. Look for posts of the last [number] days in which somebody asks for help or describes the problem. Bring me five at most. For each: the link, their own words, what their public profile says about their work, why it fits, and what speaks against it. Then write a first message of up to 50 words and one friendly follow-up for a week later. Write no compliments that you cannot prove from a post. Keep a list in [HubSpot or Google Sheet] with the date and the state. Skip private troubles such as illness or debt. I send all messages myself: never contact, follow or like anyone, and drop a person for good when they say no.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-12-03",
   "url": "https://moneywithai.net/bots/lead-scout-fan-grok-bot-radar/",

@@ -15,11 +15,18 @@
   "scouted_by": null,
   "source": {
     "kind": "x",
-    "url": "https://x.com/paulopierrondi/status/2107045225399296230"
+    "url": "https://x.com/paulopierrondi/status/2107045225399296230",
+    "published": "2026-10-05"
   },
   "official_share_url": "https://x.ai/bot/_7yFKwQCYR_mi_oVmKOEN",
   "found_via": null,
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Write a case study outline for one client project. Client: [type of business]. The job: [what we did]. Facts I can prove: [numbers and dates]. Use three parts, problem, solution and result, with at most 60 words each. Use only my facts. Where a number is missing, write [NUMBER NEEDED] and ask me for it at the end. Never invent a quote or a number. Write \"the client\" instead of any name, even if I mention it.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-12-03",
   "url": "https://moneywithai.net/bots/case-skeleton/",

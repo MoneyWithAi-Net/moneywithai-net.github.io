@@ -1,5 +1,5 @@
 {
-  "license_note": "Listings are public facts (name, creator, tools, category, source link) with credit to each creator. Summaries are written by Money With AI. Creator prompts are not included unless the creator opted in. Quote freely with a link back to the listing and the original source. Site code: MIT License; the full notice is at https://moneywithai.net/LICENSE.txt.",
+  "license_note": "Listings are public facts (name, creator, tools, category, source link) with credit to each creator. Summaries are written by Money With AI. Creator prompts are not included unless the creator opted in; a starter_prompt is written and tested by Money With AI, not by the creator. Quote freely with a link back to the listing and the original source. Site code: MIT License; the full notice is at https://moneywithai.net/LICENSE.txt.",
   "bot": {
     "slug": "token-efficiency-optimizer",
     "name": "Token Efficiency Optimizer",
@@ -16,11 +16,18 @@
     "scouted_by": null,
     "source": {
       "kind": "web",
-      "url": "https://x.ai/bot/cp_nk3ftrAgaKbYONW6fa"
+      "url": "https://x.ai/bot/cp_nk3ftrAgaKbYONW6fa",
+      "published": null
     },
     "official_share_url": "https://x.ai/bot/cp_nk3ftrAgaKbYONW6fa",
     "found_via": "https://x.ai/bot/cp_nk3ftrAgaKbYONW6fa",
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Check my bots for runs that use up my plan and bring nothing. My plan starts again on [date]. These jobs must go on: [jobs]. For each other job, tell me what its last [number] runs brought, whether anything changed because of them, and your advice: go on, pause until the restart, or make it smaller. Use only the usage that my account shows; if you cannot read it, write \"usage unknown\" and ask me. Never guess a percentage. Pause nothing and start nothing big until I write \"yes\" and the name of the job; a \"sure\" or \"ok\" is not enough.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-12-03",
     "url": "https://moneywithai.net/bots/token-efficiency-optimizer/",

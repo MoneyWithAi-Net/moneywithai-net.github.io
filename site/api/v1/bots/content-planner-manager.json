@@ -15,11 +15,18 @@
   "scouted_by": null,
   "source": {
     "kind": "x",
-    "url": "https://x.com/HouseHackerJon/status/2088305236003926468"
+    "url": "https://x.com/HouseHackerJon/status/2088305236003926468",
+    "published": "2026-08-14"
   },
   "official_share_url": null,
   "found_via": null,
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Plan [number] articles for [month and year] for [business name], a [type of business]. Services: [list]. Towns: [list]. For each article give the date, a working title, the customer question it answers, the service, the town, and three points to cover. Spread the dates evenly over the month. Use only my services and towns. Never promise a ranking or invent search numbers. Where an article needs a fact from me, such as a price or a finished job, write [FACT NEEDED]. Save nothing and publish nothing. Show me the plan and wait for my yes.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-10-24",
   "url": "https://moneywithai.net/bots/content-planner-manager/",

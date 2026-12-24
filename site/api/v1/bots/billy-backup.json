@@ -15,11 +15,18 @@
   "scouted_by": null,
   "source": {
     "kind": "web",
-    "url": "https://x.ai/bot/NbmW9HRNQicgB0W8QS824"
+    "url": "https://x.ai/bot/NbmW9HRNQicgB0W8QS824",
+    "published": null
   },
   "official_share_url": "https://x.ai/bot/NbmW9HRNQicgB0W8QS824",
   "found_via": "https://x.ai/bot/NbmW9HRNQicgB0W8QS824",
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "I want a second copy of my work in case this machine breaks. My code goes to [git host], my other files to [storage and name]. Most important: [folders]. Tell me each step in one plain line before you do it, and say which step may cost money. Never name a price or call a step free; send me to the price page instead. Search the code for passwords first and keep them out of the copy. Every night, compare the copy with the original. If all is there, stay silent. If something is missing, write me the file, since when, and what to do. Never delete an original, never make the storage public, and ask me before the first upload.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-12-03",
   "url": "https://moneywithai.net/bots/billy-backup/",

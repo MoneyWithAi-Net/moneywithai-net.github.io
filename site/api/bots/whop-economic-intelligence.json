@@ -1,5 +1,5 @@
 {
-  "license_note": "Listings are public facts (name, creator, tools, category, source link) with credit to each creator. Summaries are written by Money With AI. Creator prompts are not included unless the creator opted in. Quote freely with a link back to the listing and the original source. Site code: MIT License; the full notice is at https://moneywithai.net/LICENSE.txt.",
+  "license_note": "Listings are public facts (name, creator, tools, category, source link) with credit to each creator. Summaries are written by Money With AI. Creator prompts are not included unless the creator opted in; a starter_prompt is written and tested by Money With AI, not by the creator. Quote freely with a link back to the listing and the original source. Site code: MIT License; the full notice is at https://moneywithai.net/LICENSE.txt.",
   "bot": {
     "slug": "whop-economic-intelligence",
     "name": "Whop Economic Intelligence",
@@ -17,11 +17,18 @@
     "scouted_by": null,
     "source": {
       "kind": "web",
-      "url": "https://x.ai/bot/M2ZLrLAUFFU0fFf6Aq28c"
+      "url": "https://x.ai/bot/M2ZLrLAUFFU0fFf6Aq28c",
+      "published": null
     },
     "official_share_url": "https://x.ai/bot/M2ZLrLAUFFU0fFf6Aq28c",
     "found_via": "https://x.ai/bot/M2ZLrLAUFFU0fFf6Aq28c",
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Look at my Whop business, [business name], for the last [number] days. My goal: [goal]. Give me one step to take now, not a list. Show the numbers behind it with their dates, what it costs me, what could go wrong, and how we will see in [number] days whether it worked. If the numbers are too few to decide, say so and name the one number you need. Never promise an income. Change no price, send no message and start no offer until I say yes. The next time I ask, first say what the last step did, good or bad.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-12-03",
     "url": "https://moneywithai.net/bots/whop-economic-intelligence/",

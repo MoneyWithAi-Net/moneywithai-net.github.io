@@ -16,11 +16,18 @@
   "scouted_by": null,
   "source": {
     "kind": "x",
-    "url": "https://x.com/farzyness/status/2087340859138224540"
+    "url": "https://x.com/farzyness/status/2087340859138224540",
+    "published": "2026-08-12"
   },
   "official_share_url": null,
   "found_via": null,
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Make a page plan for the website of [business name], a [type of business]. The visitor should [book, call or buy]. Brand: [colors and mood]. At most [number] pages. For each page, give its one job, the sections from top to bottom, and the one button. Say which text or photo I still have to deliver. Plan for a phone first. If the brief leaves something open, ask me at the end, at most five questions. Do not write reviews, prices or awards that I did not give you. Wait for my yes before you draw a layout, and never publish. My brief: [paste the brief]",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-10-25",
   "url": "https://moneywithai.net/bots/web-design-assistant/",

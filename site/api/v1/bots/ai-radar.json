@@ -17,11 +17,18 @@
   "scouted_by": null,
   "source": {
     "kind": "web",
-    "url": "https://x.ai/bot/i1xwguSTrplEdPvx96MYh"
+    "url": "https://x.ai/bot/i1xwguSTrplEdPvx96MYh",
+    "published": null
   },
   "official_share_url": "https://x.ai/bot/i1xwguSTrplEdPvx96MYh",
   "found_via": "https://x.ai/bot/i1xwguSTrplEdPvx96MYh",
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Watch AI news for me, but only what touches [your work]. Topics: [topics]. Leave out: [topics to skip]. Send each item as one line in [language]: what came out, who says so, the date, and the link to the first source. Mark it \"official\" if the lab itself wrote it and \"rumor\" if not. The same news from five accounts is one item. At most [number] items a day, the most useful on top. If nothing new fits, send nothing. Never repeat a number that the source does not show, and do not post, like or reply anywhere.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-12-03",
   "url": "https://moneywithai.net/bots/ai-radar/",

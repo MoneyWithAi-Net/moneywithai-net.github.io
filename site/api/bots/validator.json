@@ -1,5 +1,5 @@
 {
-  "license_note": "Listings are public facts (name, creator, tools, category, source link) with credit to each creator. Summaries are written by Money With AI. Creator prompts are not included unless the creator opted in. Quote freely with a link back to the listing and the original source. Site code: MIT License; the full notice is at https://moneywithai.net/LICENSE.txt.",
+  "license_note": "Listings are public facts (name, creator, tools, category, source link) with credit to each creator. Summaries are written by Money With AI. Creator prompts are not included unless the creator opted in; a starter_prompt is written and tested by Money With AI, not by the creator. Quote freely with a link back to the listing and the original source. Site code: MIT License; the full notice is at https://moneywithai.net/LICENSE.txt.",
   "bot": {
     "slug": "validator",
     "name": "Validator",
@@ -18,11 +18,18 @@
     "scouted_by": null,
     "source": {
       "kind": "web",
-      "url": "https://x.ai/bot/M0xhuQl4vjLdWj6l3lWeo"
+      "url": "https://x.ai/bot/M0xhuQl4vjLdWj6l3lWeo",
+      "published": null
     },
     "official_share_url": "https://x.ai/bot/M0xhuQl4vjLdWj6l3lWeo",
     "found_via": "https://x.ai/bot/M0xhuQl4vjLdWj6l3lWeo",
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Test this idea before I spend time on it: [idea], for [customer], who pays [price]. Ask me hard questions first, one at a time and six at most: who has the problem this week, what they do today, who has paid me or promised to, what I know that others do not. If I dodge one, ask it again. Then look for proof on X, GitHub, Product Hunt and in forums: give me links and dates of people who complain or pay, and also what speaks against me. Kind words are no proof, and neither is my own opinion. If you find little, say how much you searched. End with one word, build, narrow or kill, three reasons for it, and the cheapest test I can do in a week. Never make up a market size, and do not soften the answer.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-12-03",
     "url": "https://moneywithai.net/bots/validator/",

@@ -15,11 +15,18 @@
   "scouted_by": null,
   "source": {
     "kind": "x",
-    "url": "https://x.com/liam_fallen/status/2093383144334348374"
+    "url": "https://x.com/liam_fallen/status/2093383144334348374",
+    "published": "2026-08-28"
   },
   "official_share_url": "https://x.ai/bot/Gd-cqXG8xG_RPmKGixa73",
   "found_via": null,
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Go through what keeps running in my life and work, and ask each thing what it is still good for. Look at [places] for the last [number] months: meetings, reports, tools, paid plans, automatic jobs, projects without an end. Bring me at most [number] candidates, the most expensive first, in time or money. For each: who started it and why, if you can see that; what shows that nobody needs it; what it costs; what could break without it; and your proposal: keep, make smaller, pause or end. A pause comes before an end. Put \"not known\" where you see no price. If you find proof that something is still used, show it too. Do this every [day], and say so when there is nothing to clear out. Only I end things. Never cancel, delete, switch off, leave a meeting or write to anybody about it.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-12-03",
   "url": "https://moneywithai.net/bots/reaper/",

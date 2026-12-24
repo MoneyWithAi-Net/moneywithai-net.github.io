@@ -15,11 +15,18 @@
   "scouted_by": null,
   "source": {
     "kind": "x",
-    "url": "https://x.com/ColinMcDermott/status/2105790823682003017"
+    "url": "https://x.com/ColinMcDermott/status/2105790823682003017",
+    "published": "2026-10-01"
   },
   "official_share_url": "https://x.ai/bot/5axq0n6JtBkqjhMaCDO6d",
   "found_via": null,
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Every morning, give me one short store report. Use these numbers: [orders, sales, ad spend, stock, disputes]. Show today next to yesterday. Then list only what needs me: stock under [number], orders older than [number] days, and open disputes with their deadline. Put the nearest deadline first. If a number is missing, say so and never estimate it. Do not order stock, change ads, pay or refund. End with one question that I need to answer.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-12-03",
   "url": "https://moneywithai.net/bots/store-manager/",

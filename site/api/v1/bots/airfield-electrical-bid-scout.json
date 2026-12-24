@@ -15,11 +15,18 @@
   "scouted_by": null,
   "source": {
     "kind": "x",
-    "url": "https://x.com/thefit24couple/status/2103777435087249670"
+    "url": "https://x.com/thefit24couple/status/2103777435087249670",
+    "published": "2026-09-26"
   },
   "official_share_url": "https://x.ai/bot/PWBPqcCqUbEUPozXozRc3",
   "found_via": null,
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Look for public tenders at airports in [states] for the electrical work we do: [kinds of work]. We are [company facts, such as license and largest job]. Leave out what closes within [days] days. For each tender: airport, what they want, where it is published, the number, closing date with time zone, visit on site, bond, and which papers they ask for. Open the page of the airport or agency itself; if you only found it on another list, write \"not confirmed\". Say what fits us, what does not, and what I have to ask them. Give me a short summary and one table. If you find nothing new, say so. Never decide if we take part, contact the agency or fill in a price.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-12-03",
   "url": "https://moneywithai.net/bots/airfield-electrical-bid-scout/",

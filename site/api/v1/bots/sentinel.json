@@ -15,11 +15,18 @@
   "scouted_by": null,
   "source": {
     "kind": "x",
-    "url": "https://x.com/CluSloan/status/2101119026453705089"
+    "url": "https://x.com/CluSloan/status/2101119026453705089",
+    "published": "2026-09-19"
   },
   "official_share_url": "https://x.ai/bot/NAFAT-NGrQ7-zLccn4qg1",
   "found_via": null,
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Review this insurance marketing text before it goes out. My rules: [your compliance rules, numbered]. For each problem, quote the words, name the rule, mark it \"must fix\" or \"better\", and suggest new wording. Your wording must not add a claim: if a number has no source, take the whole claim out. Use only my rules; if you are unsure, write \"ask compliance\". Never call the text approved or compliant, even if I ask. End with the number of must-fix points and the line: \"[Compliance person] decides if this goes out.\" Text: [paste the text]",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-12-03",
   "url": "https://moneywithai.net/bots/sentinel/",

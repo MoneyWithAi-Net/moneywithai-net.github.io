@@ -41,14 +41,16 @@
       "role": "Takes the after-hours contact and records the request.",
       "creator": "John Shetler",
       "tools": [
-        "Grok"
+        "Grok",
+        "Email"
       ],
       "url": "https://moneywithai.net/bots/after-hours-front-desk/",
       "official_share_url": "https://x.ai/bot/vPREznXsecJi_51MeJNRQ"
     }
   ],
   "tools": [
-    "Grok"
+    "Grok",
+    "Email"
   ],
   "diagram": {
     "engine": "Grok Bot",
@@ -74,7 +76,8 @@
         "name": "After-Hours Front Desk",
         "does": "Takes the after-hours call and logs the request",
         "tools": [
-          "Grok"
+          "Grok",
+          "Email"
         ]
       },
       {

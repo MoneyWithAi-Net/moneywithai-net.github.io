@@ -16,11 +16,18 @@
   "scouted_by": null,
   "source": {
     "kind": "x",
-    "url": "https://x.com/kostahantzis/status/2109965811964051528"
+    "url": "https://x.com/kostahantzis/status/2109965811964051528",
+    "published": "2026-10-13"
   },
   "official_share_url": "https://x.ai/bot/GwmXIfLuPPIPf2hGX2Txf",
   "found_via": null,
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Work out what a video by this creator is worth to me: [link to the Instagram or TikTok page]. I sell [product] and want [goal]. Take the views of the last [number] normal videos, leave out paid ones and the single best one, and show me the list. Use the middle value, not the average, and tell me the price per 1,000 views you count with and where it comes from. Give me a range from low to high and call it an estimate, not a market price. Then offer three packages for 90 days: small, middle, large, each with what I get, how long I may use the video in ads, and the price. Write a mail to the creator and a simple agreement as drafts, with \"lawyer\" at each point that needs a real check. If views are hidden, say so and stop there; do not guess them. Never contact the creator, sign or pay, and never promise sales.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-12-03",
   "url": "https://moneywithai.net/bots/cpm/",

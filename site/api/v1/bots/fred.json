@@ -15,11 +15,18 @@
   "scouted_by": null,
   "source": {
     "kind": "web",
-    "url": "https://x.ai/bot/OLEh3dJE_hXSrhlJsibAq"
+    "url": "https://x.ai/bot/OLEh3dJE_hXSrhlJsibAq",
+    "published": null
   },
   "official_share_url": "https://x.ai/bot/OLEh3dJE_hXSrhlJsibAq",
   "found_via": "https://x.ai/bot/OLEh3dJE_hXSrhlJsibAq",
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Plan today's posts for [business name] on [networks]. We do [what you do] for [who buys]. Our tone: [three words]. Topics we stay out of: [topics]. Find up to three things people in our field talk about today, each with a link and why it matters to our buyers. Then write one post for each network, with the link you used. If nothing fits us, say so and suggest a post about our own work. Never invent a customer, a number or a quote, and never promise that a post will spread. Put nothing in the posting tool until I say yes to that post.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-12-03",
   "url": "https://moneywithai.net/bots/fred/",

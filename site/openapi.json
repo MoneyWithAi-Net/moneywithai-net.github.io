@@ -597,7 +597,8 @@
             "type": "object",
             "required": [
               "kind",
-              "url"
+              "url",
+              "published"
             ],
             "properties": {
               "kind": {
@@ -611,6 +612,14 @@
               "url": {
                 "type": "string",
                 "format": "uri"
+              },
+              "published": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "format": "date",
+                "description": "Day the source was published (UTC); null when the source gives no date."
               }
             }
           },

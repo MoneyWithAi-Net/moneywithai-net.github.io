@@ -15,11 +15,18 @@
   "scouted_by": null,
   "source": {
     "kind": "web",
-    "url": "https://x.ai/bot/niWUVSbAnXTTcZAK87iKl"
+    "url": "https://x.ai/bot/niWUVSbAnXTTcZAK87iKl",
+    "published": null
   },
   "official_share_url": "https://x.ai/bot/niWUVSbAnXTTcZAK87iKl",
   "found_via": "https://x.ai/bot/niWUVSbAnXTTcZAK87iKl",
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Set up a small online shop for [shop name]. Products: [name, price, sizes or colors, stock of each]. We ship to [countries] for [shipping price]. Tax: [rate from your accountant]. Pictures: [folder or link]. First show me the plan as a table: product, each version with its stock, item code and price, then shipping and tax. Mark every gap with [MISSING] and ask me; do not fill it in. Never add a review, a crossed-out price or a delivery time that I did not give you. Create nothing until I say yes to the plan. Then build it and give me the links to check before customers see them.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-12-03",
   "url": "https://moneywithai.net/bots/ecom-store-builder/",

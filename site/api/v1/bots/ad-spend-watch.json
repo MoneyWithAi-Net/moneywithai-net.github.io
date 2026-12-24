@@ -15,11 +15,18 @@
   "scouted_by": null,
   "source": {
     "kind": "web",
-    "url": "https://x.ai/bot/MK5zStpj_As8CsRwg3r6w"
+    "url": "https://x.ai/bot/MK5zStpj_As8CsRwg3r6w",
+    "published": null
   },
   "official_share_url": "https://x.ai/bot/MK5zStpj_As8CsRwg3r6w",
   "found_via": "https://x.ai/bot/MK5zStpj_As8CsRwg3r6w",
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Here is the export from my ad account: [file], for [dates]. My limits: a new customer may cost [target cost], and a day may cost [daily budget]. Tell me first which days and columns are in the file and which are missing. Then show me what is going wrong, the most expensive problem on top: campaign, what changed, since when, how much money it has cost so far, and what I should look at first. Keep apart what the numbers show and what you suspect. With fewer than [number] sales, say that it is too early to judge. Finish with a list that I can work through in ten minutes. Do not stop, start or change a campaign; tell me what you would do and wait for my yes.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-12-03",
   "url": "https://moneywithai.net/bots/ad-spend-watch/",

@@ -1,5 +1,5 @@
 {
-  "license_note": "Listings are public facts (name, creator, tools, category, source link) with credit to each creator. Summaries are written by Money With AI. Creator prompts are not included unless the creator opted in. Quote freely with a link back to the listing and the original source. Site code: MIT License; the full notice is at https://moneywithai.net/LICENSE.txt.",
+  "license_note": "Listings are public facts (name, creator, tools, category, source link) with credit to each creator. Summaries are written by Money With AI. Creator prompts are not included unless the creator opted in; a starter_prompt is written and tested by Money With AI, not by the creator. Quote freely with a link back to the listing and the original source. Site code: MIT License; the full notice is at https://moneywithai.net/LICENSE.txt.",
   "bot": {
     "slug": "haggle-bot-aaron-maga",
     "name": "Haggle Bot",
@@ -16,11 +16,18 @@
     "scouted_by": null,
     "source": {
       "kind": "web",
-      "url": "https://x.ai/bot/tZ7zSNa0s1OEtrfFiFlHV"
+      "url": "https://x.ai/bot/tZ7zSNa0s1OEtrfFiFlHV",
+      "published": null
     },
     "official_share_url": "https://x.ai/bot/tZ7zSNa0s1OEtrfFiFlHV",
     "found_via": "https://x.ai/bot/tZ7zSNa0s1OEtrfFiFlHV",
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Help me pay less for the software and services that [company] uses. Look in [places] and list all of them: name, price a month and a year, number of seats, who uses it, when the contract ends, and until when we must cancel. Put a question mark where a paper is missing. Sort them into keep, cut and talk about the price, with the reason. For the last group, tell me what speaks for us: seats nobody uses, the yearly price, a rival with a real price and link, a date that is close. Then write a mail to [number] of them: friendly, clear, one wish. Do not threaten to leave unless I would really do it, and make up no offer from a rival. Show me what we save for sure and what only maybe, in two separate sums. Start with what ends in the next [number] days. Never send, cancel, accept an offer or pay; I decide on each line.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-12-03",
     "url": "https://moneywithai.net/bots/haggle-bot-aaron-maga/",

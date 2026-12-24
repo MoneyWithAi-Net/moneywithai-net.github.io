@@ -6,7 +6,8 @@
   "sub_use_case": "Market notes",
   "summary": "Alerts you when major AI labs ship a model, free credits or change API pricing or terms, plus a twice-daily recap.",
   "tools": [
-    "Grok"
+    "Grok",
+    "X"
   ],
   "creator": {
     "handle": "Chaosai0",
@@ -15,7 +16,8 @@
   "scouted_by": null,
   "source": {
     "kind": "x",
-    "url": "https://x.com/Chaosai0"
+    "url": "https://x.com/Chaosai0",
+    "published": null
   },
   "official_share_url": "https://x.ai/bot/zXPuJgqq5fxIsqCmPHAsF",
   "found_via": null,

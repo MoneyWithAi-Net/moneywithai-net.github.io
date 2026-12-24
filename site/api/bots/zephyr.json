@@ -1,5 +1,5 @@
 {
-  "license_note": "Listings are public facts (name, creator, tools, category, source link) with credit to each creator. Summaries are written by Money With AI. Creator prompts are not included unless the creator opted in. Quote freely with a link back to the listing and the original source. Site code: MIT License; the full notice is at https://moneywithai.net/LICENSE.txt.",
+  "license_note": "Listings are public facts (name, creator, tools, category, source link) with credit to each creator. Summaries are written by Money With AI. Creator prompts are not included unless the creator opted in; a starter_prompt is written and tested by Money With AI, not by the creator. Quote freely with a link back to the listing and the original source. Site code: MIT License; the full notice is at https://moneywithai.net/LICENSE.txt.",
   "bot": {
     "slug": "zephyr",
     "name": "Zephyr",
@@ -16,11 +16,18 @@
     "scouted_by": null,
     "source": {
       "kind": "web",
-      "url": "https://x.ai/bot/H7sxHpPsvu7vKG16DrsDU"
+      "url": "https://x.ai/bot/H7sxHpPsvu7vKG16DrsDU",
+      "published": null
     },
     "official_share_url": "https://x.ai/bot/H7sxHpPsvu7vKG16DrsDU",
     "found_via": "https://x.ai/bot/H7sxHpPsvu7vKG16DrsDU",
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Help me with my vehicles in OneStepGPS. My cars and drivers: [list]. Answer in short, plain sentences, and always say how old the position is. Start with this question: [question]. If a car has not sent anything for more than [number] minutes, write \"last seen\" with time and place, not \"is at\". If I ask for a change, such as a new alert or a new name, show me the old and the new value and wait for my yes; then look again and tell me if it is saved. Do not judge a driver: a long stop is only a long stop, so ask me before you name a reason. Give a position to nobody but me. Never delete a car, a trip or an alert, and never write to a driver.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-12-03",
     "url": "https://moneywithai.net/bots/zephyr/",

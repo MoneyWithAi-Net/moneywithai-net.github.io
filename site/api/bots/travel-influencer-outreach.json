@@ -1,5 +1,5 @@
 {
-  "license_note": "Listings are public facts (name, creator, tools, category, source link) with credit to each creator. Summaries are written by Money With AI. Creator prompts are not included unless the creator opted in. Quote freely with a link back to the listing and the original source. Site code: MIT License; the full notice is at https://moneywithai.net/LICENSE.txt.",
+  "license_note": "Listings are public facts (name, creator, tools, category, source link) with credit to each creator. Summaries are written by Money With AI. Creator prompts are not included unless the creator opted in; a starter_prompt is written and tested by Money With AI, not by the creator. Quote freely with a link back to the listing and the original source. Site code: MIT License; the full notice is at https://moneywithai.net/LICENSE.txt.",
   "bot": {
     "slug": "travel-influencer-outreach",
     "name": "Travel Bot by Lovable",
@@ -16,11 +16,18 @@
     "scouted_by": null,
     "source": {
       "kind": "x",
-      "url": "https://x.com/_lovablecurves/status/2101139367091736589"
+      "url": "https://x.com/_lovablecurves/status/2101139367091736589",
+      "published": "2026-09-19"
     },
     "official_share_url": "https://x.ai/bot/1MwL5s1o4YeJ1jA8ejdhd",
     "found_via": null,
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Plan a trip for [who] to [place] in [month], and help me ask hotels for a stay in return for content. My budget is [money]; it has to work even if no hotel says yes. Show first what the trip costs at normal prices: travel, nights, food, with links and the day you looked. Then find [number] places that say on their page that they work with creators. Write a short pitch for each in my name: who I am, what they get, what I ask for, which dates. Say nothing about me or my family that I did not write here; put [ASK ME] instead. My real numbers: [numbers]. Do not round them up. Say in the mail that I will mark the posts as an ad or an invitation. Show my child only if I agree, piece by piece. I send the mails myself. Keep a list: asked, answer, what was agreed in writing. Never book, accept a deal or promise a good review.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-12-03",
     "url": "https://moneywithai.net/bots/travel-influencer-outreach/",

@@ -1,5 +1,5 @@
 {
-  "license_note": "Listings are public facts (name, creator, tools, category, source link) with credit to each creator. Summaries are written by Money With AI. Creator prompts are not included unless the creator opted in. Quote freely with a link back to the listing and the original source. Site code: MIT License; the full notice is at https://moneywithai.net/LICENSE.txt.",
+  "license_note": "Listings are public facts (name, creator, tools, category, source link) with credit to each creator. Summaries are written by Money With AI. Creator prompts are not included unless the creator opted in; a starter_prompt is written and tested by Money With AI, not by the creator. Quote freely with a link back to the listing and the original source. Site code: MIT License; the full notice is at https://moneywithai.net/LICENSE.txt.",
   "bot": {
     "slug": "kickbox-to-hubspot-importer",
     "name": "Kickbox to HubSpot Importer",
@@ -18,11 +18,18 @@
     "scouted_by": null,
     "source": {
       "kind": "x",
-      "url": "https://x.com/pofabro/status/2102344924331159835"
+      "url": "https://x.com/pofabro/status/2102344924331159835",
+      "published": "2026-09-22"
     },
     "official_share_url": "https://x.ai/bot/PRc9UmcxySAv0UBU4g8fx",
     "found_via": null,
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Clean the contacts in my HubSpot list \"[list name]\". Start with a sample of [number]. For each one, show the email, the Kickbox result and what you would change in HubSpot. Update existing contacts only, never create or delete one. If the result is risky or unknown, write \"check\" and change nothing. Then show the counts: deliverable, undeliverable, check. Tell me how many contacts are still unchecked, and wait for my yes before you write anything to HubSpot.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-12-03",
     "url": "https://moneywithai.net/bots/kickbox-to-hubspot-importer/",

@@ -15,11 +15,18 @@
   "scouted_by": null,
   "source": {
     "kind": "web",
-    "url": "https://x.ai/bot/yZ5MFQFdl32vHt6fcIJAc"
+    "url": "https://x.ai/bot/yZ5MFQFdl32vHt6fcIJAc",
+    "published": null
   },
   "official_share_url": "https://x.ai/bot/yZ5MFQFdl32vHt6fcIJAc",
   "found_via": "https://x.ai/bot/yZ5MFQFdl32vHt6fcIJAc",
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Score my sales call. I sell [offer], and I wanted [goal of the call]. Give 1 to 5 points each for my questions, my listening, how I spoke about the price, and the next step. Under each score, put the line from the call that shows it. Tell me the two things to change next time, with the exact sentence I could have said at that moment, and one thing to keep. If a part is missing or it is not clear who speaks, say so and leave that score out. Do not flatter me, do not guess what the customer thought, and never tell me whether I will get the deal. Call: [paste the transcript]",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-12-03",
   "url": "https://moneywithai.net/bots/sales-call-coach/",

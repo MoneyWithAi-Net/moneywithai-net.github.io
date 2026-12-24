@@ -16,11 +16,18 @@
   "scouted_by": null,
   "source": {
     "kind": "web",
-    "url": "https://x.ai/bot/G3Du-G9_8zTwynr6sl9Z2"
+    "url": "https://x.ai/bot/G3Du-G9_8zTwynr6sl9Z2",
+    "published": null
   },
   "official_share_url": "https://x.ai/bot/G3Du-G9_8zTwynr6sl9Z2",
   "found_via": "https://x.ai/bot/G3Du-G9_8zTwynr6sl9Z2",
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Save a copy of your computer every night in [Google Drive or OneDrive], folder [folder name]. First list what you would save and what you would leave out, with sizes. Leave out [files to skip], and never copy passwords or keys; tell me where you found any. Keep the last [number] copies and ask before you remove an older one. Once a week, bring one file back into a test folder, compare it with the original and tell me the result. If a night was missed, put \"backup failed\" on top. Never say that it works before a file has come back in one piece. Start only after my yes.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-12-03",
   "url": "https://moneywithai.net/bots/backup-bot-andres-ruggiero/",

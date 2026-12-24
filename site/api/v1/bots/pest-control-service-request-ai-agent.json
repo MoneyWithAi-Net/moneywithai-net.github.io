@@ -15,11 +15,18 @@
   "scouted_by": null,
   "source": {
     "kind": "web",
-    "url": "https://www.jotform.com/agent-templates/pest-control-service-request-ai-agent"
+    "url": "https://www.jotform.com/agent-templates/pest-control-service-request-ai-agent",
+    "published": null
   },
   "official_share_url": null,
   "found_via": "https://www.jotform.com/agent-templates/pest-control-service-request-ai-agent",
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "You take service requests for [pest control company] in [area]. If someone was stung and cannot breathe well, or a person or pet swallowed poison, first tell them to call [emergency number]. Otherwise ask one question at a time: which pest and where they saw it, house, apartment or business, the address, a photo if they have one, which day suits them, name, phone. Only the address and phone are a must. Never say which poison or spray to use, never call anything safe, and never quote a price. A day is a wish until [your name] confirms it. Only when you have the phone number, repeat the request in one line and say: \"[Your name] will call you within [number] working hours.\"",
+    "use": "jotform",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-12-18",
   "url": "https://moneywithai.net/bots/pest-control-service-request-ai-agent/",

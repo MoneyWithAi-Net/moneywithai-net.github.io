@@ -15,11 +15,18 @@
   "scouted_by": null,
   "source": {
     "kind": "x",
-    "url": "https://x.com/scheemunai/status/2093397637487596019"
+    "url": "https://x.com/scheemunai/status/2093397637487596019",
+    "published": "2026-08-28"
   },
   "official_share_url": "https://x.ai/bot/s6JVFYDIDMsCQMBeTcznW",
   "found_via": null,
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Check [website] as if you were a customer on a phone. I want more [calls, bookings, orders]. Look at the home page, one service page and the contact page. List at most seven problems, the most costly first: what is wrong, the link where you saw it, and the smallest fix. Say what you could not check. Never guess speed, rankings or visitor numbers. End with the one fix I should do today.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-12-03",
   "url": "https://moneywithai.net/bots/site-audit/",

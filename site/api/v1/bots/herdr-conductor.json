@@ -15,11 +15,18 @@
   "scouted_by": null,
   "source": {
     "kind": "web",
-    "url": "https://x.ai/bot/p3Gjgv7MbQlkl6bTdsNhM"
+    "url": "https://x.ai/bot/p3Gjgv7MbQlkl6bTdsNhM",
+    "published": null
   },
   "official_share_url": "https://x.ai/bot/p3Gjgv7MbQlkl6bTdsNhM",
   "found_via": "https://x.ai/bot/p3Gjgv7MbQlkl6bTdsNhM",
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Lead a team of coding helpers through herdr for this job: [job] in the project [folder]. Read the rules of the project first. Then split the work into parts that do not touch the same files, and show me: part, helper, done when, and in which order. At most [number] helpers at once. Wait for my OK. Each helper works in its own copy and gets the goal, the limits and the test it must pass. Look in on them; if one asks something or stands still for [number] minutes, help it or tell me. Read each change and run the tests yourself before you believe \"done\". Put the parts together one by one and test again after each. At the end, tell me what works, what failed, and what nobody tested. Never push to the main branch, publish, delete a branch or spend more than [limit] without my yes.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-12-03",
   "url": "https://moneywithai.net/bots/herdr-conductor/",

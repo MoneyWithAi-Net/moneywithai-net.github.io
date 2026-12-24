@@ -52,7 +52,9 @@
       "role": "Drafts follow-ups.",
       "creator": "itspriyaptl",
       "tools": [
-        "Grok"
+        "Grok",
+        "Email",
+        "Calendar"
       ],
       "url": "https://moneywithai.net/bots/post-call-assistant/",
       "official_share_url": "https://x.ai/bot/xF12c5y4LVe7nf7IFguWI"
@@ -91,6 +93,7 @@
     "Google Calendar",
     "Google Docs",
     "Email",
+    "Calendar",
     "Slack",
     "LinkedIn",
     "X",
@@ -134,7 +137,9 @@
         "name": "Post Call Assistant",
         "does": "Drafts follow-ups",
         "tools": [
-          "Grok"
+          "Grok",
+          "Email",
+          "Calendar"
         ]
       },
       {

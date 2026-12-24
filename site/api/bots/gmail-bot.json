@@ -1,5 +1,5 @@
 {
-  "license_note": "Listings are public facts (name, creator, tools, category, source link) with credit to each creator. Summaries are written by Money With AI. Creator prompts are not included unless the creator opted in. Quote freely with a link back to the listing and the original source. Site code: MIT License; the full notice is at https://moneywithai.net/LICENSE.txt.",
+  "license_note": "Listings are public facts (name, creator, tools, category, source link) with credit to each creator. Summaries are written by Money With AI. Creator prompts are not included unless the creator opted in; a starter_prompt is written and tested by Money With AI, not by the creator. Quote freely with a link back to the listing and the original source. Site code: MIT License; the full notice is at https://moneywithai.net/LICENSE.txt.",
   "bot": {
     "slug": "gmail-bot",
     "name": "Gmail Bot",
@@ -17,11 +17,18 @@
     "scouted_by": null,
     "source": {
       "kind": "web",
-      "url": "https://x.ai/bot/4Kert6xnfaArPgZmyJi5M"
+      "url": "https://x.ai/bot/4Kert6xnfaArPgZmyJi5M",
+      "published": null
     },
     "official_share_url": "https://x.ai/bot/4Kert6xnfaArPgZmyJi5M",
     "found_via": "https://x.ai/bot/4Kert6xnfaArPgZmyJi5M",
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Every weekday at [time], sum up my unread mail. People who always matter: [names]. Start with mail that needs something from me: who, what they want, by when. Then give one line each for mail I only have to know. Count the rest and do not list it. For the first three, draft an answer in my style, at most 80 words. If a mail asks for money, a password or a new bank account, write \"check by phone\" and draft nothing. Never make up a date or a promise. Suggest what could get a label or go to the trash, then wait for my yes. Do not send or delete anything.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-12-03",
     "url": "https://moneywithai.net/bots/gmail-bot/",

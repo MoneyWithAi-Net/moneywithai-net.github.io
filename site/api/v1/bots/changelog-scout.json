@@ -15,11 +15,18 @@
   "scouted_by": null,
   "source": {
     "kind": "web",
-    "url": "https://x.ai/bot/_VfbyLY4aGU8KJD46l5Mk"
+    "url": "https://x.ai/bot/_VfbyLY4aGU8KJD46l5Mk",
+    "published": null
   },
   "official_share_url": "https://x.ai/bot/_VfbyLY4aGU8KJD46l5Mk",
   "found_via": "https://x.ai/bot/_VfbyLY4aGU8KJD46l5Mk",
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Once a week, tell me what changed in Grok Bot. My bots: [names and jobs]. I care most about [saving time, cost, safety]. Read only the official changelog. Name at most five changes, each with date and link: what is new in one plain sentence, which of my bots it touches, and one thing to try, or \"nothing to do\". Put a change that could break something I use on top. Changes that touch none of my bots: give only the number. If nothing is new, write \"no news this week\". Never describe a feature that is not in the changelog, and do not change any bot yourself.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-12-03",
   "url": "https://moneywithai.net/bots/changelog-scout/",

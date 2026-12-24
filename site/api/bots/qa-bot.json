@@ -1,5 +1,5 @@
 {
-  "license_note": "Listings are public facts (name, creator, tools, category, source link) with credit to each creator. Summaries are written by Money With AI. Creator prompts are not included unless the creator opted in. Quote freely with a link back to the listing and the original source. Site code: MIT License; the full notice is at https://moneywithai.net/LICENSE.txt.",
+  "license_note": "Listings are public facts (name, creator, tools, category, source link) with credit to each creator. Summaries are written by Money With AI. Creator prompts are not included unless the creator opted in; a starter_prompt is written and tested by Money With AI, not by the creator. Quote freely with a link back to the listing and the original source. Site code: MIT License; the full notice is at https://moneywithai.net/LICENSE.txt.",
   "bot": {
     "slug": "qa-bot",
     "name": "QA bot",
@@ -16,11 +16,18 @@
     "scouted_by": null,
     "source": {
       "kind": "web",
-      "url": "https://x.ai/bot/lKQWoQAvYgg_7Bkg2R-m7"
+      "url": "https://x.ai/bot/lKQWoQAvYgg_7Bkg2R-m7",
+      "published": null
     },
     "official_share_url": "https://x.ai/bot/lKQWoQAvYgg_7Bkg2R-m7",
     "found_via": "https://x.ai/bot/lKQWoQAvYgg_7Bkg2R-m7",
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Check [site address] before I release it. My list: [checks, numbered]. Do every check yourself on the site that is online now. For each one, write pass, fail or not checked, and what you saw. For a fail, add the steps to see it again. The result is \"pass\" only if every check passed; one fail or one \"not checked\" means \"do not release\". Never change a check, skip one or let one through because I am in a hurry. Use only this test account: [test user]. Pay for nothing and fix nothing. Put the result in the first line.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-12-03",
     "url": "https://moneywithai.net/bots/qa-bot/",

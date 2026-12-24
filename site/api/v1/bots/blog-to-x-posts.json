@@ -6,7 +6,8 @@
   "sub_use_case": "Threads and articles",
   "summary": "Splits saved blog posts into X threads by topic and schedules them morning and night.",
   "tools": [
-    "Grok"
+    "Grok",
+    "X"
   ],
   "creator": {
     "handle": "Shachi_Pratibha",
@@ -15,7 +16,8 @@
   "scouted_by": null,
   "source": {
     "kind": "x",
-    "url": "https://x.com/Shachi_Pratibha/status/2107705856284656018"
+    "url": "https://x.com/Shachi_Pratibha/status/2107705856284656018",
+    "published": "2026-10-07"
   },
   "official_share_url": "https://x.ai/bot/zgQuwpX78Yn09ddfIJkzU",
   "found_via": null,

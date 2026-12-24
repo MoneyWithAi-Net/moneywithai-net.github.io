@@ -54,7 +54,8 @@
       "role": "Runs the optimization program.",
       "creator": "mathiasnoyez",
       "tools": [
-        "Grok"
+        "Grok",
+        "DataForSEO"
       ],
       "url": "https://moneywithai.net/bots/aio-specialist-aeo-geo/",
       "official_share_url": "https://x.ai/bot/wOvqAFpr3o8VB3g4Tmpxr"
@@ -88,7 +89,8 @@
     "Gemini",
     "Google Search Console",
     "Google Analytics",
-    "Grok"
+    "Grok",
+    "DataForSEO"
   ],
   "diagram": {
     "engine": "Grok Bot",
@@ -130,7 +132,8 @@
         "name": "AIO Specialist (AEO/GEO)",
         "does": "Runs the program",
         "tools": [
-          "Grok"
+          "Grok",
+          "DataForSEO"
         ]
       },
       {

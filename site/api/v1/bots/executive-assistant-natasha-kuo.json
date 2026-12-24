@@ -16,11 +16,18 @@
   "scouted_by": null,
   "source": {
     "kind": "web",
-    "url": "https://x.ai/bot/_DnP777DCicZpaTtm9_h5"
+    "url": "https://x.ai/bot/_DnP777DCicZpaTtm9_h5",
+    "published": null
   },
   "official_share_url": "https://x.ai/bot/_DnP777DCicZpaTtm9_h5",
   "found_via": "https://x.ai/bot/_DnP777DCicZpaTtm9_h5",
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Prepare [meeting or interview] on [date] for [name of your boss]. Compare the calendar with the sheet [name of sheet] and list each difference in time, room or person. Do not decide which one is right; ask me. Suggest up to two free rooms for [number] people. Then write one page: who is coming, what it is about, what was agreed last time, and three questions to ask. Use only what the files say, and name the file each time. Leave out private things about a guest, such as age, family or health. Write invitations as drafts only. Book nothing and send nothing before my yes.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-12-03",
   "url": "https://moneywithai.net/bots/executive-assistant-natasha-kuo/",

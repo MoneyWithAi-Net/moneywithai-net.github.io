@@ -1,5 +1,5 @@
 {
-  "license_note": "Listings are public facts (name, creator, tools, category, source link) with credit to each creator. Summaries are written by Money With AI. Creator prompts are not included unless the creator opted in. Quote freely with a link back to the listing and the original source. Site code: MIT License; the full notice is at https://moneywithai.net/LICENSE.txt.",
+  "license_note": "Listings are public facts (name, creator, tools, category, source link) with credit to each creator. Summaries are written by Money With AI. Creator prompts are not included unless the creator opted in; a starter_prompt is written and tested by Money With AI, not by the creator. Quote freely with a link back to the listing and the original source. Site code: MIT License; the full notice is at https://moneywithai.net/LICENSE.txt.",
   "bot": {
     "slug": "apple-search-ads-review",
     "name": "Apple Search Ads Review",
@@ -16,11 +16,18 @@
     "scouted_by": null,
     "source": {
       "kind": "web",
-      "url": "https://x.ai/bot/gadc3bVOsg9iIwmzAGRve"
+      "url": "https://x.ai/bot/gadc3bVOsg9iIwmzAGRve",
+      "published": null
     },
     "official_share_url": "https://x.ai/bot/gadc3bVOsg9iIwmzAGRve",
     "found_via": "https://x.ai/bot/gadc3bVOsg9iIwmzAGRve",
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Look at my Apple Search Ads numbers in [file] for [dates]. An install may cost me [target]. Sort the search words into four groups: good and could get more, good and enough, too expensive, too few taps to say. Show for each the money spent, installs, price per install and the difference to my target. Then write down the changes you suggest as a table: search word, bid now, new bid, daily budget, why, and what could go wrong. Add words that I should block, with the searches that cost me money for nothing. A word with fewer than [number] taps goes into the last group. If a column is missing, tell me which one and do not fill it in. Never log in to my account; I type in the changes myself.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-12-03",
     "url": "https://moneywithai.net/bots/apple-search-ads-review/",

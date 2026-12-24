@@ -70,7 +70,8 @@
       "role": "Splits articles into X threads.",
       "creator": "Shachi_Pratibha",
       "tools": [
-        "Grok"
+        "Grok",
+        "X"
       ],
       "url": "https://moneywithai.net/bots/blog-to-x-posts/",
       "official_share_url": "https://x.ai/bot/zgQuwpX78Yn09ddfIJkzU"
@@ -144,7 +145,8 @@
         "name": "Blog to X Posts",
         "does": "Makes X threads",
         "tools": [
-          "Grok"
+          "Grok",
+          "X"
         ]
       },
       {

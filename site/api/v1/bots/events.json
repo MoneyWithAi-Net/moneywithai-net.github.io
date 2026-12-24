@@ -15,11 +15,18 @@
   "scouted_by": null,
   "source": {
     "kind": "web",
-    "url": "https://x.ai/bot/VnfgvYJ-G58ZjwfvijWOy"
+    "url": "https://x.ai/bot/VnfgvYJ-G58ZjwfvijWOy",
+    "published": null
   },
   "official_share_url": "https://x.ai/bot/VnfgvYJ-G58ZjwfvijWOy",
   "found_via": "https://x.ai/bot/VnfgvYJ-G58ZjwfvijWOy",
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Help me with the stock for my next market: [market] on [date]. My stock list: [file or list]. At the last market I sold: [sales, or none]. Make a pack list: what, how many, why that many, and what stays at home for the online shop. Add what one forgets: change, bags, price signs, card reader, charger. Show me where you guess. On the day, I send you short notes such as \"2 rye, 1 apron, one scoop broken\"; count along and ask when a note can mean two things. In the evening, compare: taken along, sold, given away, broken, brought back. If the numbers do not match, show me the gap and do not smooth it over. Show me the new numbers for the main list and enter them only after my yes. Never order stock, change a price or delete a line.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-12-03",
   "url": "https://moneywithai.net/bots/events/",

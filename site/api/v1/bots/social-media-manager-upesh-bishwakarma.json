@@ -17,11 +17,18 @@
   "scouted_by": null,
   "source": {
     "kind": "web",
-    "url": "https://x.ai/bot/EN9Ftdn8ZaoLEg-SLPkZL"
+    "url": "https://x.ai/bot/EN9Ftdn8ZaoLEg-SLPkZL",
+    "published": null
   },
   "official_share_url": "https://x.ai/bot/EN9Ftdn8ZaoLEg-SLPkZL",
   "found_via": "https://x.ai/bot/EN9Ftdn8ZaoLEg-SLPkZL",
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Turn what I give you into short posts, one for X and one for Threads: [news mail, link or note]. My readers: [readers]. My way of writing: [style]. The two must not be the same, and each needs the link to where it was first told. Say everything in new words; before you show me a post, compare it with the page and rewrite each sentence that is the same. Check names, numbers and dates against that page; if the page does not say it, it does not go in. Mark what is only a rumor. Give me two different first lines for each. When I write yes and the number, put the post into Buffer for [times] and tell me the time that Buffer shows. After a week, compare which first lines worked better, with the real numbers, and say if there were too few posts to know. Never publish without that yes or join in on a tragedy.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-12-03",
   "url": "https://moneywithai.net/bots/social-media-manager-upesh-bishwakarma/",

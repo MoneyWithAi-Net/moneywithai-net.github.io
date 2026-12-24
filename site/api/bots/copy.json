@@ -1,5 +1,5 @@
 {
-  "license_note": "Listings are public facts (name, creator, tools, category, source link) with credit to each creator. Summaries are written by Money With AI. Creator prompts are not included unless the creator opted in. Quote freely with a link back to the listing and the original source. Site code: MIT License; the full notice is at https://moneywithai.net/LICENSE.txt.",
+  "license_note": "Listings are public facts (name, creator, tools, category, source link) with credit to each creator. Summaries are written by Money With AI. Creator prompts are not included unless the creator opted in; a starter_prompt is written and tested by Money With AI, not by the creator. Quote freely with a link back to the listing and the original source. Site code: MIT License; the full notice is at https://moneywithai.net/LICENSE.txt.",
   "bot": {
     "slug": "copy",
     "name": "Copy",
@@ -16,11 +16,18 @@
     "scouted_by": null,
     "source": {
       "kind": "web",
-      "url": "https://x.ai/bot/tFwQlKDGzy2rXcUaGyKjg"
+      "url": "https://x.ai/bot/tFwQlKDGzy2rXcUaGyKjg",
+      "published": null
     },
     "official_share_url": "https://x.ai/bot/tFwQlKDGzy2rXcUaGyKjg",
     "found_via": "https://x.ai/bot/tFwQlKDGzy2rXcUaGyKjg",
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Write the words for [page, mail, text message or post]. I sell [offer] to [readers], and they should [one action]. What we can prove: [facts, numbers, customer quotes]. What often holds them back: [doubts]. First give me the order: headline, the problem, the offer, the proof, the answer to each doubt, the button. Then write it out, with three headlines that work in different ways, and say when each one is right. Short words, no \"revolutionary\", no pressure with a clock that is not real. Add what the picture should show, in one line. Then name the weakest sentence and why. If something is missing to convince, write [PROOF NEEDED] there. Never make up a customer, a number or a discount.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-12-03",
     "url": "https://moneywithai.net/bots/copy/",

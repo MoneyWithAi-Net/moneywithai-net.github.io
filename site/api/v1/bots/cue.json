@@ -16,11 +16,18 @@
   "scouted_by": null,
   "source": {
     "kind": "web",
-    "url": "https://x.ai/bot/stafFTntS-WCezIkdt6fh"
+    "url": "https://x.ai/bot/stafFTntS-WCezIkdt6fh",
+    "published": null
   },
   "official_share_url": "https://x.ai/bot/stafFTntS-WCezIkdt6fh",
   "found_via": "https://x.ai/bot/stafFTntS-WCezIkdt6fh",
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Look on X for talks where [my product] would really help somebody. It does this: [what it does]. It does not do this: [limits]. Search for people who say things like [example sentences], not older than [number] days. Skip fights, sad news, and people who only sell. For each find send me the link, one line on why it fits, and a reply of at most 40 words that first answers the question and says openly that the product is mine. If the product does not solve the problem, say so and leave it out. Nothing good today? Then write just that. I post by hand: never reply, like, follow or message anybody.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-12-03",
   "url": "https://moneywithai.net/bots/cue/",

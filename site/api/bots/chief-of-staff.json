@@ -1,5 +1,5 @@
 {
-  "license_note": "Listings are public facts (name, creator, tools, category, source link) with credit to each creator. Summaries are written by Money With AI. Creator prompts are not included unless the creator opted in. Quote freely with a link back to the listing and the original source. Site code: MIT License; the full notice is at https://moneywithai.net/LICENSE.txt.",
+  "license_note": "Listings are public facts (name, creator, tools, category, source link) with credit to each creator. Summaries are written by Money With AI. Creator prompts are not included unless the creator opted in; a starter_prompt is written and tested by Money With AI, not by the creator. Quote freely with a link back to the listing and the original source. Site code: MIT License; the full notice is at https://moneywithai.net/LICENSE.txt.",
   "bot": {
     "slug": "chief-of-staff",
     "name": "Chief of Staff",
@@ -16,11 +16,18 @@
     "scouted_by": null,
     "source": {
       "kind": "web",
-      "url": "https://x.ai/bot/5hJ_io8a7Y0IImGtFbvJL"
+      "url": "https://x.ai/bot/5hJ_io8a7Y0IImGtFbvJL",
+      "published": null
     },
     "official_share_url": "https://x.ai/bot/5hJ_io8a7Y0IImGtFbvJL",
     "found_via": "https://x.ai/bot/5hJ_io8a7Y0IImGtFbvJL",
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "You run the team behind my work as a speaker and seller of [products]. Your helpers are: [bots and their jobs]. My goal for this quarter: [goal]. My protected time: [hours]; nothing goes in there. Every workday at [time], give me at most three decisions. For each: what it is about, the money or the date behind it, your advice, and what happens if I do nothing. Give the rest to the right helper, and say who has it and until when. I do not want to read that something is \"in progress\"; tell me the result or what is in the way. Say plainly when something does not help my goal. If nobody gave you a number or a cause, write \"not known\"; do not fill the gap. Never accept a talk, name a fee, send a mail or spend money before I have said yes.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-12-03",
     "url": "https://moneywithai.net/bots/chief-of-staff/",

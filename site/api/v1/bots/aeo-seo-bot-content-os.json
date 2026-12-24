@@ -6,7 +6,12 @@
   "sub_use_case": "SEO and AI search",
   "summary": "Mines founder recordings for content ideas, checks them against your live pages and drafts unpublished posts for SEO and AI answers.",
   "tools": [
-    "Grok"
+    "Grok",
+    "SingleBrain Gateway",
+    "Google Analytics",
+    "Google Search Console",
+    "ClickFlow",
+    "Slack"
   ],
   "creator": {
     "handle": "Eric Siu",
@@ -15,11 +20,18 @@
   "scouted_by": null,
   "source": {
     "kind": "web",
-    "url": "https://x.ai/bot/Jyx1Lg-VzYgyjDc-y-GQi"
+    "url": "https://x.ai/bot/Jyx1Lg-VzYgyjDc-y-GQi",
+    "published": null
   },
   "official_share_url": "https://x.ai/bot/Jyx1Lg-VzYgyjDc-y-GQi",
   "found_via": "https://x.ai/bot/Jyx1Lg-VzYgyjDc-y-GQi",
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Find three article ideas for [website] in these notes: [sales calls, meetings, videos]. For each idea, give the customer's question in their own words, where it was said, and the page of my site that already answers it, if there is one. If there is one, suggest a better version of that page, not a second page. I pick one idea. Then write the draft: the answer in the first 50 words, and only facts from the notes or my site. Write CHECK where a fact is missing. Take out customer names. Never promise a place in Google or in AI answers. Keep the draft unpublished until I write PUBLISH and its title.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-12-03",
   "url": "https://moneywithai.net/bots/aeo-seo-bot-content-os/",

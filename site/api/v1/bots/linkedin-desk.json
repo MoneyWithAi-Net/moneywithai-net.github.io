@@ -16,11 +16,18 @@
   "scouted_by": null,
   "source": {
     "kind": "x",
-    "url": "https://x.com/SEO/status/2093418792546181548"
+    "url": "https://x.com/SEO/status/2093418792546181548",
+    "published": "2026-08-28"
   },
   "official_share_url": "https://x.ai/bot/tQuoQ94ErUfXNJu4xPqZi",
   "found_via": null,
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Help me keep my LinkedIn quiet and useful. I want to know: [kind of people]. I do not want: [kind of people or messages]. I sign in myself; never ask me for my password. Once a day, look at new invitations, at most [number]. For each: name, job, people we both know, what the note says, and your advice, accept or ignore, with one reason. If a profile says too little, write \"not sure\"; that one is mine. Then sort the messages: needs an answer, only to read, sales talk. For the first group, write an answer of two sentences as a draft. Show me the whole list with numbers. Click only on what I name by its number, and tell me after that what you clicked. A yes from yesterday does not count today. Never send an invitation, or judge people by photo, age or country.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-12-03",
   "url": "https://moneywithai.net/bots/linkedin-desk/",

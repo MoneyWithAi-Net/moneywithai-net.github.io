@@ -16,11 +16,18 @@
   "scouted_by": null,
   "source": {
     "kind": "web",
-    "url": "https://moneywithai.net/bots/release-to-social-campaign/"
+    "url": "https://moneywithai.net/bots/release-to-social-campaign/",
+    "published": null
   },
   "official_share_url": null,
   "found_via": null,
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "When we ship something in [GitHub project], make posts out of it. Count only releases with [sign]. Read what changed and pick what a customer notices; leave out inner repairs, security holes and anything not yet switched on for all. Tell me in one sentence what is new and where you read it. Then write a draft for each of [networks] in Postiz, each different in form, with the benefit first and no big words. Suggest day and time. Send me all of it in the Slack channel [channel]; [person] gives the go. One go counts for one draft. If I change a text, take my version word for word. A week after it went out, show views, clicks and answers next to our usual numbers, and one thing to do differently. If a release has nothing for customers, say so and write no post. Never publish, promise a date or name a customer on your own.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-10-25",
   "url": "https://moneywithai.net/bots/release-to-social-campaign/",

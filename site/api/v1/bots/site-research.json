@@ -15,11 +15,18 @@
   "scouted_by": null,
   "source": {
     "kind": "x",
-    "url": "https://x.com/itsryanlenk/status/2101336929539076518"
+    "url": "https://x.com/itsryanlenk/status/2101336929539076518",
+    "published": "2026-09-19"
   },
   "official_share_url": "https://x.ai/bot/zkgCv30YKSJPHc7rUB_6P",
   "found_via": null,
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Write a one-page brief on [business name and website] before I contact them. I offer [your service]. Use only their own pages and search results that you can open. First look for gaps that a customer would notice, such as a broken button or no phone number. If you find none, write only \"Skip this one\" and one line why, then stop. If you find some, tell me what they sell, who they serve, two things they do well, and up to three gaps, each with its link. Something you did not see is not a gap; call it \"unclear\". Write no sales text and contact nobody.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-12-03",
   "url": "https://moneywithai.net/bots/site-research/",

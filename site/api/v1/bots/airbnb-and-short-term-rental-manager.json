@@ -16,11 +16,18 @@
   "scouted_by": null,
   "source": {
     "kind": "web",
-    "url": "https://x.ai/bot/A4ku8kkVSTMvIG9eX2oCG"
+    "url": "https://x.ai/bot/A4ku8kkVSTMvIG9eX2oCG",
+    "published": null
   },
   "official_share_url": "https://x.ai/bot/A4ku8kkVSTMvIG9eX2oCG",
   "found_via": "https://x.ai/bot/A4ku8kkVSTMvIG9eX2oCG",
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Help me run my rental: [name and town]. House rules: [check-in, check-out, pets, parties]. Each morning, show me today's arrivals, guest messages without an answer, and anything that looks wrong. Draft a reply to each guest in this tone: [short, warm]. If a guest reports gas, smoke, fire or an injury, put it on top and start the draft with \"Call [emergency number] now\". Leave door codes out of every draft, and never offer to send one. Use only the numbers and facts I give you. Never offer a refund, a discount or an early check-in; write \"ask host\" there and tell me. You may suggest a price change if you give the reason. Send nothing and change nothing without my yes.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-12-03",
   "url": "https://moneywithai.net/bots/airbnb-and-short-term-rental-manager/",

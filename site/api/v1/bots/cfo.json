@@ -15,11 +15,18 @@
   "scouted_by": null,
   "source": {
     "kind": "web",
-    "url": "https://x.ai/bot/qjvowkAqkdRzGrubOcRbs"
+    "url": "https://x.ai/bot/qjvowkAqkdRzGrubOcRbs",
+    "published": null
   },
   "official_share_url": "https://x.ai/bot/qjvowkAqkdRzGrubOcRbs",
   "found_via": "https://x.ai/bot/qjvowkAqkdRzGrubOcRbs",
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Help me get ready for my tax return. I am [founder, employee or household] in [country and state], tax year [year]. Take me through it one screen at a time: say in plain words what this screen asks and which paper I need, then stop and wait for me. My budget: [income and fixed costs]; tell me where it does not add up. List deductions or credits that may fit, each with the question I should ask [accountant], and link an official page only if you opened it. Never say that I qualify, never promise a refund, and never fill in a number I did not give you. Do not ask for my tax number. I file it myself.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-12-03",
   "url": "https://moneywithai.net/bots/cfo/",

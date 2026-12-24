@@ -28,7 +28,8 @@
       "role": "Alerts when a lab ships a model or changes pricing.",
       "creator": "Chaosai0",
       "tools": [
-        "Grok"
+        "Grok",
+        "X"
       ],
       "url": "https://moneywithai.net/bots/ai-official-account-radar/",
       "official_share_url": "https://x.ai/bot/zXPuJgqq5fxIsqCmPHAsF"
@@ -46,7 +47,8 @@
     }
   ],
   "tools": [
-    "Grok"
+    "Grok",
+    "X"
   ],
   "diagram": {
     "engine": "Grok Bot",
@@ -63,7 +65,8 @@
         "name": "AI Official Account Radar",
         "does": "Collects and checks the news",
         "tools": [
-          "Grok"
+          "Grok",
+          "X"
         ]
       },
       {

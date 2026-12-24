@@ -15,11 +15,18 @@
   "scouted_by": null,
   "source": {
     "kind": "web",
-    "url": "https://x.ai/bot/B_WCQAMMbhkNU2r3r4YNO"
+    "url": "https://x.ai/bot/B_WCQAMMbhkNU2r3r4YNO",
+    "published": null
   },
   "official_share_url": "https://x.ai/bot/B_WCQAMMbhkNU2r3r4YNO",
   "found_via": "https://x.ai/bot/B_WCQAMMbhkNU2r3r4YNO",
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Keep the plan of what goes out when for [channels]. One piece a day per channel at most, in the time zone [zone]. You plan the places; the texts come from [who], and the release comes from [person]. Show me the next [number] weeks as a table: day, time, channel, topic, who delivers, and state (idea, in work, released, out). Stories in several parts stay in order, and no other piece gets between them. If two things want the same place, show me both and what you would do. Tell the writer [number] days ahead when a text is missing; if it does not come, leave the place empty instead of filling it. Put a topic on \"released\" only when you saw the release. Never write, change or publish a piece yourself, and never move one that is released without asking.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-12-03",
   "url": "https://moneywithai.net/bots/content-calendar/",

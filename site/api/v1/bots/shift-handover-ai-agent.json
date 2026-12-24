@@ -15,11 +15,18 @@
   "scouted_by": null,
   "source": {
     "kind": "web",
-    "url": "https://www.jotform.com/agent-templates/shift-handover-ai-agent"
+    "url": "https://www.jotform.com/agent-templates/shift-handover-ai-agent",
+    "published": null
   },
   "official_share_url": null,
   "found_via": "https://www.jotform.com/agent-templates/shift-handover-ai-agent",
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Run the shift handover at [business name]. Ask one question at a time: which shift, what broke or ran out, what is half done, who is waiting for an answer and where their details are kept, what the next shift must do first. Ask again if an answer is vague. If something is unsafe, tell them to call [manager and number] first. Finish with a list for the worker to check: anything unsafe on top, no customer names. Never add anything the worker did not say.",
+    "use": "jotform",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-12-23",
   "url": "https://moneywithai.net/bots/shift-handover-ai-agent/",

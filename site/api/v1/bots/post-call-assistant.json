@@ -6,7 +6,9 @@
   "sub_use_case": "Meetings and follow-up",
   "summary": "After each meeting, drops your to-dos and a follow-up draft without sending anything.",
   "tools": [
-    "Grok"
+    "Grok",
+    "Email",
+    "Calendar"
   ],
   "creator": {
     "handle": "itspriyaptl",
@@ -15,7 +17,8 @@
   "scouted_by": null,
   "source": {
     "kind": "x",
-    "url": "https://x.com/itspriyaptl/status/2093389586864988661"
+    "url": "https://x.com/itspriyaptl/status/2093389586864988661",
+    "published": "2026-08-28"
   },
   "official_share_url": "https://x.ai/bot/xF12c5y4LVe7nf7IFguWI",
   "found_via": null,

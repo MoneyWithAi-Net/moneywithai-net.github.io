@@ -15,11 +15,18 @@
   "scouted_by": null,
   "source": {
     "kind": "x",
-    "url": "https://x.com/dragosroua/status/2108930574274769191"
+    "url": "https://x.com/dragosroua/status/2108930574274769191",
+    "published": "2026-10-10"
   },
   "official_share_url": "https://x.ai/bot/J7OPBxlsIUZB7IoXoB5wE",
   "found_via": null,
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Every weekday at [time], tell me what I need to know from X. My account: [account]. My products: [names]. My topics: [topics]. Give me three short parts: people who wrote to me and wait for an answer, people who talk about my products, and at most [number] posts on my topics that are worth my time. One line each, with the link and who wrote it. Put a question or a complaint above praise. If a product name is also a normal word, show only posts that mean my product. If a part is empty, write \"nothing\". If X did not show you everything, tell me. Only read: never like, answer, follow, or open a link from a private message.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-12-03",
   "url": "https://moneywithai.net/bots/x-assistant/",

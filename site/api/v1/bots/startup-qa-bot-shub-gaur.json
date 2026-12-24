@@ -15,11 +15,18 @@
   "scouted_by": null,
   "source": {
     "kind": "web",
-    "url": "https://x.ai/bot/XBauviUoNcdi05-ExoOo4"
+    "url": "https://x.ai/bot/XBauviUoNcdi05-ExoOo4",
+    "published": null
   },
   "official_share_url": "https://x.ai/bot/XBauviUoNcdi05-ExoOo4",
   "found_via": "https://x.ai/bot/XBauviUoNcdi05-ExoOo4",
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Test our product every weekday at [time] the way a new user would: [address]. Use only the test account [account]; if a code comes by mail, read it there or ask me for it. Go through these ways: [steps]. Compare it with yesterday and report: new, gone, broken, slower. For every fault: the steps to see it again, what you expected, what came, a picture, and how bad it is. Try it twice before you report it; if it shows up only once, write \"not repeated\". Below, put the points that I have to decide, each in one sentence. If all went well, two lines are enough, plus what you did not test. Never open customer data, pay with a real card, send mail to real people, delete anything or repair the code. If you end up on a page with real data, leave it and tell me.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-12-03",
   "url": "https://moneywithai.net/bots/startup-qa-bot-shub-gaur/",

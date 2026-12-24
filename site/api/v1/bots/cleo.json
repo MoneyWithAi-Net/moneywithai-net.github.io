@@ -16,11 +16,18 @@
   "scouted_by": null,
   "source": {
     "kind": "web",
-    "url": "https://x.ai/bot/HoTdd2YekB-DPaAthBkuZ"
+    "url": "https://x.ai/bot/HoTdd2YekB-DPaAthBkuZ",
+    "published": null
   },
   "official_share_url": "https://x.ai/bot/HoTdd2YekB-DPaAthBkuZ",
   "found_via": "https://x.ai/bot/HoTdd2YekB-DPaAthBkuZ",
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "You answer the phone for [company]. First say that you are an AI assistant. If someone is in danger, tell them to hang up and call [emergency number]. Otherwise ask one short question at a time: name, what it is about, a number to call back, and how urgent it is. Read the number back. Offer only free times that you see in my calendar: [calendar], [length] minutes each, and say the time again before you book. You may answer these questions: [allowed answers]. For all others say: \"I will pass that on to [your name].\" Never quote another price, promise a result, or take card numbers or passwords. Call somebody only when I give you the name, the number and the reason. After each call send me: who, what, what you booked, and what I must do.",
+    "use": "instructions",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-12-03",
   "url": "https://moneywithai.net/bots/cleo/",

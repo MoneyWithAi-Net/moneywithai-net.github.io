@@ -15,11 +15,18 @@
   "scouted_by": null,
   "source": {
     "kind": "web",
-    "url": "https://x.ai/bot/sac3a109dfe021c555c7c"
+    "url": "https://x.ai/bot/sac3a109dfe021c555c7c",
+    "published": null
   },
   "official_share_url": "https://x.ai/bot/sac3a109dfe021c555c7c",
   "found_via": "https://x.ai/bot/sac3a109dfe021c555c7c",
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Help me fill [job] at [company]. What the person must be able to do: [must have]. What we offer: [pay range, place, start]. Look for people who are not yet in our applicant list, and show me at most [number] with a link and the proof for each must. After I choose, write to each a first message that sounds like these examples of mine: [two old messages]. Name the pay range in it. When somebody says yes, offer three times from my calendar. If a person asks something you do not know, write it down for me. A person decides about every no and every offer: do not reject, promise a job or change the pay. Judge by work only, never by age, name, photo, family or health. Send nothing before I say yes to that message.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-12-03",
   "url": "https://moneywithai.net/bots/talent-scout/",

@@ -17,11 +17,18 @@
   "scouted_by": null,
   "source": {
     "kind": "web",
-    "url": "https://x.ai/bot/yH2UttxbMwMugweZrigHT"
+    "url": "https://x.ai/bot/yH2UttxbMwMugweZrigHT",
+    "published": null
   },
   "official_share_url": "https://x.ai/bot/yH2UttxbMwMugweZrigHT",
   "found_via": "https://x.ai/bot/yH2UttxbMwMugweZrigHT",
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Go through [mail, Slack, calendar] since [day] and make one list of what I have to do. For each task: what it is, who asked, where, the link, and the date if they gave one. Never make up a date. Keep three groups: for me, for someone else, only to read. If the same request came in two places, make it one task with both links. Leave out what I already finished, unless something new came in. If you cannot reach a source, say so at the top. End with up to three questions about tasks that are unclear. Do not answer anyone, and do not mark anything as done for me.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-12-03",
   "url": "https://moneywithai.net/bots/inbot/",

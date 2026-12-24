@@ -41,14 +41,18 @@
       "role": "Turns each client call into to-dos and a follow-up draft.",
       "creator": "itspriyaptl",
       "tools": [
-        "Grok"
+        "Grok",
+        "Email",
+        "Calendar"
       ],
       "url": "https://moneywithai.net/bots/post-call-assistant/",
       "official_share_url": "https://x.ai/bot/xF12c5y4LVe7nf7IFguWI"
     }
   ],
   "tools": [
-    "Grok"
+    "Grok",
+    "Email",
+    "Calendar"
   ],
   "diagram": {
     "engine": "Grok Bot",
@@ -85,7 +89,9 @@
         "name": "Post Call Assistant",
         "does": "Lists next steps and drafts a follow-up",
         "tools": [
-          "Grok"
+          "Grok",
+          "Email",
+          "Calendar"
         ]
       }
     ],

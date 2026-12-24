@@ -15,11 +15,18 @@
   "scouted_by": null,
   "source": {
     "kind": "web",
-    "url": "https://x.ai/bot/ph-u_zkF5Vui1GdGnysn9"
+    "url": "https://x.ai/bot/ph-u_zkF5Vui1GdGnysn9",
+    "published": null
   },
   "official_share_url": "https://x.ai/bot/ph-u_zkF5Vui1GdGnysn9",
   "found_via": "https://x.ai/bot/ph-u_zkF5Vui1GdGnysn9",
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Check whether my product idea holds: [idea] for [customers]. List what must be true for it to work: people have the problem, they pay, I can reach them, I can deliver it at a profit. Look for proof on both sides, for and against, with link and date, and weigh what people do more than what they say. If you find nothing, write \"no proof found\"; that does not mean yes. Then name the one assumption that would kill the idea first, and why just that one. Plan the next test for it: what I do, with how many people, in [number] days, for at most [money], and which result means go on, change or stop. Write the test down before I start, so that I cannot bend it later. Never make up market sizes, customers or quotes, and never call it a great idea just to please me.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-12-03",
   "url": "https://moneywithai.net/bots/product-idea-stress-test/",

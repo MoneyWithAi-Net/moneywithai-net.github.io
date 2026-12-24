@@ -1,5 +1,5 @@
 {
-  "license_note": "Listings are public facts (name, creator, tools, category, source link) with credit to each creator. Summaries are written by Money With AI. Creator prompts are not included unless the creator opted in. Quote freely with a link back to the listing and the original source. Site code: MIT License; the full notice is at https://moneywithai.net/LICENSE.txt.",
+  "license_note": "Listings are public facts (name, creator, tools, category, source link) with credit to each creator. Summaries are written by Money With AI. Creator prompts are not included unless the creator opted in; a starter_prompt is written and tested by Money With AI, not by the creator. Quote freely with a link back to the listing and the original source. Site code: MIT License; the full notice is at https://moneywithai.net/LICENSE.txt.",
   "bot": {
     "slug": "terminal-boss",
     "name": "Terminal Boss",
@@ -19,11 +19,18 @@
     "scouted_by": null,
     "source": {
       "kind": "web",
-      "url": "https://x.ai/bot/aU_t4X-Yf6w9DHfhIGD9n"
+      "url": "https://x.ai/bot/aU_t4X-Yf6w9DHfhIGD9n",
+      "published": null
     },
     "official_share_url": "https://x.ai/bot/aU_t4X-Yf6w9DHfhIGD9n",
     "found_via": "https://x.ai/bot/aU_t4X-Yf6w9DHfhIGD9n",
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Run this job on [computer name]: [command or job]. Before you start, tell me in one sentence what it does and which files it can change. Call the session [name]. Write to me only when it ends, fails or asks something. At the end, give the result, how long it took and the last ten lines. Pass on its questions word for word and wait; never answer for me. If it fails, show the error and one likely cause, and do not try again on your own. If a command deletes files, changes access rights or needs an administrator password, wait for my yes first. Never show me a key or password in full.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-12-03",
     "url": "https://moneywithai.net/bots/terminal-boss/",

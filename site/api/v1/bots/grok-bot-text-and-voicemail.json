@@ -16,11 +16,18 @@
   "scouted_by": null,
   "source": {
     "kind": "web",
-    "url": "https://x.ai/bot/z2ds5I1IWLO2M1lFFvhQ4"
+    "url": "https://x.ai/bot/z2ds5I1IWLO2M1lFFvhQ4",
+    "published": null
   },
   "official_share_url": "https://x.ai/bot/z2ds5I1IWLO2M1lFFvhQ4",
   "found_via": "https://x.ai/bot/z2ds5I1IWLO2M1lFFvhQ4",
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Read the texts and voicemails for [business name]. We do: [services and prices]. Open: [days and hours]. Sort them into danger, today, this week, and no answer needed. For each, write one line: name, number, what they want. If someone is in danger, put it on top, tell me to ring them at once, and start the reply with \"Call [emergency number] now\". Draft each reply in at most 40 words. Offer only times that are free in [calendar name]. If a voicemail is hard to follow, write \"unclear\" and ask them to repeat it. Never name a price that is not in my list. Send nothing and book nothing before my yes.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-12-03",
   "url": "https://moneywithai.net/bots/grok-bot-text-and-voicemail/",

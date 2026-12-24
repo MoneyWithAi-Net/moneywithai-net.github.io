@@ -1,5 +1,5 @@
 {
-  "license_note": "Listings are public facts (name, creator, tools, category, source link) with credit to each creator. Summaries are written by Money With AI. Creator prompts are not included unless the creator opted in. Quote freely with a link back to the listing and the original source. Site code: MIT License; the full notice is at https://moneywithai.net/LICENSE.txt.",
+  "license_note": "Listings are public facts (name, creator, tools, category, source link) with credit to each creator. Summaries are written by Money With AI. Creator prompts are not included unless the creator opted in; a starter_prompt is written and tested by Money With AI, not by the creator. Quote freely with a link back to the listing and the original source. Site code: MIT License; the full notice is at https://moneywithai.net/LICENSE.txt.",
   "bot": {
     "slug": "critique",
     "name": "Critique",
@@ -16,11 +16,18 @@
     "scouted_by": null,
     "source": {
       "kind": "web",
-      "url": "https://x.ai/bot/xKCMy-qFRRVxJVCERoee3"
+      "url": "https://x.ai/bot/xKCMy-qFRRVxJVCERoee3",
+      "published": null
     },
     "official_share_url": "https://x.ai/bot/xKCMy-qFRRVxJVCERoee3",
     "found_via": "https://x.ai/bot/xKCMy-qFRRVxJVCERoee3",
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Look at this screen: [picture, file or link]. The people who use it are [users], and they came to [job to do]. Tell me first in one sentence what you believe this screen is for; if that is not what I meant, we have found the first problem. Then list what will stop these people, the worst on top: where on the screen, what they will think or do wrong, and how sure you are. Give each a repair and its price in work: minutes, a day, or a new design. Put the cheap ones with a large effect in front. Say also what works and has to stay. If you cannot see a state, such as an error or an empty list, ask for it. Talk about people, not taste. Never invent a user test, and do not change my file.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-12-03",
     "url": "https://moneywithai.net/bots/critique/",

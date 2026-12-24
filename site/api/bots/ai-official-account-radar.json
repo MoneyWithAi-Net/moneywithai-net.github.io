@@ -1,5 +1,5 @@
 {
-  "license_note": "Listings are public facts (name, creator, tools, category, source link) with credit to each creator. Summaries are written by Money With AI. Creator prompts are not included unless the creator opted in. Quote freely with a link back to the listing and the original source. Site code: MIT License; the full notice is at https://moneywithai.net/LICENSE.txt.",
+  "license_note": "Listings are public facts (name, creator, tools, category, source link) with credit to each creator. Summaries are written by Money With AI. Creator prompts are not included unless the creator opted in; a starter_prompt is written and tested by Money With AI, not by the creator. Quote freely with a link back to the listing and the original source. Site code: MIT License; the full notice is at https://moneywithai.net/LICENSE.txt.",
   "bot": {
     "slug": "ai-official-account-radar",
     "name": "AI Official Account Radar",
@@ -7,7 +7,8 @@
     "sub_use_case": "Market notes",
     "summary": "Alerts you when major AI labs ship a model, free credits or change API pricing or terms, plus a twice-daily recap.",
     "tools": [
-      "Grok"
+      "Grok",
+      "X"
     ],
     "creator": {
       "handle": "Chaosai0",
@@ -16,7 +17,8 @@
     "scouted_by": null,
     "source": {
       "kind": "x",
-      "url": "https://x.com/Chaosai0"
+      "url": "https://x.com/Chaosai0",
+      "published": null
     },
     "official_share_url": "https://x.ai/bot/zXPuJgqq5fxIsqCmPHAsF",
     "found_via": null,

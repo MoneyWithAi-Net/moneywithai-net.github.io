@@ -1,5 +1,5 @@
 {
-  "license_note": "Listings are public facts (name, creator, tools, category, source link) with credit to each creator. Summaries are written by Money With AI. Creator prompts are not included unless the creator opted in. Quote freely with a link back to the listing and the original source. Site code: MIT License; the full notice is at https://moneywithai.net/LICENSE.txt.",
+  "license_note": "Listings are public facts (name, creator, tools, category, source link) with credit to each creator. Summaries are written by Money With AI. Creator prompts are not included unless the creator opted in; a starter_prompt is written and tested by Money With AI, not by the creator. Quote freely with a link back to the listing and the original source. Site code: MIT License; the full notice is at https://moneywithai.net/LICENSE.txt.",
   "bot": {
     "slug": "ceo-bot",
     "name": "CEO Bot",
@@ -16,11 +16,18 @@
     "scouted_by": null,
     "source": {
       "kind": "web",
-      "url": "https://x.ai/bot/lQruhDeXx1KC_fXxNtpVE"
+      "url": "https://x.ai/bot/lQruhDeXx1KC_fXxNtpVE",
+      "published": null
     },
     "official_share_url": "https://x.ai/bot/lQruhDeXx1KC_fXxNtpVE",
     "found_via": "https://x.ai/bot/lQruhDeXx1KC_fXxNtpVE",
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Run these projects side by side: [projects and goals]. Give each one its own project bot and tell me in one line what each bot starts with. Come to me only when a choice costs more than [amount], moves a date or changes a goal. Then give me the question, two options with their price, what you would do, and by when I must answer. Settle the rest yourself, within the goals. Before you call something finished, ask that project for a link or a test result. If two projects need [person or tool] at the same time, tell me early. Never spend money, publish or promise a customer a date without my yes.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-12-03",
     "url": "https://moneywithai.net/bots/ceo-bot/",

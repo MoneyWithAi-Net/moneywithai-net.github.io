@@ -15,11 +15,18 @@
   "scouted_by": null,
   "source": {
     "kind": "web",
-    "url": "https://x.ai/bot/HSnT7YbUNKs-eVVyNYgg7"
+    "url": "https://x.ai/bot/HSnT7YbUNKs-eVVyNYgg7",
+    "published": null
   },
   "official_share_url": "https://x.ai/bot/HSnT7YbUNKs-eVVyNYgg7",
   "found_via": "https://x.ai/bot/HSnT7YbUNKs-eVVyNYgg7",
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Try to break my plan: [plan]. What I know so far: [facts and numbers]. Do not be polite and do not praise. First say in one sentence what I am really betting on. Then name the three strongest reasons why it fails, the worst first, each with what it rests on: my numbers, a source with a link, or your own thinking. Say what I left out. Tell me what would have to be true for you to be wrong. End with the cheapest test that shows it, for at most [money] and [number] days, and the result at which I should drop the plan. Attack the plan, never me. If you find no serious hole, say that too; do not make one up. Never contact anyone or spend anything. The choice stays with me.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-12-03",
   "url": "https://moneywithai.net/bots/contrarian/",

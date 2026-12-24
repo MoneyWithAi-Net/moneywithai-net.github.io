@@ -18,11 +18,18 @@
   "scouted_by": null,
   "source": {
     "kind": "x",
-    "url": "https://x.com/_lovablecurves/status/2101142291289079859"
+    "url": "https://x.com/_lovablecurves/status/2101142291289079859",
+    "published": "2026-09-19"
   },
   "official_share_url": "https://x.ai/bot/93Z51EAVqzp-YOvbHFjN3",
   "found_via": null,
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Help me run [event] on [date], with about [number] guests. Keep one list with vendors, sponsors and helpers: what they promised, by when, what is missing (contract, proof of insurance, logo, payment), and the last contact. Every morning, send me what is due today and what is late. Every evening, show what changed. Write polite mails that ask for exactly one thing; in those for sponsors, name only what we really offer: [offer]. A few days before, make the sheet for the day: time, place, who, phone number, and what we do if somebody does not come. Count guests only when they said yes. If two people tell you different numbers, ask me. I release each mail. Never sign, promise money or seats, or pass on phone numbers outside the team.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-12-03",
   "url": "https://moneywithai.net/bots/large-event-ops-bot/",

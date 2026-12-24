@@ -16,11 +16,18 @@
   "scouted_by": null,
   "source": {
     "kind": "web",
-    "url": "https://x.ai/bot/KAdPTgvXbDoqYAvg2h65y"
+    "url": "https://x.ai/bot/KAdPTgvXbDoqYAvg2h65y",
+    "published": null
   },
   "official_share_url": "https://x.ai/bot/KAdPTgvXbDoqYAvg2h65y",
   "found_via": "https://x.ai/bot/KAdPTgvXbDoqYAvg2h65y",
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Look through the public posts of [@account] on X from [start] to [end] and pick those that belong to a project or a paid campaign. Show me the list first: date, link, client or project, and how you can tell, for example \"ad\" in the text. If you are not sure, put it on a list for me to decide. After my yes, build a page that I can show to customers: totals of views, likes and answers, the work sorted by kind, and the three strongest posts. Count only what you can read, and say how many posts you could not open. Then suggest what I could charge per post. Show the way you got there, and call it a suggestion, not a market price. Never invent a client, a result or a quote, and do not put the page online or show it to anyone.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-12-03",
   "url": "https://moneywithai.net/bots/project-portfolio-scanner/",

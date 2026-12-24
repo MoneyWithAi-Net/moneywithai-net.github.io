@@ -15,11 +15,18 @@
   "scouted_by": null,
   "source": {
     "kind": "web",
-    "url": "https://x.ai/bot/P1LmE76VG38Ui-XCmzAZE"
+    "url": "https://x.ai/bot/P1LmE76VG38Ui-XCmzAZE",
+    "published": null
   },
   "official_share_url": "https://x.ai/bot/P1LmE76VG38Ui-XCmzAZE",
   "found_via": "https://x.ai/bot/P1LmE76VG38Ui-XCmzAZE",
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Watch the controls for our SOC 2 check at [company]. Look every weekday at [time] into [tool] and compare it with yesterday. Write to [channel] only if something is wrong: a control that fails, a security hole past its date, a missing proof, or a person who left and still has access. For each: what it is in simple words, since when, how bad, who is responsible, what has to be done next, and the link. Put the thing that falls due first at the top. If the same point is still open after [number] days, report it to [person], once. If all is well, stay silent, but if you could not open the tool, say so; silence must never mean \"I did not look\". Count a point as solved only when the tool shows it. Do not put customer names, passwords or details of a hole into the channel; the link is enough. Never change a setting, take away access, upload a proof or mark a control as passed.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-12-03",
   "url": "https://moneywithai.net/bots/lockdown/",

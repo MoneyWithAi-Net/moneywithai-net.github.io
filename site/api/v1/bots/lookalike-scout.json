@@ -15,11 +15,18 @@
   "scouted_by": null,
   "source": {
     "kind": "web",
-    "url": "https://x.ai/bot/mfaurGq6eY9rIvIpMfUFI"
+    "url": "https://x.ai/bot/mfaurGq6eY9rIvIpMfUFI",
+    "published": null
   },
   "official_share_url": "https://x.ai/bot/mfaurGq6eY9rIvIpMfUFI",
   "found_via": null,
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "My best customer is [company], [website]. They are good for us because: [reasons]. First tell me which five things make this company what it is, such as size, place, what they sell or how they sell, and let me cross out what does not matter. Then find [number] companies that share at least three of them. For each: name, link, what is the same, what is different, and who decides about [what I sell], with the public page that shows this person's job today. If the page is older than a year, write \"old\". If you find nobody, write \"no name\"; do not guess a mail address. Every [day], add new ones and mark what changed. Leave out our customers: [customers]. Never write to anyone.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-12-03",
   "url": "https://moneywithai.net/bots/lookalike-scout/",

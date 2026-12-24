@@ -15,11 +15,18 @@
   "scouted_by": null,
   "source": {
     "kind": "web",
-    "url": "https://x.ai/bot/FeeqMRMJr2jwixCROZcIh"
+    "url": "https://x.ai/bot/FeeqMRMJr2jwixCROZcIh",
+    "published": null
   },
   "official_share_url": "https://x.ai/bot/FeeqMRMJr2jwixCROZcIh",
   "found_via": "https://x.ai/bot/FeeqMRMJr2jwixCROZcIh",
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Write the scope for [project] before anybody starts. The result I want: [result]. The team: [people and the days they have]. Fixed date: [date]. Put on one page, with the date of today: what we build, what we leave out and why, how each part is checked when it is finished, and what we still do not know. If it does not fit into those days, say so and tell me what you would drop first. Never move the date, add a feature or make up an estimate; ask [name] for it. It stays a draft until I write \"approved\". After that, list every change with its date.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-12-03",
   "url": "https://moneywithai.net/bots/pm-bot/",

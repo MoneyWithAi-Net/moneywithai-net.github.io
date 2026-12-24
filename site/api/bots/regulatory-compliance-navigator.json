@@ -1,5 +1,5 @@
 {
-  "license_note": "Listings are public facts (name, creator, tools, category, source link) with credit to each creator. Summaries are written by Money With AI. Creator prompts are not included unless the creator opted in. Quote freely with a link back to the listing and the original source. Site code: MIT License; the full notice is at https://moneywithai.net/LICENSE.txt.",
+  "license_note": "Listings are public facts (name, creator, tools, category, source link) with credit to each creator. Summaries are written by Money With AI. Creator prompts are not included unless the creator opted in; a starter_prompt is written and tested by Money With AI, not by the creator. Quote freely with a link back to the listing and the original source. Site code: MIT License; the full notice is at https://moneywithai.net/LICENSE.txt.",
   "bot": {
     "slug": "regulatory-compliance-navigator",
     "name": "Regulatory Compliance Navigator",
@@ -16,11 +16,18 @@
     "scouted_by": null,
     "source": {
       "kind": "x",
-      "url": "https://x.com/elonmusk/status/2089719862880780588"
+      "url": "https://x.com/elonmusk/status/2089719862880780588",
+      "published": "2026-08-18"
     },
     "official_share_url": null,
     "found_via": null,
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Help me understand which rules apply to [activity] in [country or state]. Use the papers in this Drive folder: [folder]. Tell me first which ones you read, their date, and what seems to be missing or out of date. Then make a list: the duty in plain words, the exact place (paper, section), which of our work steps it touches, what we do today according to [our own document], and the gap. If two rules pull in different directions, put them side by side and choose neither. Mark as \"unclear\" what one can read in two ways, with the question for [expert]. Sort the gaps by what could happen, not by how easy they are. Quote short and exactly. Do not write that we follow all rules; write what is proven and what is not. Never change our documents, report to an office or use a rule from memory without saying so.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-10-25",
     "url": "https://moneywithai.net/bots/regulatory-compliance-navigator/",

@@ -19,11 +19,18 @@
   "scouted_by": null,
   "source": {
     "kind": "web",
-    "url": "https://x.ai/bot/nHDuTEJd3mC91rtLLPN0p"
+    "url": "https://x.ai/bot/nHDuTEJd3mC91rtLLPN0p",
+    "published": null
   },
   "official_share_url": "https://x.ai/bot/nHDuTEJd3mC91rtLLPN0p",
   "found_via": null,
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Find companies that pay for ads right now and could use [my service]. My customers: [kind of company], in [area], with [size]. If my target is too wide, suggest three smaller groups first and let me pick one. Then look in the ad libraries of Meta and Google and give me [number] companies: name, link to the ad, the day you saw it, what they advertise, and a phone number with the page where it stands. Write \"no number found\" if there is none; never take one from a private person. An ad shows that they spend money, not that they need me, so do not write that. Leave out these: [companies to skip]. Show me the list and which box each value goes to in my CRM. Add nothing there and call nobody until I say yes.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-12-03",
   "url": "https://moneywithai.net/bots/ad-active-lead-finder/",

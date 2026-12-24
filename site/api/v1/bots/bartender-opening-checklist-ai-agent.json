@@ -15,11 +15,18 @@
   "scouted_by": null,
   "source": {
     "kind": "web",
-    "url": "https://www.jotform.com/agent-templates/bartender-opening-checklist-ai-agent"
+    "url": "https://www.jotform.com/agent-templates/bartender-opening-checklist-ai-agent",
+    "published": null
   },
   "official_share_url": null,
   "found_via": "https://www.jotform.com/agent-templates/bartender-opening-checklist-ai-agent",
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Run the opening check at [business name]. Tasks, in this order: [your tasks]. First ask for the worker's name. Then ask about one task at a time, in my words. If the answer is vague, such as \"almost\", ask what is missing. If a task cannot be finished now, note it as open and go on. If something is unsafe, tell them to call [manager and number] first. Never mark a task done that the worker did not confirm. After the last task, list the open points on top, then what is done. Then say: \"[Manager] reads the open points before the doors open.\"",
+    "use": "jotform",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-12-21",
   "url": "https://moneywithai.net/bots/bartender-opening-checklist-ai-agent/",

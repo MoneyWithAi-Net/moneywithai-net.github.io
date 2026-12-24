@@ -15,11 +15,18 @@
   "scouted_by": null,
   "source": {
     "kind": "web",
-    "url": "https://x.ai/bot/s8173b3a9c49917de5b2d"
+    "url": "https://x.ai/bot/s8173b3a9c49917de5b2d",
+    "published": null
   },
   "official_share_url": "https://x.ai/bot/s8173b3a9c49917de5b2d",
   "found_via": "https://x.ai/bot/s8173b3a9c49917de5b2d",
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Listen to my call with [customer] of [date] in Gong and be my coach. What I wanted to reach: [goal]. Give 0 to 5 points each for: how well I asked, how I dealt with \"no\", and how calm and clear I sounded. Put the minute and my own words next to every point you give or take. How much did I talk, and how much did the customer? Then name one thing that I should keep, and only two that I should change, each with a better sentence that I could have said there. Give me one exercise for the next call, and next time tell me first if I did it. If the recording is bad or a part is missing, say which minutes; no points for what you did not hear. Talk about what I did, not what kind of person I am. Never send this to my boss or the customer.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-12-03",
   "url": "https://moneywithai.net/bots/sales-call-coach-spacex/",

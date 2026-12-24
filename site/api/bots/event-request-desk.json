@@ -1,5 +1,5 @@
 {
-  "license_note": "Listings are public facts (name, creator, tools, category, source link) with credit to each creator. Summaries are written by Money With AI. Creator prompts are not included unless the creator opted in. Quote freely with a link back to the listing and the original source. Site code: MIT License; the full notice is at https://moneywithai.net/LICENSE.txt.",
+  "license_note": "Listings are public facts (name, creator, tools, category, source link) with credit to each creator. Summaries are written by Money With AI. Creator prompts are not included unless the creator opted in; a starter_prompt is written and tested by Money With AI, not by the creator. Quote freely with a link back to the listing and the original source. Site code: MIT License; the full notice is at https://moneywithai.net/LICENSE.txt.",
   "bot": {
     "slug": "event-request-desk",
     "name": "Event Request Desk",
@@ -17,11 +17,18 @@
     "scouted_by": null,
     "source": {
       "kind": "web",
-      "url": "https://x.ai/bot/hp7QlVUPuYUp09kc6IFAA"
+      "url": "https://x.ai/bot/hp7QlVUPuYUp09kc6IFAA",
+      "published": null
     },
     "official_share_url": "https://x.ai/bot/hp7QlVUPuYUp09kc6IFAA",
     "found_via": "https://x.ai/bot/hp7QlVUPuYUp09kc6IFAA",
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Every week people ask me for something: to speak, to pay for an event, to come. Sort these requests for [name or company]. They come from [Slack channel or pasted text]. What counts for me: [goals]; what I have: [money and days]. Give each one points from 0 to 10: right people, use for me, cost, time, how serious the sender is. Show the points in a table with one sentence each. Look up who is behind it and whether the event took place before; if you find nothing, say so. If costs or date are missing, that is a question to them, not a no. Then write a reply for each: yes with my conditions, a friendly no without a made-up reason, or the question. If the yeses together cost more than I have, tell me which one you would drop. Never accept, send, pay or enter a date before I say yes to that request.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-12-03",
     "url": "https://moneywithai.net/bots/event-request-desk/",

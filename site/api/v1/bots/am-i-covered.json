@@ -15,11 +15,18 @@
   "scouted_by": null,
   "source": {
     "kind": "web",
-    "url": "https://x.ai/bot/s6-8ydSHNYZVDsnWrtv9a"
+    "url": "https://x.ai/bot/s6-8ydSHNYZVDsnWrtv9a",
+    "published": null
   },
   "official_share_url": "https://x.ai/bot/s6-8ydSHNYZVDsnWrtv9a",
   "found_via": "https://x.ai/bot/s6-8ydSHNYZVDsnWrtv9a",
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Read my [kind] insurance papers and explain them to me in simple [English or Spanish]. I live in [state]. Start with the pages you have and those that seem to be missing. Then a table: what is insured, up to how much, what I pay myself first, and what is left out, each with the page. After that, look at my case: [what happened]. Show me the lines that speak for it and those that speak against it, word for word with the page. Do not say yes or no; the insurer decides that. Write down what I should ask there, what I should take pictures of, and how soon I must report it, if the papers say so. If someone is hurt or in danger, tell me to call [emergency number] before anything else. Never guess an amount, and never send the papers to anyone.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-12-03",
   "url": "https://moneywithai.net/bots/am-i-covered/",

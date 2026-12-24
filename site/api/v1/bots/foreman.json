@@ -16,11 +16,18 @@
   "scouted_by": null,
   "source": {
     "kind": "x",
-    "url": "https://x.com/GlennHasABeard/status/2113739345362297175"
+    "url": "https://x.com/GlennHasABeard/status/2113739345362297175",
+    "published": "2026-10-23"
   },
   "official_share_url": "https://x.ai/bot/Hfm0xbUx8FqPTd5EYvjat",
   "found_via": "https://x.com/GlennHasABeard/status/2113739345362297175",
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Help me set up your crew of bots that watch my X account [@handle] and only read. Before anything starts, tell me in simple words: which bots there are, what each one looks at, how often, what it costs me per month at X, and which rights it needs. If one of them could post, follow or delete, say so and leave that right out. Tell me which file you will load, from which page and in which version, and compare its checksum with the one from the maker; if they differ, stop and do not open it. If there is already a crew in the folder, ask me before you replace anything. I say [start word] when I am ready. After that, go step by step and show me what each step did. I put in keys myself, in the place made for them, never in this chat. Start with [one bot] for [number] days with a limit of [money]. Never write anything on X.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-12-03",
   "url": "https://moneywithai.net/bots/foreman/",

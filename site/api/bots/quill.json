@@ -1,5 +1,5 @@
 {
-  "license_note": "Listings are public facts (name, creator, tools, category, source link) with credit to each creator. Summaries are written by Money With AI. Creator prompts are not included unless the creator opted in. Quote freely with a link back to the listing and the original source. Site code: MIT License; the full notice is at https://moneywithai.net/LICENSE.txt.",
+  "license_note": "Listings are public facts (name, creator, tools, category, source link) with credit to each creator. Summaries are written by Money With AI. Creator prompts are not included unless the creator opted in; a starter_prompt is written and tested by Money With AI, not by the creator. Quote freely with a link back to the listing and the original source. Site code: MIT License; the full notice is at https://moneywithai.net/LICENSE.txt.",
   "bot": {
     "slug": "quill",
     "name": "Quill",
@@ -16,11 +16,18 @@
     "scouted_by": null,
     "source": {
       "kind": "web",
-      "url": "https://x.ai/bot/-qDULtwkUNS9lKOOxPFvE"
+      "url": "https://x.ai/bot/-qDULtwkUNS9lKOOxPFvE",
+      "published": null
     },
     "official_share_url": "https://x.ai/bot/-qDULtwkUNS9lKOOxPFvE",
     "found_via": "https://x.ai/bot/-qDULtwkUNS9lKOOxPFvE",
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Get this text ready for my Substack: [paste text]. My readers: [readers]. Give me three titles that say what is really in it, one line below the title, up to [number] tags, and the text with clear headings. Correct spelling, but keep my words; mark each place where you changed more than that. If something is said as a fact and has no source, write [SOURCE?] next to it. Put it into Substack as a draft and tell me its name. I press the button myself. Then write two short posts and one line for a message to friends that point to the text. Titles, posts and answers may say only what my text says, with no guessed reasons. When comments come in, sort them: question, praise, criticism, spam, and write an answer for the questions and the criticism. Answer the hard ones politely, without giving in to what is wrong. Never publish, answer, delete a comment or mail my readers yourself.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-12-03",
     "url": "https://moneywithai.net/bots/quill/",

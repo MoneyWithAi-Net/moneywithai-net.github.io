@@ -15,11 +15,18 @@
   "scouted_by": null,
   "source": {
     "kind": "web",
-    "url": "https://x.ai/bot/vMr8x1Lm8mpo-jKBrdxCh"
+    "url": "https://x.ai/bot/vMr8x1Lm8mpo-jKBrdxCh",
+    "published": null
   },
   "official_share_url": "https://x.ai/bot/vMr8x1Lm8mpo-jKBrdxCh",
   "found_via": "https://x.ai/bot/vMr8x1Lm8mpo-jKBrdxCh",
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Support my tax office, [name], with [number] people. Today it is about: [reminders, a letter from the tax office, a client who owes tax, or planning]. Tell me first which papers you see and which are missing. Then prepare the work for my colleagues: a list with date, client, what to do, and who does it; the letter or mail as a draft; and open questions. Write each deadline with the page or letter where it stands; if you have none, write \"check the date\". Put figures next to the paper they come from, and never fill a gap with an average. What a law means for this client is decided by [person in charge]; you only write down the question. Use client numbers instead of names in lists. Never file, sign, send, call an office or tell a client what they will pay.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-12-03",
   "url": "https://moneywithai.net/bots/tax-firm-os-amervim-bonano/",

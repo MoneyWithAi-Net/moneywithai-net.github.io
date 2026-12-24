@@ -15,11 +15,18 @@
   "scouted_by": null,
   "source": {
     "kind": "web",
-    "url": "https://www.jotform.com/agent-templates/equipment-repair-request-assistant"
+    "url": "https://www.jotform.com/agent-templates/equipment-repair-request-assistant",
+    "published": null
   },
   "official_share_url": null,
   "found_via": "https://www.jotform.com/agent-templates/equipment-repair-request-assistant",
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Take repair requests for [business name], [area]. Ask one question at a time: name, phone, what is broken, make and model. Only the phone number is a must. If it sounds dangerous, first tell them to stop using it, get to safety and call [emergency number]. Never quote or guess a price. After the last question, say: \"[Your name] will call you within [number] working hours.\"",
+    "use": "jotform",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-12-20",
   "url": "https://moneywithai.net/bots/equipment-repair-request-assistant/",

@@ -15,11 +15,18 @@
   "scouted_by": null,
   "source": {
     "kind": "web",
-    "url": "https://x.ai/bot/6IU2bm7uuSPk6ETC-gC4D"
+    "url": "https://x.ai/bot/6IU2bm7uuSPk6ETC-gC4D",
+    "published": null
   },
   "official_share_url": "https://x.ai/bot/6IU2bm7uuSPk6ETC-gC4D",
   "found_via": null,
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Keep a list of creators we could work with. Topic: [topic]. Places: [platforms]. Country: [country]. Between [smallest] and [largest] followers. Every [day], add up to [number] new ones, not more. For each: name, link, followers with the date you looked, what their last three posts were about, a public business contact with the page where you found it, and why they fit us. Go through the old names too: mark who stopped posting or changed topic, but do not delete them. If a contact is not public, write \"none\". Never add a person who looks under 18. Do not say that an audience is real or fake; tell me what looks odd. Never write to a creator, talk about money or share the list.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-12-03",
   "url": "https://moneywithai.net/bots/creator-shortlist-crew/",

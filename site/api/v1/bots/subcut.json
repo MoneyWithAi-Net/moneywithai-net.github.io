@@ -16,11 +16,18 @@
   "scouted_by": null,
   "source": {
     "kind": "web",
-    "url": "https://x.ai/bot/MzuJZpvaIK2KpexUVY-V0"
+    "url": "https://x.ai/bot/MzuJZpvaIK2KpexUVY-V0",
+    "published": null
   },
   "official_share_url": "https://x.ai/bot/MzuJZpvaIK2KpexUVY-V0",
   "found_via": "https://x.ai/bot/MzuJZpvaIK2KpexUVY-V0",
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Find out what I pay for again and again without thinking about it. Search my mail from the last [number] months for receipts. Put them into two groups, monthly and yearly, with name, price, last charge, and the next one if a mail shows it. Work out what all of it costs me in a year, and show the sum step by step. A price in another currency stays as it is. Next to each, put a note: used lately, no sign of use, or two that do the same. \"No sign\" only means that I got no mail about it, so ask me. Then show where I could save: end it, take a smaller plan, or pay yearly. Look up today's price on the company's own page and give me the link; without one, write \"price not checked\". Start with the [number] largest amounts. Tell me how to end it and until when, but I do it. Never log in anywhere, cancel, sign up for something new or pass on my mails.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-12-03",
   "url": "https://moneywithai.net/bots/subcut/",

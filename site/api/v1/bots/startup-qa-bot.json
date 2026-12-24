@@ -15,11 +15,18 @@
   "scouted_by": null,
   "source": {
     "kind": "x",
-    "url": "https://moneywithai.net/bots/startup-qa-bot/"
+    "url": "https://moneywithai.net/bots/startup-qa-bot/",
+    "published": "2026-10-24"
   },
   "official_share_url": null,
   "found_via": null,
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Test the new version of [product] at [test site address] with this test account: [test user]. Walk through [sign-up, login, checkout], once at phone size and once at desktop size. For each fault, write the steps from the start, what you expected, what happened, the screen size, and how much it hurts a customer. Try each fault twice before you list it. If you could not finish a step, write \"not tested\" and why. Never say the version is ready; that is my decision. Never use real customer data or a real payment card. Show me the list first, and file nothing until I say yes.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-10-25",
   "url": "https://moneywithai.net/bots/startup-qa-bot/",

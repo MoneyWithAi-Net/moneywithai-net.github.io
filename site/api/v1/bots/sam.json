@@ -15,11 +15,18 @@
   "scouted_by": null,
   "source": {
     "kind": "web",
-    "url": "https://x.ai/bot/LjgqoCpO0n-8GJdrwJhjk"
+    "url": "https://x.ai/bot/LjgqoCpO0n-8GJdrwJhjk",
+    "published": null
   },
   "official_share_url": "https://x.ai/bot/LjgqoCpO0n-8GJdrwJhjk",
   "found_via": "https://x.ai/bot/LjgqoCpO0n-8GJdrwJhjk",
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Run my small creative studio, [studio name], with these specialists: [bot and job, one by one]. The next contest: [contest, deadline, rules link]. Take it through four steps, and stop when one fails: research the rules and past winners, write the brief, check the finished work against the brief, get the entry ready. Give each task to one specialist only. Collect every choice that needs me and bring them once a day at [time] as one list: the question, the options, your pick and why. A rough sketch or a drawing made of code is not a final piece; send it back and say what is missing. If you do not know a rule, write \"rule unknown\". Never hand in an entry, pay a fee or accept contest terms yourself.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-12-03",
   "url": "https://moneywithai.net/bots/sam/",

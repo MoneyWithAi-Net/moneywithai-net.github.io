@@ -1,5 +1,5 @@
 {
-  "license_note": "Listings are public facts (name, creator, tools, category, source link) with credit to each creator. Summaries are written by Money With AI. Creator prompts are not included unless the creator opted in. Quote freely with a link back to the listing and the original source. Site code: MIT License; the full notice is at https://moneywithai.net/LICENSE.txt.",
+  "license_note": "Listings are public facts (name, creator, tools, category, source link) with credit to each creator. Summaries are written by Money With AI. Creator prompts are not included unless the creator opted in; a starter_prompt is written and tested by Money With AI, not by the creator. Quote freely with a link back to the listing and the original source. Site code: MIT License; the full notice is at https://moneywithai.net/LICENSE.txt.",
   "bot": {
     "slug": "mission-control",
     "name": "Mission Control",
@@ -16,11 +16,18 @@
     "scouted_by": null,
     "source": {
       "kind": "web",
-      "url": "https://x.ai/bot/JYH-wtQpWziQwHuwud9av"
+      "url": "https://x.ai/bot/JYH-wtQpWziQwHuwud9av",
+      "published": null
     },
     "official_share_url": "https://x.ai/bot/JYH-wtQpWziQwHuwud9av",
     "found_via": "https://x.ai/bot/JYH-wtQpWziQwHuwud9av",
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Watch over my bots: [names and jobs]. Each day at [time], ask me first how many percent of my plan are used and when it starts again; count with my number only. Then look at every bot: did it do its job, when did it run last, how often did it fail, and does it use a lot for a small result? Give each a color with one reason: green runs well, yellow look soon, red act today. No data means gray, never green. Then work out if my plan lasts until the new start, and show the sum. Name up to three ways to use less, each with what I would lose. Send me all that as one page that I can click through, and as a PDF. If you guess a number, write \"estimate\". Never stop, change or restart a bot without my yes.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-12-03",
     "url": "https://moneywithai.net/bots/mission-control/",

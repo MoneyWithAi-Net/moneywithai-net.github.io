@@ -15,11 +15,18 @@
   "scouted_by": null,
   "source": {
     "kind": "x",
-    "url": "https://x.com/itsryanlenk/status/2101336928134001090"
+    "url": "https://x.com/itsryanlenk/status/2101336928134001090",
+    "published": "2026-09-19"
   },
   "official_share_url": "https://x.ai/bot/j3Qule6BFplSpVqgLpVnV",
   "found_via": null,
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Find [number] [type of business] in [town] with a public website. For each one, give the name, the website, one thing on the site that makes it hard to find or contact them, and the page where you saw it. Write only what you can see on the page today. If you cannot open a site, leave it out and tell me. Add an email only if it stands on their site. Contact nobody. Put the strongest reason first.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-12-03",
   "url": "https://moneywithai.net/bots/lead-scout/",

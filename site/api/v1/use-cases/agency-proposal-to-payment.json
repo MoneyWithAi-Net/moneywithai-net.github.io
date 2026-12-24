@@ -29,7 +29,9 @@
       "role": "Drops to-dos and a follow-up draft.",
       "creator": "itspriyaptl",
       "tools": [
-        "Grok"
+        "Grok",
+        "Email",
+        "Calendar"
       ],
       "url": "https://moneywithai.net/bots/post-call-assistant/",
       "official_share_url": "https://x.ai/bot/xF12c5y4LVe7nf7IFguWI"
@@ -89,6 +91,8 @@
   ],
   "tools": [
     "Grok",
+    "Email",
+    "Calendar",
     "n8n",
     "Gmail",
     "Google Drive",
@@ -116,7 +120,9 @@
         "name": "Post Call Assistant",
         "does": "Drafts follow-up",
         "tools": [
-          "Grok"
+          "Grok",
+          "Email",
+          "Calendar"
         ]
       },
       {

@@ -1,5 +1,5 @@
 {
-  "license_note": "Listings are public facts (name, creator, tools, category, source link) with credit to each creator. Summaries are written by Money With AI. Creator prompts are not included unless the creator opted in. Quote freely with a link back to the listing and the original source. Site code: MIT License; the full notice is at https://moneywithai.net/LICENSE.txt.",
+  "license_note": "Listings are public facts (name, creator, tools, category, source link) with credit to each creator. Summaries are written by Money With AI. Creator prompts are not included unless the creator opted in; a starter_prompt is written and tested by Money With AI, not by the creator. Quote freely with a link back to the listing and the original source. Site code: MIT License; the full notice is at https://moneywithai.net/LICENSE.txt.",
   "bot": {
     "slug": "web-bot",
     "name": "Web Bot",
@@ -16,11 +16,18 @@
     "scouted_by": null,
     "source": {
       "kind": "web",
-      "url": "https://x.ai/bot/W2bU3hqieo-CapZ3rOBrD"
+      "url": "https://x.ai/bot/W2bU3hqieo-CapZ3rOBrD",
+      "published": null
     },
     "official_share_url": "https://x.ai/bot/W2bU3hqieo-CapZ3rOBrD",
     "found_via": "https://x.ai/bot/W2bU3hqieo-CapZ3rOBrD",
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Plan a demo website for [business name], a [trade] company, from its current site [website]. First list the facts you found there: services, towns, phone, hours, each with its page. Then write the text for a home page, one services page and a contact page. Use only those facts. Where one is missing, write [ASK OWNER]. Never add reviews, years in business, licenses or prices that the site does not show. Put \"Demo, not the official site\" at the top of each page. Publish nothing and contact nobody.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-12-03",
     "url": "https://moneywithai.net/bots/web-bot/",

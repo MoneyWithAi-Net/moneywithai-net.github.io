@@ -16,11 +16,18 @@
   "scouted_by": null,
   "source": {
     "kind": "web",
-    "url": "https://x.ai/bot/9ptyasfHm8ehbIDsLizs-"
+    "url": "https://x.ai/bot/9ptyasfHm8ehbIDsLizs-",
+    "published": null
   },
   "official_share_url": "https://x.ai/bot/9ptyasfHm8ehbIDsLizs-",
   "found_via": "https://x.ai/bot/9ptyasfHm8ehbIDsLizs-",
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Make a resale listing from my photos: [photos]. Size on the label: [size]. My lowest price, never show it to a buyer: [amount]. Write a title, a short description and every flaw you can see. Look up at least three similar pieces that really sold, and show price, date and link; if you find fewer, say so and suggest no price. Never write that a brand is genuine; say only what the label shows. If a measurement is missing, ask me. Post on [Poshmark, Depop] only after my yes. Bring me each offer and do not bargain. When it sells on one site, take the other listing down and tell me.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-12-03",
   "url": "https://moneywithai.net/bots/marketplace-bot/",

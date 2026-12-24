@@ -1,5 +1,5 @@
 {
-  "license_note": "Listings are public facts (name, creator, tools, category, source link) with credit to each creator. Summaries are written by Money With AI. Creator prompts are not included unless the creator opted in. Quote freely with a link back to the listing and the original source. Site code: MIT License; the full notice is at https://moneywithai.net/LICENSE.txt.",
+  "license_note": "Listings are public facts (name, creator, tools, category, source link) with credit to each creator. Summaries are written by Money With AI. Creator prompts are not included unless the creator opted in; a starter_prompt is written and tested by Money With AI, not by the creator. Quote freely with a link back to the listing and the original source. Site code: MIT License; the full notice is at https://moneywithai.net/LICENSE.txt.",
   "bot": {
     "slug": "asistente-contable-colombia",
     "name": "Asistente Contable - Colombia",
@@ -7,7 +7,9 @@
     "sub_use_case": "Accounting office ops",
     "summary": "Back-office help for independent accountants in Colombia: tax due dates, client files, email triage and form drafts.",
     "tools": [
-      "Grok"
+      "Grok",
+      "Google Drive",
+      "Email"
     ],
     "creator": {
       "handle": "KatheTrivinoG",
@@ -16,7 +18,8 @@
     "scouted_by": null,
     "source": {
       "kind": "x",
-      "url": "https://x.com/KatheTrivinoG/status/2101094063915323642"
+      "url": "https://x.com/KatheTrivinoG/status/2101094063915323642",
+      "published": "2026-09-18"
     },
     "official_share_url": "https://x.ai/bot/roAIOBqaMNIijMjrAaI7C",
     "found_via": null,

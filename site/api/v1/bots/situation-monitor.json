@@ -15,11 +15,18 @@
   "scouted_by": null,
   "source": {
     "kind": "x",
-    "url": "https://x.com/ChaseMc67/status/2093878821078573520"
+    "url": "https://x.com/ChaseMc67/status/2093878821078573520",
+    "published": "2026-08-30"
   },
   "official_share_url": "https://x.ai/bot/lkHayxdQjNzVVJIDh7qaF",
   "found_via": null,
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Look at what I save on X during the week, and write a thread about it for Saturday. My topics: [topics]. My voice: [two posts of mine]. Every [day], show me first the [number] stories you would take and why, and what you leave out. For each, go to the first source, check that it is true and when it happened, and name who found it. If a post I saved turns out wrong or old, tell me and drop it. Then write the thread: a first post that says what the week was about, one post per story with the link, and at the end one thought of mine, which you ask me for. Keep what I saved to yourself; it is not public. If I saved little, make it short or skip the week. Never post it, answer for me or tag people without my yes.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-12-03",
   "url": "https://moneywithai.net/bots/situation-monitor/",

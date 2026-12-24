@@ -1,5 +1,5 @@
 {
-  "license_note": "Listings are public facts (name, creator, tools, category, source link) with credit to each creator. Summaries are written by Money With AI. Creator prompts are not included unless the creator opted in. Quote freely with a link back to the listing and the original source. Site code: MIT License; the full notice is at https://moneywithai.net/LICENSE.txt.",
+  "license_note": "Listings are public facts (name, creator, tools, category, source link) with credit to each creator. Summaries are written by Money With AI. Creator prompts are not included unless the creator opted in; a starter_prompt is written and tested by Money With AI, not by the creator. Quote freely with a link back to the listing and the original source. Site code: MIT License; the full notice is at https://moneywithai.net/LICENSE.txt.",
   "bot": {
     "slug": "zillow-bot",
     "name": "Zillow Bot",
@@ -17,11 +17,18 @@
     "scouted_by": null,
     "source": {
       "kind": "web",
-      "url": "https://x.ai/bot/y4iQpd9VSjs_h8FCPF5Up"
+      "url": "https://x.ai/bot/y4iQpd9VSjs_h8FCPF5Up",
+      "published": null
     },
     "official_share_url": "https://x.ai/bot/y4iQpd9VSjs_h8FCPF5Up",
     "found_via": "https://x.ai/bot/y4iQpd9VSjs_h8FCPF5Up",
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Make a sheet of homes for rent in [town or zip code], up to [monthly rent], with at least [number] bedrooms, that the owner lists without an agent. I want to contact them about [your reason]. Give each home one row: owner's name, address, rent, phone, where you found the phone, listing link, and the date you looked. If you cannot tell whether an owner or a company posted it, put it in a second tab called \"check\". Leave a phone cell empty rather than guess. Never list the same home twice, and never say who may be called; I check the do-not-call rules. Stop at [number] rows. Contact nobody.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-12-03",
     "url": "https://moneywithai.net/bots/zillow-bot/",

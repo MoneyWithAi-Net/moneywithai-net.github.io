@@ -15,11 +15,18 @@
   "scouted_by": null,
   "source": {
     "kind": "web",
-    "url": "https://x.ai/bot/nuv1bSb5V15XZeFnu5BwF"
+    "url": "https://x.ai/bot/nuv1bSb5V15XZeFnu5BwF",
+    "published": null
   },
   "official_share_url": "https://x.ai/bot/nuv1bSb5V15XZeFnu5BwF",
   "found_via": "https://x.ai/bot/nuv1bSb5V15XZeFnu5BwF",
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Make a visit list after the storm of [date] in [towns]. Use only public storm reports, and give the link and time of each one. For each area, say which report supports it and how far away it was. Put the strongest evidence first, at most [number] areas. Where you have no report, write \"no report\". Never say that a roof is damaged; say \"worth a look\". Contact nobody. End with what I should check before I knock on a door.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-12-03",
   "url": "https://moneywithai.net/bots/roof-radar/",

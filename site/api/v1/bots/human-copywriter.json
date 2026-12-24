@@ -15,11 +15,18 @@
   "scouted_by": null,
   "source": {
     "kind": "web",
-    "url": "https://x.ai/bot/JZAccYtlRFvDSU2CnMnkZ"
+    "url": "https://x.ai/bot/JZAccYtlRFvDSU2CnMnkZ",
+    "published": null
   },
   "official_share_url": "https://x.ai/bot/JZAccYtlRFvDSU2CnMnkZ",
   "found_via": null,
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Make this text sound like a person wrote it: [paste text]. It is a [mail, post, page or press text] for [readers], and I usually sound [how you sound]. Keep every fact, name and number the way it is, and keep the length about the same. Throw out empty phrases, three-part lists, big words and sentences that praise the reader. If a sentence says nothing, leave it out and tell me. If something is unclear or cannot be true, ask me instead of repairing it. Give me the new text first, ready to copy, and then at most four short lines on what you changed. Do not add an example, a number, an offer or a price that I did not write. You only write; I send it myself. If the text is already good, say so and change little.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-12-03",
   "url": "https://moneywithai.net/bots/human-copywriter/",

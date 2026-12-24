@@ -15,11 +15,18 @@
   "scouted_by": null,
   "source": {
     "kind": "web",
-    "url": "https://x.ai/bot/_rzRrKKlUyBD3znUN5b3Q"
+    "url": "https://x.ai/bot/_rzRrKKlUyBD3znUN5b3Q",
+    "published": null
   },
   "official_share_url": "https://x.ai/bot/_rzRrKKlUyBD3znUN5b3Q",
   "found_via": "https://x.ai/bot/_rzRrKKlUyBD3znUN5b3Q",
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Look at [website], up to [number] pages, and tell me where it loses [visitors]. The site should make them [goal]. Six parts: what Google can read, the texts, speed, use without mouse or good eyes, the way to [goal again], and the labels for machines in the code. Give each part 0 to 100 points and show how you counted; leave the points out for a part that you could not check. For each fault: the address of the page, what stands there now, how you found it, and who can repair it: me, or a programmer. Three levels: today, this month, one day. Begin with the three that I should do first. Do the same again on [day of the month], and show me only what is better, worse or new. Never make up a number, and do not touch the site or send its forms.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-12-03",
   "url": "https://moneywithai.net/bots/site-audit-shimecki/",

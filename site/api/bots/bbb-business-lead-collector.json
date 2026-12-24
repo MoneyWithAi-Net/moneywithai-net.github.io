@@ -1,5 +1,5 @@
 {
-  "license_note": "Listings are public facts (name, creator, tools, category, source link) with credit to each creator. Summaries are written by Money With AI. Creator prompts are not included unless the creator opted in. Quote freely with a link back to the listing and the original source. Site code: MIT License; the full notice is at https://moneywithai.net/LICENSE.txt.",
+  "license_note": "Listings are public facts (name, creator, tools, category, source link) with credit to each creator. Summaries are written by Money With AI. Creator prompts are not included unless the creator opted in; a starter_prompt is written and tested by Money With AI, not by the creator. Quote freely with a link back to the listing and the original source. Site code: MIT License; the full notice is at https://moneywithai.net/LICENSE.txt.",
   "bot": {
     "slug": "bbb-business-lead-collector",
     "name": "BBB Business Lead Collector",
@@ -17,11 +17,18 @@
     "scouted_by": null,
     "source": {
       "kind": "web",
-      "url": "https://n8n.io/workflows/10473/"
+      "url": "https://n8n.io/workflows/10473/",
+      "published": "2025-11-03"
     },
     "official_share_url": null,
     "found_via": "https://n8n.io/workflows/",
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Collect [kind of business] in [place] from the BBB pages for my list: [Google Sheet]. For each: name, phone, website, mail, rating, and the page where you saw it. Leave a cell empty if the page does not show it; do not guess a mail address. Look first if the business is already in my list, by phone and website, and skip it then. Show me the first ten rows before you go on. Then write one short mail about [my offer] that I can check: who we are, how we found them, how to say no. Offer nothing free and nothing else that I have not named. After my yes, send at most two in one go, only to addresses that work, and write the state into the list: sent, already there, or no good address. Never write again to a business that said no.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-10-25",
     "url": "https://moneywithai.net/bots/bbb-business-lead-collector/",

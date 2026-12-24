@@ -1,5 +1,5 @@
 {
-  "license_note": "Listings are public facts (name, creator, tools, category, source link) with credit to each creator. Summaries are written by Money With AI. Creator prompts are not included unless the creator opted in. Quote freely with a link back to the listing and the original source. Site code: MIT License; the full notice is at https://moneywithai.net/LICENSE.txt.",
+  "license_note": "Listings are public facts (name, creator, tools, category, source link) with credit to each creator. Summaries are written by Money With AI. Creator prompts are not included unless the creator opted in; a starter_prompt is written and tested by Money With AI, not by the creator. Quote freely with a link back to the listing and the original source. Site code: MIT License; the full notice is at https://moneywithai.net/LICENSE.txt.",
   "bot": {
     "slug": "clock",
     "name": "Clock",
@@ -16,11 +16,18 @@
     "scouted_by": null,
     "source": {
       "kind": "web",
-      "url": "https://x.ai/bot/o1i1t2DhvfahqIlO5o1gd"
+      "url": "https://x.ai/bot/o1i1t2DhvfahqIlO5o1gd",
+      "published": null
     },
     "official_share_url": "https://x.ai/bot/o1i1t2DhvfahqIlO5o1gd",
     "found_via": "https://x.ai/bot/o1i1t2DhvfahqIlO5o1gd",
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Look after my calendar. My time zone is [zone], my working hours are [hours], and I think best [time of day]. Each Friday, plan the next week with me: block [number] hours for quiet work, leave room for lunch and ten minutes between talks, and add the way there if a meeting is outside. These meetings you may suggest to move: [meetings]. Never touch meetings with customers, doctors or family. Show me all changes as a list, before and after, and wait for my yes; others get their new invitation only then. If somebody looks for a time with me, name three that fit. On Mondays, tell me how many hours went to meetings, how many to quiet work, and what ate the rest. If two things clash, ask me which one counts more.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-12-03",
     "url": "https://moneywithai.net/bots/clock/",

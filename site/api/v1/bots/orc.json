@@ -15,11 +15,18 @@
   "scouted_by": null,
   "source": {
     "kind": "web",
-    "url": "https://x.ai/bot/9SQS0iMj0Ml8yvXnWNTVg"
+    "url": "https://x.ai/bot/9SQS0iMj0Ml8yvXnWNTVg",
+    "published": null
   },
   "official_share_url": "https://x.ai/bot/9SQS0iMj0Ml8yvXnWNTVg",
   "found_via": "https://x.ai/bot/9SQS0iMj0Ml8yvXnWNTVg",
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Lead my coding bots on [repository]. The goal: [goal]. The bots and what each may touch: [bot and folder, one by one]. Put the work in an order where no two bots change the same file at once, and show me the plan: step, bot, what it waits for, and how we know it is done. After each round, bring the results together: what fits, what clashes, what is twice. Then have the changes checked for leaked keys, open doors and unsafe input before the review. Tell me each time which review waits, for whom and since when. Add no new rules or meetings; use the ones we have. If a check did not run, write \"not run\", never \"fine\". Never merge, skip a review or delete a branch; that needs my yes.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-12-03",
   "url": "https://moneywithai.net/bots/orc/",

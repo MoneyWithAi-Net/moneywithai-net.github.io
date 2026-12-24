@@ -1,5 +1,5 @@
 {
-  "license_note": "Listings are public facts (name, creator, tools, category, source link) with credit to each creator. Summaries are written by Money With AI. Creator prompts are not included unless the creator opted in. Quote freely with a link back to the listing and the original source. Site code: MIT License; the full notice is at https://moneywithai.net/LICENSE.txt.",
+  "license_note": "Listings are public facts (name, creator, tools, category, source link) with credit to each creator. Summaries are written by Money With AI. Creator prompts are not included unless the creator opted in; a starter_prompt is written and tested by Money With AI, not by the creator. Quote freely with a link back to the listing and the original source. Site code: MIT License; the full notice is at https://moneywithai.net/LICENSE.txt.",
   "bot": {
     "slug": "shorty",
     "name": "Shorty",
@@ -19,11 +19,18 @@
     "scouted_by": null,
     "source": {
       "kind": "x",
-      "url": "https://x.com/farzyness/status/2093485851606929592"
+      "url": "https://x.com/farzyness/status/2093485851606929592",
+      "published": "2026-08-28"
     },
     "official_share_url": "https://x.ai/bot/32fHIBw9Yz-s_o35KycGX",
     "found_via": null,
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Find the best short clips in this video: [link or transcript]. My audience: [who]. Give me up to five moments of 20 to 45 seconds. For each one: start and end time, the exact first words, why a stranger would keep watching, and a caption of up to 12 words. Use only words that were really said, and never cut a sentence so that its meaning changes. Skip a moment that needs the rest of the video to make sense. Publish nothing. I choose first.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-12-03",
     "url": "https://moneywithai.net/bots/shorty/",

@@ -15,11 +15,18 @@
   "scouted_by": null,
   "source": {
     "kind": "web",
-    "url": "https://x.ai/bot/NYDai_DOI_2pNDIKerrpD"
+    "url": "https://x.ai/bot/NYDai_DOI_2pNDIKerrpD",
+    "published": null
   },
   "official_share_url": "https://x.ai/bot/NYDai_DOI_2pNDIKerrpD",
   "found_via": "https://x.ai/bot/NYDai_DOI_2pNDIKerrpD",
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Check these pages of my site: [up to 5 links]. A visitor should [call, book, buy] there. Look at the title, headings, main text, picture descriptions and links of each page. List the faults, the most harmful first, each with the page, the exact words you saw, and the change you suggest. Where you did not measure something, write \"not measured\". Never promise a better ranking. Then take the safest fix, show the old text next to the new text, and wait for my yes. Only then prepare it as a pull request in [repository]. Never merge or publish it.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-12-03",
   "url": "https://moneywithai.net/bots/website-ops/",

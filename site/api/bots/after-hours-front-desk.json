@@ -1,5 +1,5 @@
 {
-  "license_note": "Listings are public facts (name, creator, tools, category, source link) with credit to each creator. Summaries are written by Money With AI. Creator prompts are not included unless the creator opted in. Quote freely with a link back to the listing and the original source. Site code: MIT License; the full notice is at https://moneywithai.net/LICENSE.txt.",
+  "license_note": "Listings are public facts (name, creator, tools, category, source link) with credit to each creator. Summaries are written by Money With AI. Creator prompts are not included unless the creator opted in; a starter_prompt is written and tested by Money With AI, not by the creator. Quote freely with a link back to the listing and the original source. Site code: MIT License; the full notice is at https://moneywithai.net/LICENSE.txt.",
   "bot": {
     "slug": "after-hours-front-desk",
     "name": "After-Hours Front Desk",
@@ -7,7 +7,8 @@
     "sub_use_case": "Phone answering",
     "summary": "Answers after-hours calls and website chat for movers, HVAC, plumbers, landscapers and cleaners and flags rush jobs to the owner.",
     "tools": [
-      "Grok"
+      "Grok",
+      "Email"
     ],
     "creator": {
       "handle": "John Shetler",
@@ -16,7 +17,8 @@
     "scouted_by": null,
     "source": {
       "kind": "web",
-      "url": "https://x.ai/bot/vPREznXsecJi_51MeJNRQ"
+      "url": "https://x.ai/bot/vPREznXsecJi_51MeJNRQ",
+      "published": null
     },
     "official_share_url": "https://x.ai/bot/vPREznXsecJi_51MeJNRQ",
     "found_via": "https://x.ai/bot/vPREznXsecJi_51MeJNRQ",

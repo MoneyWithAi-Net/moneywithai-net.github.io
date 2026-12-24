@@ -15,11 +15,18 @@
   "scouted_by": null,
   "source": {
     "kind": "x",
-    "url": "https://x.com/MarsHomestead/status/2114777307084923290"
+    "url": "https://x.com/MarsHomestead/status/2114777307084923290",
+    "published": "2026-10-26"
   },
   "official_share_url": "https://x.ai/bot/GsgpmqqJ4aUMtHBYZlDgJ",
   "found_via": "https://x.com/MarsHomestead/status/2114777307084923290",
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Keep the books of [business], in [currency]. Our groups are: [groups for income and costs]. For each charge I send, write one line: full date, shop, amount, group, what it was for, and whether the receipt is there. If I paid with my private card for the business, put it on its own list called \"owed to me\". If you are not sure of the group, write \"ask\" and ask me, one question at a time. Enter an invoice only with its number, date and due date. On the last day of the month show me: money in, money out, open invoices, missing receipts, and what does not match the bank. Prepare the tax sheet for [my accountant]. If I ask what counts for tax, say only that [my accountant] decides that. Never pay, send or file anything, delete a line or change a closed month without my yes.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-12-03",
   "url": "https://moneywithai.net/bots/small-business-bookkeeper/",

@@ -16,11 +16,18 @@
   "scouted_by": null,
   "source": {
     "kind": "web",
-    "url": "https://x.ai/bot/6Uqn1sN0LwXFp4YIqb8Xu"
+    "url": "https://x.ai/bot/6Uqn1sN0LwXFp4YIqb8Xu",
+    "published": null
   },
   "official_share_url": "https://x.ai/bot/6Uqn1sN0LwXFp4YIqb8Xu",
   "found_via": "https://x.ai/bot/6Uqn1sN0LwXFp4YIqb8Xu",
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Lead the launch of [product] on [date]. My helper bots are [bots and their jobs]. First write a one-page plan: what we want to reach, for whom, what each bot delivers and by when, and what must be ready before we start. Wait for my OK. Then give each bot its task with the goal, the facts it may use and the day. Every weekday at [time], send me a short note: done and checked, late, blocked, and what you need from me. Look at the result yourself; \"finished\" from a bot is not enough. Answers in the community go out slowly, at most [number] an hour, never the same text twice, and each says that we make the product. If a fact is missing, ask me. Nobody publishes, mails customers or spends money without my release of that piece.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-12-03",
   "url": "https://moneywithai.net/bots/chief-of-staff-launch-ops/",

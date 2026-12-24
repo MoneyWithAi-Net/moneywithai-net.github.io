@@ -6,7 +6,9 @@
   "sub_use_case": "Accounting office ops",
   "summary": "Back-office help for independent accountants in Colombia: tax due dates, client files, email triage and form drafts.",
   "tools": [
-    "Grok"
+    "Grok",
+    "Google Drive",
+    "Email"
   ],
   "creator": {
     "handle": "KatheTrivinoG",
@@ -15,7 +17,8 @@
   "scouted_by": null,
   "source": {
     "kind": "x",
-    "url": "https://x.com/KatheTrivinoG/status/2101094063915323642"
+    "url": "https://x.com/KatheTrivinoG/status/2101094063915323642",
+    "published": "2026-09-18"
   },
   "official_share_url": "https://x.ai/bot/roAIOBqaMNIijMjrAaI7C",
   "found_via": null,

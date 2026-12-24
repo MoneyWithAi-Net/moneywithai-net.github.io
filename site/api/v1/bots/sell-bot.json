@@ -15,11 +15,18 @@
   "scouted_by": null,
   "source": {
     "kind": "web",
-    "url": "https://x.ai/bot/znrhzY4AYMg4v3QTfU0IJ"
+    "url": "https://x.ai/bot/znrhzY4AYMg4v3QTfU0IJ",
+    "published": null
   },
   "official_share_url": "https://x.ai/bot/znrhzY4AYMg4v3QTfU0IJ",
   "found_via": "https://x.ai/bot/znrhzY4AYMg4v3QTfU0IJ",
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Help me take [customer name] from first talk to signed deal. I sell [offer and price]. What we know so far: [notes, mails, call]. Tell me where this deal stands and the one next step. Then write only the text for that step, in my voice: [short sample of your writing]. Use the price and terms I gave you; where something is missing, write [ASK ME]. Never offer a discount, a deadline or a result that I did not name. For a contract, use my own template and mark what a lawyer should read. Send nothing until I say yes, and then only that one message.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-12-03",
   "url": "https://moneywithai.net/bots/sell-bot/",

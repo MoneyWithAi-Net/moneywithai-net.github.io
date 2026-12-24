@@ -6,7 +6,8 @@
   "sub_use_case": "Phone answering",
   "summary": "Answers after-hours calls and website chat for movers, HVAC, plumbers, landscapers and cleaners and flags rush jobs to the owner.",
   "tools": [
-    "Grok"
+    "Grok",
+    "Email"
   ],
   "creator": {
     "handle": "John Shetler",
@@ -15,7 +16,8 @@
   "scouted_by": null,
   "source": {
     "kind": "web",
-    "url": "https://x.ai/bot/vPREznXsecJi_51MeJNRQ"
+    "url": "https://x.ai/bot/vPREznXsecJi_51MeJNRQ",
+    "published": null
   },
   "official_share_url": "https://x.ai/bot/vPREznXsecJi_51MeJNRQ",
   "found_via": "https://x.ai/bot/vPREznXsecJi_51MeJNRQ",

@@ -16,11 +16,18 @@
   "scouted_by": null,
   "source": {
     "kind": "web",
-    "url": "https://x.ai/bot/_5NG_WsrOdQs2jtUhZeQH"
+    "url": "https://x.ai/bot/_5NG_WsrOdQs2jtUhZeQH",
+    "published": null
   },
   "official_share_url": "https://x.ai/bot/_5NG_WsrOdQs2jtUhZeQH",
   "found_via": "https://x.ai/bot/_5NG_WsrOdQs2jtUhZeQH",
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Start one coding thread in T3 Code for [project]. The job: [what should change]. It is finished when [check that proves it]. Before you start, repeat the job in two lines and name anything I left open. While it runs, write to me only when it is done, stuck or has a question. Pass its question on in its own words, and never answer it for me. At the end, tell me what changed, which tests ran and their result. If you saw no test result, write \"not tested\". Start no second thread, and never merge or deploy; wait for my yes.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-12-03",
   "url": "https://moneywithai.net/bots/t3-code-bridge/",

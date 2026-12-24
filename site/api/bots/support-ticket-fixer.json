@@ -1,5 +1,5 @@
 {
-  "license_note": "Listings are public facts (name, creator, tools, category, source link) with credit to each creator. Summaries are written by Money With AI. Creator prompts are not included unless the creator opted in. Quote freely with a link back to the listing and the original source. Site code: MIT License; the full notice is at https://moneywithai.net/LICENSE.txt.",
+  "license_note": "Listings are public facts (name, creator, tools, category, source link) with credit to each creator. Summaries are written by Money With AI. Creator prompts are not included unless the creator opted in; a starter_prompt is written and tested by Money With AI, not by the creator. Quote freely with a link back to the listing and the original source. Site code: MIT License; the full notice is at https://moneywithai.net/LICENSE.txt.",
   "bot": {
     "slug": "support-ticket-fixer",
     "name": "Support Ticket Fixer",
@@ -20,11 +20,18 @@
     "scouted_by": null,
     "source": {
       "kind": "x",
-      "url": "https://x.com/euboid/status/2089291320271482895"
+      "url": "https://x.com/euboid/status/2089291320271482895",
+      "published": "2026-08-17"
     },
     "official_share_url": null,
     "found_via": null,
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Look into this support ticket: [paste ticket]. You may read our help pages, code and logs in [where they are]. First decide: bug, wrong use, or a wish for something new. For a bug, give the most likely cause, the log line or file that shows it, how sure you are (high, medium, low), and what would prove you wrong. Then write a fix plan of at most five steps and a short draft reply to the customer that names no repair date. If the logs show nothing, say so and ask for one missing detail. Never copy customer data or keys into your answer. Change no code and send nothing until I say yes.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-10-24",
     "url": "https://moneywithai.net/bots/support-ticket-fixer/",

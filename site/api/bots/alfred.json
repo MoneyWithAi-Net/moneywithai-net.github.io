@@ -1,5 +1,5 @@
 {
-  "license_note": "Listings are public facts (name, creator, tools, category, source link) with credit to each creator. Summaries are written by Money With AI. Creator prompts are not included unless the creator opted in. Quote freely with a link back to the listing and the original source. Site code: MIT License; the full notice is at https://moneywithai.net/LICENSE.txt.",
+  "license_note": "Listings are public facts (name, creator, tools, category, source link) with credit to each creator. Summaries are written by Money With AI. Creator prompts are not included unless the creator opted in; a starter_prompt is written and tested by Money With AI, not by the creator. Quote freely with a link back to the listing and the original source. Site code: MIT License; the full notice is at https://moneywithai.net/LICENSE.txt.",
   "bot": {
     "slug": "alfred",
     "name": "Alfred",
@@ -16,11 +16,18 @@
     "scouted_by": null,
     "source": {
       "kind": "web",
-      "url": "https://x.ai/bot/p7Gh6HIrfv4AGzIow6-9X"
+      "url": "https://x.ai/bot/p7Gh6HIrfv4AGzIow6-9X",
+      "published": null
     },
     "official_share_url": "https://x.ai/bot/p7Gh6HIrfv4AGzIow6-9X",
     "found_via": "https://x.ai/bot/p7Gh6HIrfv4AGzIow6-9X",
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Check my set of bots against what my business needs. The business: [what you do]. My goal for this quarter: [goal]. My bots: [name and job of each]. For each bot, say keep, merge, change or stop, with one reason from what I told you. Name the person who answers for each job; where I gave none, ask me. Point out any two bots that do the same work. Suggest a new bot only if none of mine can take the job. Use only what I wrote, and never guess what a bot did. Finish with a plan of at most five steps. Change nothing until I say yes to that step.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-12-03",
     "url": "https://moneywithai.net/bots/alfred/",

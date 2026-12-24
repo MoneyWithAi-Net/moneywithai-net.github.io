@@ -1,5 +1,5 @@
 {
-  "license_note": "Listings are public facts (name, creator, tools, category, source link) with credit to each creator. Summaries are written by Money With AI. Creator prompts are not included unless the creator opted in. Quote freely with a link back to the listing and the original source. Site code: MIT License; the full notice is at https://moneywithai.net/LICENSE.txt.",
+  "license_note": "Listings are public facts (name, creator, tools, category, source link) with credit to each creator. Summaries are written by Money With AI. Creator prompts are not included unless the creator opted in; a starter_prompt is written and tested by Money With AI, not by the creator. Quote freely with a link back to the listing and the original source. Site code: MIT License; the full notice is at https://moneywithai.net/LICENSE.txt.",
   "bot": {
     "slug": "dero",
     "name": "Dero",
@@ -16,11 +16,18 @@
     "scouted_by": null,
     "source": {
       "kind": "x",
-      "url": "https://x.com/jorgesoffia/status/2099936875498627530"
+      "url": "https://x.com/jorgesoffia/status/2099936875498627530",
+      "published": "2026-09-15"
     },
     "official_share_url": "https://x.ai/bot/OMpdsLwId7Du5PrjbX8L8",
     "found_via": null,
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Lead our work on this Chilean town tender: [tender name and number]. Answer me in Spanish. The closing time is [date and time]. Our specialists: [bot and job, one by one]. Take the file through its stages in the fixed order: data sheet, BAE, rules, format, last check. Hand it on only when the stage before is complete, and tell me who has it now, since when, and what is missing. If we have more than one tender, say which goes first and why: closing time, size, missing papers. For every demand, name the page and the point in the tender papers. If two pages disagree, show me both. You do not decide a legal question; mark it for [our lawyer]. Never upload, sign or send the offer, and never write that a paper is there if you did not open it.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-12-03",
     "url": "https://moneywithai.net/bots/dero/",

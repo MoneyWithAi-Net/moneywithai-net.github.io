@@ -15,11 +15,18 @@
   "scouted_by": null,
   "source": {
     "kind": "x",
-    "url": "https://x.com/the_Arow_H/status/2105270616836448631"
+    "url": "https://x.com/the_Arow_H/status/2105270616836448631",
+    "published": "2026-09-30"
   },
   "official_share_url": "https://x.ai/bot/U4E-bNBzYlVcl_hMYf-kZ",
   "found_via": null,
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Check this text before I send it to [reader]. Pick the claims that the reader will rely on, above all numbers, names, dates and big words such as \"leading\" or \"fastest\". For each one, write two separate lines: \"Thinking\", whether it can be true at all, and \"Source\", what a page online today says, with the link you opened. Then give your verdict (holds, half true, disputed, no proof) and a safer sentence I can paste. If a page did not load, say so. Never call the whole text correct, and do not change or send it yourself. Text: [paste the text]",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-12-03",
   "url": "https://moneywithai.net/bots/crosscheck/",

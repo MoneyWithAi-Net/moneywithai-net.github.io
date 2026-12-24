@@ -16,11 +16,18 @@
   "scouted_by": null,
   "source": {
     "kind": "web",
-    "url": "https://x.ai/bot/xSfBSprfKv5h909uzrv7W"
+    "url": "https://x.ai/bot/xSfBSprfKv5h909uzrv7W",
+    "published": null
   },
   "official_share_url": "https://x.ai/bot/xSfBSprfKv5h909uzrv7W",
   "found_via": "https://x.ai/bot/xSfBSprfKv5h909uzrv7W",
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Look at the public X account [@name] and tell me honestly how it is doing. It belongs to [me or somebody else], and it should bring [goal]. Read the last [number] posts. Give up to 100 points: 25 each for a clear topic, first lines, talks with others, and steady posting; show how you got to each number. Then: what works, with links, and what does harm, such as too many links or anger. Take three weak posts and make each one better with nothing but the facts inside that same post, even if it gets very short; for prices, hours and all else, write [ASK ME]. At the end, a plan for seven days with one small job a day that takes [minutes] minutes. If you can read only a part, say how much, and give no points for the rest. If it is not my account, talk about the posts, not the person, and guess nothing about their life. Never write to the account, and never advise buying followers or likes.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-12-03",
   "url": "https://moneywithai.net/bots/x-high-coach/",

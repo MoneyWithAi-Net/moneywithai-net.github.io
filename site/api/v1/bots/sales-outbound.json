@@ -16,11 +16,18 @@
   "scouted_by": null,
   "source": {
     "kind": "x",
-    "url": "https://moneywithai.net/bots/sales-outbound/"
+    "url": "https://moneywithai.net/bots/sales-outbound/",
+    "published": "2026-10-23"
   },
   "official_share_url": "https://x.ai/bot/s8ff03023f140bab479f7",
   "found_via": null,
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Do the groundwork for my sales tonight. We sell [offer] to [customers]. A good sign is: [signs]. Go through the [number] companies in my sheet [sheet] and write next to each: the sign with link and date, the person who is likely to decide, points from 1 to 10 and why. No sign means low points; do not talk it up. For the best [number], write an email and a shorter LinkedIn message in my voice, from this example: [a mail of mine]. One reason, one question, and only what I told you about us here. If I want a promise or a number in it, ask me for the proof first and leave it out until then. Mark the day for the next try. In the morning, I want to find a list: to release, to improve, to drop. Skip people who asked for no mail. Guess no addresses. Never send anything; I say yes to each message.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-12-13",
   "url": "https://moneywithai.net/bots/sales-outbound/",

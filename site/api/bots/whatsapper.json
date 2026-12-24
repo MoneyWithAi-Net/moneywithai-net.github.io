@@ -1,5 +1,5 @@
 {
-  "license_note": "Listings are public facts (name, creator, tools, category, source link) with credit to each creator. Summaries are written by Money With AI. Creator prompts are not included unless the creator opted in. Quote freely with a link back to the listing and the original source. Site code: MIT License; the full notice is at https://moneywithai.net/LICENSE.txt.",
+  "license_note": "Listings are public facts (name, creator, tools, category, source link) with credit to each creator. Summaries are written by Money With AI. Creator prompts are not included unless the creator opted in; a starter_prompt is written and tested by Money With AI, not by the creator. Quote freely with a link back to the listing and the original source. Site code: MIT License; the full notice is at https://moneywithai.net/LICENSE.txt.",
   "bot": {
     "slug": "whatsapper",
     "name": "WhatsApper",
@@ -19,11 +19,18 @@
     "scouted_by": null,
     "source": {
       "kind": "x",
-      "url": "https://x.com/mgonto/status/2116293235173740905"
+      "url": "https://x.com/mgonto/status/2116293235173740905",
+      "published": "2026-10-30"
     },
     "official_share_url": "https://x.ai/bot/Lr1qQk4Csgtz127NJPpQ2",
     "found_via": "https://x.com/mgonto/status/2116293235173740905",
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Read my WhatsApp chats [names of chats] since [day and time]. Give me three parts: questions to me that nobody answered, dates and tasks with who said them, and one line per chat for the rest. Turn voice notes into text first, and write \"unclear\" for words you could not hear. Quote the exact words for anything about money, a time or an address. Then draft at most three replies in my style, each with the name of its chat next to it. Do not guess what someone feels or means. Never use the words of one chat in another. Send nothing until I say yes to that one message.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-12-03",
     "url": "https://moneywithai.net/bots/whatsapper/",

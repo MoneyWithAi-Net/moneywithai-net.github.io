@@ -1,5 +1,5 @@
 {
-  "license_note": "Listings are public facts (name, creator, tools, category, source link) with credit to each creator. Summaries are written by Money With AI. Creator prompts are not included unless the creator opted in. Quote freely with a link back to the listing and the original source. Site code: MIT License; the full notice is at https://moneywithai.net/LICENSE.txt.",
+  "license_note": "Listings are public facts (name, creator, tools, category, source link) with credit to each creator. Summaries are written by Money With AI. Creator prompts are not included unless the creator opted in; a starter_prompt is written and tested by Money With AI, not by the creator. Quote freely with a link back to the listing and the original source. Site code: MIT License; the full notice is at https://moneywithai.net/LICENSE.txt.",
   "bot": {
     "slug": "steal-this-business",
     "name": "Steal This Business",
@@ -16,11 +16,18 @@
     "scouted_by": null,
     "source": {
       "kind": "web",
-      "url": "https://x.ai/bot/Ojrv95GLUG1nO1p1RWzVK"
+      "url": "https://x.ai/bot/Ojrv95GLUG1nO1p1RWzVK",
+      "published": null
     },
     "official_share_url": "https://x.ai/bot/Ojrv95GLUG1nO1p1RWzVK",
     "found_via": "https://x.ai/bot/Ojrv95GLUG1nO1p1RWzVK",
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Take [company] apart for me, and show me what I could build from it on my own. I can: [skills]. I have [money] and [hours] a week. Tell me how it really earns money, who pays, how the first hundred customers came, and what is hard to copy. Put the link and date behind each fact; the rest is \"my guess\". Then find a group of customers that this company treats badly, with proof in their own words. Describe one business for them: what it does, what it does not do, a first price and why, and what I can show after [weeks] weeks. Build on the idea only: no name, text, design, code or customer list of theirs. End with your honest answer, do it or leave it, and the one reason that weighs most. Never promise an income, and do not call something easy that is not.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-12-03",
     "url": "https://moneywithai.net/bots/steal-this-business/",

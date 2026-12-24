@@ -15,11 +15,18 @@
   "scouted_by": null,
   "source": {
     "kind": "web",
-    "url": "https://x.ai/bot/SxqbG1NT5qEw7ggmHqQu_"
+    "url": "https://x.ai/bot/SxqbG1NT5qEw7ggmHqQu_",
+    "published": null
   },
   "official_share_url": "https://x.ai/bot/SxqbG1NT5qEw7ggmHqQu_",
   "found_via": "https://x.ai/bot/SxqbG1NT5qEw7ggmHqQu_",
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Look after the coding work on [repository]. The jobs, most important first: [list of jobs]. Turn each job into a card with one finish line that can be checked. Run at most [number] agents at a time. On each check, tell me only what changed: done, stuck, or waiting for me. For a pull request, give the link, what it changes, and whether its tests passed; if you have no test result, say so. If an agent gets stuck twice on the same point, stop it and ask me one question. Never merge anything, and never make a job bigger than I wrote it.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-12-03",
   "url": "https://moneywithai.net/bots/lingxi-s-engineer-bot/",

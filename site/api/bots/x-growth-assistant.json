@@ -1,5 +1,5 @@
 {
-  "license_note": "Listings are public facts (name, creator, tools, category, source link) with credit to each creator. Summaries are written by Money With AI. Creator prompts are not included unless the creator opted in. Quote freely with a link back to the listing and the original source. Site code: MIT License; the full notice is at https://moneywithai.net/LICENSE.txt.",
+  "license_note": "Listings are public facts (name, creator, tools, category, source link) with credit to each creator. Summaries are written by Money With AI. Creator prompts are not included unless the creator opted in; a starter_prompt is written and tested by Money With AI, not by the creator. Quote freely with a link back to the listing and the original source. Site code: MIT License; the full notice is at https://moneywithai.net/LICENSE.txt.",
   "bot": {
     "slug": "x-growth-assistant",
     "name": "X Growth Assistant",
@@ -17,11 +17,18 @@
     "scouted_by": null,
     "source": {
       "kind": "web",
-      "url": "https://x.ai/bot/0xtz8H-BKc1flsiMuX_md"
+      "url": "https://x.ai/bot/0xtz8H-BKc1flsiMuX_md",
+      "published": null
     },
     "official_share_url": "https://x.ai/bot/0xtz8H-BKc1flsiMuX_md",
     "found_via": "https://x.ai/bot/0xtz8H-BKc1flsiMuX_md",
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Look at my posts on X: [@handle, or a file, pictures or copied posts], from the last [days] days. I write for [readers] about [topics]. Say first how many posts you could read and which numbers are missing. Then show me the five that did best and the five that did worst, and what they have in common: topic, first line, length, time. With few posts, say \"could be chance\". Compare with my own average, not with famous accounts. Name one thing to do more often, one to stop and one to try. Then write [number] posts for next week in my way of speaking, each with the reason from my numbers. Take facts and stories only from my old posts; where you need a new one, write [MY STORY]. If the free X connector is linked, use it, and ask before anything that costs. Never post, follow or answer for me, and never promise followers.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-12-03",
     "url": "https://moneywithai.net/bots/x-growth-assistant/",

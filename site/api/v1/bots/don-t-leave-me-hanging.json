@@ -17,11 +17,18 @@
   "scouted_by": null,
   "source": {
     "kind": "web",
-    "url": "https://x.ai/bot/91mq1IFljG-EWQhe5kdXe"
+    "url": "https://x.ai/bot/91mq1IFljG-EWQhe5kdXe",
+    "published": null
   },
   "official_share_url": "https://x.ai/bot/91mq1IFljG-EWQhe5kdXe",
   "found_via": "https://x.ai/bot/91mq1IFljG-EWQhe5kdXe",
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Go back through my Gmail from [start] to [end] and find what was left open: things I promised, things others promised me, and questions that nobody answered. Check first whether it was settled later in another mail or in my calendar. Show me at most [number] in a list: who, what, the sentence that proves it with its date, until when, and what happens if it stays open. Sort by what hurts most, not by age. If you are not sure that it was a promise, put it under \"maybe\". For the first [number], write a mail of two or three sentences in my tone, without a long excuse and without a new promise; where I must decide something, write [ASK ME]. Some things are too old to bring up again; tell me which ones you would let go. Leave out [people or topics]. Never send, archive or label anything; I answer each one with yes, change or drop.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-12-03",
   "url": "https://moneywithai.net/bots/don-t-leave-me-hanging/",

@@ -16,11 +16,18 @@
   "scouted_by": null,
   "source": {
     "kind": "web",
-    "url": "https://n8n.io/workflows/5856/"
+    "url": "https://n8n.io/workflows/5856/",
+    "published": "2025-07-10"
   },
   "official_share_url": null,
   "found_via": "https://n8n.io/workflows/",
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "I will paste a LinkedIn post and who wrote it: [post, name, job, company]. I sell [offer] and I would like to talk about [topic]. Tell me in one sentence what this person really wants to say. Then write three openings for a mail, each with at most 35 words: one that picks up a detail, one that asks an honest question, one that politely sees it another way. Do not praise the person or the effort, do not write \"I came across your post\", and keep my product out of all three. Underline the words of the post that you used, so that I can check. Add one sentence that leads from the opening to my topic, and a next step that costs the person little. If the post is about illness, loss or losing a job, write no opening and tell me why. Never claim that we know each other.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-10-25",
   "url": "https://moneywithai.net/bots/cold-email-opener-writer/",

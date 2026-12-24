@@ -15,11 +15,18 @@
   "scouted_by": null,
   "source": {
     "kind": "web",
-    "url": "https://x.ai/bot/O3iqVd_ZrdRtrDJpxcKss"
+    "url": "https://x.ai/bot/O3iqVd_ZrdRtrDJpxcKss",
+    "published": null
   },
   "official_share_url": "https://x.ai/bot/O3iqVd_ZrdRtrDJpxcKss",
   "found_via": "https://x.ai/bot/O3iqVd_ZrdRtrDJpxcKss",
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "I have a call with [company] on [date]; I am going to meet [person and job]. We sell [what you sell]. Prepare me on one page: what they do and for whom, what changed there in the last six months, who else has a say, and what could make them need us now. Then three questions that I should ask and one thing I had better not say. After that a plan for this customer: next three steps, who does each, and by when. Use public pages and my notes: [paste notes]. Put the link and the date behind every fact, and write \"my guess\" when you conclude something. If my notes and the web disagree, show me both. Never write to anyone there, and never use private things about a person.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-12-03",
   "url": "https://moneywithai.net/bots/account-research-desk/",

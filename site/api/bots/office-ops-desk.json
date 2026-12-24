@@ -1,5 +1,5 @@
 {
-  "license_note": "Listings are public facts (name, creator, tools, category, source link) with credit to each creator. Summaries are written by Money With AI. Creator prompts are not included unless the creator opted in. Quote freely with a link back to the listing and the original source. Site code: MIT License; the full notice is at https://moneywithai.net/LICENSE.txt.",
+  "license_note": "Listings are public facts (name, creator, tools, category, source link) with credit to each creator. Summaries are written by Money With AI. Creator prompts are not included unless the creator opted in; a starter_prompt is written and tested by Money With AI, not by the creator. Quote freely with a link back to the listing and the original source. Site code: MIT License; the full notice is at https://moneywithai.net/LICENSE.txt.",
   "bot": {
     "slug": "office-ops-desk",
     "name": "Office Ops Desk",
@@ -16,11 +16,18 @@
     "scouted_by": null,
     "source": {
       "kind": "web",
-      "url": "https://x.ai/bot/afZj-XnYkThA4MB7GfZK6"
+      "url": "https://x.ai/bot/afZj-XnYkThA4MB7GfZK6",
+      "published": null
     },
     "official_share_url": "https://x.ai/bot/afZj-XnYkThA4MB7GfZK6",
     "found_via": "https://x.ai/bot/afZj-XnYkThA4MB7GfZK6",
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Keep order in our office in [place]. The data is in [sheet or pasted list]. Look after three things: parcels (what, for whom, expected, arrived), things that are broken (where, since when, who repairs it), and birthdays of the team. Every [day], write a note for the team: what arrived, what is fixed, who has a birthday. And a second one only for me: what is late, who must be reminded, and how long it has been open. Write the reminders as drafts. Put down only what the list shows; do not write that somebody is on it if you do not know. Show birthdays with day and month, never the year or age. If a date or a name is missing, ask; do not fill it in. Never order, pay, call a repair service or send a note before I have read it.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-12-03",
     "url": "https://moneywithai.net/bots/office-ops-desk/",

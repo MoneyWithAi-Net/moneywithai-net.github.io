@@ -1,5 +1,5 @@
 {
-  "license_note": "Listings are public facts (name, creator, tools, category, source link) with credit to each creator. Summaries are written by Money With AI. Creator prompts are not included unless the creator opted in. Quote freely with a link back to the listing and the original source. Site code: MIT License; the full notice is at https://moneywithai.net/LICENSE.txt.",
+  "license_note": "Listings are public facts (name, creator, tools, category, source link) with credit to each creator. Summaries are written by Money With AI. Creator prompts are not included unless the creator opted in; a starter_prompt is written and tested by Money With AI, not by the creator. Quote freely with a link back to the listing and the original source. Site code: MIT License; the full notice is at https://moneywithai.net/LICENSE.txt.",
   "bot": {
     "slug": "computer-shop-bot",
     "name": "Computer Shop Bot",
@@ -17,11 +17,18 @@
     "scouted_by": null,
     "source": {
       "kind": "x",
-      "url": "https://x.com/jimaggie/status/2114747155118170469"
+      "url": "https://x.com/jimaggie/status/2114747155118170469",
+      "published": "2026-10-26"
     },
     "official_share_url": "https://x.ai/bot/xwAkiiQRwbuxAASGkaCPs",
     "found_via": "https://x.com/jimaggie/status/2114747155118170469",
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Help me sell this part from my computer shop on eBay: [part, condition, what I tested]. I paid [cost], shipping is [shipping cost], eBay keeps [fee in percent]. Work out what is left for me at three prices: [price 1], [price 2], [price 3]. Show the sum for each one. Then write a title and a short description that names every fault I told you about. Do not call it tested, new or original unless I said so. If a number is missing, ask me; never use a usual fee from memory. When it is sold, note the order number, the buyer's deadline and the tracking number. Never put it on sale, change a price or accept an offer before I write yes.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-12-03",
     "url": "https://moneywithai.net/bots/computer-shop-bot/",

@@ -43,7 +43,9 @@
       "role": "Makes clips and captioned GIFs.",
       "creator": "thesoragirls",
       "tools": [
-        "Grok"
+        "Grok",
+        "X",
+        "Giphy"
       ],
       "url": "https://moneywithai.net/bots/clipper/",
       "official_share_url": "https://x.ai/bot/ozEfaAFJMDGoB-ysym8_V"
@@ -89,6 +91,7 @@
     "YouTube",
     "X",
     "TikTok",
+    "Giphy",
     "CapCut",
     "Gmail"
   ],
@@ -123,7 +126,9 @@
         "name": "Clipper",
         "does": "Makes clips",
         "tools": [
-          "Grok"
+          "Grok",
+          "X",
+          "Giphy"
         ]
       },
       {

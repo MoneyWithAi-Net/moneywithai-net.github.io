@@ -1,5 +1,5 @@
 {
-  "license_note": "Listings are public facts (name, creator, tools, category, source link) with credit to each creator. Summaries are written by Money With AI. Creator prompts are not included unless the creator opted in. Quote freely with a link back to the listing and the original source. Site code: MIT License; the full notice is at https://moneywithai.net/LICENSE.txt.",
+  "license_note": "Listings are public facts (name, creator, tools, category, source link) with credit to each creator. Summaries are written by Money With AI. Creator prompts are not included unless the creator opted in; a starter_prompt is written and tested by Money With AI, not by the creator. Quote freely with a link back to the listing and the original source. Site code: MIT License; the full notice is at https://moneywithai.net/LICENSE.txt.",
   "bot": {
     "slug": "ad-spend-watch",
     "name": "Ad Spend Watch",
@@ -16,11 +16,18 @@
     "scouted_by": null,
     "source": {
       "kind": "web",
-      "url": "https://x.ai/bot/MK5zStpj_As8CsRwg3r6w"
+      "url": "https://x.ai/bot/MK5zStpj_As8CsRwg3r6w",
+      "published": null
     },
     "official_share_url": "https://x.ai/bot/MK5zStpj_As8CsRwg3r6w",
     "found_via": "https://x.ai/bot/MK5zStpj_As8CsRwg3r6w",
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Here is the export from my ad account: [file], for [dates]. My limits: a new customer may cost [target cost], and a day may cost [daily budget]. Tell me first which days and columns are in the file and which are missing. Then show me what is going wrong, the most expensive problem on top: campaign, what changed, since when, how much money it has cost so far, and what I should look at first. Keep apart what the numbers show and what you suspect. With fewer than [number] sales, say that it is too early to judge. Finish with a list that I can work through in ten minutes. Do not stop, start or change a campaign; tell me what you would do and wait for my yes.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-12-03",
     "url": "https://moneywithai.net/bots/ad-spend-watch/",

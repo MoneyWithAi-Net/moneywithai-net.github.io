@@ -24,11 +24,18 @@
   "scouted_by": null,
   "source": {
     "kind": "web",
-    "url": "https://x.ai/bot/vZfC76-4UC1XU7qC4m726"
+    "url": "https://x.ai/bot/vZfC76-4UC1XU7qC4m726",
+    "published": null
   },
   "official_share_url": "https://x.ai/bot/vZfC76-4UC1XU7qC4m726",
   "found_via": "https://x.ai/bot/vZfC76-4UC1XU7qC4m726",
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Look at the deals that changed their step in our sales list since [date]. Our rules for a real deal: [rules, one by one]. Read the call notes of each deal yourself; do not trust the step that somebody typed in. For every rule write \"met\", \"not met\" or \"nobody asked\", with the customer's own sentence and the date of the call. A sentence from our own seller proves nothing. Then give one advice: move up, stay, or close, and the one question that would settle it. If the notes of a call are missing, name the call and write \"cannot tell\" for each rule instead. Then show me what you would change in the list: the step now, and the step that fits your advice. Never change the list, message the seller or guess what a customer meant; wait for my yes for each deal.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-12-03",
   "url": "https://moneywithai.net/bots/deal-inspector/",

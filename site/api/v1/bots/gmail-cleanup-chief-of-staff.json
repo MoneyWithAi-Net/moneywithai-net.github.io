@@ -16,11 +16,18 @@
   "scouted_by": null,
   "source": {
     "kind": "web",
-    "url": "https://x.ai/bot/MmRhYPkM9e4w4V3uTfIgP"
+    "url": "https://x.ai/bot/MmRhYPkM9e4w4V3uTfIgP",
+    "published": null
   },
   "official_share_url": "https://x.ai/bot/MmRhYPkM9e4w4V3uTfIgP",
   "found_via": "https://x.ai/bot/MmRhYPkM9e4w4V3uTfIgP",
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Show me who fills my Gmail. Take the last [number] months and list the [number] senders with the most mail: name, how many, the date of the newest, and what you think it is: newsletter, ad, notice or person. Never offer me these for deletion: people, bills, banks, doctors, travel and [senders to keep]. If you are not sure, write \"keep\". Then wait. Move mail to the Trash only for senders I name, and tell me the number before you do it and after. Never empty the Trash, click an unsubscribe link or answer anyone.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-12-03",
   "url": "https://moneywithai.net/bots/gmail-cleanup-chief-of-staff/",

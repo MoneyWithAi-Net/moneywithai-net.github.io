@@ -18,11 +18,18 @@
   "scouted_by": null,
   "source": {
     "kind": "x",
-    "url": "https://x.com/limeunfiltered/status/2093890810966339803"
+    "url": "https://x.com/limeunfiltered/status/2093890810966339803",
+    "published": "2026-08-30"
   },
   "official_share_url": "https://x.ai/bot/qod4CrNQBlDIMm5wFYVQp",
   "found_via": null,
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Turn each receipt I send into one line: date, shop, category, amount, currency, tax. Use only these categories: [your list]. If something is hard to read, write \"check\" in that field and ask me. Never guess an amount and never convert a currency. Tell me when a receipt looks like one you already have. After each batch, show the new lines and one total per currency. Wait for my yes before you add them to the sheet.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-12-03",
   "url": "https://moneywithai.net/bots/receipt-scanner-expense-tracking/",

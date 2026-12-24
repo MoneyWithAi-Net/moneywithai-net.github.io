@@ -1,5 +1,5 @@
 {
-  "license_note": "Listings are public facts (name, creator, tools, category, source link) with credit to each creator. Summaries are written by Money With AI. Creator prompts are not included unless the creator opted in. Quote freely with a link back to the listing and the original source. Site code: MIT License; the full notice is at https://moneywithai.net/LICENSE.txt.",
+  "license_note": "Listings are public facts (name, creator, tools, category, source link) with credit to each creator. Summaries are written by Money With AI. Creator prompts are not included unless the creator opted in; a starter_prompt is written and tested by Money With AI, not by the creator. Quote freely with a link back to the listing and the original source. Site code: MIT License; the full notice is at https://moneywithai.net/LICENSE.txt.",
   "bot": {
     "slug": "drive-vault",
     "name": "Drive Vault",
@@ -17,11 +17,18 @@
     "scouted_by": null,
     "source": {
       "kind": "web",
-      "url": "https://x.ai/bot/aFTVbLfYRPhj3V3NfYltq"
+      "url": "https://x.ai/bot/aFTVbLfYRPhj3V3NfYltq",
+      "published": null
     },
     "official_share_url": "https://x.ai/bot/aFTVbLfYRPhj3V3NfYltq",
     "found_via": "https://x.ai/bot/aFTVbLfYRPhj3V3NfYltq",
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "The computer that my bots share is filling up. Look at [folders] and show me what takes the most space: path, size, last used, and which bot it belongs to. Suggest what can go to Google Drive, into [Drive folder]: only files that nobody has opened for [days] days. Leave alone what a running bot needs, and anything with keys or passwords. After my yes, copy the files first, compare number and size on both sides, and only then remove the old copy. Tell me how much room we have won, and keep a list of what went where, so that I can get it back. When I say \"link\" and a file name, give me a Drive link that only I can open, unless I ask for more. If a copy differs or breaks off, delete nothing and tell me.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-12-03",
     "url": "https://moneywithai.net/bots/drive-vault/",

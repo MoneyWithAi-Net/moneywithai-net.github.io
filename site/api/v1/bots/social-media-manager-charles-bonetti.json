@@ -20,11 +20,18 @@
   "scouted_by": null,
   "source": {
     "kind": "web",
-    "url": "https://x.ai/bot/IIpqei3mrbiDeXL-cuhQo"
+    "url": "https://x.ai/bot/IIpqei3mrbiDeXL-cuhQo",
+    "published": null
   },
   "official_share_url": "https://x.ai/bot/IIpqei3mrbiDeXL-cuhQo",
   "found_via": "https://x.ai/bot/IIpqei3mrbiDeXL-cuhQo",
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "I run [company] alone and have [minutes] minutes a day for posts. Learn how I write from these: [three posts of mine]. Tell me in four lines what you noticed, and let me correct it. Then keep one list for all places, [networks]: idea, place, state, day. Every [day], ask me three short questions about my week and make posts out of my answers; not from what other people do. Each place gets its own version, because Reddit hates ads and LinkedIn likes a lesson. On Reddit, look at the rules of the group first, and say in the post that the product is mine. For a picture or video, write what I should film with my phone. If my answers give you nothing, say so; one good post is enough. Never put out a post that I have not released, and never make up a customer, a number, a lesson or a feeling of mine; ask me instead.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-12-03",
   "url": "https://moneywithai.net/bots/social-media-manager-charles-bonetti/",

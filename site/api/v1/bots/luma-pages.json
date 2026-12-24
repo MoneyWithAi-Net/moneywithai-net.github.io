@@ -16,11 +16,18 @@
   "scouted_by": null,
   "source": {
     "kind": "web",
-    "url": "https://x.ai/bot/jHT5FLhpCMx7JeIq9BEHY"
+    "url": "https://x.ai/bot/jHT5FLhpCMx7JeIq9BEHY",
+    "published": null
   },
   "official_share_url": "https://x.ai/bot/jHT5FLhpCMx7JeIq9BEHY",
   "found_via": "https://x.ai/bot/jHT5FLhpCMx7JeIq9BEHY",
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Make a private Luma page for [event name] on [date, time and time zone] at [place]. It is for [guests], with room for [number]. What happens there: [facts about the program]. Write a title, a text of at most 120 words and three questions for the sign-up form. Our look: [colors and tone]. When it is full, people go on the waitlist. Name only the speakers, sponsors and prices I gave you; where something is missing, write [OPEN]. Show me the text and the settings first. Never make the page public, invite someone or remove a guest without my yes.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-12-03",
   "url": "https://moneywithai.net/bots/luma-pages/",

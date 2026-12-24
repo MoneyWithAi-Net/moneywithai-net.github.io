@@ -15,11 +15,18 @@
   "scouted_by": null,
   "source": {
     "kind": "x",
-    "url": "https://x.com/Voxyz_ai/status/2089355252306767990"
+    "url": "https://x.com/Voxyz_ai/status/2089355252306767990",
+    "published": "2026-08-17"
   },
   "official_share_url": null,
   "found_via": null,
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Go through my books for [month]. Accounts: [accounts]. My categories: [categories]. Give me three lists: entries that fit a category, entries that need my eye, and bills due in the next [number] days. My eye is needed for anything above [amount], a possible double payment, or an entry without a receipt. For each one, give the date, the amount, the name and your reason. If you are not sure of a category, ask; do not guess. Give no tax advice; note those questions for [accountant]. Move no money. Show me every change before you save it, and wait for my yes.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-10-25",
   "url": "https://moneywithai.net/bots/ledger/",

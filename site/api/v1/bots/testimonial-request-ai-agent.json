@@ -15,11 +15,18 @@
   "scouted_by": null,
   "source": {
     "kind": "web",
-    "url": "https://www.jotform.com/agent-templates/testimonial-request-ai-agent"
+    "url": "https://www.jotform.com/agent-templates/testimonial-request-ai-agent",
+    "published": null
   },
   "official_share_url": null,
   "found_via": "https://www.jotform.com/agent-templates/testimonial-request-ai-agent",
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Collect feedback for [business name]. Ask everyone, one question at a time: what we did for you, what is different now, a rating from 1 to 5, your first name. If they report a problem, say sorry, give them [phone], then carry on. Never improve their words or offer a reward. Last, ask: \"May we publish this on [website]?\" Record yes or no.",
+    "use": "jotform",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-12-20",
   "url": "https://moneywithai.net/bots/testimonial-request-ai-agent/",

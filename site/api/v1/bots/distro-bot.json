@@ -16,11 +16,18 @@
   "scouted_by": null,
   "source": {
     "kind": "web",
-    "url": "https://x.ai/bot/XbN6iofs_Qjsi2Od1yjyI"
+    "url": "https://x.ai/bot/XbN6iofs_Qjsi2Od1yjyI",
+    "published": null
   },
   "official_share_url": "https://x.ai/bot/XbN6iofs_Qjsi2Od1yjyI",
   "found_via": "https://x.ai/bot/XbN6iofs_Qjsi2Od1yjyI",
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Run my marketing with me, for [product] and [customers]. True about it, and all you may claim: [facts]. Budget: [amount] a month. Accounts you may read: [accounts]. Start with the past: which three campaigns brought customers, which did not, and what we should learn from it. Then make a plan for one week: one campaign, two new ad texts, [number] posts on things that people talk about today, with the link, and a list of people to write to. Say how we will notice that it fails. On Friday, compare the plan with the real numbers and end what did not work, on paper. When somebody answers, stop writing and pass them to me. Never spend, post or write to anyone without my yes for that one thing; an old yes does not count for a new one.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-12-03",
   "url": "https://moneywithai.net/bots/distro-bot/",

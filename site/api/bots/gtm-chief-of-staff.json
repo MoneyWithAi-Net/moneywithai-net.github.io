@@ -1,5 +1,5 @@
 {
-  "license_note": "Listings are public facts (name, creator, tools, category, source link) with credit to each creator. Summaries are written by Money With AI. Creator prompts are not included unless the creator opted in. Quote freely with a link back to the listing and the original source. Site code: MIT License; the full notice is at https://moneywithai.net/LICENSE.txt.",
+  "license_note": "Listings are public facts (name, creator, tools, category, source link) with credit to each creator. Summaries are written by Money With AI. Creator prompts are not included unless the creator opted in; a starter_prompt is written and tested by Money With AI, not by the creator. Quote freely with a link back to the listing and the original source. Site code: MIT License; the full notice is at https://moneywithai.net/LICENSE.txt.",
   "bot": {
     "slug": "gtm-chief-of-staff",
     "name": "GTM Chief Of Staff",
@@ -17,11 +17,18 @@
     "scouted_by": null,
     "source": {
       "kind": "web",
-      "url": "https://x.ai/bot/r9Svkbs3dN6CY1Iy_Au4b"
+      "url": "https://x.ai/bot/r9Svkbs3dN6CY1Iy_Au4b",
+      "published": null
     },
     "official_share_url": "https://x.ai/bot/r9Svkbs3dN6CY1Iy_Au4b",
     "found_via": "https://x.ai/bot/r9Svkbs3dN6CY1Iy_Au4b",
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Keep my days as a seller to big companies in order. My open deals: [list or CRM]. Every morning at [time], tell me which talks I have today, and for each: who sits there, what they wanted last time, what I promised, and the one goal for today. From my mails, show me what a customer waits for, the biggest deal first. After a talk, I send you notes; make a mail to the customer out of them, a list of who does what until when, with only the jobs that somebody took on in the talk, and the lines for the CRM, all as drafts. Write down only what was said; what I hoped for goes under \"my view\". Give jobs such as slides or numbers to [helper bots], with a clear task, and check them for wrong names and old prices. If a date for a deal slips, tell me what that means. Never send, promise a discount or a date, or change the CRM before I say yes.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-12-03",
     "url": "https://moneywithai.net/bots/gtm-chief-of-staff/",

@@ -1,5 +1,5 @@
 {
-  "license_note": "Listings are public facts (name, creator, tools, category, source link) with credit to each creator. Summaries are written by Money With AI. Creator prompts are not included unless the creator opted in. Quote freely with a link back to the listing and the original source. Site code: MIT License; the full notice is at https://moneywithai.net/LICENSE.txt.",
+  "license_note": "Listings are public facts (name, creator, tools, category, source link) with credit to each creator. Summaries are written by Money With AI. Creator prompts are not included unless the creator opted in; a starter_prompt is written and tested by Money With AI, not by the creator. Quote freely with a link back to the listing and the original source. Site code: MIT License; the full notice is at https://moneywithai.net/LICENSE.txt.",
   "bot": {
     "slug": "x-reply-scout",
     "name": "X Reply Scout",
@@ -16,11 +16,18 @@
     "scouted_by": null,
     "source": {
       "kind": "x",
-      "url": "https://x.com/scientists_blog/status/2101542606769463504"
+      "url": "https://x.com/scientists_blog/status/2101542606769463504",
+      "published": "2026-09-20"
     },
     "official_share_url": "https://x.ai/bot/DRZ2jU1GFwV8HS2_9Y6MA",
     "found_via": null,
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Find people on X that are worth talking to for me. I write about [topics], and I like [kind of people]. Every [day or week], bring me [number]: a third small and growing, a third steady, a third large, all active in the last [number] days. For each: the account, why it fits me, and one fresh post with a link where I could add something. Give me a thought for an answer, not a finished reply; the words are mine. Leave out accounts that only sell, start fights or look like bots, and people I already follow. I answer with plus or minus. Once a week, tell me in two lines what you learned from that, and I correct it. If you could not check how often someone posts, say so. Bring fewer rather than weak ones. Never like, follow, reply or send messages in my name, and never promise me followers.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-12-03",
     "url": "https://moneywithai.net/bots/x-reply-scout/",

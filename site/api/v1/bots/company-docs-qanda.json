@@ -6,7 +6,11 @@
   "sub_use_case": "Help center",
   "summary": "Answers product and how-to questions from your live docs and other knowledge sources, always citing where the answer came from.",
   "tools": [
-    "Grok"
+    "Grok",
+    "Slack",
+    "Notion",
+    "Linear",
+    "Google Drive"
   ],
   "creator": {
     "handle": "Anoop Baliga",
@@ -15,7 +19,8 @@
   "scouted_by": null,
   "source": {
     "kind": "web",
-    "url": "https://x.ai/bot/GVAnpUah1K6PzJtG9EuG9"
+    "url": "https://x.ai/bot/GVAnpUah1K6PzJtG9EuG9",
+    "published": null
   },
   "official_share_url": "https://x.ai/bot/GVAnpUah1K6PzJtG9EuG9",
   "found_via": "https://x.ai/bot/GVAnpUah1K6PzJtG9EuG9",

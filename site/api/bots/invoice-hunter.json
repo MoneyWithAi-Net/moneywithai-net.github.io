@@ -1,5 +1,5 @@
 {
-  "license_note": "Listings are public facts (name, creator, tools, category, source link) with credit to each creator. Summaries are written by Money With AI. Creator prompts are not included unless the creator opted in. Quote freely with a link back to the listing and the original source. Site code: MIT License; the full notice is at https://moneywithai.net/LICENSE.txt.",
+  "license_note": "Listings are public facts (name, creator, tools, category, source link) with credit to each creator. Summaries are written by Money With AI. Creator prompts are not included unless the creator opted in; a starter_prompt is written and tested by Money With AI, not by the creator. Quote freely with a link back to the listing and the original source. Site code: MIT License; the full notice is at https://moneywithai.net/LICENSE.txt.",
   "bot": {
     "slug": "invoice-hunter",
     "name": "Invoice Hunter",
@@ -17,11 +17,18 @@
     "scouted_by": null,
     "source": {
       "kind": "x",
-      "url": "https://x.com/scheemunai/status/2093398873247031468"
+      "url": "https://x.com/scheemunai/status/2093398873247031468",
+      "published": "2026-08-28"
     },
     "official_share_url": "https://x.ai/bot/-kO6HrXokJZANVwUOMZO9",
     "found_via": null,
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Collect the invoices of [month and year] for my accountant. For each one, list vendor, date, invoice number, amount with currency, and where you found it. Mark three things: the same invoice twice, a missing number or amount, and anything that looks private. If you cannot read something, write \"check\" and never guess. Give one total per currency, without the marked ones. Then wait for my yes. Send nothing to anyone.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-12-03",
     "url": "https://moneywithai.net/bots/invoice-hunter/",

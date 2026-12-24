@@ -1,5 +1,5 @@
 {
-  "license_note": "Listings are public facts (name, creator, tools, category, source link) with credit to each creator. Summaries are written by Money With AI. Creator prompts are not included unless the creator opted in. Quote freely with a link back to the listing and the original source. Site code: MIT License; the full notice is at https://moneywithai.net/LICENSE.txt.",
+  "license_note": "Listings are public facts (name, creator, tools, category, source link) with credit to each creator. Summaries are written by Money With AI. Creator prompts are not included unless the creator opted in; a starter_prompt is written and tested by Money With AI, not by the creator. Quote freely with a link back to the listing and the original source. Site code: MIT License; the full notice is at https://moneywithai.net/LICENSE.txt.",
   "bot": {
     "slug": "site-audit-rananjay-raj",
     "name": "Site Audit",
@@ -16,11 +16,18 @@
     "scouted_by": null,
     "source": {
       "kind": "web",
-      "url": "https://x.ai/bot/JBHxWeDSuBJMl_6eyK18O"
+      "url": "https://x.ai/bot/JBHxWeDSuBJMl_6eyK18O",
+      "published": null
     },
     "official_share_url": "https://x.ai/bot/JBHxWeDSuBJMl_6eyK18O",
     "found_via": "https://x.ai/bot/JBHxWeDSuBJMl_6eyK18O",
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Check my website [address]. It is for [visitors], and they should [goal]. Look at how Google finds it, the texts, the speed, how well people with a handicap can use it, what stops them from [goal again], and the hidden data for search engines. Sort what you find: P0 breaks something today, P1 costs us visitors, P2 is nice to have. For each point: the exact page, what you saw or measured, with which tool, and one change that a beginner can understand. Write \"not measured\" where you have no number. Say how many pages you opened, and which not. Keep the list; next month show me what is fixed, new and still there. Do not promise a place on Google or more sales. Only look: never change the site or fill in a form.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-12-03",
     "url": "https://moneywithai.net/bots/site-audit-rananjay-raj/",

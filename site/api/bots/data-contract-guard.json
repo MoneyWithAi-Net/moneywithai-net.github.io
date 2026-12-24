@@ -1,5 +1,5 @@
 {
-  "license_note": "Listings are public facts (name, creator, tools, category, source link) with credit to each creator. Summaries are written by Money With AI. Creator prompts are not included unless the creator opted in. Quote freely with a link back to the listing and the original source. Site code: MIT License; the full notice is at https://moneywithai.net/LICENSE.txt.",
+  "license_note": "Listings are public facts (name, creator, tools, category, source link) with credit to each creator. Summaries are written by Money With AI. Creator prompts are not included unless the creator opted in; a starter_prompt is written and tested by Money With AI, not by the creator. Quote freely with a link back to the listing and the original source. Site code: MIT License; the full notice is at https://moneywithai.net/LICENSE.txt.",
   "bot": {
     "slug": "data-contract-guard",
     "name": "Data Contract Guard",
@@ -7,7 +7,8 @@
     "sub_use_case": "Product and engineering",
     "summary": "Drafts a data contract from a sample file with DataContractGate, checks files and feeds against it and alerts you when something breaks.",
     "tools": [
-      "Grok"
+      "Grok",
+      "DataContractGate"
     ],
     "creator": {
       "handle": "Alex Suarez",
@@ -16,7 +17,8 @@
     "scouted_by": null,
     "source": {
       "kind": "web",
-      "url": "https://x.ai/bot/Kjoz94o-27PM_NgvcPntn"
+      "url": "https://x.ai/bot/Kjoz94o-27PM_NgvcPntn",
+      "published": null
     },
     "official_share_url": "https://x.ai/bot/Kjoz94o-27PM_NgvcPntn",
     "found_via": "https://x.ai/bot/Kjoz94o-27PM_NgvcPntn",

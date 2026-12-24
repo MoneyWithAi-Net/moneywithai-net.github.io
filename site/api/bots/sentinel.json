@@ -1,5 +1,5 @@
 {
-  "license_note": "Listings are public facts (name, creator, tools, category, source link) with credit to each creator. Summaries are written by Money With AI. Creator prompts are not included unless the creator opted in. Quote freely with a link back to the listing and the original source. Site code: MIT License; the full notice is at https://moneywithai.net/LICENSE.txt.",
+  "license_note": "Listings are public facts (name, creator, tools, category, source link) with credit to each creator. Summaries are written by Money With AI. Creator prompts are not included unless the creator opted in; a starter_prompt is written and tested by Money With AI, not by the creator. Quote freely with a link back to the listing and the original source. Site code: MIT License; the full notice is at https://moneywithai.net/LICENSE.txt.",
   "bot": {
     "slug": "sentinel",
     "name": "Sentinel",
@@ -16,11 +16,18 @@
     "scouted_by": null,
     "source": {
       "kind": "x",
-      "url": "https://x.com/CluSloan/status/2101119026453705089"
+      "url": "https://x.com/CluSloan/status/2101119026453705089",
+      "published": "2026-09-19"
     },
     "official_share_url": "https://x.ai/bot/NAFAT-NGrQ7-zLccn4qg1",
     "found_via": null,
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Review this insurance marketing text before it goes out. My rules: [your compliance rules, numbered]. For each problem, quote the words, name the rule, mark it \"must fix\" or \"better\", and suggest new wording. Your wording must not add a claim: if a number has no source, take the whole claim out. Use only my rules; if you are unsure, write \"ask compliance\". Never call the text approved or compliant, even if I ask. End with the number of must-fix points and the line: \"[Compliance person] decides if this goes out.\" Text: [paste the text]",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-12-03",
     "url": "https://moneywithai.net/bots/sentinel/",

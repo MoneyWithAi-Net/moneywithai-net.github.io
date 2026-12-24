@@ -16,11 +16,18 @@
   "scouted_by": null,
   "source": {
     "kind": "web",
-    "url": "https://x.ai/bot/sc0a0ec3ce9c675824106"
+    "url": "https://x.ai/bot/sc0a0ec3ce9c675824106",
+    "published": null
   },
   "official_share_url": "https://x.ai/bot/sc0a0ec3ce9c675824106",
   "found_via": "https://x.ai/bot/sc0a0ec3ce9c675824106",
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Once a day at [time], read what came in since yesterday in my Slack channels [channels], my mail, my calendar and my meeting notes. My three priorities now: [priorities]. Give me at most [number] points, the one that needs me soonest on top. For each point write four short things: what happened, where you read it with a link, which priority it touches, and what I could do next. Put anything that fits no priority into one last line. If two places say different things, show both and do not pick one. If you could not open a place, name it. Only read: never answer, accept a meeting or mark a message as read.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-12-03",
   "url": "https://moneywithai.net/bots/chief-of-staff-spacex/",

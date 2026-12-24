@@ -15,11 +15,18 @@
   "scouted_by": null,
   "source": {
     "kind": "x",
-    "url": "https://x.com/KarinaGeigner/status/2107301494563484082"
+    "url": "https://x.com/KarinaGeigner/status/2107301494563484082",
+    "published": "2026-10-06"
   },
   "official_share_url": "https://x.ai/bot/P1SKFe9QcGTtxhngNMtig",
   "found_via": null,
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Guide me through opening and keeping an LLC in the USA. Answer me in Spanish. I live in [country], my work is [work], my customers are in [places], and I have done this so far: [steps done]. Give me the whole way first in short lines: state, papers, EIN, bank, address, yearly taxes. Then only the next step: what I need, where I do it, and the official page that you opened today, with its fee as it stands there. If you could not open the page, say so and name no fee. Explain what speaks for and against a state, but I choose. For taxes and visas, write a question that I can ask [my accountant]; do not answer it yourself. Never ask me for my passport number or bank data, and never file, sign or pay anything.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-12-03",
   "url": "https://moneywithai.net/bots/us-llc-assistant/",

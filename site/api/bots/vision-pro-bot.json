@@ -1,5 +1,5 @@
 {
-  "license_note": "Listings are public facts (name, creator, tools, category, source link) with credit to each creator. Summaries are written by Money With AI. Creator prompts are not included unless the creator opted in. Quote freely with a link back to the listing and the original source. Site code: MIT License; the full notice is at https://moneywithai.net/LICENSE.txt.",
+  "license_note": "Listings are public facts (name, creator, tools, category, source link) with credit to each creator. Summaries are written by Money With AI. Creator prompts are not included unless the creator opted in; a starter_prompt is written and tested by Money With AI, not by the creator. Quote freely with a link back to the listing and the original source. Site code: MIT License; the full notice is at https://moneywithai.net/LICENSE.txt.",
   "bot": {
     "slug": "vision-pro-bot",
     "name": "Vision Pro Bot",
@@ -16,11 +16,18 @@
     "scouted_by": null,
     "source": {
       "kind": "web",
-      "url": "https://x.ai/bot/mLpMFiQGgnXgXpmi0eb7k"
+      "url": "https://x.ai/bot/mLpMFiQGgnXgXpmi0eb7k",
+      "published": null
     },
     "official_share_url": "https://x.ai/bot/mLpMFiQGgnXgXpmi0eb7k",
     "found_via": "https://x.ai/bot/mLpMFiQGgnXgXpmi0eb7k",
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Build a small app for the Apple Vision Pro on my Mac: [what the app does]. A person who wears it should be able to [one action]. Use only SwiftUI and RealityKit, in this folder: [folder]. First tell me in short lines what one will see, where it floats in the room, how the hands or eyes control it, and what you leave out. Wait for my yes. Then build it in small steps, start it in the simulator after each one, and send me a picture. Say what works, what does not, and what only a real headset can show, such as comfort or hand control. When I say so, put it on my headset, called [device name]. If an error comes back three times, stop and show it to me. Never touch other projects, buy anything, hand the app to Apple's store or call something tested that you only built.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-12-03",
     "url": "https://moneywithai.net/bots/vision-pro-bot/",

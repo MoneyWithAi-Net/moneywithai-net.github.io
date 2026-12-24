@@ -6,7 +6,8 @@
   "sub_use_case": "Feedback watch",
   "summary": "Runs a win-back campaign for lapsed customers from your records, drafting tailored emails for approval.",
   "tools": [
-    "Grok"
+    "Grok",
+    "Email"
   ],
   "creator": {
     "handle": "liam_fallen",
@@ -15,11 +16,18 @@
   "scouted_by": null,
   "source": {
     "kind": "x",
-    "url": "https://x.com/liam_fallen/status/2090355235751379002"
+    "url": "https://x.com/liam_fallen/status/2090355235751379002",
+    "published": "2026-08-20"
   },
   "official_share_url": null,
   "found_via": null,
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Find the customers who left [company] in the last [number] months, and help me talk to them again. The list is here: [file or app]. Show me first how many there are, sorted by the reason they gave; if none is written down, put \"unknown\". Take out everyone who asked for no more mail, has an open complaint or still waits for money from us. Then write a short personal mail for the first [number]: what they used us for, what has changed since, one honest question. Mention only these changes: [changes]. No discount, unless I name one. I release each mail. When answers come in, sort them: back again, maybe, no, angry; angry ones come to me at once. At the end, tell me the three reasons for leaving that came up most, with the number of people. Never write to anyone a third time.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-10-25",
   "url": "https://moneywithai.net/bots/churn-win-back-loop/",

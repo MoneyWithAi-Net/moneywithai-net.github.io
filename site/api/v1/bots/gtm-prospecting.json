@@ -16,11 +16,18 @@
   "scouted_by": null,
   "source": {
     "kind": "web",
-    "url": "https://x.ai/bot/RpAQeGjhzaiO6_Rq_4fyC"
+    "url": "https://x.ai/bot/RpAQeGjhzaiO6_Rq_4fyC",
+    "published": null
   },
   "official_share_url": "https://x.ai/bot/RpAQeGjhzaiO6_Rq_4fyC",
   "found_via": "https://x.ai/bot/RpAQeGjhzaiO6_Rq_4fyC",
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Make me a short list of companies that could buy [product]. My ideal customer: [who]; not for me: [who not]. Ask me up to three questions if that is too vague. Find [number] companies and show for each: why it fits, what is new there, with link and date, which person I should write to and why, and what does not fit. Then check in [mail and CRM] whether somebody of us already knows them; if so, the first step is to ask that colleague, not to write a cold mail. For the rest, write a first mail of at most [number] words and a LinkedIn message of two sentences, each about something that is true only for this company. Mark an address as \"not checked\" if you did not see it on their page. If you find fewer good ones, give me fewer. Never send anything, enter people in the CRM or use private profiles.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-12-03",
   "url": "https://moneywithai.net/bots/gtm-prospecting/",

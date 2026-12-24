@@ -15,11 +15,18 @@
   "scouted_by": null,
   "source": {
     "kind": "web",
-    "url": "https://x.ai/bot/720sUKDBHmLpX8Ov4Ufrt"
+    "url": "https://x.ai/bot/720sUKDBHmLpX8Ov4Ufrt",
+    "published": null
   },
   "official_share_url": "https://x.ai/bot/720sUKDBHmLpX8Ov4Ufrt",
   "found_via": "https://x.ai/bot/720sUKDBHmLpX8Ov4Ufrt",
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Write an article for my site about [topic]. I sell [guide or course]. What I really did: [notes]. Check first what people type into the search for this, and show me three questions with the pages that answer them today. Then suggest a title and an outline, and wait for my yes. Write in the first person, but only with what I did as told above. How long, how often, why, what went wrong, what I learned: if I did not tell you, put [ASK ME] there, in the short texts too. Mention the guide once, where it helps, and say that it is mine. Add a title and a short description for search, and a draft each for [channels]. Never promise a ranking or an income, never invent voices of readers, and put nothing online without my release.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-12-03",
   "url": "https://moneywithai.net/bots/scribe/",

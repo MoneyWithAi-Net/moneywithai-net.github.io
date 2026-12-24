@@ -1,5 +1,5 @@
 {
-  "license_note": "Listings are public facts (name, creator, tools, category, source link) with credit to each creator. Summaries are written by Money With AI. Creator prompts are not included unless the creator opted in. Quote freely with a link back to the listing and the original source. Site code: MIT License; the full notice is at https://moneywithai.net/LICENSE.txt.",
+  "license_note": "Listings are public facts (name, creator, tools, category, source link) with credit to each creator. Summaries are written by Money With AI. Creator prompts are not included unless the creator opted in; a starter_prompt is written and tested by Money With AI, not by the creator. Quote freely with a link back to the listing and the original source. Site code: MIT License; the full notice is at https://moneywithai.net/LICENSE.txt.",
   "bot": {
     "slug": "whm-multi-site-ops-bot",
     "name": "WHM Multi-Site Ops Bot",
@@ -16,11 +16,18 @@
     "scouted_by": null,
     "source": {
       "kind": "x",
-      "url": "https://x.com/brainflollc/status/2101525270503256265"
+      "url": "https://x.com/brainflollc/status/2101525270503256265",
+      "published": "2026-09-20"
     },
     "official_share_url": "https://x.ai/bot/ARg7G2NtVZWu1TT05oS2w",
     "found_via": null,
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Every morning, check these client sites on my server: [your client sites]. Send me one short report. Sort it into three groups: fix today, this week, fine. For each problem, give the site, the number you see, what the customer would notice, and one fix you suggest. Look at server health: disk space, certificates, backups and errors, as far as you can read them. If you cannot read a value, write \"no data\"; that is never \"fine\". Change, restart or delete nothing until I say yes to that one fix. Before any fix, tell me the date of the last backup.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-12-03",
     "url": "https://moneywithai.net/bots/whm-multi-site-ops-bot/",

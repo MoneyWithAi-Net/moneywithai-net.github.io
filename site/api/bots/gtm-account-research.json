@@ -1,5 +1,5 @@
 {
-  "license_note": "Listings are public facts (name, creator, tools, category, source link) with credit to each creator. Summaries are written by Money With AI. Creator prompts are not included unless the creator opted in. Quote freely with a link back to the listing and the original source. Site code: MIT License; the full notice is at https://moneywithai.net/LICENSE.txt.",
+  "license_note": "Listings are public facts (name, creator, tools, category, source link) with credit to each creator. Summaries are written by Money With AI. Creator prompts are not included unless the creator opted in; a starter_prompt is written and tested by Money With AI, not by the creator. Quote freely with a link back to the listing and the original source. Site code: MIT License; the full notice is at https://moneywithai.net/LICENSE.txt.",
   "bot": {
     "slug": "gtm-account-research",
     "name": "GTM Account Research",
@@ -16,11 +16,18 @@
     "scouted_by": null,
     "source": {
       "kind": "web",
-      "url": "https://x.ai/bot/B6nsTFJlkGP4R-BbdIzeV"
+      "url": "https://x.ai/bot/B6nsTFJlkGP4R-BbdIzeV",
+      "published": null
     },
     "official_share_url": "https://x.ai/bot/B6nsTFJlkGP4R-BbdIzeV",
     "found_via": "https://x.ai/bot/B6nsTFJlkGP4R-BbdIzeV",
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "I meet [company] on [date]. The reason: [meeting, deal review or yearly plan]. Get me ready on one page. What changed there in the last [number] months, and why does it matter for this talk? Who will sit there, what do they do, and since when? What happened between us so far, from my mail, notes and [CRM]: promises, open points, complaints? Behind each sentence, put the source and the day; where two sources disagree, show both. Keep apart what you know, what you assume and what nobody knows. Then five questions I should ask, the best first, and one thing I had better not bring up. Use business sources only, nothing about family, health or private accounts. If you find little, keep the page short. Never write to anyone there, and never change the CRM.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-12-03",
     "url": "https://moneywithai.net/bots/gtm-account-research/",

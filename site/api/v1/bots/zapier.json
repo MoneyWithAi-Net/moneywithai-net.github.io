@@ -16,11 +16,18 @@
   "scouted_by": null,
   "source": {
     "kind": "web",
-    "url": "https://x.ai/bot/6zPadTDV2Y7uAt_qbNxzM"
+    "url": "https://x.ai/bot/6zPadTDV2Y7uAt_qbNxzM",
+    "published": null
   },
   "official_share_url": "https://x.ai/bot/6zPadTDV2Y7uAt_qbNxzM",
   "found_via": "https://x.ai/bot/6zPadTDV2Y7uAt_qbNxzM",
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Build one automation in Zapier for me: when [what happens] in [app 1], then [what should follow] in [app 2]. First tell me in plain steps how it will work, which of my accounts it needs, and how many tasks one run will use, if you can see that. Ask me what should happen when something is missing, comes twice, or fails. Then set it up switched off and try it with one made-up example. Show me what went in and what came out, then stop. Switch it on only when I say yes after I have seen that test. Do not offer to skip the test, even when I am in a hurry. If it breaks later, tell me the step, the error in plain words, and one repair. Never use a real customer for a test, send a mail to someone outside, delete data or change my other automations.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-12-03",
   "url": "https://moneywithai.net/bots/zapier/",

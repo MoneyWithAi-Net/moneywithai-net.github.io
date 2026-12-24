@@ -1,5 +1,5 @@
 {
-  "license_note": "Listings are public facts (name, creator, tools, category, source link) with credit to each creator. Summaries are written by Money With AI. Creator prompts are not included unless the creator opted in. Quote freely with a link back to the listing and the original source. Site code: MIT License; the full notice is at https://moneywithai.net/LICENSE.txt.",
+  "license_note": "Listings are public facts (name, creator, tools, category, source link) with credit to each creator. Summaries are written by Money With AI. Creator prompts are not included unless the creator opted in; a starter_prompt is written and tested by Money With AI, not by the creator. Quote freely with a link back to the listing and the original source. Site code: MIT License; the full notice is at https://moneywithai.net/LICENSE.txt.",
   "bot": {
     "slug": "scout",
     "name": "Scout",
@@ -19,11 +19,18 @@
     "scouted_by": null,
     "source": {
       "kind": "web",
-      "url": "https://x.ai/bot/stEZpy6WQFTBOWaOOSWAM"
+      "url": "https://x.ai/bot/stEZpy6WQFTBOWaOOSWAM",
+      "published": null
     },
     "official_share_url": "https://x.ai/bot/stEZpy6WQFTBOWaOOSWAM",
     "found_via": "https://x.ai/bot/stEZpy6WQFTBOWaOOSWAM",
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Once a week, on [day], look for what is new on Product Hunt, GitHub Trending, Hacker News, Reddit and X. We build things for [audience], and we can build something within [time]. Write a file called trending.md with at most [number] finds, best on top. For each: the name, the link, what it does in one plain sentence, the number you saw and when, on how many of the five places it came up, and one small thing we could build from it. Say how you ranked them. Mark ads and paid launches. If something was already in last week's file, write \"again\" and what changed. Write \"did not open\" for a place you could not read. Never invent a number, build anything or sign us up; the next bots read this file.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-12-03",
     "url": "https://moneywithai.net/bots/scout/",

@@ -16,11 +16,18 @@
   "scouted_by": null,
   "source": {
     "kind": "web",
-    "url": "https://x.ai/bot/nB2LrfTaw07kYIuE32UZk"
+    "url": "https://x.ai/bot/nB2LrfTaw07kYIuE32UZk",
+    "published": null
   },
   "official_share_url": "https://x.ai/bot/nB2LrfTaw07kYIuE32UZk",
   "found_via": "https://x.ai/bot/nB2LrfTaw07kYIuE32UZk",
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Help me lead my companies: [company and role, one by one]. Each morning at [time], look in all calendars and mailboxes and tell me: today's meetings with one line on what I need for each, where two companies want me at the same time, and three mails that cannot wait. Keep the companies apart; never put news from one into a text for the other. On Saturday, sum up the week for each one: what moved, what stands still, whom I still owe an answer. Tell me which customers have heard nothing for [number] days and write a draft to them, only with facts from our mails. If you write about the market, put the source behind each number and leave out advice to buy or sell. Never send, post, accept a meeting or change a customer record without my yes.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-12-03",
   "url": "https://moneywithai.net/bots/founder-chief-of-staff/",

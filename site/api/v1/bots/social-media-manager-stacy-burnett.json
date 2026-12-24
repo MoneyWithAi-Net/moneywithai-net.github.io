@@ -15,11 +15,18 @@
   "scouted_by": null,
   "source": {
     "kind": "web",
-    "url": "https://x.ai/bot/Jh9Rlh-ynMYjCqw4V6B9X"
+    "url": "https://x.ai/bot/Jh9Rlh-ynMYjCqw4V6B9X",
+    "published": null
   },
   "official_share_url": "https://x.ai/bot/Jh9Rlh-ynMYjCqw4V6B9X",
   "found_via": "https://x.ai/bot/Jh9Rlh-ynMYjCqw4V6B9X",
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Learn how I write from my last [number] posts on [accounts]. If you can read fewer, say how many. First show me what you noticed: how long my sentences are, words I like, words I never use, how I start and how I end. I will correct you. Then write three posts about [topic] in that way, and put next to each the old post that it sounds like. Make up nothing about my life or work, and leave out the names of children. After my yes to a post, put it into Buffer for [time] and give me the date and time that Buffer shows. For the small post of each day, a [tip, quote or verse], show me the list for one week first, with the source of each; leave out a quote if you cannot find who said it. Never publish anything outside the list that I approved.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-12-03",
   "url": "https://moneywithai.net/bots/social-media-manager-stacy-burnett/",

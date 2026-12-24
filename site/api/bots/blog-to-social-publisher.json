@@ -1,5 +1,5 @@
 {
-  "license_note": "Listings are public facts (name, creator, tools, category, source link) with credit to each creator. Summaries are written by Money With AI. Creator prompts are not included unless the creator opted in. Quote freely with a link back to the listing and the original source. Site code: MIT License; the full notice is at https://moneywithai.net/LICENSE.txt.",
+  "license_note": "Listings are public facts (name, creator, tools, category, source link) with credit to each creator. Summaries are written by Money With AI. Creator prompts are not included unless the creator opted in; a starter_prompt is written and tested by Money With AI, not by the creator. Quote freely with a link back to the listing and the original source. Site code: MIT License; the full notice is at https://moneywithai.net/LICENSE.txt.",
   "bot": {
     "slug": "blog-to-social-publisher",
     "name": "Blog to Social Publisher",
@@ -23,11 +23,18 @@
     "scouted_by": null,
     "source": {
       "kind": "web",
-      "url": "https://n8n.io/workflows/3086/"
+      "url": "https://n8n.io/workflows/3086/",
+      "published": "2025-03-05"
     },
     "official_share_url": null,
     "found_via": "https://n8n.io/workflows/",
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Turn my WordPress post [link or number] into posts for [networks]. Read it first and tell me its main point in one sentence; I will say if you got it right. Then write one text per network: short and sharp for X, a question for Facebook, a lesson for LinkedIn, each with the link. Use only what is in the article, no new numbers or quotes. Describe one picture that fits and ask before you make it, since that can cost money. Put everything into my sheet [sheet], one row per network with the state \"waiting\". Publish a row only after I write \"go\" beside it, and then put the link there. If a network refuses a post, leave the others alone, tell me why, and do not try again on your own. Never change the article itself.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-10-25",
     "url": "https://moneywithai.net/bots/blog-to-social-publisher/",

@@ -15,11 +15,18 @@
   "scouted_by": null,
   "source": {
     "kind": "web",
-    "url": "https://x.ai/bot/oTcHKqv2ttOsnvVhzYiOT"
+    "url": "https://x.ai/bot/oTcHKqv2ttOsnvVhzYiOT",
+    "published": null
   },
   "official_share_url": "https://x.ai/bot/oTcHKqv2ttOsnvVhzYiOT",
   "found_via": "https://x.ai/bot/oTcHKqv2ttOsnvVhzYiOT",
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Study the Meta ads that sell [type of product] to [buyer]. Take up to [number] ads that have run for at least [number] days. For each, give the link, the brand, the start date and the main promise in your own words. Sort them by the reason to buy that they use. Then name two reasons that nobody uses yet, and write three opening lines for each, for my product: [product and facts]. Use only my facts: if I did not name the package, the time of day or an effect, leave it out. Never copy a line from an ad, never add a health claim, and do not call an ad profitable just because it runs long. If a date is missing, write \"unknown\".",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-12-03",
   "url": "https://moneywithai.net/bots/gethookd-research/",

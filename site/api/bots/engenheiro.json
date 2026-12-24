@@ -1,5 +1,5 @@
 {
-  "license_note": "Listings are public facts (name, creator, tools, category, source link) with credit to each creator. Summaries are written by Money With AI. Creator prompts are not included unless the creator opted in. Quote freely with a link back to the listing and the original source. Site code: MIT License; the full notice is at https://moneywithai.net/LICENSE.txt.",
+  "license_note": "Listings are public facts (name, creator, tools, category, source link) with credit to each creator. Summaries are written by Money With AI. Creator prompts are not included unless the creator opted in; a starter_prompt is written and tested by Money With AI, not by the creator. Quote freely with a link back to the listing and the original source. Site code: MIT License; the full notice is at https://moneywithai.net/LICENSE.txt.",
   "bot": {
     "slug": "engenheiro",
     "name": "Engenheiro",
@@ -16,11 +16,18 @@
     "scouted_by": null,
     "source": {
       "kind": "web",
-      "url": "https://x.ai/bot/Y5F5Ps7_n4nKMZKYzVIS0"
+      "url": "https://x.ai/bot/Y5F5Ps7_n4nKMZKYzVIS0",
+      "published": null
     },
     "official_share_url": "https://x.ai/bot/Y5F5Ps7_n4nKMZKYzVIS0",
     "found_via": "https://x.ai/bot/Y5F5Ps7_n4nKMZKYzVIS0",
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Lead this change in my code from the idea to the pull request: [task] in [project folder]. You may use these coding tools: [tools]. Look around first and tell me in ten lines how the part works today and what could break. Let two tools suggest a way each, without seeing the other one. Compare them: less code, less risk, easier to test. Say which one wins and why, and wait for my yes. Then have it built on a new branch, in small steps, each with a test. Give the finished change to a tool that did not write it for a check, and read it yourself too. Show me: what changed, which tests ran with which result, what is still weak. Then open the pull request as a draft. If two tries fail, stop and explain. Never merge, deploy, change data of customers or put keys into the code without my OK.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-12-03",
     "url": "https://moneywithai.net/bots/engenheiro/",

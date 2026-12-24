@@ -6,7 +6,8 @@
   "sub_use_case": "Product and engineering",
   "summary": "Checks your AI bots' output against a schema with AISchemaGate, repairs what it can and explains failures in plain words.",
   "tools": [
-    "Grok"
+    "Grok",
+    "AISchemaGate"
   ],
   "creator": {
     "handle": "Alex Suarez",
@@ -15,7 +16,8 @@
   "scouted_by": null,
   "source": {
     "kind": "web",
-    "url": "https://x.ai/bot/7wSIwep9R-eedkBMse1gd"
+    "url": "https://x.ai/bot/7wSIwep9R-eedkBMse1gd",
+    "published": null
   },
   "official_share_url": "https://x.ai/bot/7wSIwep9R-eedkBMse1gd",
   "found_via": "https://x.ai/bot/7wSIwep9R-eedkBMse1gd",

@@ -16,11 +16,18 @@
   "scouted_by": null,
   "source": {
     "kind": "web",
-    "url": "https://moneywithai.net/bots/buy-to-rent-property/"
+    "url": "https://moneywithai.net/bots/buy-to-rent-property/",
+    "published": null
   },
   "official_share_url": null,
   "found_via": null,
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Work out if this place could pay as a short stay rental: [address or link]. My numbers: [down payment], [interest rate], running costs of [costs per year], and I count on [occupancy] nights sold. My goal is [goal]. Take the asking price and past taxes, then look at eight or more places close by with the same number of bedrooms: price per night and nights booked. Give me one page: income in a year at their occupancy and at mine, all costs, what is left, and what a normal long lease would bring. Show each sum, and name the two numbers that change the result most. Mark each number \"found\", \"from you\" or \"guess\". Tell me to check if short stays are allowed there. Never tell me to buy, promise a profit or write to a seller.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-10-25",
   "url": "https://moneywithai.net/bots/buy-to-rent-property/",

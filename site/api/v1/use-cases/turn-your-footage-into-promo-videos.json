@@ -41,7 +41,9 @@
       "role": "Cuts short clips for each channel from the finished video.",
       "creator": "thesoragirls",
       "tools": [
-        "Grok"
+        "Grok",
+        "X",
+        "Giphy"
       ],
       "url": "https://moneywithai.net/bots/clipper/",
       "official_share_url": "https://x.ai/bot/ozEfaAFJMDGoB-ysym8_V"
@@ -59,7 +61,9 @@
     }
   ],
   "tools": [
-    "Grok"
+    "Grok",
+    "X",
+    "Giphy"
   ],
   "diagram": {
     "engine": "Grok Bot",
@@ -85,7 +89,9 @@
         "name": "Clipper",
         "does": "Cuts clips for each channel",
         "tools": [
-          "Grok"
+          "Grok",
+          "X",
+          "Giphy"
         ]
       },
       {

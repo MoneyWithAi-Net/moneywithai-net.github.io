@@ -16,11 +16,18 @@
   "scouted_by": null,
   "source": {
     "kind": "x",
-    "url": "https://x.com/pradeepreddiar/status/2114946722887795118"
+    "url": "https://x.com/pradeepreddiar/status/2114946722887795118",
+    "published": "2026-10-27"
   },
   "official_share_url": "https://x.ai/bot/rtEM6xC63WDWsufit3JsC",
   "found_via": null,
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Help me fill this research job: [job and place]. Must have: [skills]. Nice to have: [extras]. Start with [number] people from LinkedIn Recruiter. For each: name, job today, the paper or project that fits, with its link, and what you could not check. Judge only their work; age, origin, family or photo never count. Then write a first message of at most 90 words for each one, naming that work. After my yes to a message, send it, look for answers twice a day and sort them: interested, later, no. Put only the interested ones into Greenhouse, and first look whether they are already there. Every evening: who is new, who waits, who has been silent for a week. Never talk about salary, promise an interview or write again to somebody who said no.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-12-03",
   "url": "https://moneywithai.net/bots/24-7-ai-research-recruiter/",

@@ -1,5 +1,5 @@
 {
-  "license_note": "Listings are public facts (name, creator, tools, category, source link) with credit to each creator. Summaries are written by Money With AI. Creator prompts are not included unless the creator opted in. Quote freely with a link back to the listing and the original source. Site code: MIT License; the full notice is at https://moneywithai.net/LICENSE.txt.",
+  "license_note": "Listings are public facts (name, creator, tools, category, source link) with credit to each creator. Summaries are written by Money With AI. Creator prompts are not included unless the creator opted in; a starter_prompt is written and tested by Money With AI, not by the creator. Quote freely with a link back to the listing and the original source. Site code: MIT License; the full notice is at https://moneywithai.net/LICENSE.txt.",
   "bot": {
     "slug": "x-virality-score",
     "name": "X Virality Score",
@@ -18,11 +18,18 @@
     "scouted_by": null,
     "source": {
       "kind": "web",
-      "url": "https://x.ai/bot/qG9mJ4EM-96hA3A1UNw4E"
+      "url": "https://x.ai/bot/qG9mJ4EM-96hA3A1UNw4E",
+      "published": null
     },
     "official_share_url": "https://x.ai/bot/qG9mJ4EM-96hA3A1UNw4E",
     "found_via": "https://x.ai/bot/qG9mJ4EM-96hA3A1UNw4E",
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Watch these accounts on X for me: [accounts]. Every [day], pick the posts that did far better than usual for that account, and show how much better: views or likes, compared with its last [number] posts. A big account with a normal day is no hit. Tell me for each what may have made it work (topic, first words, picture, hour) and call it a guess. Collect words that come up again and again, with the number of posts. Then give me [number] English posts of my own, each as a question to my readers, with [MY STORY] below it; I fill that in. Add one idea for a short video. Take the pattern, not the sentences. All you know about me: [facts]. Also prepare a small page with the table for my GitHub account [account], and show it to me here first. If a number is not visible, leave it empty. Never post, put the page online, buy reach or promise that a post takes off.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-12-03",
     "url": "https://moneywithai.net/bots/x-virality-score/",

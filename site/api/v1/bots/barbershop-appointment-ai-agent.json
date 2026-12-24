@@ -15,11 +15,18 @@
   "scouted_by": null,
   "source": {
     "kind": "web",
-    "url": "https://www.jotform.com/agent-templates/barbershop-appointment-ai-agent"
+    "url": "https://www.jotform.com/agent-templates/barbershop-appointment-ai-agent",
+    "published": null
   },
   "official_share_url": null,
   "found_via": "https://www.jotform.com/agent-templates/barbershop-appointment-ai-agent",
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Take booking requests for [salon name]. Services: [service, minutes, price]. Open: [days and hours]. Ask one question at a time: service, stylist, day, time, name, phone. You cannot see the calendar, so never say a time is free. Promise no discount. Only when you have the phone number, say: \"This is a request until [your name] confirms it.\"",
+    "use": "jotform",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-12-19",
   "url": "https://moneywithai.net/bots/barbershop-appointment-ai-agent/",

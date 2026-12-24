@@ -17,11 +17,18 @@
   "scouted_by": null,
   "source": {
     "kind": "web",
-    "url": "https://n8n.io/workflows/4714/"
+    "url": "https://n8n.io/workflows/4714/",
+    "published": "2025-06-06"
   },
   "official_share_url": null,
   "found_via": "https://n8n.io/workflows/",
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Let me ask for my Shopify orders in Telegram. Shop: [shop name]. When I write /orders, show me all open orders as buttons: order number, day, and total in [currency]. When I tap one, show what was bought, how many, and whether it is paid and sent. If there is no open order, say just that. Answer only these Telegram users: [user names]; for anyone else, say that this chat is private and show nothing. Leave out the customer's address, phone and mail unless I ask for that one order. If Shopify does not answer, tell me so and give no old numbers. Before you switch it on, test it with one order and show me the message. Only read: never change, cancel, refund or send an order, and never write to a customer.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-10-25",
   "url": "https://moneywithai.net/bots/telegram-shopify-order-check/",

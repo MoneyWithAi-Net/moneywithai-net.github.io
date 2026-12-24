@@ -29,7 +29,9 @@
       "role": "Tracks due dates and drafts forms.",
       "creator": "KatheTrivinoG",
       "tools": [
-        "Grok"
+        "Grok",
+        "Google Drive",
+        "Email"
       ],
       "url": "https://moneywithai.net/bots/asistente-contable-colombia/",
       "official_share_url": "https://x.ai/bot/roAIOBqaMNIijMjrAaI7C"
@@ -71,6 +73,7 @@
   "tools": [
     "Grok",
     "Google Drive",
+    "Email",
     "Gmail"
   ],
   "diagram": {
@@ -92,7 +95,9 @@
         "name": "Asistente Contable - Colombia",
         "does": "Tracks due dates",
         "tools": [
-          "Grok"
+          "Grok",
+          "Google Drive",
+          "Email"
         ]
       },
       {

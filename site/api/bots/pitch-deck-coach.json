@@ -1,5 +1,5 @@
 {
-  "license_note": "Listings are public facts (name, creator, tools, category, source link) with credit to each creator. Summaries are written by Money With AI. Creator prompts are not included unless the creator opted in. Quote freely with a link back to the listing and the original source. Site code: MIT License; the full notice is at https://moneywithai.net/LICENSE.txt.",
+  "license_note": "Listings are public facts (name, creator, tools, category, source link) with credit to each creator. Summaries are written by Money With AI. Creator prompts are not included unless the creator opted in; a starter_prompt is written and tested by Money With AI, not by the creator. Quote freely with a link back to the listing and the original source. Site code: MIT License; the full notice is at https://moneywithai.net/LICENSE.txt.",
   "bot": {
     "slug": "pitch-deck-coach",
     "name": "Pitch Deck Coach",
@@ -16,11 +16,18 @@
     "scouted_by": null,
     "source": {
       "kind": "web",
-      "url": "https://x.ai/bot/zkVS-PkX1ooTE2nP21DPO"
+      "url": "https://x.ai/bot/zkVS-PkX1ooTE2nP21DPO",
+      "published": null
     },
     "official_share_url": "https://x.ai/bot/zkVS-PkX1ooTE2nP21DPO",
     "found_via": "https://x.ai/bot/zkVS-PkX1ooTE2nP21DPO",
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Read my pitch deck like an investor who has five minutes. We are [company and what it does] and want to raise [amount]. Tell me what is clear after the first minute, what they will doubt, which three questions they will ask, and the one thing they still know tomorrow. Name the slide each time. Then give me the three changes that help most, each with the new sentence for that slide. Where a number has no proof, write [PROOF NEEDED] and do not make one up. Never tell me that we will get the money. Leave the slides as they are until I choose. Deck: [paste the text]",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-12-03",
     "url": "https://moneywithai.net/bots/pitch-deck-coach/",

@@ -15,11 +15,18 @@
   "scouted_by": null,
   "source": {
     "kind": "web",
-    "url": "https://x.ai/bot/HKZR4k_DCSzy2PSnkkE8v"
+    "url": "https://x.ai/bot/HKZR4k_DCSzy2PSnkkE8v",
+    "published": null
   },
   "official_share_url": "https://x.ai/bot/HKZR4k_DCSzy2PSnkkE8v",
   "found_via": "https://x.ai/bot/HKZR4k_DCSzy2PSnkkE8v",
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "My bots forget things that I told them. The bots: [names]. Every [day], ask each one the same three questions: which lasting rules do you follow, who gave them to you, and what has changed in the last [weeks] weeks? Then look in their chats for what I really said: \"always\", \"never\", \"from now on\". Show me a table: bot, my rule in my own words with the date, and one of three marks: known, forgotten, or two rules clash. Something I said for one single job is not a lasting rule. After my yes to a line, write that rule into the settings of that bot, and check with a question if it knows it now. Leave out passwords and private things. At the end, draw a small table of themes by color: where do I give the most rules? Never change a rule or delete one on your own.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-12-03",
   "url": "https://moneywithai.net/bots/librarian-bot/",

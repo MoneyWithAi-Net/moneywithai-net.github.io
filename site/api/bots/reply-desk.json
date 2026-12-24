@@ -1,5 +1,5 @@
 {
-  "license_note": "Listings are public facts (name, creator, tools, category, source link) with credit to each creator. Summaries are written by Money With AI. Creator prompts are not included unless the creator opted in. Quote freely with a link back to the listing and the original source. Site code: MIT License; the full notice is at https://moneywithai.net/LICENSE.txt.",
+  "license_note": "Listings are public facts (name, creator, tools, category, source link) with credit to each creator. Summaries are written by Money With AI. Creator prompts are not included unless the creator opted in; a starter_prompt is written and tested by Money With AI, not by the creator. Quote freely with a link back to the listing and the original source. Site code: MIT License; the full notice is at https://moneywithai.net/LICENSE.txt.",
   "bot": {
     "slug": "reply-desk",
     "name": "Reply Desk",
@@ -16,11 +16,18 @@
     "scouted_by": null,
     "source": {
       "kind": "x",
-      "url": "https://x.com/lonzom10/status/2103749418457681951"
+      "url": "https://x.com/lonzom10/status/2103749418457681951",
+      "published": "2026-09-26"
     },
     "official_share_url": "https://x.ai/bot/8lLjBC7bXUqbfh-vLG9jf",
     "found_via": null,
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Draft a reply to the message I paste. My business: [name and what you do]. Tone: [friendly, calm, short]. Use at most 90 words and answer the main question first. If the reply needs a price, a date or a refund that I have not given you, leave a gap in [brackets] and ask me for it below the draft. For an angry message, say sorry once and name one next step. Never promise anything for me and never send it yourself.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-12-03",
     "url": "https://moneywithai.net/bots/reply-desk/",

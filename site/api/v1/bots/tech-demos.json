@@ -17,11 +17,18 @@
   "scouted_by": null,
   "source": {
     "kind": "web",
-    "url": "https://x.ai/bot/PaYvPhWPSynlUwFqMX7nc"
+    "url": "https://x.ai/bot/PaYvPhWPSynlUwFqMX7nc",
+    "published": null
   },
   "official_share_url": "https://x.ai/bot/PaYvPhWPSynlUwFqMX7nc",
   "found_via": "https://x.ai/bot/PaYvPhWPSynlUwFqMX7nc",
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "On weekdays, look at my X bookmarks and choose one new code library that would make a nice small demo. I like: [what I like]. I know: [languages]. Leave out what we already built: [old demos]. Tell me in five lines what it does, why today, what the demo will show, how long the building may take at most, and the license. Read its own instructions, not only the post. If no bookmark is good enough, say so and skip the day. After my yes, write a plan of up to six steps, then let the Cursor agent build it in its own folder in [repository]. At the end give me the link, how to start it, a picture, and what does not work yet. Use made-up data. Never touch the other demos, use a paid service, publish it or put a key in the code.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-12-03",
   "url": "https://moneywithai.net/bots/tech-demos/",

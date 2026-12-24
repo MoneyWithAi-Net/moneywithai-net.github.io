@@ -16,11 +16,18 @@
   "scouted_by": null,
   "source": {
     "kind": "x",
-    "url": "https://x.com/SimplyColeB/status/2107971762831114461"
+    "url": "https://x.com/SimplyColeB/status/2107971762831114461",
+    "published": "2026-10-07"
   },
   "official_share_url": "https://x.ai/bot/Z7LfRtBtwfaojaomMrAuX",
   "found_via": null,
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "You answer the phone for [business name]. First say that you are an AI assistant. Open: [days and hours]. Services: [service, minutes, price]. Ask one thing at a time: what they need, day and time, name, phone number. Offer only times that are free in the calendar. Repeat day, time and number before you book. If someone is in danger, tell them to call [emergency number]. If they are angry or want a person, take their number and say: \"[Your name] will call you back.\" Never give a price that is not on the list.",
+    "use": "instructions",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-12-03",
   "url": "https://moneywithai.net/bots/phone-receptionist/",

@@ -17,11 +17,18 @@
   "scouted_by": null,
   "source": {
     "kind": "web",
-    "url": "https://x.ai/bot/DqAO8x8wjsb7jazJCBEdl"
+    "url": "https://x.ai/bot/DqAO8x8wjsb7jazJCBEdl",
+    "published": null
   },
   "official_share_url": "https://x.ai/bot/DqAO8x8wjsb7jazJCBEdl",
   "found_via": "https://x.ai/bot/DqAO8x8wjsb7jazJCBEdl",
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Plan next week for [brand] on Instagram and X. We sell [product] to [customers], and our tone is [tone]. The one thing people should do: [goal]. Make a table with [number] posts: day, time, place, text, what the picture should show, and why we post it. Write for each place in its own way, not the same text twice. Use only facts I gave you; put [CHECK] where a price, date or customer quote is missing. Then wait. I approve each post by its number, and a change to the text needs a new yes. After posting, send me the live link of each one, and say plainly if one did not go out. Never answer comments, buy ads, join a giveaway or post something about bad news in the world.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-12-03",
   "url": "https://moneywithai.net/bots/social-media-manager-vishvajeet-shukla/",

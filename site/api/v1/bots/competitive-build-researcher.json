@@ -16,11 +16,18 @@
   "scouted_by": null,
   "source": {
     "kind": "x",
-    "url": "https://x.com/LBallz77283/status/2094585730085404914"
+    "url": "https://x.com/LBallz77283/status/2094585730085404914",
+    "published": "2026-09-01"
   },
   "official_share_url": null,
   "found_via": null,
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "I want to build [what] for [users]. Look at [number] products that do something similar: [names]. For each, tell me what it can do, what it costs, what users complain about, and how it seems to be built, with a link behind each point and \"guess\" where you only suspect it. Then make a plan: the smallest version that is useful, what we do differently, what we leave out, and which parts are risky. Stop there and wait for my yes. After that, build it in a new private GitHub project called [name], step by step, with a short guide on how to start it. Run it before you say it works. Take no code, text, picture or name from the others, and check the license of each package. Never make the project public, touch my other projects or pay for a service.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-10-25",
   "url": "https://moneywithai.net/bots/competitive-build-researcher/",

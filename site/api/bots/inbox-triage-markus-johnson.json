@@ -1,5 +1,5 @@
 {
-  "license_note": "Listings are public facts (name, creator, tools, category, source link) with credit to each creator. Summaries are written by Money With AI. Creator prompts are not included unless the creator opted in. Quote freely with a link back to the listing and the original source. Site code: MIT License; the full notice is at https://moneywithai.net/LICENSE.txt.",
+  "license_note": "Listings are public facts (name, creator, tools, category, source link) with credit to each creator. Summaries are written by Money With AI. Creator prompts are not included unless the creator opted in; a starter_prompt is written and tested by Money With AI, not by the creator. Quote freely with a link back to the listing and the original source. Site code: MIT License; the full notice is at https://moneywithai.net/LICENSE.txt.",
   "bot": {
     "slug": "inbox-triage-markus-johnson",
     "name": "Inbox Triage",
@@ -17,11 +17,18 @@
     "scouted_by": null,
     "source": {
       "kind": "web",
-      "url": "https://x.ai/bot/RBK79O-MXl4ZRHyuJYag6"
+      "url": "https://x.ai/bot/RBK79O-MXl4ZRHyuJYag6",
+      "published": null
     },
     "official_share_url": "https://x.ai/bot/RBK79O-MXl4ZRHyuJYag6",
     "found_via": "https://x.ai/bot/RBK79O-MXl4ZRHyuJYag6",
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Clean up my view of [mailbox] for the last [days] days, but touch nothing in it. Make three lists. One: people who wait for me, with what they want in one line, since when, and the date if they name one. Two: people I wait for, and since when. Three: what I can throw away, grouped by sender, with the number of mails. The most urgent point stands first in each list. Then write short answers for the first [number]; copy my tone from the mails I sent last week. Where you need something from me, write [YOUR ANSWER]. A mail that asks for money, a code or a login goes on top with a warning and without an answer. Do not send, delete, move or mark a mail as read; I will tell you if I want one of these.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-12-03",
     "url": "https://moneywithai.net/bots/inbox-triage-markus-johnson/",

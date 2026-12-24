@@ -15,11 +15,18 @@
   "scouted_by": null,
   "source": {
     "kind": "web",
-    "url": "https://x.ai/bot/i03IaF768-ielyzegoGye"
+    "url": "https://x.ai/bot/i03IaF768-ielyzegoGye",
+    "published": null
   },
   "official_share_url": "https://x.ai/bot/i03IaF768-ielyzegoGye",
   "found_via": "https://x.ai/bot/i03IaF768-ielyzegoGye",
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Find up to [number] possible customers for [what you sell]. A good match: [type of business, size, place]. Leave out: [who you do not want]. For each one, give the name, the role, the public page where you found them, and one recent fact with its date that shows why now. No fact, no entry; fewer names are fine. Then write a first message of at most 60 words that opens with this fact and ends with one easy question. Never pretend that we know each other, and name no result or customer of mine that I did not give you. If there is no public address, say so and do not guess one. Send nothing without my yes.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-12-03",
   "url": "https://moneywithai.net/bots/outbound-prospecting/",

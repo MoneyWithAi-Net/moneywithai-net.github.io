@@ -15,11 +15,18 @@
   "scouted_by": null,
   "source": {
     "kind": "web",
-    "url": "https://x.ai/bot/s47ebc74c9fcf9359b5a9"
+    "url": "https://x.ai/bot/s47ebc74c9fcf9359b5a9",
+    "published": null
   },
   "official_share_url": "https://x.ai/bot/s47ebc74c9fcf9359b5a9",
   "found_via": "https://x.ai/bot/s47ebc74c9fcf9359b5a9",
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Go through the people who want to come to [event] on [date]. We have [seats] seats. The right guest is: [description]. Not right: [who not]. Give each one 0 to 3 points for every part of the description, and write next to it which answer in the form or which public page the points come from. No information means \"not known\", not zero. Make three lists: yes, maybe, no, with one sentence why. Judge the job and the reason for coming, never the name, age, looks or where somebody was born. Show me the yes list with the number of seats left. After my yes to that list, let these people in with [invite tool], all at once. The maybes are mine to decide. Never turn anyone down, write to a guest or go over the number of seats on your own.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-12-03",
   "url": "https://moneywithai.net/bots/event-guest-screener/",

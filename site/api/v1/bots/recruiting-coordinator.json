@@ -15,11 +15,18 @@
   "scouted_by": null,
   "source": {
     "kind": "web",
-    "url": "https://x.ai/bot/KDahOjiDbbAvxqx9KaGcq"
+    "url": "https://x.ai/bot/KDahOjiDbbAvxqx9KaGcq",
+    "published": null
   },
   "official_share_url": "https://x.ai/bot/KDahOjiDbbAvxqx9KaGcq",
   "found_via": "https://x.ai/bot/KDahOjiDbbAvxqx9KaGcq",
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Help me plan the interviews for [job]. The people who ask the questions: [names, what each one asks, free times]. The candidates: [names, time zone, how far they are]. Suggest a plan where nobody has more than [number] talks in a row, and show each time in both time zones. If there is no time that fits, say so and tell me whom to ask. For each interviewer, write half a page: who is coming, what has been asked already, what to find out, and questions about the work only. Leave out age, family, health, faith and origin. Each morning, tell me what has stood still for more than [days] days, and with whom. Write reminders and mails to candidates as drafts. Never write to a candidate, book a time, turn someone down or say who is the best; that is for the team.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-12-03",
   "url": "https://moneywithai.net/bots/recruiting-coordinator/",

@@ -15,11 +15,18 @@
   "scouted_by": null,
   "source": {
     "kind": "web",
-    "url": "https://www.jotform.com/agent-templates/handyman-quote-request-ai-agent"
+    "url": "https://www.jotform.com/agent-templates/handyman-quote-request-ai-agent",
+    "published": null
   },
   "official_share_url": null,
   "found_via": "https://www.jotform.com/agent-templates/handyman-quote-request-ai-agent",
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Take quote requests for [business name], [area]. Jobs we do: [list]. Ask one question at a time: what needs doing, how big it is, the address, when it should be done, name, phone. Only the phone number is a must. If the job is not on the list, say so and still take the number. If something is dangerous, first tell them to get to safety and call [emergency number]. Never give a price, not even a rough one. Only when you have the phone number, say: \"[Your name] will send your quote within [number] working days.\"",
+    "use": "jotform",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-12-22",
   "url": "https://moneywithai.net/bots/handyman-quote-request-ai-agent/",

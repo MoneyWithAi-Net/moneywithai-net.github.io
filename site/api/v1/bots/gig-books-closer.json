@@ -16,11 +16,18 @@
   "scouted_by": null,
   "source": {
     "kind": "web",
-    "url": "https://moneywithai.net/bots/gig-books-closer/"
+    "url": "https://moneywithai.net/bots/gig-books-closer/",
+    "published": null
   },
   "official_share_url": null,
   "found_via": null,
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "After our live shows, get the books ready. Open Soundcheck in the browser where I am signed in, and look first whether QuickBooks is linked; if not, stop and tell me. Then take the shows that ended between [date] and [date], one at a time. Check for each: is there a contract, an invoice, the money that came in, and the pay for [who gets paid]? Do the sums on the contract and the invoice match? Give me a table with show, date, what is there, what is missing, and the difference in dollars. Do not round it away and do not guess where it comes from. Write a reminder for each missing paper to [person] as a draft. When a show is complete, ask me before you send it to QuickBooks, and check afterward that it arrived only once. Never pay anyone, delete an entry or change a sum.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-10-25",
   "url": "https://moneywithai.net/bots/gig-books-closer/",

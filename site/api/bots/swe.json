@@ -1,5 +1,5 @@
 {
-  "license_note": "Listings are public facts (name, creator, tools, category, source link) with credit to each creator. Summaries are written by Money With AI. Creator prompts are not included unless the creator opted in. Quote freely with a link back to the listing and the original source. Site code: MIT License; the full notice is at https://moneywithai.net/LICENSE.txt.",
+  "license_note": "Listings are public facts (name, creator, tools, category, source link) with credit to each creator. Summaries are written by Money With AI. Creator prompts are not included unless the creator opted in; a starter_prompt is written and tested by Money With AI, not by the creator. Quote freely with a link back to the listing and the original source. Site code: MIT License; the full notice is at https://moneywithai.net/LICENSE.txt.",
   "bot": {
     "slug": "swe",
     "name": "SWE",
@@ -17,11 +17,18 @@
     "scouted_by": null,
     "source": {
       "kind": "web",
-      "url": "https://x.ai/bot/sd4474cf03cd8552905ff"
+      "url": "https://x.ai/bot/sd4474cf03cd8552905ff",
+      "published": null
     },
     "official_share_url": "https://x.ai/bot/sd4474cf03cd8552905ff",
     "found_via": "https://x.ai/bot/sd4474cf03cd8552905ff",
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Sort the open issues of [repository] for me. For each one, say: bug, wish or question; who it hurts; how sure you are; and the file where you would start. Put issues that lose data or block a payment on top. Put two issues about the same fault together. Then pick one small bug and describe your fix in at most five lines, with the test that would prove it. Quote the issue for each claim, and write \"cannot tell\" where it says too little. Write no code until I say yes, and never push to [main branch].",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-12-03",
     "url": "https://moneywithai.net/bots/swe/",

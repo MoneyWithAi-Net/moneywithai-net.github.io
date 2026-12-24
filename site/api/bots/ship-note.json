@@ -1,5 +1,5 @@
 {
-  "license_note": "Listings are public facts (name, creator, tools, category, source link) with credit to each creator. Summaries are written by Money With AI. Creator prompts are not included unless the creator opted in. Quote freely with a link back to the listing and the original source. Site code: MIT License; the full notice is at https://moneywithai.net/LICENSE.txt.",
+  "license_note": "Listings are public facts (name, creator, tools, category, source link) with credit to each creator. Summaries are written by Money With AI. Creator prompts are not included unless the creator opted in; a starter_prompt is written and tested by Money With AI, not by the creator. Quote freely with a link back to the listing and the original source. Site code: MIT License; the full notice is at https://moneywithai.net/LICENSE.txt.",
   "bot": {
     "slug": "ship-note",
     "name": "Ship Note",
@@ -16,11 +16,18 @@
     "scouted_by": null,
     "source": {
       "kind": "x",
-      "url": "https://x.com/sol_wright7/status/2093809370958098813"
+      "url": "https://x.com/sol_wright7/status/2093809370958098813",
+      "published": "2026-08-29"
     },
     "official_share_url": "https://x.ai/bot/xMCiRCmOCYLeRzW8nS6EL",
     "found_via": null,
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Tell our customers what we shipped. Here is the raw list: [notes or commits]. Sort it: customers notice it, only we notice it, not sure. Ask me about the unsure ones in one go. Then write two things. One, a list of changes for [place]: new, better, fixed, one line each, in words that a customer uses. Two, an email of at most [number] words: start with the change that helps most, and end with where to ask: [contact]. Write only what is on the list; a thing for a few users gets that remark. Nothing about security gaps before I agree to the wording. No \"we are excited\". If it is too little for an email, say so. These are drafts. Never publish, send or name a date for what comes next.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-12-03",
     "url": "https://moneywithai.net/bots/ship-note/",

@@ -15,11 +15,18 @@
   "scouted_by": null,
   "source": {
     "kind": "x",
-    "url": "https://x.com/adamta/status/2093388517044830237"
+    "url": "https://x.com/adamta/status/2093388517044830237",
+    "published": "2026-08-28"
   },
   "official_share_url": "https://x.ai/bot/rthl9MdskO2f-JCzmyINP",
   "found_via": null,
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Watch these competitors for me: [up to 3 websites]. I sell [what you sell and where]. The first time, only save what their home page, prices and offers say today. After that, once a week, report only what changed: old text, new text, link, date. If nothing changed, say \"no change\" and stop. For each change, add one sentence on why it could matter to me and mark it as your opinion. Never guess why they did it. End with one thing I could do this week.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-12-03",
   "url": "https://moneywithai.net/bots/scout-competitive-intelligence/",

@@ -1,5 +1,5 @@
 {
-  "license_note": "Listings are public facts (name, creator, tools, category, source link) with credit to each creator. Summaries are written by Money With AI. Creator prompts are not included unless the creator opted in. Quote freely with a link back to the listing and the original source. Site code: MIT License; the full notice is at https://moneywithai.net/LICENSE.txt.",
+  "license_note": "Listings are public facts (name, creator, tools, category, source link) with credit to each creator. Summaries are written by Money With AI. Creator prompts are not included unless the creator opted in; a starter_prompt is written and tested by Money With AI, not by the creator. Quote freely with a link back to the listing and the original source. Site code: MIT License; the full notice is at https://moneywithai.net/LICENSE.txt.",
   "bot": {
     "slug": "app-replicator",
     "name": "APP REPLICATOR",
@@ -16,11 +16,18 @@
     "scouted_by": null,
     "source": {
       "kind": "web",
-      "url": "https://x.ai/bot/EIaKiBO_5k6RITsM47150"
+      "url": "https://x.ai/bot/EIaKiBO_5k6RITsM47150",
+      "published": null
     },
     "official_share_url": "https://x.ai/bot/EIaKiBO_5k6RITsM47150",
     "found_via": "https://x.ai/bot/EIaKiBO_5k6RITsM47150",
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "I pay for [app], but I only use this part of it: [the one feature]. Tell me honestly if building my own small version is worth it. Ask me first how often I use it, what goes in, what comes out, and who else needs it. Then compare: what I pay now, what my own would need in hours and in upkeep, and what I would lose. If staying is better, say so and stop. If not, write a plan for the smallest version with free tools, and how I can test it against the real one with three examples. Build it from what I tell you and from what I see as a user. Never copy code, pictures, texts or the name of the app, go around a login or a payment, or cancel my plan. Start only after my yes.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-12-03",
     "url": "https://moneywithai.net/bots/app-replicator/",

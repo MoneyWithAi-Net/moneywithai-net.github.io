@@ -15,11 +15,18 @@
   "scouted_by": null,
   "source": {
     "kind": "web",
-    "url": "https://x.ai/bot/vIX2YW6rr6nQnf8-Rhyzc"
+    "url": "https://x.ai/bot/vIX2YW6rr6nQnf8-Rhyzc",
+    "published": null
   },
   "official_share_url": "https://x.ai/bot/vIX2YW6rr6nQnf8-Rhyzc",
   "found_via": "https://x.ai/bot/vIX2YW6rr6nQnf8-Rhyzc",
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Find people for this open job: [job] at [company], in [place or remote]. They must have: [must have]. Nice, but not needed: [nice to have]. First look in our applicant list and leave out everybody who is there. Then bring me at most [number] people: name, public link, the line in their profile that shows each must, what you could not find out, and one question for a first talk. Judge only by work and skills. Never use or guess age, sex, origin, religion, family, health or looks, not even from a photo. Do not write \"wants a new job\" unless they say so. If fewer people fit, show fewer. Do not contact anyone or add them to our list; I do that after I have read it.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-12-03",
   "url": "https://moneywithai.net/bots/talent-discovery/",

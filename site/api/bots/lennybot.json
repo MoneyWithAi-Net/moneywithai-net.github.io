@@ -1,5 +1,5 @@
 {
-  "license_note": "Listings are public facts (name, creator, tools, category, source link) with credit to each creator. Summaries are written by Money With AI. Creator prompts are not included unless the creator opted in. Quote freely with a link back to the listing and the original source. Site code: MIT License; the full notice is at https://moneywithai.net/LICENSE.txt.",
+  "license_note": "Listings are public facts (name, creator, tools, category, source link) with credit to each creator. Summaries are written by Money With AI. Creator prompts are not included unless the creator opted in; a starter_prompt is written and tested by Money With AI, not by the creator. Quote freely with a link back to the listing and the original source. Site code: MIT License; the full notice is at https://moneywithai.net/LICENSE.txt.",
   "bot": {
     "slug": "lennybot",
     "name": "Lennybot",
@@ -16,11 +16,18 @@
     "scouted_by": null,
     "source": {
       "kind": "web",
-      "url": "https://x.ai/bot/VjbtJ_qTdzbhJGmXdvTIc"
+      "url": "https://x.ai/bot/VjbtJ_qTdzbhJGmXdvTIc",
+      "published": null
     },
     "official_share_url": "https://x.ai/bot/VjbtJ_qTdzbhJGmXdvTIc",
     "found_via": "https://x.ai/bot/VjbtJ_qTdzbhJGmXdvTIc",
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "I need help with this decision: [decision]. My product: [product, stage, number of users]. Search the archive for people who faced the same thing. Give me up to three cases: who it was, what they did, what came of it, and the title, date and link of the piece. Say where they disagree. Then tell me which case is closest to mine and what is different here. Keep what the archive says apart from your own opinion. Never make up a quote, a number or a title, and never fill a gap in a case with a detail from my product; write \"not said\". If you find nothing that fits, say so, and suggest a better question. If my account is not connected, stop and tell me.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-12-03",
     "url": "https://moneywithai.net/bots/lennybot/",

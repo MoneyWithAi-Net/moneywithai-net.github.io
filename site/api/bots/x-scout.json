@@ -1,5 +1,5 @@
 {
-  "license_note": "Listings are public facts (name, creator, tools, category, source link) with credit to each creator. Summaries are written by Money With AI. Creator prompts are not included unless the creator opted in. Quote freely with a link back to the listing and the original source. Site code: MIT License; the full notice is at https://moneywithai.net/LICENSE.txt.",
+  "license_note": "Listings are public facts (name, creator, tools, category, source link) with credit to each creator. Summaries are written by Money With AI. Creator prompts are not included unless the creator opted in; a starter_prompt is written and tested by Money With AI, not by the creator. Quote freely with a link back to the listing and the original source. Site code: MIT License; the full notice is at https://moneywithai.net/LICENSE.txt.",
   "bot": {
     "slug": "x-scout",
     "name": "X Scout",
@@ -17,11 +17,18 @@
     "scouted_by": null,
     "source": {
       "kind": "web",
-      "url": "https://x.ai/bot/8oUlDrGOJstb0BJN7gBUw"
+      "url": "https://x.ai/bot/8oUlDrGOJstb0BJN7gBUw",
+      "published": null
     },
     "official_share_url": "https://x.ai/bot/8oUlDrGOJstb0BJN7gBUw",
     "found_via": "https://x.ai/bot/8oUlDrGOJstb0BJN7gBUw",
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Find out what people on X say about [topic] in the last [number] days. Start with these accounts: [3 to 5 handles]. First tell me how many paid lookups you expect to need, and wait for my yes; my limit is [amount]. Then show up to five opinions, each with the posts that hold it and their links, where people disagree, and up to five accounts worth reading, with the reason. Say how many posts you read, and do not call a handful of posts a trend. Keep what a post says apart from what you think it means. Leave out private details about people. Only read: never post, like, follow or message.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-12-03",
     "url": "https://moneywithai.net/bots/x-scout/",

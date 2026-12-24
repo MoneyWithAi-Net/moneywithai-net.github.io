@@ -16,11 +16,18 @@
   "scouted_by": null,
   "source": {
     "kind": "web",
-    "url": "https://x.ai/bot/-qkf41F4R1MtZRetyUrxW"
+    "url": "https://x.ai/bot/-qkf41F4R1MtZRetyUrxW",
+    "published": null
   },
   "official_share_url": "https://x.ai/bot/-qkf41F4R1MtZRetyUrxW",
   "found_via": "https://x.ai/bot/-qkf41F4R1MtZRetyUrxW",
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Do a read-only check of what belongs to me: sites [domains], code [repositories]. Look at the GitHub alerts, the certificates, the web headers and the email records. Give me at most [number] points, the most dangerous on top. For each: where it is, what a stranger could do with it in plain words, how sure you are, and one fix. If you find a password or a key, never show it; say where it is and tell me to replace it. Look at nothing that is not on my list, and never try to break in. Write \"not checked\" for what you could not open. Change nothing until I say yes to that fix.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-12-03",
   "url": "https://moneywithai.net/bots/security/",

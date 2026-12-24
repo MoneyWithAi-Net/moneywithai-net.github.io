@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T09:03:19.000Z",
+  "generated_at": "2026-12-24T13:57:02.000Z",
   "api_version": "v1",
   "schema_revision": 2,
   "status_url": "https://moneywithai.net/api/v1/status.json",
@@ -5043,7 +5043,9 @@
           "role": "Drops to-dos and a follow-up after the call.",
           "creator": "itspriyaptl",
           "tools": [
-            "Grok"
+            "Grok",
+            "Email",
+            "Calendar"
           ],
           "url": "https://moneywithai.net/bots/post-call-assistant/",
           "official_share_url": "https://x.ai/bot/xF12c5y4LVe7nf7IFguWI"
@@ -5070,6 +5072,7 @@
         "Notion",
         "Email",
         "Slack",
+        "Calendar",
         "n8n",
         "Gmail",
         "Google Drive",
@@ -5126,7 +5129,9 @@
             "name": "Post Call Assistant",
             "does": "Drafts the follow-up",
             "tools": [
-              "Grok"
+              "Grok",
+              "Email",
+              "Calendar"
             ]
           },
           {
@@ -5967,7 +5972,9 @@
           "role": "Drafts follow-ups after each visit.",
           "creator": "itspriyaptl",
           "tools": [
-            "Grok"
+            "Grok",
+            "Email",
+            "Calendar"
           ],
           "url": "https://moneywithai.net/bots/post-call-assistant/",
           "official_share_url": "https://x.ai/bot/xF12c5y4LVe7nf7IFguWI"
@@ -5987,6 +5994,8 @@
       ],
       "tools": [
         "Grok",
+        "Email",
+        "Calendar",
         "Gmail",
         "Google Calendar"
       ],
@@ -6027,7 +6036,9 @@
             "name": "Post Call Assistant",
             "does": "Drafts follow-ups",
             "tools": [
-              "Grok"
+              "Grok",
+              "Email",
+              "Calendar"
             ]
           },
           {
@@ -6147,7 +6158,8 @@
           "role": "Drafts a win-back email for the rest.",
           "creator": "liam_fallen",
           "tools": [
-            "Grok"
+            "Grok",
+            "Email"
           ],
           "url": "https://moneywithai.net/bots/churn-win-back-loop/",
           "official_share_url": null
@@ -6160,7 +6172,8 @@
         "n8n",
         "Gmail",
         "Google Calendar",
-        "Grok"
+        "Grok",
+        "Email"
       ],
       "diagram": {
         "engine": "Grok Bot",
@@ -6212,7 +6225,8 @@
             "name": "Churn Win-Back Loop",
             "does": "Drafts win-back emails",
             "tools": [
-              "Grok"
+              "Grok",
+              "Email"
             ]
           },
           {
@@ -6835,7 +6849,9 @@
           "role": "Drafts the follow-up after the call.",
           "creator": "itspriyaptl",
           "tools": [
-            "Grok"
+            "Grok",
+            "Email",
+            "Calendar"
           ],
           "url": "https://moneywithai.net/bots/post-call-assistant/",
           "official_share_url": "https://x.ai/bot/xF12c5y4LVe7nf7IFguWI"
@@ -6849,7 +6865,9 @@
         "Stripe",
         "Gmail",
         "Google Calendar",
-        "Grok"
+        "Grok",
+        "Email",
+        "Calendar"
       ],
       "diagram": {
         "engine": "Grok Bot",
@@ -6901,7 +6919,9 @@
             "name": "Post Call Assistant",
             "does": "Drafts follow-up",
             "tools": [
-              "Grok"
+              "Grok",
+              "Email",
+              "Calendar"
             ]
           },
           {
@@ -8152,7 +8172,8 @@
           "role": "Splits articles into X threads.",
           "creator": "Shachi_Pratibha",
           "tools": [
-            "Grok"
+            "Grok",
+            "X"
           ],
           "url": "https://moneywithai.net/bots/blog-to-x-posts/",
           "official_share_url": "https://x.ai/bot/zgQuwpX78Yn09ddfIJkzU"
@@ -8226,7 +8247,8 @@
             "name": "Blog to X Posts",
             "does": "Makes X threads",
             "tools": [
-              "Grok"
+              "Grok",
+              "X"
             ]
           },
           {
@@ -8324,7 +8346,8 @@
           "role": "Runs the optimization program.",
           "creator": "mathiasnoyez",
           "tools": [
-            "Grok"
+            "Grok",
+            "DataForSEO"
           ],
           "url": "https://moneywithai.net/bots/aio-specialist-aeo-geo/",
           "official_share_url": "https://x.ai/bot/wOvqAFpr3o8VB3g4Tmpxr"
@@ -8358,7 +8381,8 @@
         "Gemini",
         "Google Search Console",
         "Google Analytics",
-        "Grok"
+        "Grok",
+        "DataForSEO"
       ],
       "diagram": {
         "engine": "Grok Bot",
@@ -8400,7 +8424,8 @@
             "name": "AIO Specialist (AEO/GEO)",
             "does": "Runs the program",
             "tools": [
-              "Grok"
+              "Grok",
+              "DataForSEO"
             ]
           },
           {
@@ -9822,7 +9847,9 @@
           "role": "Makes clips and captioned GIFs.",
           "creator": "thesoragirls",
           "tools": [
-            "Grok"
+            "Grok",
+            "X",
+            "Giphy"
           ],
           "url": "https://moneywithai.net/bots/clipper/",
           "official_share_url": "https://x.ai/bot/ozEfaAFJMDGoB-ysym8_V"
@@ -9868,6 +9895,7 @@
         "YouTube",
         "X",
         "TikTok",
+        "Giphy",
         "CapCut",
         "Gmail"
       ],
@@ -9902,7 +9930,9 @@
             "name": "Clipper",
             "does": "Makes clips",
             "tools": [
-              "Grok"
+              "Grok",
+              "X",
+              "Giphy"
             ]
           },
           {
@@ -10226,7 +10256,8 @@
           "role": "Splits posts into threads.",
           "creator": "Shachi_Pratibha",
           "tools": [
-            "Grok"
+            "Grok",
+            "X"
           ],
           "url": "https://moneywithai.net/bots/blog-to-x-posts/",
           "official_share_url": "https://x.ai/bot/zgQuwpX78Yn09ddfIJkzU"
@@ -10306,7 +10337,8 @@
             "name": "Blog to X Posts",
             "does": "Makes threads",
             "tools": [
-              "Grok"
+              "Grok",
+              "X"
             ]
           },
           {
@@ -11644,7 +11676,8 @@
           "role": "Drafts win-back emails.",
           "creator": "liam_fallen",
           "tools": [
-            "Grok"
+            "Grok",
+            "Email"
           ],
           "url": "https://moneywithai.net/bots/churn-win-back-loop/",
           "official_share_url": null
@@ -11674,6 +11707,7 @@
       ],
       "tools": [
         "Grok",
+        "Email",
         "Mailchimp"
       ],
       "diagram": {
@@ -11704,7 +11738,8 @@
             "name": "Churn Win-Back Loop",
             "does": "Drafts win-backs",
             "tools": [
-              "Grok"
+              "Grok",
+              "Email"
             ]
           },
           {
@@ -13431,7 +13466,8 @@
           "role": "Drafts win-back emails.",
           "creator": "liam_fallen",
           "tools": [
-            "Grok"
+            "Grok",
+            "Email"
           ],
           "url": "https://moneywithai.net/bots/churn-win-back-loop/",
           "official_share_url": null
@@ -13463,6 +13499,7 @@
         "n8n",
         "OpenAI",
         "Grok",
+        "Email",
         "Shopify",
         "Mailchimp"
       ],
@@ -13495,7 +13532,8 @@
             "name": "Churn Win-Back Loop",
             "does": "Drafts win-backs",
             "tools": [
-              "Grok"
+              "Grok",
+              "Email"
             ]
           },
           {
@@ -14503,7 +14541,9 @@
           "role": "Drops to-dos and a follow-up draft.",
           "creator": "itspriyaptl",
           "tools": [
-            "Grok"
+            "Grok",
+            "Email",
+            "Calendar"
           ],
           "url": "https://moneywithai.net/bots/post-call-assistant/",
           "official_share_url": "https://x.ai/bot/xF12c5y4LVe7nf7IFguWI"
@@ -14563,6 +14603,8 @@
       ],
       "tools": [
         "Grok",
+        "Email",
+        "Calendar",
         "n8n",
         "Gmail",
         "Google Drive",
@@ -14590,7 +14632,9 @@
             "name": "Post Call Assistant",
             "does": "Drafts follow-up",
             "tools": [
-              "Grok"
+              "Grok",
+              "Email",
+              "Calendar"
             ]
           },
           {
@@ -15996,7 +16040,9 @@
           "role": "Drafts follow-ups.",
           "creator": "itspriyaptl",
           "tools": [
-            "Grok"
+            "Grok",
+            "Email",
+            "Calendar"
           ],
           "url": "https://moneywithai.net/bots/post-call-assistant/",
           "official_share_url": "https://x.ai/bot/xF12c5y4LVe7nf7IFguWI"
@@ -16035,6 +16081,7 @@
         "Google Calendar",
         "Google Docs",
         "Email",
+        "Calendar",
         "Slack",
         "LinkedIn",
         "X",
@@ -16078,7 +16125,9 @@
             "name": "Post Call Assistant",
             "does": "Drafts follow-ups",
             "tools": [
-              "Grok"
+              "Grok",
+              "Email",
+              "Calendar"
             ]
           },
           {
@@ -17445,7 +17494,9 @@
           "role": "Tracks due dates and drafts forms.",
           "creator": "KatheTrivinoG",
           "tools": [
-            "Grok"
+            "Grok",
+            "Google Drive",
+            "Email"
           ],
           "url": "https://moneywithai.net/bots/asistente-contable-colombia/",
           "official_share_url": "https://x.ai/bot/roAIOBqaMNIijMjrAaI7C"
@@ -17487,6 +17538,7 @@
       "tools": [
         "Grok",
         "Google Drive",
+        "Email",
         "Gmail"
       ],
       "diagram": {
@@ -17508,7 +17560,9 @@
             "name": "Asistente Contable - Colombia",
             "does": "Tracks due dates",
             "tools": [
-              "Grok"
+              "Grok",
+              "Google Drive",
+              "Email"
             ]
           },
           {
@@ -18850,7 +18904,8 @@
           "role": "Runs win-back emails.",
           "creator": "liam_fallen",
           "tools": [
-            "Grok"
+            "Grok",
+            "Email"
           ],
           "url": "https://moneywithai.net/bots/churn-win-back-loop/",
           "official_share_url": null
@@ -18870,6 +18925,7 @@
       "tools": [
         "Grok",
         "Gmail",
+        "Email",
         "Mailchimp"
       ],
       "diagram": {
@@ -18909,7 +18965,8 @@
             "name": "Churn Win-Back Loop",
             "does": "Runs win-backs",
             "tools": [
-              "Grok"
+              "Grok",
+              "Email"
             ]
           },
           {
@@ -19901,7 +19958,8 @@
           "role": "Turns photos into issues and RFIs.",
           "creator": "HenryBeagle808",
           "tools": [
-            "Grok"
+            "Grok",
+            "Email"
           ],
           "url": "https://moneywithai.net/bots/construction-manager-bot/",
           "official_share_url": "https://x.ai/bot/QrJpjStFV2WBIaI8wirO6"
@@ -19974,7 +20032,8 @@
             "name": "Construction Manager Bot",
             "does": "Logs issues",
             "tools": [
-              "Grok"
+              "Grok",
+              "Email"
             ]
           },
           {
@@ -31625,14 +31684,18 @@
           "role": "Cuts the finished video into short clips and captioned GIFs for posts.",
           "creator": "thesoragirls",
           "tools": [
-            "Grok"
+            "Grok",
+            "X",
+            "Giphy"
           ],
           "url": "https://moneywithai.net/bots/clipper/",
           "official_share_url": "https://x.ai/bot/ozEfaAFJMDGoB-ysym8_V"
         }
       ],
       "tools": [
-        "Grok"
+        "Grok",
+        "X",
+        "Giphy"
       ],
       "diagram": {
         "engine": "Grok Bot",
@@ -31667,7 +31730,9 @@
             "name": "Clipper",
             "does": "Cuts clips for posts",
             "tools": [
-              "Grok"
+              "Grok",
+              "X",
+              "Giphy"
             ]
           },
           {
@@ -32588,7 +32653,9 @@
           "role": "Cuts short clips for each channel from the finished video.",
           "creator": "thesoragirls",
           "tools": [
-            "Grok"
+            "Grok",
+            "X",
+            "Giphy"
           ],
           "url": "https://moneywithai.net/bots/clipper/",
           "official_share_url": "https://x.ai/bot/ozEfaAFJMDGoB-ysym8_V"
@@ -32606,7 +32673,9 @@
         }
       ],
       "tools": [
-        "Grok"
+        "Grok",
+        "X",
+        "Giphy"
       ],
       "diagram": {
         "engine": "Grok Bot",
@@ -32632,7 +32701,9 @@
             "name": "Clipper",
             "does": "Cuts clips for each channel",
             "tools": [
-              "Grok"
+              "Grok",
+              "X",
+              "Giphy"
             ]
           },
           {
@@ -32981,14 +33052,18 @@
           "role": "Turns each client call into to-dos and a follow-up draft.",
           "creator": "itspriyaptl",
           "tools": [
-            "Grok"
+            "Grok",
+            "Email",
+            "Calendar"
           ],
           "url": "https://moneywithai.net/bots/post-call-assistant/",
           "official_share_url": "https://x.ai/bot/xF12c5y4LVe7nf7IFguWI"
         }
       ],
       "tools": [
-        "Grok"
+        "Grok",
+        "Email",
+        "Calendar"
       ],
       "diagram": {
         "engine": "Grok Bot",
@@ -33025,7 +33100,9 @@
             "name": "Post Call Assistant",
             "does": "Lists next steps and drafts a follow-up",
             "tools": [
-              "Grok"
+              "Grok",
+              "Email",
+              "Calendar"
             ]
           }
         ],
@@ -34434,7 +34511,8 @@
           "role": "Covers calls and chat when you are closed or with a client, and flags rush jobs.",
           "creator": "John Shetler",
           "tools": [
-            "Grok"
+            "Grok",
+            "Email"
           ],
           "url": "https://moneywithai.net/bots/after-hours-front-desk/",
           "official_share_url": "https://x.ai/bot/vPREznXsecJi_51MeJNRQ"
@@ -34455,6 +34533,7 @@
       ],
       "tools": [
         "Grok",
+        "Email",
         "n8n",
         "Google Sheets",
         "OpenAI"
@@ -34487,7 +34566,8 @@
             "name": "After-Hours Front Desk",
             "does": "Covers calls and chat when you are busy",
             "tools": [
-              "Grok"
+              "Grok",
+              "Email"
             ]
           },
           {
@@ -37582,14 +37662,16 @@
           "role": "Takes the after-hours contact and records the request.",
           "creator": "John Shetler",
           "tools": [
-            "Grok"
+            "Grok",
+            "Email"
           ],
           "url": "https://moneywithai.net/bots/after-hours-front-desk/",
           "official_share_url": "https://x.ai/bot/vPREznXsecJi_51MeJNRQ"
         }
       ],
       "tools": [
-        "Grok"
+        "Grok",
+        "Email"
       ],
       "diagram": {
         "engine": "Grok Bot",
@@ -37615,7 +37697,8 @@
             "name": "After-Hours Front Desk",
             "does": "Takes the after-hours call and logs the request",
             "tools": [
-              "Grok"
+              "Grok",
+              "Email"
             ]
           },
           {
@@ -38772,7 +38855,8 @@
           "role": "Alerts when a lab ships a model or changes pricing.",
           "creator": "Chaosai0",
           "tools": [
-            "Grok"
+            "Grok",
+            "X"
           ],
           "url": "https://moneywithai.net/bots/ai-official-account-radar/",
           "official_share_url": "https://x.ai/bot/zXPuJgqq5fxIsqCmPHAsF"
@@ -38790,7 +38874,8 @@
         }
       ],
       "tools": [
-        "Grok"
+        "Grok",
+        "X"
       ],
       "diagram": {
         "engine": "Grok Bot",
@@ -38807,7 +38892,8 @@
             "name": "AI Official Account Radar",
             "does": "Collects and checks the news",
             "tools": [
-              "Grok"
+              "Grok",
+              "X"
             ]
           },
           {

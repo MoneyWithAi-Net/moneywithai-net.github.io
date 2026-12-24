@@ -1,5 +1,5 @@
 {
-  "license_note": "Listings are public facts (name, creator, tools, category, source link) with credit to each creator. Summaries are written by Money With AI. Creator prompts are not included unless the creator opted in. Quote freely with a link back to the listing and the original source. Site code: MIT License; the full notice is at https://moneywithai.net/LICENSE.txt.",
+  "license_note": "Listings are public facts (name, creator, tools, category, source link) with credit to each creator. Summaries are written by Money With AI. Creator prompts are not included unless the creator opted in; a starter_prompt is written and tested by Money With AI, not by the creator. Quote freely with a link back to the listing and the original source. Site code: MIT License; the full notice is at https://moneywithai.net/LICENSE.txt.",
   "bot": {
     "slug": "ledger-michael",
     "name": "Ledger",
@@ -17,11 +17,18 @@
     "scouted_by": null,
     "source": {
       "kind": "web",
-      "url": "https://x.ai/bot/XWuhGoPY9Ak9b-1QqQ_q0"
+      "url": "https://x.ai/bot/XWuhGoPY9Ak9b-1QqQ_q0",
+      "published": null
     },
     "official_share_url": "https://x.ai/bot/XWuhGoPY9Ak9b-1QqQ_q0",
     "found_via": "https://x.ai/bot/XWuhGoPY9Ak9b-1QqQ_q0",
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Search my mail of the last [months] months for everything that costs me money again and again or has a date: subscriptions, bills, contracts that renew themselves, papers I must hand in. Make a table: who, how much, how often, next date, last day to cancel, and the mail where you saw it. If a mail does not show the amount or the date, write \"not in the mail\". Put what is due within [days] days on top. Then mark three things that I seem not to use, and tell me what makes you think so. For these, write the mail that ends the contract; for a bill that looks wrong, write a question to the sender. Say in these mails only what my mail shows. A bill with a new bank account gets a warning and no answer. Never pay, cancel, send or click a payment link; I decide on each one.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-12-03",
     "url": "https://moneywithai.net/bots/ledger-michael/",

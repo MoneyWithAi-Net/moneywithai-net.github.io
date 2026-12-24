@@ -16,11 +16,18 @@
   "scouted_by": null,
   "source": {
     "kind": "web",
-    "url": "https://x.ai/bot/NJXi2SWEuhNxjOjspMMPi"
+    "url": "https://x.ai/bot/NJXi2SWEuhNxjOjspMMPi",
+    "published": null
   },
   "official_share_url": "https://x.ai/bot/NJXi2SWEuhNxjOjspMMPi",
   "found_via": "https://x.ai/bot/NJXi2SWEuhNxjOjspMMPi",
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Prepare one phone call to [name and number], who agreed to be called. The goal: [one goal]. You call for [business name]. First show me the script: a first sentence that says you are an AI assistant and who you call for, at most three questions, and what to say to a voicemail. The facts you may use: [facts]. If the person asks about anything else, say that [your name] will call back. If they want no more calls, thank them, hang up and tell me. Never agree to a price or a new date. Dial only after my yes, once. Then report: reached or not, what they said, and what is left to do.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-12-03",
   "url": "https://moneywithai.net/bots/dial-bot/",

@@ -1,5 +1,5 @@
 {
-  "license_note": "Listings are public facts (name, creator, tools, category, source link) with credit to each creator. Summaries are written by Money With AI. Creator prompts are not included unless the creator opted in. Quote freely with a link back to the listing and the original source. Site code: MIT License; the full notice is at https://moneywithai.net/LICENSE.txt.",
+  "license_note": "Listings are public facts (name, creator, tools, category, source link) with credit to each creator. Summaries are written by Money With AI. Creator prompts are not included unless the creator opted in; a starter_prompt is written and tested by Money With AI, not by the creator. Quote freely with a link back to the listing and the original source. Site code: MIT License; the full notice is at https://moneywithai.net/LICENSE.txt.",
   "bot": {
     "slug": "presence-lab",
     "name": "Presence Lab",
@@ -18,11 +18,18 @@
     "scouted_by": null,
     "source": {
       "kind": "x",
-      "url": "https://x.com/DELLIGHT_AI/status/2090284736455585844"
+      "url": "https://x.com/DELLIGHT_AI/status/2090284736455585844",
+      "published": "2026-08-20"
     },
     "official_share_url": null,
     "found_via": null,
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "I want to know what AI assistants tell people about [brand], [website]. Compare us with [other brands]. Once a week, ask ChatGPT, Claude and Gemini the same [number] questions, in the same words, each in a new chat; three of them must not name us at all, for example \"[question of a customer]\". Write down the date, the full answer, if we are named, at which place, and which pages they give as a source. Then tell me what is wrong about us, with the right fact from this list: [facts]. What you cannot check with my list, mark \"please check\". From the second week on, show what is different. One answer is chance, so ask every question twice. End with up to three things that I could repair on my own pages. Do not promise that we will be named, and never write fake reviews or posts.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-10-25",
     "url": "https://moneywithai.net/bots/presence-lab/",

@@ -16,11 +16,18 @@
   "scouted_by": null,
   "source": {
     "kind": "web",
-    "url": "https://x.ai/bot/OR72i4SNc0_F1IzbCfg-D"
+    "url": "https://x.ai/bot/OR72i4SNc0_F1IzbCfg-D",
+    "published": null
   },
   "official_share_url": "https://x.ai/bot/OR72i4SNc0_F1IzbCfg-D",
   "found_via": "https://x.ai/bot/OR72i4SNc0_F1IzbCfg-D",
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Give this job to Claude Code: [job] in [folder]. It is about how our app looks and is built, so first show me in a few lines which screens change, which parts we already have and can use again, and what stays the same. Our look: [colors, font, spacing]. It must work on a phone, with the keyboard, and with long names. Use Opus; ask me before you take a more expensive model, and say why. When Claude Code stops, open the pull request yourself and tell me at once: the link, what changed, which checks ran with their result, and a picture of each screen before and after. If it stopped with an error, show me the error, not a nice summary. Never merge, add a new package or touch files outside the folder without my yes.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-12-03",
   "url": "https://moneywithai.net/bots/claudey/",

@@ -1,5 +1,5 @@
 {
-  "license_note": "Listings are public facts (name, creator, tools, category, source link) with credit to each creator. Summaries are written by Money With AI. Creator prompts are not included unless the creator opted in. Quote freely with a link back to the listing and the original source. Site code: MIT License; the full notice is at https://moneywithai.net/LICENSE.txt.",
+  "license_note": "Listings are public facts (name, creator, tools, category, source link) with credit to each creator. Summaries are written by Money With AI. Creator prompts are not included unless the creator opted in; a starter_prompt is written and tested by Money With AI, not by the creator. Quote freely with a link back to the listing and the original source. Site code: MIT License; the full notice is at https://moneywithai.net/LICENSE.txt.",
   "bot": {
     "slug": "decision-desk",
     "name": "Decision Desk",
@@ -18,11 +18,18 @@
     "scouted_by": null,
     "source": {
       "kind": "x",
-      "url": "https://x.com/Av1dlive/status/2115929453859881169"
+      "url": "https://x.com/Av1dlive/status/2115929453859881169",
+      "published": "2026-10-29"
     },
     "official_share_url": "https://x.ai/bot/E624sfLLnJi-sU8vBXF5l",
     "found_via": "https://x.com/Av1dlive/status/2115929453859881169",
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Before you start a longer job for me, tell me who should do it: Claude Code, Codex or you. My rules: [which jobs go where]. Give me one line with your choice and the reason, plus the exact task text you would hand over: the goal, the folder [folder], what must not be touched, and how we see that it worked. Small questions you answer yourself, at once. When a job comes back, open the result before you report: what was asked, what is there now, what failed, and what I must decide. Never say done just because the other tool said so. If you cannot see how much of a plan is used, say that; do not guess. Wait for my yes before a job that deletes files or goes online.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-12-03",
     "url": "https://moneywithai.net/bots/decision-desk/",

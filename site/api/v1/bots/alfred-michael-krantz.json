@@ -17,11 +17,18 @@
   "scouted_by": null,
   "source": {
     "kind": "web",
-    "url": "https://x.ai/bot/moKscJ7PToJw_PVQWvkf_"
+    "url": "https://x.ai/bot/moKscJ7PToJw_PVQWvkf_",
+    "published": null
   },
   "official_share_url": "https://x.ai/bot/moKscJ7PToJw_PVQWvkf_",
   "found_via": "https://x.ai/bot/moKscJ7PToJw_PVQWvkf_",
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Write my morning briefing at [time] from my mail, calendar and Drive. Start with the one thing I must not miss today. Then list the meetings with the file I need for each, mail that waits for my answer, and promises of mine that are due. People who come first: [names]. Keep it under 200 words, with a little dry British humor, but none in bad news. If two meetings clash, say which one I could move, and do not move it. Anything about [private topics] gets one neutral line with no dates, names or amounts. If you could not open something, say which. Never accept, send, share or delete without my yes.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-12-03",
   "url": "https://moneywithai.net/bots/alfred-michael-krantz/",

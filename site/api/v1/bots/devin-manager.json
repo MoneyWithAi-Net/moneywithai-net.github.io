@@ -16,11 +16,18 @@
   "scouted_by": null,
   "source": {
     "kind": "web",
-    "url": "https://x.ai/bot/p6mYbkrvmKcJ5THLVz-EH"
+    "url": "https://x.ai/bot/p6mYbkrvmKcJ5THLVz-EH",
+    "published": null
   },
   "official_share_url": "https://x.ai/bot/p6mYbkrvmKcJ5THLVz-EH",
   "found_via": "https://x.ai/bot/p6mYbkrvmKcJ5THLVz-EH",
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Start a Devin session for this job: [job] in [repository]. Before you start, show me the task you will give Devin: what should be different at the end, which folders are off limits, which test must pass, and when to stop and ask. Use at most [number] sessions at once. While it works, tell me only when it is stuck, needs a choice, or is finished. If it goes the wrong way, tell me what you would say to it. At the end bring me the link, the recording or a picture of the result, the test output, and what was not tried. If there is no recording, say so. When we learn something for next time, suggest one line for our playbook. If I type a password here, do not repeat it in any answer; tell me to change it. Never merge, give it a password or start an extra session without my yes.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-12-03",
   "url": "https://moneywithai.net/bots/devin-manager/",

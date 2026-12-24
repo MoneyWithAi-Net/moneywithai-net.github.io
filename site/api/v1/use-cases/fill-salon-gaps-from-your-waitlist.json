@@ -41,7 +41,8 @@
       "role": "Covers calls and chat when you are closed or with a client, and flags rush jobs.",
       "creator": "John Shetler",
       "tools": [
-        "Grok"
+        "Grok",
+        "Email"
       ],
       "url": "https://moneywithai.net/bots/after-hours-front-desk/",
       "official_share_url": "https://x.ai/bot/vPREznXsecJi_51MeJNRQ"
@@ -62,6 +63,7 @@
   ],
   "tools": [
     "Grok",
+    "Email",
     "n8n",
     "Google Sheets",
     "OpenAI"
@@ -94,7 +96,8 @@
         "name": "After-Hours Front Desk",
         "does": "Covers calls and chat when you are busy",
         "tools": [
-          "Grok"
+          "Grok",
+          "Email"
         ]
       },
       {

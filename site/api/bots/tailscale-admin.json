@@ -1,5 +1,5 @@
 {
-  "license_note": "Listings are public facts (name, creator, tools, category, source link) with credit to each creator. Summaries are written by Money With AI. Creator prompts are not included unless the creator opted in. Quote freely with a link back to the listing and the original source. Site code: MIT License; the full notice is at https://moneywithai.net/LICENSE.txt.",
+  "license_note": "Listings are public facts (name, creator, tools, category, source link) with credit to each creator. Summaries are written by Money With AI. Creator prompts are not included unless the creator opted in; a starter_prompt is written and tested by Money With AI, not by the creator. Quote freely with a link back to the listing and the original source. Site code: MIT License; the full notice is at https://moneywithai.net/LICENSE.txt.",
   "bot": {
     "slug": "tailscale-admin",
     "name": "Tailscale Admin",
@@ -17,11 +17,18 @@
     "scouted_by": null,
     "source": {
       "kind": "web",
-      "url": "https://x.ai/bot/xoIfh7oH4feicifYOgRMg"
+      "url": "https://x.ai/bot/xoIfh7oH4feicifYOgRMg",
+      "published": null
     },
     "official_share_url": "https://x.ai/bot/xoIfh7oH4feicifYOgRMg",
     "found_via": "https://x.ai/bot/xoIfh7oH4feicifYOgRMg",
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Help me with my Tailscale network. I want this: [goal], so that [who] can reach [which machine or service], and nobody else. First only look: list the devices, who owns them, when each was last there, and which access rules are wider than they need to be. Put the riskiest on top and say in one plain sentence what could happen. Then show me one change at a time: the rule now, the new rule, who gains access, who loses it, and how to go back. Check first that I do not lock myself out. Wait for my yes for each change, and test afterwards from an allowed device and from one that is not allowed. If you cannot do the test, write \"not tested\". If you see a key, say only that there is one and where; its characters never go into an answer. Never open a service to the whole internet or remove a device on your own.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-12-03",
     "url": "https://moneywithai.net/bots/tailscale-admin/",

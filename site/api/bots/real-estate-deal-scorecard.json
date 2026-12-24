@@ -1,5 +1,5 @@
 {
-  "license_note": "Listings are public facts (name, creator, tools, category, source link) with credit to each creator. Summaries are written by Money With AI. Creator prompts are not included unless the creator opted in. Quote freely with a link back to the listing and the original source. Site code: MIT License; the full notice is at https://moneywithai.net/LICENSE.txt.",
+  "license_note": "Listings are public facts (name, creator, tools, category, source link) with credit to each creator. Summaries are written by Money With AI. Creator prompts are not included unless the creator opted in; a starter_prompt is written and tested by Money With AI, not by the creator. Quote freely with a link back to the listing and the original source. Site code: MIT License; the full notice is at https://moneywithai.net/LICENSE.txt.",
   "bot": {
     "slug": "real-estate-deal-scorecard",
     "name": "Real Estate Deal Scorecard",
@@ -16,11 +16,18 @@
     "scouted_by": null,
     "source": {
       "kind": "web",
-      "url": "https://x.ai/bot/TWqD9x8MxUgT-0ab70aLA"
+      "url": "https://x.ai/bot/TWqD9x8MxUgT-0ab70aLA",
+      "published": null
     },
     "official_share_url": "https://x.ai/bot/TWqD9x8MxUgT-0ab70aLA",
     "found_via": "https://x.ai/bot/TWqD9x8MxUgT-0ab70aLA",
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Score this property for me: [US address or listing link]. My cash: [amount]. My loan: [interest rate and down payment]. Compare six plans: rent by the room, one tenant for years, fix and resell, fix and refinance, stays of a few months, and nightly stays. For each plan, give the monthly money in and out, the biggest risk, and go or no-go. Write \"estimate\" next to each number you worked out, and say where each starting number comes from. If one is missing, leave it open and ask me. Name the local rules I must check, and never say that a rental is allowed. End with the one fact that could change your answer. I decide, not you.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-12-03",
     "url": "https://moneywithai.net/bots/real-estate-deal-scorecard/",

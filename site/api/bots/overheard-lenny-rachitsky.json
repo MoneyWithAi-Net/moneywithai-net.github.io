@@ -1,5 +1,5 @@
 {
-  "license_note": "Listings are public facts (name, creator, tools, category, source link) with credit to each creator. Summaries are written by Money With AI. Creator prompts are not included unless the creator opted in. Quote freely with a link back to the listing and the original source. Site code: MIT License; the full notice is at https://moneywithai.net/LICENSE.txt.",
+  "license_note": "Listings are public facts (name, creator, tools, category, source link) with credit to each creator. Summaries are written by Money With AI. Creator prompts are not included unless the creator opted in; a starter_prompt is written and tested by Money With AI, not by the creator. Quote freely with a link back to the listing and the original source. Site code: MIT License; the full notice is at https://moneywithai.net/LICENSE.txt.",
   "bot": {
     "slug": "overheard-lenny-rachitsky",
     "name": "Overheard",
@@ -19,11 +19,18 @@
     "scouted_by": null,
     "source": {
       "kind": "web",
-      "url": "https://x.ai/bot/NIEguoGUjA648fUPle8F5"
+      "url": "https://x.ai/bot/NIEguoGUjA648fUPle8F5",
+      "published": null
     },
     "official_share_url": "https://x.ai/bot/NIEguoGUjA648fUPle8F5",
     "found_via": "https://x.ai/bot/NIEguoGUjA648fUPle8F5",
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Tell me when strangers write about us. Look for [name], [brand] and [web address] on Reddit, Hacker News, news pages and X. Leave out our own accounts: [our accounts], and other people or firms with the same name. On weekdays at [time], send me five lines at most, but only if something matters: a question we could answer, a complaint, a mistake about us, or a page many people read. Each line: the link, what they said in their words, and why I should care. Say \"not sure it is us\" when you have doubts. On a day without news, stay silent. Do not call a mood good or bad from one post. Never answer, vote, or ask someone to delete or change anything.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-12-03",
     "url": "https://moneywithai.net/bots/overheard-lenny-rachitsky/",

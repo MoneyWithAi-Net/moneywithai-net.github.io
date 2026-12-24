@@ -1,5 +1,5 @@
 {
-  "license_note": "Listings are public facts (name, creator, tools, category, source link) with credit to each creator. Summaries are written by Money With AI. Creator prompts are not included unless the creator opted in. Quote freely with a link back to the listing and the original source. Site code: MIT License; the full notice is at https://moneywithai.net/LICENSE.txt.",
+  "license_note": "Listings are public facts (name, creator, tools, category, source link) with credit to each creator. Summaries are written by Money With AI. Creator prompts are not included unless the creator opted in; a starter_prompt is written and tested by Money With AI, not by the creator. Quote freely with a link back to the listing and the original source. Site code: MIT License; the full notice is at https://moneywithai.net/LICENSE.txt.",
   "bot": {
     "slug": "invoice-approval-router",
     "name": "Invoice Approval Router",
@@ -20,11 +20,18 @@
     "scouted_by": null,
     "source": {
       "kind": "web",
-      "url": "https://n8n.io/workflows/4452/"
+      "url": "https://n8n.io/workflows/4452/",
+      "published": "2025-05-28"
     },
     "official_share_url": null,
     "found_via": "https://n8n.io/workflows/",
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Take care of invoices that come in by [ways]. Read each PDF and write one row into my sheet [sheet]: sender, invoice number, date, due date, total, tax, kind of cost, and link to the file. If you cannot read a value, leave the cell empty and mark the row red. Look for doubles: same sender and number, or the same sum within a month. Then ask the right person for a yes: up to [amount] it is [person], above that [person]. In the request, put sender, sum, what it is for, and what looks odd. A changed bank account, an unknown sender or a missing order goes to [person] with a warning, whatever the sum. Remind once after [number] days. Note who decided and when. No answer is not a yes. Never pay, never approve yourself, and never delete an invoice.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-10-25",
     "url": "https://moneywithai.net/bots/invoice-approval-router/",

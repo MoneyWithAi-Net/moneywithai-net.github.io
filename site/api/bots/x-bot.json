@@ -1,5 +1,5 @@
 {
-  "license_note": "Listings are public facts (name, creator, tools, category, source link) with credit to each creator. Summaries are written by Money With AI. Creator prompts are not included unless the creator opted in. Quote freely with a link back to the listing and the original source. Site code: MIT License; the full notice is at https://moneywithai.net/LICENSE.txt.",
+  "license_note": "Listings are public facts (name, creator, tools, category, source link) with credit to each creator. Summaries are written by Money With AI. Creator prompts are not included unless the creator opted in; a starter_prompt is written and tested by Money With AI, not by the creator. Quote freely with a link back to the listing and the original source. Site code: MIT License; the full notice is at https://moneywithai.net/LICENSE.txt.",
   "bot": {
     "slug": "x-bot",
     "name": "X bot",
@@ -17,11 +17,18 @@
     "scouted_by": null,
     "source": {
       "kind": "web",
-      "url": "https://x.ai/bot/8OqqCibnjW8m8cgdn3Qyl"
+      "url": "https://x.ai/bot/8OqqCibnjW8m8cgdn3Qyl",
+      "published": null
     },
     "official_share_url": "https://x.ai/bot/8OqqCibnjW8m8cgdn3Qyl",
     "found_via": "https://x.ai/bot/8OqqCibnjW8m8cgdn3Qyl",
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Run my weekday routine on X. My handle: [@handle]. I write about [topic] for [who you want to reach]. Each weekday, find up to five fresh posts where I can add something useful. For each one, give the link, why it fits, and a reply of at most 40 words in this tone: [plain, dry, friendly]. Add up to three people worth following, with one reason each. On Fridays, put my reach next to last week's. If you cannot open a post or read a number, say so and never guess. Use no fact about me that I did not give you. Do not post, reply or follow; wait for my yes on each one.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-12-03",
     "url": "https://moneywithai.net/bots/x-bot/",

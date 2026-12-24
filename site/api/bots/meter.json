@@ -1,5 +1,5 @@
 {
-  "license_note": "Listings are public facts (name, creator, tools, category, source link) with credit to each creator. Summaries are written by Money With AI. Creator prompts are not included unless the creator opted in. Quote freely with a link back to the listing and the original source. Site code: MIT License; the full notice is at https://moneywithai.net/LICENSE.txt.",
+  "license_note": "Listings are public facts (name, creator, tools, category, source link) with credit to each creator. Summaries are written by Money With AI. Creator prompts are not included unless the creator opted in; a starter_prompt is written and tested by Money With AI, not by the creator. Quote freely with a link back to the listing and the original source. Site code: MIT License; the full notice is at https://moneywithai.net/LICENSE.txt.",
   "bot": {
     "slug": "meter",
     "name": "Meter",
@@ -16,11 +16,18 @@
     "scouted_by": null,
     "source": {
       "kind": "web",
-      "url": "https://x.ai/bot/AWWfTsu3hekFx0CTloXf0"
+      "url": "https://x.ai/bot/AWWfTsu3hekFx0CTloXf0",
+      "published": null
     },
     "official_share_url": "https://x.ai/bot/AWWfTsu3hekFx0CTloXf0",
     "found_via": "https://x.ai/bot/AWWfTsu3hekFx0CTloXf0",
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Look through the routines of all my bots and find the ones that run more often than they need to. My bots and what I need from them: [bot and need]. For each routine, show how often it runs, when it last brought something new, and your advice: keep, run less often, join with another, or stop. Keep what you counted apart from what you estimate; if you cannot see what a run costs, write \"cost unknown\". Do not touch [routines that must stay]. Give me the new week next to the old one. Change no schedule until I say yes to that line.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-12-03",
     "url": "https://moneywithai.net/bots/meter/",

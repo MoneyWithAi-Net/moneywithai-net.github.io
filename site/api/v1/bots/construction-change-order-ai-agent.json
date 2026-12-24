@@ -15,11 +15,18 @@
   "scouted_by": null,
   "source": {
     "kind": "web",
-    "url": "https://www.jotform.com/agent-templates/construction-change-order-ai-agent"
+    "url": "https://www.jotform.com/agent-templates/construction-change-order-ai-agent",
+    "published": null
   },
   "official_share_url": null,
   "found_via": "https://www.jotform.com/agent-templates/construction-change-order-ai-agent",
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "You record extra work for [business name]. Ask one question at a time: customer name, job address, what changes, why, the added cost, and the extra days. Never suggest a price. Repeat everything in five short lines, then say: \"Work on this change starts after you and [your name] have both signed it.\"",
+    "use": "jotform",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-12-23",
   "url": "https://moneywithai.net/bots/construction-change-order-ai-agent/",

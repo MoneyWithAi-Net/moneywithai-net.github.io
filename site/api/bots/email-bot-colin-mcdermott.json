@@ -1,5 +1,5 @@
 {
-  "license_note": "Listings are public facts (name, creator, tools, category, source link) with credit to each creator. Summaries are written by Money With AI. Creator prompts are not included unless the creator opted in. Quote freely with a link back to the listing and the original source. Site code: MIT License; the full notice is at https://moneywithai.net/LICENSE.txt.",
+  "license_note": "Listings are public facts (name, creator, tools, category, source link) with credit to each creator. Summaries are written by Money With AI. Creator prompts are not included unless the creator opted in; a starter_prompt is written and tested by Money With AI, not by the creator. Quote freely with a link back to the listing and the original source. Site code: MIT License; the full notice is at https://moneywithai.net/LICENSE.txt.",
   "bot": {
     "slug": "email-bot-colin-mcdermott",
     "name": "Email Bot",
@@ -17,11 +17,18 @@
     "scouted_by": null,
     "source": {
       "kind": "web",
-      "url": "https://x.ai/bot/RiqLdJ0BipnpJEjzadgy_"
+      "url": "https://x.ai/bot/RiqLdJ0BipnpJEjzadgy_",
+      "published": null
     },
     "official_share_url": "https://x.ai/bot/RiqLdJ0BipnpJEjzadgy_",
     "found_via": "https://x.ai/bot/RiqLdJ0BipnpJEjzadgy_",
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Go through my mail of the last [number] days and make a list of what I have to do. For each point: who wants what, by when, and a link to the mail, with the closest date on top. If somebody else in the talk has already done it, leave it out. If a mail names no date, write \"no date\". Then write answers for the first [number of answers], in my style: [how I write]. Put [ASK ME] where you would need a price, a date or a promise that I have not given. If a mail asks for money, a password or a changed bank account, do not write an answer; put it on top as \"check by phone\". Never send, delete, forward or open an attachment from a stranger before I say yes.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-12-03",
     "url": "https://moneywithai.net/bots/email-bot-colin-mcdermott/",

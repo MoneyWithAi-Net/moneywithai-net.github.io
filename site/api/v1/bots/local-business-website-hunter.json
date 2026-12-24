@@ -15,11 +15,18 @@
   "scouted_by": null,
   "source": {
     "kind": "x",
-    "url": "https://x.com/NewLongMoney/status/2108069128846328185"
+    "url": "https://x.com/NewLongMoney/status/2108069128846328185",
+    "published": "2026-10-08"
   },
   "official_share_url": "https://x.ai/bot/U87LeqeLNEIKRe9ctpRxG",
   "found_via": null,
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Find up to [number] [type of business] in [town] that have no website of their own. For each one, give the name, the listing link, how you know there is no website, and a sign that they still trade, such as a recent review with its date. If you are not sure about one, put it under \"check by hand\". My offer: [what you sell and price range]. For the strongest one only, draft a message of at most 70 words. Say only what the listing shows, never criticize the owner, and never invent a result. Contact nobody. Wait for my yes.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-12-03",
   "url": "https://moneywithai.net/bots/local-business-website-hunter/",

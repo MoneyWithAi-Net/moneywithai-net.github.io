@@ -1,5 +1,5 @@
 {
-  "license_note": "Listings are public facts (name, creator, tools, category, source link) with credit to each creator. Summaries are written by Money With AI. Creator prompts are not included unless the creator opted in. Quote freely with a link back to the listing and the original source. Site code: MIT License; the full notice is at https://moneywithai.net/LICENSE.txt.",
+  "license_note": "Listings are public facts (name, creator, tools, category, source link) with credit to each creator. Summaries are written by Money With AI. Creator prompts are not included unless the creator opted in; a starter_prompt is written and tested by Money With AI, not by the creator. Quote freely with a link back to the listing and the original source. Site code: MIT License; the full notice is at https://moneywithai.net/LICENSE.txt.",
   "bot": {
     "slug": "ai-legal-prep-desk",
     "name": "AI Legal Prep Desk",
@@ -16,11 +16,18 @@
     "scouted_by": null,
     "source": {
       "kind": "web",
-      "url": "https://x.ai/bot/Mr87JZkXHwpJQRknVuZcr"
+      "url": "https://x.ai/bot/Mr87JZkXHwpJQRknVuZcr",
+      "published": null
     },
     "official_share_url": "https://x.ai/bot/Mr87JZkXHwpJQRknVuZcr",
     "found_via": "https://x.ai/bot/Mr87JZkXHwpJQRknVuZcr",
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "I run [business] in [state]. Help me get ready for a talk with a lawyer about [matter]. First ask me up to five questions about what happened, and list the papers I should look for. Then give me one page: what happened, by date; which rules of my state could matter, each with a link and the day you looked at it; what speaks for me and what against me; and the questions for the lawyer. If you cannot find a rule, say \"not found\" and do not quote from memory. If I need a letter, write a draft and mark the gaps. Mark every deadline you see, and tell me to check it with the court or a lawyer the same day. You are not my lawyer: never tell me I will win, and never file, sign, send or pay anything.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-12-03",
     "url": "https://moneywithai.net/bots/ai-legal-prep-desk/",

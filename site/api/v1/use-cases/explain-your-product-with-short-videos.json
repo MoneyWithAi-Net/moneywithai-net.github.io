@@ -52,14 +52,18 @@
       "role": "Cuts the finished video into short clips and captioned GIFs for posts.",
       "creator": "thesoragirls",
       "tools": [
-        "Grok"
+        "Grok",
+        "X",
+        "Giphy"
       ],
       "url": "https://moneywithai.net/bots/clipper/",
       "official_share_url": "https://x.ai/bot/ozEfaAFJMDGoB-ysym8_V"
     }
   ],
   "tools": [
-    "Grok"
+    "Grok",
+    "X",
+    "Giphy"
   ],
   "diagram": {
     "engine": "Grok Bot",
@@ -94,7 +98,9 @@
         "name": "Clipper",
         "does": "Cuts clips for posts",
         "tools": [
-          "Grok"
+          "Grok",
+          "X",
+          "Giphy"
         ]
       },
       {

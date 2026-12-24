@@ -16,11 +16,18 @@
   "scouted_by": null,
   "source": {
     "kind": "web",
-    "url": "https://moneywithai.net/bots/prospect-meeting-booker/"
+    "url": "https://moneywithai.net/bots/prospect-meeting-booker/",
+    "published": null
   },
   "official_share_url": null,
   "found_via": null,
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Set up a meeting with [name and company] about [topic]. It should take [length], between [days and hours] in my time zone, [time zone], and not later than [date]. Look in my calendar and leave [minutes] free before and after. Then write a mail with three free times, each also in their time zone; if you do not know their time zone, ask me. Read the CRM and give me three lines on who they are and what we last said. When they answer, show me the invite: title, time, guests, three points to talk about. Leave notes that are only for us out of it. Ask again only once, after [number] days, and show me the text. Never send a mail, make or move a meeting, or add a guest before I say yes.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-10-25",
   "url": "https://moneywithai.net/bots/prospect-meeting-booker/",

@@ -15,11 +15,18 @@
   "scouted_by": null,
   "source": {
     "kind": "web",
-    "url": "https://x.ai/bot/pwQ612YrX3R0eACnIMlom"
+    "url": "https://x.ai/bot/pwQ612YrX3R0eACnIMlom",
+    "published": null
   },
   "official_share_url": "https://x.ai/bot/pwQ612YrX3R0eACnIMlom",
   "found_via": "https://x.ai/bot/pwQ612YrX3R0eACnIMlom",
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Find out where [company] pays too much for software. Look at Ramp and at the bills in [folder or mailbox] for the last [number] months. Make a table: tool, yearly cost, who uses it, renewal date, and the proof you saw. Below it, name at most five savings, such as empty seats or two tools for one job. Then write an email to the vendor where we save the most, friendly and short, with our real numbers. Never bluff: no invented offer from a rival, and no threat to leave unless I gave it to you. Cancel nothing, sign nothing, and send only after my yes.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-12-03",
   "url": "https://moneywithai.net/bots/haggle-bot-daniel-gartshein/",

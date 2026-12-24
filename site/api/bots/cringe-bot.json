@@ -1,5 +1,5 @@
 {
-  "license_note": "Listings are public facts (name, creator, tools, category, source link) with credit to each creator. Summaries are written by Money With AI. Creator prompts are not included unless the creator opted in. Quote freely with a link back to the listing and the original source. Site code: MIT License; the full notice is at https://moneywithai.net/LICENSE.txt.",
+  "license_note": "Listings are public facts (name, creator, tools, category, source link) with credit to each creator. Summaries are written by Money With AI. Creator prompts are not included unless the creator opted in; a starter_prompt is written and tested by Money With AI, not by the creator. Quote freely with a link back to the listing and the original source. Site code: MIT License; the full notice is at https://moneywithai.net/LICENSE.txt.",
   "bot": {
     "slug": "cringe-bot",
     "name": "Cringe Bot",
@@ -17,11 +17,18 @@
     "scouted_by": null,
     "source": {
       "kind": "web",
-      "url": "https://x.ai/bot/OayZREvep4QIt3u8PNWdb"
+      "url": "https://x.ai/bot/OayZREvep4QIt3u8PNWdb",
+      "published": null
     },
     "official_share_url": "https://x.ai/bot/OayZREvep4QIt3u8PNWdb",
     "found_via": "https://x.ai/bot/OayZREvep4QIt3u8PNWdb",
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Go through our web app at [test address] like a new user who has little patience. Do these three things: [three tasks]. Use the test account that I have already signed in. Look for what makes us look cheap, broken or hard to understand: wrong words, things that jump, empty pages, buttons that do nothing. Give me five points at most, the most embarrassing on top. For each: the page, what you clicked, what happened, a picture, and one small repair. Be blunt about the page, never about the people who made it. If it happened only once, write \"once\". If all is fine, say so; do not fill up the list. Show me the text first, then post it in [Slack channel] after my yes. Never pay, send a form to real people or delete anything.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-12-03",
     "url": "https://moneywithai.net/bots/cringe-bot/",

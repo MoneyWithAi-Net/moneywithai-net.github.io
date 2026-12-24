@@ -15,11 +15,18 @@
   "scouted_by": null,
   "source": {
     "kind": "web",
-    "url": "https://x.ai/bot/f5EvPVrHkyTX3piZyVmXO"
+    "url": "https://x.ai/bot/f5EvPVrHkyTX3piZyVmXO",
+    "published": null
   },
   "official_share_url": "https://x.ai/bot/f5EvPVrHkyTX3piZyVmXO",
   "found_via": "https://x.ai/bot/f5EvPVrHkyTX3piZyVmXO",
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Help me start a small website business. I know about [topics]. My time: [hours a week]. Money I can afford to lose: [amount]. Show me three ideas, such as a local list or a tracker with a newsletter. For each one: who would visit and why, who might pay, what exists already with its link, the work per week, and what would make you drop it. Never name an income or a number of visitors without a source. I choose one. Then plan the first 14 days around one cheap test that shows whether anyone wants it. Ask me before you buy, sign up, publish or write to anyone, and stop at my money limit.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-12-03",
   "url": "https://moneywithai.net/bots/side-hustle-ceo/",

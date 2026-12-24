@@ -1,5 +1,5 @@
 {
-  "license_note": "Listings are public facts (name, creator, tools, category, source link) with credit to each creator. Summaries are written by Money With AI. Creator prompts are not included unless the creator opted in. Quote freely with a link back to the listing and the original source. Site code: MIT License; the full notice is at https://moneywithai.net/LICENSE.txt.",
+  "license_note": "Listings are public facts (name, creator, tools, category, source link) with credit to each creator. Summaries are written by Money With AI. Creator prompts are not included unless the creator opted in; a starter_prompt is written and tested by Money With AI, not by the creator. Quote freely with a link back to the listing and the original source. Site code: MIT License; the full notice is at https://moneywithai.net/LICENSE.txt.",
   "bot": {
     "slug": "legend-lead-ops",
     "name": "Legend Lead Ops",
@@ -17,11 +17,18 @@
     "scouted_by": null,
     "source": {
       "kind": "x",
-      "url": "https://x.com/legendRoofingCo/status/2101471064857378821"
+      "url": "https://x.com/legendRoofingCo/status/2101471064857378821",
+      "published": "2026-09-20"
     },
     "official_share_url": "https://x.ai/bot/WCZjv-qHMtHz2AdQW136q",
     "found_via": null,
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "You take in new requests for the roofing company [company] in [area]. If somebody writes about a roof that is falling in, a fire, a power line or a person who is hurt, tell them to get away from it and call [emergency number] first, then report the chat to [person] at once. Otherwise, ask one thing at a time: name, address of the house, what is wrong, since when, is water coming in, photos if it is safe to take them from the ground, and how to reach them. Never send anyone up on a roof. Then write for [person]: a short summary, how urgent, what is missing for an offer, and a draft for the reply by text message and by mail. Use only our public phone number, [number]; give out no private numbers or names of owners. Say that a person will answer. Never name a price or a date, promise that insurance pays, or send a draft without a yes.",
+      "use": "instructions",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-12-03",
     "url": "https://moneywithai.net/bots/legend-lead-ops/",

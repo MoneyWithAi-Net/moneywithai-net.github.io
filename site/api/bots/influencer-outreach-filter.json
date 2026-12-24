@@ -1,5 +1,5 @@
 {
-  "license_note": "Listings are public facts (name, creator, tools, category, source link) with credit to each creator. Summaries are written by Money With AI. Creator prompts are not included unless the creator opted in. Quote freely with a link back to the listing and the original source. Site code: MIT License; the full notice is at https://moneywithai.net/LICENSE.txt.",
+  "license_note": "Listings are public facts (name, creator, tools, category, source link) with credit to each creator. Summaries are written by Money With AI. Creator prompts are not included unless the creator opted in; a starter_prompt is written and tested by Money With AI, not by the creator. Quote freely with a link back to the listing and the original source. Site code: MIT License; the full notice is at https://moneywithai.net/LICENSE.txt.",
   "bot": {
     "slug": "influencer-outreach-filter",
     "name": "Influencer Outreach Filter",
@@ -19,11 +19,18 @@
     "scouted_by": null,
     "source": {
       "kind": "x",
-      "url": "https://x.com/jasonzhou1993/status/2092216190555091358"
+      "url": "https://x.com/jasonzhou1993/status/2092216190555091358",
+      "published": "2026-08-25"
     },
     "official_share_url": null,
     "found_via": null,
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Help me choose creators for [product], made for [target group]. First ask me what is still missing: topics, country, smallest number of followers, budget, and who is out. Then write your rules as a checklist and wait until I agree. Search with Treg AI for a first test of only [number] creators and put them in a Google Sheet: name, link, followers, which rules they meet, which they miss, and the post that shows it. Remove doubles. Write \"not found\" for a missing contact; never build a mail address from a name. For the best three, write a mail draft in Gmail that mentions one real post. Tell me before a search costs money. Send nothing and promise no fee or free product without my yes.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-10-25",
     "url": "https://moneywithai.net/bots/influencer-outreach-filter/",

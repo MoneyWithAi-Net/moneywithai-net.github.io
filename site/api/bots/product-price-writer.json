@@ -1,5 +1,5 @@
 {
-  "license_note": "Listings are public facts (name, creator, tools, category, source link) with credit to each creator. Summaries are written by Money With AI. Creator prompts are not included unless the creator opted in. Quote freely with a link back to the listing and the original source. Site code: MIT License; the full notice is at https://moneywithai.net/LICENSE.txt.",
+  "license_note": "Listings are public facts (name, creator, tools, category, source link) with credit to each creator. Summaries are written by Money With AI. Creator prompts are not included unless the creator opted in; a starter_prompt is written and tested by Money With AI, not by the creator. Quote freely with a link back to the listing and the original source. Site code: MIT License; the full notice is at https://moneywithai.net/LICENSE.txt.",
   "bot": {
     "slug": "product-price-writer",
     "name": "Product Price Writer",
@@ -17,7 +17,8 @@
     "scouted_by": null,
     "source": {
       "kind": "x",
-      "url": "https://x.com/LBallz77283/status/2093526095769350349"
+      "url": "https://x.com/LBallz77283/status/2093526095769350349",
+      "published": "2026-08-29"
     },
     "official_share_url": null,
     "found_via": null,

@@ -1,5 +1,5 @@
 {
-  "license_note": "Listings are public facts (name, creator, tools, category, source link) with credit to each creator. Summaries are written by Money With AI. Creator prompts are not included unless the creator opted in. Quote freely with a link back to the listing and the original source. Site code: MIT License; the full notice is at https://moneywithai.net/LICENSE.txt.",
+  "license_note": "Listings are public facts (name, creator, tools, category, source link) with credit to each creator. Summaries are written by Money With AI. Creator prompts are not included unless the creator opted in; a starter_prompt is written and tested by Money With AI, not by the creator. Quote freely with a link back to the listing and the original source. Site code: MIT License; the full notice is at https://moneywithai.net/LICENSE.txt.",
   "bot": {
     "slug": "miles",
     "name": "Miles",
@@ -21,11 +21,18 @@
     "scouted_by": null,
     "source": {
       "kind": "web",
-      "url": "https://x.ai/bot/zYTKGwDgxJnIoHHy4eXAC"
+      "url": "https://x.ai/bot/zYTKGwDgxJnIoHHy4eXAC",
+      "published": null
     },
     "official_share_url": "https://x.ai/bot/zYTKGwDgxJnIoHHy4eXAC",
     "found_via": "https://x.ai/bot/zYTKGwDgxJnIoHHy4eXAC",
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Look for companies that want to buy help with [CRM, GoHighLevel or AI phone service] now. Search X, Reddit, Facebook and LinkedIn on each working day at [two times]. We serve [kind of company] in [country]. Rank what you find by how close the person is to buying: 3 asks for an offer or names a budget, 2 compares tools or complains about the present one, 1 is only curious. Show me the 3s and 2s: link, date, the words that prove the rank, and one question I could ask. A job ad, a joke or an ad of a rival is no lead. If there is nothing, say \"nothing today\"; do not fill the list with 1s. If a site did not open, name it. Never write to anybody.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-12-03",
     "url": "https://moneywithai.net/bots/miles/",

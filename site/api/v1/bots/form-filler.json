@@ -15,11 +15,18 @@
   "scouted_by": null,
   "source": {
     "kind": "web",
-    "url": "https://x.ai/bot/wPURKNd7W_Fafwz73SP5I"
+    "url": "https://x.ai/bot/wPURKNd7W_Fafwz73SP5I",
+    "published": null
   },
   "official_share_url": "https://x.ai/bot/wPURKNd7W_Fafwz73SP5I",
   "found_via": null,
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Help me fill in this form: [form or link]. Read all of it first and tell me what it is for, who gets my data, until when it must be in, and which papers it asks for. Then take my papers: [files]. For each field, show me the answer and where you found it. If you find nothing, leave it empty and ask me; if two papers disagree, show both. For questions where I give my word, such as \"I confirm that\" or how the damage happened, write down my answer, not yours. Tell me where an answer could cost me money or a right. Put in no number of an ID, a card or an account; I do that myself. At the end, show me the whole form once more. Send it only after I write [word], and save the confirmation. Never sign for me, tick a box for ads or make an answer nicer than the truth.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-12-03",
   "url": "https://moneywithai.net/bots/form-filler/",

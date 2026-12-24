@@ -16,11 +16,18 @@
   "scouted_by": null,
   "source": {
     "kind": "x",
-    "url": "https://x.com/angelesp/status/2093826046231511549"
+    "url": "https://x.com/angelesp/status/2093826046231511549",
+    "published": "2026-08-29"
   },
   "official_share_url": "https://x.ai/bot/-BdTEtBnZEq9K1ef-bn6W",
   "found_via": null,
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Look on LinkedIn for people who need [offer]. Search posts and comments from the last [number] days with these words: [words]. Leave out anything with: [words]. Show for each find: name, job, link, the sentence that shows the need, and how sure you are from 1 to 3. Sellers who offer the same do not count. At most [number], the strongest first; three good ones are better than ten weak ones. If I send you a post, look through its comments in the same way. Write one friendly first sentence for each, about what the person wrote, without selling. Remember whom I turned down and why. I write to people myself. Never connect, comment, like or send messages, go no faster than a person would, and stop if LinkedIn shows a warning. Collect no mail addresses or phone numbers.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-12-03",
   "url": "https://moneywithai.net/bots/linkedin-leads/",

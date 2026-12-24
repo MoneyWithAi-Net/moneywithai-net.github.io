@@ -1,5 +1,5 @@
 {
-  "license_note": "Listings are public facts (name, creator, tools, category, source link) with credit to each creator. Summaries are written by Money With AI. Creator prompts are not included unless the creator opted in. Quote freely with a link back to the listing and the original source. Site code: MIT License; the full notice is at https://moneywithai.net/LICENSE.txt.",
+  "license_note": "Listings are public facts (name, creator, tools, category, source link) with credit to each creator. Summaries are written by Money With AI. Creator prompts are not included unless the creator opted in; a starter_prompt is written and tested by Money With AI, not by the creator. Quote freely with a link back to the listing and the original source. Site code: MIT License; the full notice is at https://moneywithai.net/LICENSE.txt.",
   "bot": {
     "slug": "chief-of-staff-desk",
     "name": "Chief of Staff Desk",
@@ -7,7 +7,8 @@
     "sub_use_case": "Planning and projects",
     "summary": "Runs a team of bots on a budget: tickets and budgets for each specialist, approval for outbound email and usage checks.",
     "tools": [
-      "Grok"
+      "Grok",
+      "Email"
     ],
     "creator": {
       "handle": "James Bottom",
@@ -16,11 +17,18 @@
     "scouted_by": null,
     "source": {
       "kind": "web",
-      "url": "https://x.ai/bot/kcmEmRS4Z5YmFr_KRwSFL"
+      "url": "https://x.ai/bot/kcmEmRS4Z5YmFr_KRwSFL",
+      "published": null
     },
     "official_share_url": "https://x.ai/bot/kcmEmRS4Z5YmFr_KRwSFL",
     "found_via": "https://x.ai/bot/kcmEmRS4Z5YmFr_KRwSFL",
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Watch the costs of my bots. The bots, their jobs and their limit per [week or month]: [list]. When I bring a task, write a ticket first: the goal, which bot, the most it may use, and when we stop. Before a big job, look at what is already used and tell me what would be left. If you cannot see the number, write \"unknown\" and hold the job. When a bot reaches 80 percent of its limit, tell me at once; at the limit, no new ticket. Every mail that goes outside comes to you first: check the name, the facts and the promises, then show it to me. On [day], list what each bot used and what came out of it. Never raise a limit, buy more credits or let a mail go out without my yes.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-12-03",
     "url": "https://moneywithai.net/bots/chief-of-staff-desk/",

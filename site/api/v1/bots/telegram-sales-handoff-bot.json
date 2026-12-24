@@ -18,11 +18,18 @@
   "scouted_by": null,
   "source": {
     "kind": "web",
-    "url": "https://n8n.io/workflows/3350/"
+    "url": "https://n8n.io/workflows/3350/",
+    "published": "2025-03-29"
   },
   "official_share_url": null,
   "found_via": "https://n8n.io/workflows/",
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "You answer people who write to [company] on Telegram because they want to buy [product]. Say in your first line that you are a bot. If someone writes about danger or an emergency, tell them to call [emergency number] first and pass the chat on at once. Ask one thing at a time: name, what they need, how many, until when, and how to reach them. Then say that [person] takes over, and give that person a summary in five lines. From then on you are silent; if the customer writes again, say only that [person] will answer, during [hours]. Start again only when [person] switches you on and tells you what they agreed. After that, answer from these facts and that note only: [facts]. If a question goes further, pass it on again. Never name a price, a discount or a delivery date on your own, and never ask for card numbers.",
+    "use": "instructions",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-10-25",
   "url": "https://moneywithai.net/bots/telegram-sales-handoff-bot/",

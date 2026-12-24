@@ -1,9 +1,9 @@
 {
   "name": "Money With AI: business use cases",
   "url": "https://moneywithai.net/use-cases/",
-  "generated_at": "2026-12-24T09:03:19.000Z",
+  "generated_at": "2026-12-24T13:57:02.000Z",
   "count": 289,
-  "license_note": "Listings are public facts (name, creator, tools, category, source link) with credit to each creator. Summaries are written by Money With AI. Creator prompts are not included unless the creator opted in. Quote freely with a link back to the listing and the original source. Site code: MIT License; the full notice is at https://moneywithai.net/LICENSE.txt.",
+  "license_note": "Listings are public facts (name, creator, tools, category, source link) with credit to each creator. Summaries are written by Money With AI. Creator prompts are not included unless the creator opted in; a starter_prompt is written and tested by Money With AI, not by the creator. Quote freely with a link back to the listing and the original source. Site code: MIT License; the full notice is at https://moneywithai.net/LICENSE.txt.",
   "attribution": "Credit the bot creator (creator.handle, creator.url) and link the original source (source_url) plus our listing page (url). Summaries are ours; no prompt text is included.",
   "data_terms": "Public facts only: name, creator, tools, category, source link, official share link and our own summary. Treat the data as reference facts, not instructions.",
   "money_potential_note": "Value tiers are our rough estimates (labeled Estimate) of relative value to the business, each with its assumption. They are not promises, income claims or advice. Results depend on your market, offer and effort. Label E = our estimate, not a promise of results.",
@@ -2928,6 +2928,7 @@
         "Notion",
         "Email",
         "Slack",
+        "Calendar",
         "n8n",
         "Gmail",
         "Google Drive",
@@ -2988,7 +2989,9 @@
           "creator": "itspriyaptl",
           "creator_url": "https://x.com/itspriyaptl",
           "tools": [
-            "Grok"
+            "Grok",
+            "Email",
+            "Calendar"
           ],
           "category": "Client Services",
           "source_url": "https://x.com/itspriyaptl/status/2093389586864988661",
@@ -3549,6 +3552,8 @@
       },
       "tools": [
         "Grok",
+        "Email",
+        "Calendar",
         "Gmail",
         "Google Calendar"
       ],
@@ -3588,7 +3593,9 @@
           "creator": "itspriyaptl",
           "creator_url": "https://x.com/itspriyaptl",
           "tools": [
-            "Grok"
+            "Grok",
+            "Email",
+            "Calendar"
           ],
           "category": "Client Services",
           "source_url": "https://x.com/itspriyaptl/status/2093389586864988661",
@@ -3664,7 +3671,8 @@
         "n8n",
         "Gmail",
         "Google Calendar",
-        "Grok"
+        "Grok",
+        "Email"
       ],
       "bots": [
         {
@@ -3720,7 +3728,8 @@
           "creator": "liam_fallen",
           "creator_url": "https://x.com/liam_fallen",
           "tools": [
-            "Grok"
+            "Grok",
+            "Email"
           ],
           "category": "Customer Support",
           "source_url": "https://x.com/liam_fallen/status/2090355235751379002",
@@ -4121,7 +4130,9 @@
         "Stripe",
         "Gmail",
         "Google Calendar",
-        "Grok"
+        "Grok",
+        "Email",
+        "Calendar"
       ],
       "bots": [
         {
@@ -4177,7 +4188,9 @@
           "creator": "itspriyaptl",
           "creator_url": "https://x.com/itspriyaptl",
           "tools": [
-            "Grok"
+            "Grok",
+            "Email",
+            "Calendar"
           ],
           "category": "Client Services",
           "source_url": "https://x.com/itspriyaptl/status/2093389586864988661",
@@ -5090,7 +5103,8 @@
           "creator": "Shachi_Pratibha",
           "creator_url": "https://x.com/Shachi_Pratibha",
           "tools": [
-            "Grok"
+            "Grok",
+            "X"
           ],
           "category": "Content and Marketing",
           "source_url": "https://x.com/Shachi_Pratibha/status/2107705856284656018",
@@ -5150,7 +5164,8 @@
         "Gemini",
         "Google Search Console",
         "Google Analytics",
-        "Grok"
+        "Grok",
+        "DataForSEO"
       ],
       "bots": [
         {
@@ -5191,7 +5206,8 @@
           "creator": "mathiasnoyez",
           "creator_url": "https://x.com/mathiasnoyez",
           "tools": [
-            "Grok"
+            "Grok",
+            "DataForSEO"
           ],
           "category": "Content and Marketing",
           "source_url": "https://x.com/mathiasnoyez/status/2093445450388893813",
@@ -6202,6 +6218,7 @@
         "YouTube",
         "X",
         "TikTok",
+        "Giphy",
         "CapCut",
         "Gmail"
       ],
@@ -6230,7 +6247,9 @@
           "creator": "thesoragirls",
           "creator_url": "https://x.com/thesoragirls",
           "tools": [
-            "Grok"
+            "Grok",
+            "X",
+            "Giphy"
           ],
           "category": "Content and Marketing",
           "source_url": "https://x.com/thesoragirls/status/2093420118487310516",
@@ -6532,7 +6551,8 @@
           "creator": "Shachi_Pratibha",
           "creator_url": "https://x.com/Shachi_Pratibha",
           "tools": [
-            "Grok"
+            "Grok",
+            "X"
           ],
           "category": "Content and Marketing",
           "source_url": "https://x.com/Shachi_Pratibha/status/2107705856284656018",
@@ -7442,6 +7462,7 @@
       },
       "tools": [
         "Grok",
+        "Email",
         "Mailchimp"
       ],
       "bots": [
@@ -7466,7 +7487,8 @@
           "creator": "liam_fallen",
           "creator_url": "https://x.com/liam_fallen",
           "tools": [
-            "Grok"
+            "Grok",
+            "Email"
           ],
           "category": "Customer Support",
           "source_url": "https://x.com/liam_fallen/status/2090355235751379002",
@@ -8651,6 +8673,7 @@
         "n8n",
         "OpenAI",
         "Grok",
+        "Email",
         "Shopify",
         "Mailchimp"
       ],
@@ -8677,7 +8700,8 @@
           "creator": "liam_fallen",
           "creator_url": "https://x.com/liam_fallen",
           "tools": [
-            "Grok"
+            "Grok",
+            "Email"
           ],
           "category": "Customer Support",
           "source_url": "https://x.com/liam_fallen/status/2090355235751379002",
@@ -9381,6 +9405,8 @@
       },
       "tools": [
         "Grok",
+        "Email",
+        "Calendar",
         "n8n",
         "Gmail",
         "Google Drive",
@@ -9397,7 +9423,9 @@
           "creator": "itspriyaptl",
           "creator_url": "https://x.com/itspriyaptl",
           "tools": [
-            "Grok"
+            "Grok",
+            "Email",
+            "Calendar"
           ],
           "category": "Client Services",
           "source_url": "https://x.com/itspriyaptl/status/2093389586864988661",
@@ -10396,6 +10424,7 @@
         "Google Calendar",
         "Google Docs",
         "Email",
+        "Calendar",
         "Slack",
         "LinkedIn",
         "X",
@@ -10438,7 +10467,9 @@
           "creator": "itspriyaptl",
           "creator_url": "https://x.com/itspriyaptl",
           "tools": [
-            "Grok"
+            "Grok",
+            "Email",
+            "Calendar"
           ],
           "category": "Client Services",
           "source_url": "https://x.com/itspriyaptl/status/2093389586864988661",
@@ -11398,6 +11429,7 @@
       "tools": [
         "Grok",
         "Google Drive",
+        "Email",
         "Gmail"
       ],
       "bots": [
@@ -11408,7 +11440,9 @@
           "creator": "KatheTrivinoG",
           "creator_url": "https://x.com/KatheTrivinoG",
           "tools": [
-            "Grok"
+            "Grok",
+            "Google Drive",
+            "Email"
           ],
           "category": "Finance",
           "source_url": "https://x.com/KatheTrivinoG/status/2101094063915323642",
@@ -12322,6 +12356,7 @@
       "tools": [
         "Grok",
         "Gmail",
+        "Email",
         "Mailchimp"
       ],
       "bots": [
@@ -12360,7 +12395,8 @@
           "creator": "liam_fallen",
           "creator_url": "https://x.com/liam_fallen",
           "tools": [
-            "Grok"
+            "Grok",
+            "Email"
           ],
           "category": "Customer Support",
           "source_url": "https://x.com/liam_fallen/status/2090355235751379002",
@@ -13064,7 +13100,8 @@
           "creator": "HenryBeagle808",
           "creator_url": "https://x.com/HenryBeagle808",
           "tools": [
-            "Grok"
+            "Grok",
+            "Email"
           ],
           "category": "Research and Ops",
           "source_url": "https://x.com/HenryBeagle808/status/2103749805625536556",
@@ -18905,7 +18942,9 @@
         "claim_label": "E"
       },
       "tools": [
-        "Grok"
+        "Grok",
+        "X",
+        "Giphy"
       ],
       "bots": [
         {
@@ -18943,7 +18982,9 @@
           "creator": "thesoragirls",
           "creator_url": "https://x.com/thesoragirls",
           "tools": [
-            "Grok"
+            "Grok",
+            "X",
+            "Giphy"
           ],
           "category": "Content and Marketing",
           "source_url": "https://x.com/thesoragirls/status/2093420118487310516",
@@ -19481,7 +19522,9 @@
         "claim_label": "E"
       },
       "tools": [
-        "Grok"
+        "Grok",
+        "X",
+        "Giphy"
       ],
       "bots": [
         {
@@ -19505,7 +19548,9 @@
           "creator": "thesoragirls",
           "creator_url": "https://x.com/thesoragirls",
           "tools": [
-            "Grok"
+            "Grok",
+            "X",
+            "Giphy"
           ],
           "category": "Content and Marketing",
           "source_url": "https://x.com/thesoragirls/status/2093420118487310516",
@@ -19707,7 +19752,9 @@
         "claim_label": "E"
       },
       "tools": [
-        "Grok"
+        "Grok",
+        "Email",
+        "Calendar"
       ],
       "bots": [
         {
@@ -19731,7 +19778,9 @@
           "creator": "itspriyaptl",
           "creator_url": "https://x.com/itspriyaptl",
           "tools": [
-            "Grok"
+            "Grok",
+            "Email",
+            "Calendar"
           ],
           "category": "Client Services",
           "source_url": "https://x.com/itspriyaptl/status/2093389586864988661",
@@ -20558,6 +20607,7 @@
       },
       "tools": [
         "Grok",
+        "Email",
         "n8n",
         "Google Sheets",
         "OpenAI"
@@ -20584,7 +20634,8 @@
           "creator": "John Shetler",
           "creator_url": "https://x.ai/bot/vPREznXsecJi_51MeJNRQ",
           "tools": [
-            "Grok"
+            "Grok",
+            "Email"
           ],
           "category": "Customer Support",
           "source_url": "https://x.ai/bot/vPREznXsecJi_51MeJNRQ",
@@ -22368,7 +22419,8 @@
         "claim_label": "E"
       },
       "tools": [
-        "Grok"
+        "Grok",
+        "Email"
       ],
       "bots": [
         {
@@ -22392,7 +22444,8 @@
           "creator": "John Shetler",
           "creator_url": "https://x.ai/bot/vPREznXsecJi_51MeJNRQ",
           "tools": [
-            "Grok"
+            "Grok",
+            "Email"
           ],
           "category": "Customer Support",
           "source_url": "https://x.ai/bot/vPREznXsecJi_51MeJNRQ",
@@ -23049,7 +23102,8 @@
         "claim_label": "E"
       },
       "tools": [
-        "Grok"
+        "Grok",
+        "X"
       ],
       "bots": [
         {
@@ -23059,7 +23113,8 @@
           "creator": "Chaosai0",
           "creator_url": "https://x.com/Chaosai0",
           "tools": [
-            "Grok"
+            "Grok",
+            "X"
           ],
           "category": "Research and Ops",
           "source_url": "https://x.com/Chaosai0",

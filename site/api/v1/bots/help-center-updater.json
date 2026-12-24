@@ -16,11 +16,18 @@
   "scouted_by": null,
   "source": {
     "kind": "x",
-    "url": "https://x.com/damonchen/status/2090319001813676471"
+    "url": "https://x.com/damonchen/status/2090319001813676471",
+    "published": "2026-08-20"
   },
   "official_share_url": null,
   "found_via": null,
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "After each merged pull request in [repository], check whether our help articles still match the product. Look only in these Intercom sections: [sections]. Ignore [changes to ignore]. If nothing a customer sees has changed, say so in one line. Otherwise give me: the pull request link, what a customer will notice, the article it touches, the old sentence and your new one. If no article covers it, draft a short one in this style: [style rules]. Quote the pull request for every claim; if it does not say how a screen looks now, ask me. Never publish or edit an article before my yes.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-10-24",
   "url": "https://moneywithai.net/bots/help-center-updater/",

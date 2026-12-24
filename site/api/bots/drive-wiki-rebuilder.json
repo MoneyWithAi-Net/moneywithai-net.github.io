@@ -1,5 +1,5 @@
 {
-  "license_note": "Listings are public facts (name, creator, tools, category, source link) with credit to each creator. Summaries are written by Money With AI. Creator prompts are not included unless the creator opted in. Quote freely with a link back to the listing and the original source. Site code: MIT License; the full notice is at https://moneywithai.net/LICENSE.txt.",
+  "license_note": "Listings are public facts (name, creator, tools, category, source link) with credit to each creator. Summaries are written by Money With AI. Creator prompts are not included unless the creator opted in; a starter_prompt is written and tested by Money With AI, not by the creator. Quote freely with a link back to the listing and the original source. Site code: MIT License; the full notice is at https://moneywithai.net/LICENSE.txt.",
   "bot": {
     "slug": "drive-wiki-rebuilder",
     "name": "Drive Wiki Rebuilder",
@@ -17,11 +17,18 @@
     "scouted_by": null,
     "source": {
       "kind": "x",
-      "url": "https://x.com/ericzakariasson/status/2087258964131979423"
+      "url": "https://x.com/ericzakariasson/status/2087258964131979423",
+      "published": "2026-08-11"
     },
     "official_share_url": null,
     "found_via": null,
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "My Google Drive folder [folder] is a mess. Turn it into a small wiki in Notion under [Notion page]. These people know their way around: [names and subjects]. Begin with one part only: [part]. Show me first which topics you see, which files belong to each, which are double, and who should look after the page. After my yes, write the pages: what is true today on top, a link to each file, the person in charge, and the date of the last change. Older than [months] months gets a clear note \"may be out of date\". If two files say different things, show both and ask; do not choose. Wait until I have looked at this part before you do the rest. The files in Drive stay as they are: never move, rename, share or delete one.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-10-25",
     "url": "https://moneywithai.net/bots/drive-wiki-rebuilder/",

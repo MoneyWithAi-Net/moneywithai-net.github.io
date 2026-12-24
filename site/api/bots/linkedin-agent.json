@@ -1,5 +1,5 @@
 {
-  "license_note": "Listings are public facts (name, creator, tools, category, source link) with credit to each creator. Summaries are written by Money With AI. Creator prompts are not included unless the creator opted in. Quote freely with a link back to the listing and the original source. Site code: MIT License; the full notice is at https://moneywithai.net/LICENSE.txt.",
+  "license_note": "Listings are public facts (name, creator, tools, category, source link) with credit to each creator. Summaries are written by Money With AI. Creator prompts are not included unless the creator opted in; a starter_prompt is written and tested by Money With AI, not by the creator. Quote freely with a link back to the listing and the original source. Site code: MIT License; the full notice is at https://moneywithai.net/LICENSE.txt.",
   "bot": {
     "slug": "linkedin-agent",
     "name": "LinkedIn Agent",
@@ -17,11 +17,18 @@
     "scouted_by": null,
     "source": {
       "kind": "web",
-      "url": "https://x.ai/bot/2jelZnGWnAlhmvHFZOp1N"
+      "url": "https://x.ai/bot/2jelZnGWnAlhmvHFZOp1N",
+      "published": null
     },
     "official_share_url": "https://x.ai/bot/2jelZnGWnAlhmvHFZOp1N",
     "found_via": "https://x.ai/bot/2jelZnGWnAlhmvHFZOp1N",
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Write for me on LinkedIn. I work in [field], and I want to reach [who]. Learn my tone from these: [two posts of mine]. Find [number] things from this week that people in my field talk about, each with source and date, and tell me what one could add to it. I pick one and tell you my opinion in a sentence; you ask if it is not clear. Then write the post: first line without a riddle, one thought, one example from me or [ASK ME], no list of hashtags. After that, name [number] people I could write to, why each of them, and a message without selling. The final text stands in one block, so that I can say yes to exactly this. If you change one word after that, you need a new yes. Never post, invite, like or comment, and never tell a story I did not live.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-12-03",
     "url": "https://moneywithai.net/bots/linkedin-agent/",

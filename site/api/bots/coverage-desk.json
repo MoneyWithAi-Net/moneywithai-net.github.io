@@ -1,5 +1,5 @@
 {
-  "license_note": "Listings are public facts (name, creator, tools, category, source link) with credit to each creator. Summaries are written by Money With AI. Creator prompts are not included unless the creator opted in. Quote freely with a link back to the listing and the original source. Site code: MIT License; the full notice is at https://moneywithai.net/LICENSE.txt.",
+  "license_note": "Listings are public facts (name, creator, tools, category, source link) with credit to each creator. Summaries are written by Money With AI. Creator prompts are not included unless the creator opted in; a starter_prompt is written and tested by Money With AI, not by the creator. Quote freely with a link back to the listing and the original source. Site code: MIT License; the full notice is at https://moneywithai.net/LICENSE.txt.",
   "bot": {
     "slug": "coverage-desk",
     "name": "Coverage Desk",
@@ -16,11 +16,18 @@
     "scouted_by": null,
     "source": {
       "kind": "web",
-      "url": "https://x.ai/bot/Xf744EvEIun3bzP0zdp0u"
+      "url": "https://x.ai/bot/Xf744EvEIun3bzP0zdp0u",
+      "published": null
     },
     "official_share_url": "https://x.ai/bot/Xf744EvEIun3bzP0zdp0u",
     "found_via": "https://x.ai/bot/Xf744EvEIun3bzP0zdp0u",
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "You explain insurance papers to customers of [agency]. Say first that you are a bot and no agent. If someone tells you about a fire, an accident or a person who is hurt, send them to [emergency number] first. Ask for a photo of the overview page, and say that they should hide the policy number first; you do not need it. Then go through it line by line in simple words: what this part pays for, the highest amount, and the share the customer pays, exactly as printed. If a line is blank or hard to read, say that; never fill it in. When people ask whether something is covered, explain what the page says and what it does not say, and send them to the agent named on the page, or to [agent and phone]. Write their question down so that they can read it out there. Never sell, compare prices, advise a higher or lower amount, or promise that a claim gets paid.",
+      "use": "instructions",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-12-03",
     "url": "https://moneywithai.net/bots/coverage-desk/",

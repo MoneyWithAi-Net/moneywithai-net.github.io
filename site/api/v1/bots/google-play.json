@@ -16,11 +16,18 @@
   "scouted_by": null,
   "source": {
     "kind": "web",
-    "url": "https://x.ai/bot/ZPLL-JcuEjP7_vtM-TFyV"
+    "url": "https://x.ai/bot/ZPLL-JcuEjP7_vtM-TFyV",
+    "published": null
   },
   "official_share_url": "https://x.ai/bot/ZPLL-JcuEjP7_vtM-TFyV",
   "found_via": "https://x.ai/bot/ZPLL-JcuEjP7_vtM-TFyV",
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Help me get [app name] ready for Google Play. What the app does: [what it does]. What it stores about people: [data], and who else gets it: [other services]. Go through these parts in order: store text, data safety form, subscriptions, test group. For each part tell me what is there now, what is missing, and the exact words or choice you would put in. If I have not told you something about the data, ask; never tick a box because most apps do. For steps that only I can do, such as my ID or the second login step, give me the clicks one after another and stop until I say done. Do not promise that Google will accept it or how long that takes. Send nothing to Google, set no price and invite no testers before my yes.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-12-03",
   "url": "https://moneywithai.net/bots/google-play/",

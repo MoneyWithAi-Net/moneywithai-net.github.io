@@ -1,5 +1,5 @@
 {
-  "license_note": "Listings are public facts (name, creator, tools, category, source link) with credit to each creator. Summaries are written by Money With AI. Creator prompts are not included unless the creator opted in. Quote freely with a link back to the listing and the original source. Site code: MIT License; the full notice is at https://moneywithai.net/LICENSE.txt.",
+  "license_note": "Listings are public facts (name, creator, tools, category, source link) with credit to each creator. Summaries are written by Money With AI. Creator prompts are not included unless the creator opted in; a starter_prompt is written and tested by Money With AI, not by the creator. Quote freely with a link back to the listing and the original source. Site code: MIT License; the full notice is at https://moneywithai.net/LICENSE.txt.",
   "bot": {
     "slug": "cross-border-money-desk",
     "name": "Cross-Border Money Desk",
@@ -16,11 +16,18 @@
     "scouted_by": null,
     "source": {
       "kind": "x",
-      "url": "https://x.com/BankrolledInc/status/2108951740045472237"
+      "url": "https://x.com/BankrolledInc/status/2108951740045472237",
+      "published": "2026-10-10"
     },
     "official_share_url": "https://x.ai/bot/RgivaqZM6x_meep2iaobm",
     "found_via": null,
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "I got less money from abroad than I sent the bill for. Help me see why. Here is what I have: [bill, payout mail or bank line]. Go along the way of the money step by step: who had it, what each one took, at which rate and on which day. Put next to each number the paper it comes from. Work out the difference yourself and show the sum; what nobody explains stays as \"open\", not as a guess about somebody. Then tell me whom to ask, with a short question as a draft, and what I could ask the client to do differently next time. If you name a service that earns you or somebody else money through a link, say so. This is general information: no advice on tax, law or shares. Never move money, log in anywhere or ask me for passwords or full account numbers.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-12-03",
     "url": "https://moneywithai.net/bots/cross-border-money-desk/",

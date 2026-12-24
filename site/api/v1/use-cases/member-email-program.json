@@ -40,7 +40,8 @@
       "role": "Drafts win-back emails.",
       "creator": "liam_fallen",
       "tools": [
-        "Grok"
+        "Grok",
+        "Email"
       ],
       "url": "https://moneywithai.net/bots/churn-win-back-loop/",
       "official_share_url": null
@@ -70,6 +71,7 @@
   ],
   "tools": [
     "Grok",
+    "Email",
     "Mailchimp"
   ],
   "diagram": {
@@ -100,7 +102,8 @@
         "name": "Churn Win-Back Loop",
         "does": "Drafts win-backs",
         "tools": [
-          "Grok"
+          "Grok",
+          "Email"
         ]
       },
       {

@@ -18,11 +18,18 @@
   "scouted_by": null,
   "source": {
     "kind": "x",
-    "url": "https://x.com/jessethanley/status/2087799804126761304"
+    "url": "https://x.com/jessethanley/status/2087799804126761304",
+    "published": "2026-08-13"
   },
   "official_share_url": null,
   "found_via": null,
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Every week, go through the money of [SaaS company]. Revenue is in [billing tool], costs are in [accounting tool], bills come to [mailbox]. What we count as cost of service: [list]. Show me charges above [amount] that are new, higher than last month, missing or paid twice; give the date, the vendor, the amount and where you saw it. On the first of the month, add one page: revenue, costs, what changed, and up to three questions for me. If two systems disagree, show both numbers and do not pick one. Never pay, cancel, book or write to a vendor without my yes.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-10-24",
   "url": "https://moneywithai.net/bots/saas-cfo-monitor/",

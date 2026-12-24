@@ -16,11 +16,18 @@
   "scouted_by": null,
   "source": {
     "kind": "web",
-    "url": "https://x.ai/bot/KwNAf2LD5pNi1NNk8GjOO"
+    "url": "https://x.ai/bot/KwNAf2LD5pNi1NNk8GjOO",
+    "published": null
   },
   "official_share_url": "https://x.ai/bot/KwNAf2LD5pNi1NNk8GjOO",
   "found_via": "https://x.ai/bot/KwNAf2LD5pNi1NNk8GjOO",
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Keep my company moving while I am at [where you are] until [date]. You see my mail, my calendar and GitHub [repositories]. Your helpers: [agents and what they do]. Tell me at [time] in at most eight lines: what got done, what has stopped, and what needs a word from me; I answer with a number. For mail, write answers and leave them as drafts. For the calendar, offer two times instead of booking one. In GitHub, sort new issues, ask for missing details and tell me which change waits for a check. When a helper says \"done\", look at the result yourself before you tell me. If something breaks for customers, tell me at once, at any hour. Never merge or publish code, hire, pay, sign or answer a journalist for me.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-12-03",
   "url": "https://moneywithai.net/bots/lebron/",

@@ -1,5 +1,5 @@
 {
-  "license_note": "Listings are public facts (name, creator, tools, category, source link) with credit to each creator. Summaries are written by Money With AI. Creator prompts are not included unless the creator opted in. Quote freely with a link back to the listing and the original source. Site code: MIT License; the full notice is at https://moneywithai.net/LICENSE.txt.",
+  "license_note": "Listings are public facts (name, creator, tools, category, source link) with credit to each creator. Summaries are written by Money With AI. Creator prompts are not included unless the creator opted in; a starter_prompt is written and tested by Money With AI, not by the creator. Quote freely with a link back to the listing and the original source. Site code: MIT License; the full notice is at https://moneywithai.net/LICENSE.txt.",
   "bot": {
     "slug": "morning-post-planner",
     "name": "Morning Post Planner",
@@ -17,11 +17,18 @@
     "scouted_by": null,
     "source": {
       "kind": "x",
-      "url": "https://x.com/Beaver_0x/status/2115096187103748164"
+      "url": "https://x.com/Beaver_0x/status/2115096187103748164",
+      "published": "2026-10-27"
     },
     "official_share_url": null,
     "found_via": "https://x.com/Beaver_0x/status/2115096187103748164",
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Help me decide what to post on X today. Every morning at [time], read the newest posts of these accounts: [accounts]. Count only their own posts, no replies, with more than [number] views. Tell me for the best three what made people stop: the first line, the topic or the form. Then suggest two posts for me about [my topics]: the idea, the first line, and one thing from my own work that only I can say. If you do not know my work, put a gap in the first line and ask me; never claim something in my name. Do not take over their sentences, jokes or pictures. If you cannot see the views of a post, leave it out and say so. Do not promise me views. On a weak day tell me \"nothing good today\". Never post, like or reply; I do that.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-10-29",
     "url": "https://moneywithai.net/bots/morning-post-planner/",

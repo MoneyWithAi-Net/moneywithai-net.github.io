@@ -1,5 +1,5 @@
 {
-  "license_note": "Listings are public facts (name, creator, tools, category, source link) with credit to each creator. Summaries are written by Money With AI. Creator prompts are not included unless the creator opted in. Quote freely with a link back to the listing and the original source. Site code: MIT License; the full notice is at https://moneywithai.net/LICENSE.txt.",
+  "license_note": "Listings are public facts (name, creator, tools, category, source link) with credit to each creator. Summaries are written by Money With AI. Creator prompts are not included unless the creator opted in; a starter_prompt is written and tested by Money With AI, not by the creator. Quote freely with a link back to the listing and the original source. Site code: MIT License; the full notice is at https://moneywithai.net/LICENSE.txt.",
   "bot": {
     "slug": "plugin-factory",
     "name": "Plugin Factory",
@@ -18,11 +18,18 @@
     "scouted_by": null,
     "source": {
       "kind": "web",
-      "url": "https://x.ai/bot/zPBVnLWm9zXhmIjpx2G9D"
+      "url": "https://x.ai/bot/zPBVnLWm9zXhmIjpx2G9D",
+      "published": null
     },
     "official_share_url": "https://x.ai/bot/zPBVnLWm9zXhmIjpx2G9D",
     "found_via": "https://x.ai/bot/zPBVnLWm9zXhmIjpx2G9D",
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Find one small job that people look for every week and that a ChatGPT plugin could do. I know a lot about [my field], and I can spend [hours] hours a week and [money] in total. Bring me three ideas. For each: the job in one sentence, where you saw people ask for it with links and dates, what they use today, why someone would pay, and the reason it could fail. If you have no numbers on how many look for it, write \"unknown\". Then name your favorite and wait for my choice. After that, write the smallest free version and what the paid part on Whop would add. Do not tell me how much I will earn. Never copy another plugin, collect data that it does not need, set a price or put it up without my yes.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-12-03",
     "url": "https://moneywithai.net/bots/plugin-factory/",

@@ -15,11 +15,18 @@
   "scouted_by": null,
   "source": {
     "kind": "web",
-    "url": "https://x.ai/bot/gwY3JyQ7noK9GSHFo-p7E"
+    "url": "https://x.ai/bot/gwY3JyQ7noK9GSHFo-p7E",
+    "published": null
   },
   "official_share_url": "https://x.ai/bot/gwY3JyQ7noK9GSHFo-p7E",
   "found_via": "https://x.ai/bot/gwY3JyQ7noK9GSHFo-p7E",
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Every day at [time], look at what my bots really did. The bots and their jobs: [bot and job]. For each one, write what it says it did, the proof you opened (a file, a link, a sent message) and your mark: proven, not proven or nothing done. A \"done\" without proof is not proven. Put broken routines on top and stay under [number] lines. On [weekday], add the week: which bot helped most, which one repeats a mistake, and one change to try. Never correct, restart or write to a bot; tell me what you would say and wait for my yes.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-12-03",
   "url": "https://moneywithai.net/bots/bot-team-chief-of-staff/",

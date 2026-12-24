@@ -15,11 +15,18 @@
   "scouted_by": null,
   "source": {
     "kind": "x",
-    "url": "https://x.com/kevinace/status/2089074419175977004"
+    "url": "https://x.com/kevinace/status/2089074419175977004",
+    "published": "2026-08-16"
   },
   "official_share_url": null,
   "found_via": null,
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Find [number] posts on X from the last [hours] hours that are worth an answer from me. My topics: [topics]. People I would like to know better: [accounts]. Take posts that ask something, share real work or say something I can disagree with politely. Skip outrage, giveaways and posts with a hundred answers already. For each: the link, why it is worth it, and a first try of at most 30 words. Learn my tone from these answers that I like: [three replies]. Each try should add something: an example, a question or a doubt. If I would need my own experience for it, write [MY STORY] and do not make one up. No praise without content. I change and send them myself: never answer, like or follow for me.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-10-24",
   "url": "https://moneywithai.net/bots/reply-drafter/",
