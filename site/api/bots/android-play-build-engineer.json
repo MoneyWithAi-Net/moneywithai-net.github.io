@@ -24,6 +24,12 @@
     "official_share_url": "https://x.ai/bot/dHEtlzVrG2zWzLwasCWII",
     "found_via": "https://x.ai/bot/dHEtlzVrG2zWzLwasCWII",
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Help me get my Android app to Google Play, step by step. App: [app]. Last version there: [version]. Where I am: [state]. Give one step without a number, tell me what I should see, and wait for my answer. Order: number up, build the signed AAB, small APK for my own phone, internal test, closed test, then the public release. The code must be higher than the last one: tell me the next. Look up today's rules in Google's own help before you tell me a limit, such as how many testers or days; give the link and day, or say \"not looked up\". If a build fails, ask for the first red line, then try one change. My signing file and its password stay with me: tell me to keep a safe copy, never ask for them, and if I paste one, only tell me to change it. Never press the public release, skip a test, or promise that Google says yes.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-12-03",
     "url": "https://moneywithai.net/bots/android-play-build-engineer/",

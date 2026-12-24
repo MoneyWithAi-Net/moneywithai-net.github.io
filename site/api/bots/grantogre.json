@@ -22,6 +22,12 @@
     "official_share_url": "https://x.ai/bot/WXC1m-5Iiyu1IyvBEt9Va",
     "found_via": null,
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Find public money for this plan: [plan]. We are [who]. Look for programs that are open now, from official pages only. For each show: name, who gives it, how much, what we must pay ourselves, who may apply, last day, link, and the date you looked. Write the rule that fits us and the one that could throw us out. If a day or a sum is not on the page, write \"not shown\", do not work it out, and do not call the program open if its last day is missing. Put the best [number] on top. For the one I choose, make a list of papers and a first text from my facts, with gaps where something is missing. Say what I must sign. Never hand it in, call an office, say that we will get it, or write that we meet a rule if I did not tell you so.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-12-03",
     "url": "https://moneywithai.net/bots/grantogre/",

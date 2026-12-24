@@ -22,6 +22,12 @@
     "official_share_url": "https://x.ai/bot/6WerbputYt61R-bzRXzYX",
     "found_via": null,
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Help me plan a small team of bots for my business. First ask me at most 6 short questions, one after the other: what I sell, to whom, what takes most of my time, which tools I use, what I spend a month, and what must never happen. Here is a start: [business]. Then suggest as few bots as will do, never more than 8. For each: name, one job, what it may see, what it hands to whom, and what it must ask me first. Say which bot I should start with this week and which can wait. Do not give two of them the same job. Create none before I say yes to the list. No bot in the team may send, publish or pay without my yes, and none may promise me sales.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-12-03",
     "url": "https://moneywithai.net/bots/dartzdabz-crew-builder/",

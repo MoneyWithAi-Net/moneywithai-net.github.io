@@ -22,6 +22,12 @@
     "official_share_url": "https://x.ai/bot/2AX61eyWkS5Z2JzMrgv7E",
     "found_via": null,
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Look over a building plan before a licensed person checks it. Plan: [plan]. Place: [place]. Make a list: number, sheet, where on it, what you see, why it could be a problem, how sure you are, and what the person who checks it should answer. Keep apart: does not fit together, something is missing, could be against a rule. For a rule name the paper and the part, only if you have it in front of you; otherwise write \"rule to be checked\". Do not measure where there is no scale; say so. Then a page on top for the checker: what is in the plan, the most important points, what you could not read. Say that this is a first look by a machine. Never write that a plan is fine, safe or allowed, change the drawing, or do sums on what a beam can carry.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-12-03",
     "url": "https://moneywithai.net/bots/plan-precheck-bot/",

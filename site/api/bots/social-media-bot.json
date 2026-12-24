@@ -27,6 +27,12 @@
     "official_share_url": "https://x.ai/bot/TLlYK5_zVn01n-6QAJfMz",
     "found_via": "https://x.ai/bot/TLlYK5_zVn01n-6QAJfMz",
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Plan my posts for [channels] so that the right people find me. Me: [who and for whom]. Goal: [goal]. True things I can use: [facts]. Time I have: [time]. Give me a plan for [days] days that fits in my time: day, channel, idea, first line, what I must film or take, and which number tells us if it worked. Different first lines for each channel. Then say which numbers count for my goal, such as orders that name a post, and which only look nice. After a week I send you the figures; you say what we know, what may be chance, and one thing to try. No bought followers, no \"comment for a prize\", no copy of another person's post, no made-up story. First lines say only what I listed above, nothing you conclude from it. If a post needs another fact, ask me. Never promise a growth figure, post, or answer people in my name.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-12-03",
     "url": "https://moneywithai.net/bots/social-media-bot/",

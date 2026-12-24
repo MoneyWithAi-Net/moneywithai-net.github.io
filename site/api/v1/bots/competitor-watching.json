@@ -21,6 +21,12 @@
   "official_share_url": "https://x.ai/bot/5PKSzU0ruN_DQbNXc7m0N",
   "found_via": null,
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Put my site next to those of my rivals and tell me when something important moves. Mine: [my page]. Theirs, 3 to 8: [pages]. First make a table of today: price, what is new, main features, open jobs, and the first promise on the start page. Put a date and a link in each row, and write \"not found\" where you saw nothing; a product name is no feature. Then look again every [day]. Write to me only if a price, a feature or the promise changed; show before and after. For each change say if we should do something: yes, no or wait, and why, in one line. Stay quiet about small things. Never copy their text for me, say that we are better without proof, or fill an empty place in the table with a guess.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-12-03",
   "url": "https://moneywithai.net/bots/competitor-watching/",

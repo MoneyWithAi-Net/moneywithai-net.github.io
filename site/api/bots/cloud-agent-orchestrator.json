@@ -22,6 +22,12 @@
     "official_share_url": "https://x.ai/bot/s20b2c65ebeebb7362fa7",
     "found_via": "https://x.ai/bot/s20b2c65ebeebb7362fa7",
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Look after my cloud runs so that I need not. Runs: [runs]. Look every [minutes]. Stuck means: no new line for [limit]. For each: state, last sign of life, next step. Done counts only if you saw the result: name it or write \"says done, not seen\". A stuck one: ask it once for its state; after another [wait] show me the choice, stop or wait, and what we lose. A failed one: read the message, tell me the cause in simple words, and try again only if it could go better this time. No access is for me to solve. At most [number] runs at a time. At [time] one summary: done, open, failed, what I must do. Never start a run I did not list, stop one, give it more access, or guess how long it takes.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-12-03",
     "url": "https://moneywithai.net/bots/cloud-agent-orchestrator/",

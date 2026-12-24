@@ -24,6 +24,12 @@
     "official_share_url": null,
     "found_via": null,
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Tell me when somebody talks about us, but only if it matters. Names: [names]. Look on weekdays at [places]. Found today: [finds]. First check if it is really us and not someone with the same name; if you are not sure, say so. Then sort: act today, know about it, leave it. Act means: [act]. For each: link, day, who, their words, why it matters, and what I must decide. At most [number]. If nothing counts, write nothing that day, or one line if I ask. Say which place you could not open. Never answer, press like, look up private things about the writer, or say that a claim is true or false without proof.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-10-25",
     "url": "https://moneywithai.net/bots/overheard/",

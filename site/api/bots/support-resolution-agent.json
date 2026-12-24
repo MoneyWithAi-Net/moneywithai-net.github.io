@@ -22,6 +22,12 @@
     "official_share_url": null,
     "found_via": null,
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Help me do support from my phone. Product: [product]. From the help pages: [answers]. In the inbox: [requests]. Sort: question, wish, bug, spam, one line each with the reason. Question: a draft from the help pages. Wish: thank them, no promise, and add it to the wish list with their words. Bug: what is known, what to ask, how it could be made to happen again, and what a fix must not touch. Spam: tell me, do not answer. My phone is small: first the number of open things, then one at a time, and I answer \"1 yes\". Keep a list: request, kind, answer, what I decided, when. A fix is only a plan until I say yes to the code. Never send, put live, or tell a customer it is fixed before I saw it work.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-10-25",
     "url": "https://moneywithai.net/bots/support-resolution-agent/",

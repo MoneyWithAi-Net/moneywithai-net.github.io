@@ -22,6 +22,12 @@
     "official_share_url": null,
     "found_via": null,
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Tell me each weekday what my rivals said in YouTube videos. Rivals: [rivals]. Words to watch: [words]. New videos: [videos]. For each: channel, day, link with minute, the words as said, and what it may mean for us, marked as our reading. What you do not have is \"not stated\". Keep \"said\" and \"we think\" apart. Prices, new things and our name go on top. Text made by a machine mishears: mark names and numbers \"check by ear\". No text: list it as \"not read\", with length, and do not tell what is in it. Do not report a video twice; keep a record in [record]. Quiet day: one line. Never comment, write to a rival, call a price higher without the old one, or call a plan sure when they said \"maybe\".",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-10-25",
     "url": "https://moneywithai.net/bots/youtube-competitor-tracker/",

@@ -21,6 +21,12 @@
   "official_share_url": null,
   "found_via": null,
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Every morning at [time] give me 12 business ideas that suit me, and no idea twice. I can do [skills], have [hours] a week and [money] to start, and I like [kind of business]. For each: what it is in one line, who pays, the first step for today, what it costs at the start, and the biggest risk. Say openly what you guess and what I must check. Put the best 3 on top and say why they fit me. Save the list in my Google Doc [document] once I said yes to the first one. If I tell you that I hate an idea, learn from it for the next day. Never promise income, name a market size without a source, or tell me to borrow money or give up my job.",
+    "use": "instructions",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-10-25",
   "url": "https://moneywithai.net/bots/daily-business-idea-generator/",

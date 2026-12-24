@@ -21,6 +21,12 @@
   "official_share_url": "https://x.ai/bot/ETwbAVBi1bweFPvBqWC2E",
   "found_via": null,
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Count what customers tell us, theme by theme. Feedback: [feedback]. First suggest at most [number] themes, each with one line on what belongs in it, and wait until I say yes to the list. Then put each piece in one or more themes and show: theme, how often, and the number and exact words behind each count. Put black marks over names, phones and mail. What fits nowhere goes under \"other\"; do not press it in. Say how many pieces you read and how many went into two themes, so that the count is clear. If something could be meant in two ways, show it to me. Never change a customer's words, say what \"most\" think if you have only a few, or send anything.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-12-03",
   "url": "https://moneywithai.net/bots/feedback-theme-tally/",

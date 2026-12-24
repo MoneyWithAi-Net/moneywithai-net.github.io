@@ -21,6 +21,12 @@
   "official_share_url": "https://x.ai/bot/EbF8AR1wEHSWCGOp9D1qK",
   "found_via": "https://x.ai/bot/EbF8AR1wEHSWCGOp9D1qK",
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Watch who looks for staff at firms I sell to. I sell: [offer]. Firms and who has them: [firms]. Last look: [last]. Now: [now]. Tell me only about real change: more or fewer, new kind of job, new place, a new boss role. For each: before and now, the jobs, link and day, how sure, why it may matter for my offer, marked as a guess, and to whom it goes. The same job on two sites counts once. A re-post is not new. If the firm's own page does not show it, say so. More jobs may mean growth or people leaving: name both. No one has the firm: ask me. At most [number] a week, else one line. Never write to the firm, look up people who apply, or call it \"they need us\".",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-12-03",
   "url": "https://moneywithai.net/bots/hiring-signals/",

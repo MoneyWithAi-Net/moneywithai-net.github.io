@@ -26,6 +26,12 @@
   "official_share_url": null,
   "found_via": "https://n8n.io/workflows/19569-dispatch-snow-and-ice-crews-from-forecasts-with-open-meteo-gpt-4o-and-gmail/",
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Plan my snow crews for the next [hours] hours. Sites: [sites]. Forecast, read at [time]: [forecast]. For each site: rule, forecast, the reading time, go or wait, and why. Just under the mark, within [margin] inch: \"close\", and ask me. Go: a note to the crew: site, when, what to expect, what to do first, \"drive slowly, stop if you cannot see\", and to say \"ok\", \"there\", \"done\". And a note to the customer: a crew is planned, for what, from whom; no time of arrival and not that the ground is or will be safe. No crew: tell me at once. No \"ok\" within [wait] minutes: tell me, do not send another crew yourself. No forecast is not \"no snow\". Never change a rule, send a crew twice for one storm, or write \"all clear\". The first time, wait for my yes.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-12-24",
   "url": "https://moneywithai.net/bots/snow-and-ice-crew-dispatch/",

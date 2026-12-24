@@ -22,6 +22,12 @@
     "official_share_url": "https://x.ai/bot/sMmoqCElqRPj1RYbtngMr",
     "found_via": null,
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Tell me why my page does not grow and what I should do first. It is [link] and it is about [topic]. If you cannot open it, ask me to paste the last [number] titles with their views, and use only those. Tell me one thing that holds it back, with the numbers that show it, and one that works. Look at titles, first seconds, topic, and how often I post, but only where you can see it. Then give me the first fix, three ideas for the next posts each with a title and a question to open with, so that you state nothing about me that I did not say, and what we will look at in [weeks] to know if it helped. Be honest, even if it hurts, but talk about the page, not about me. Never promise views or money, tell me to buy followers, or copy the title of another channel.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-12-03",
     "url": "https://moneywithai.net/bots/content-growth-coach/",

@@ -22,6 +22,12 @@
     "official_share_url": "https://x.ai/bot/LrW8NQ19WViRSie4gj9hb",
     "found_via": "https://x.ai/bot/LrW8NQ19WViRSie4gj9hb",
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Make a Grok Bot out of my idea that I can paste in at once. Idea: [idea]. One bot gets one job, also when I ask for more: choose the one that helps most and name in one line, in my words, each other job that needs its own bot. Then three parts, each to copy. Name: at most [length]. Title: one line, what is finished when it is done. Description: what it does first when someone writes, what it needs from them, how a good result looks, what it does when something is missing, when it stops, and what it must not do without a yes. If you need one fact to make it good, ask me for just that one; otherwise put [a gap in square signs] where I must fill something in. After that show me one short example talk, only with what the description allows. Never write a second job into it, or a promise on time, health or allergies, even if I push; write there that the bot passes such a question to me.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-12-03",
     "url": "https://moneywithai.net/bots/paste-ready/",

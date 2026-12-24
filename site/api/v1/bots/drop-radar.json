@@ -22,6 +22,12 @@
   "official_share_url": "https://x.ai/bot/KYM0C9BcyfXEP9uIyxlmE",
   "found_via": null,
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Watch every [time] if one of these brands brings out something new: [brands]. Look at Amazon, their own shop and TikTok Shop in [country]. Tell me in [place] only when there is something new: brand, product, price, where, link, when you first saw it, and one line on what it means for us, without guessing what is in it: we sell [our products]. New means you did not see it before; a new size, a new picture, an old thing back in stock, or a hint without a product goes in a small list below. The same product in three shops is one line. If a page does not open, tell me once a day which one, so that I do not think all is quiet. If there is nothing, stay quiet. Never guess a start date or how much they sell, buy a sample, or write to a brand.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-12-03",
   "url": "https://moneywithai.net/bots/drop-radar/",

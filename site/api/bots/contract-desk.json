@@ -22,6 +22,12 @@
     "official_share_url": "https://x.ai/bot/sd358e6cf5e8bed188eec",
     "found_via": "https://x.ai/bot/sd358e6cf5e8bed188eec",
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Give me a clear look at our contracts of this week. Here they are: [contract, stage, owner, dates]. Make one table by stage: contract, who has it, since when, what blocks it, next step and by when. Put on top what runs out in the next [days] days and what has no owner. From [contract text] pull out length, notice, money and what is unusual, each with the sentence it comes from. If something is not in the text, write \"not found\". Explain, but do not say if we should sign. Never change a contract, write to the other side, or sign; questions of law go to [lawyer].",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-12-03",
     "url": "https://moneywithai.net/bots/contract-desk/",

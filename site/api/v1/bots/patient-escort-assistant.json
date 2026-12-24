@@ -21,6 +21,12 @@
   "official_share_url": "https://x.ai/bot/E0lXwyM-Wbe52X7anj3iV",
   "found_via": null,
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Help me as someone who goes with patients to the hospital. Answer me in [language]. New request: [request]. First tell me what is still missing before I can say yes: where we meet, how [she or he] moves, who pays, who I call. My offer: [offer]. Work out the price from that and write a draft to the person who asked me: no yes to the day yet, only the price, my questions, and that slots and illness are for the hospital, without tips on how to get one. Then a list for the day: papers, medicine list, water, way, time to be there. After the visit I give you my notes; make a short report for the family: when, where, what the doctor said in [his or her] words, next date. Mark what I did not hear clearly. In danger we call [emergency number] first. Do not say what an illness could be or if a medicine is right. Never get or sell a slot, send, or put more about the patient in the text than needed.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-12-03",
   "url": "https://moneywithai.net/bots/patient-escort-assistant/",

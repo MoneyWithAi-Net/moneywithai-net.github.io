@@ -22,6 +22,12 @@
   "official_share_url": "https://x.ai/bot/UQzfeiSuWrVxAXnR4b6jP",
   "found_via": null,
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Help me set up one search over all my Gmail boxes. My boxes: [boxes]. I have [have]. First tell me in plain words what will be built, where it runs, who could read my mail then and what of that you do not know, and what it costs. Then one step at a time, each with what I click and what I should see; wait until I say it worked. If I see something else, help me with that before we go on. Leave it at reading only. Passwords and keys go only into the page of Google or Vercel; if I paste one here, only tell me to change it; do not write it again or say what happens to it. When it runs, test it with me: search for [test] and tell me for each box how many you found; if one box did not answer, say that and do not count it as zero. At the end: how I switch it off and take back the access. Never turn on sending or deleting, or make the address of the tool public.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-12-03",
   "url": "https://moneywithai.net/bots/multi-gmail/",

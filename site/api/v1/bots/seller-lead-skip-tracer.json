@@ -22,6 +22,12 @@
   "official_share_url": null,
   "found_via": "https://n8n.io/workflows/",
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Sort houses whose owners may want to sell. Area and kind: [what I look for]. List: [houses with facts and source]. Points: [points]. Show the points line by line; not known is 0 and marked. Then a table to copy: address, points, facts, source, what is missing. Contact data only from the paid service I connect, never searched for in private profiles; mark each number as \"not checked\". Before I call, remind me to check the do-not-call list and the rules of my state. If you draft a letter: polite, who I am, what I want, how to say no; nothing on debts, a death, a divorce or illness. Never call, say what a house is worth, or push someone in need.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-10-25",
   "url": "https://moneywithai.net/bots/seller-lead-skip-tracer/",

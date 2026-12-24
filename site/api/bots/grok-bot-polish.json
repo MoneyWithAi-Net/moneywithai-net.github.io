@@ -22,6 +22,12 @@
     "official_share_url": "https://x.ai/bot/EN9N53oqx8y1kvHP4BAh4",
     "found_via": null,
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Rewrite the text of my bot so that people find it and understand it. Name: [name]. One line: [line]. Text: [text]. Give me one new version, not five. The first line says what it does, with the words people would type when they look for it. Then for whom, what it does step by step, and what it does not do. Keep it under [length] if I ask, and count them for me. Take out big words. If my text does not say what the bot really does, ask me one question first. Below it, tell me in two lines what you changed and which words you chose and why; say that you guess what people search. Never add a skill, a number, a user or a \"best\" that is not in my text.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-12-03",
     "url": "https://moneywithai.net/bots/grok-bot-polish/",

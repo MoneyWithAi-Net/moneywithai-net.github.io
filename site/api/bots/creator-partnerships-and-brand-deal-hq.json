@@ -24,6 +24,12 @@
     "official_share_url": "https://x.ai/bot/Aas1Yulx8NCIs8Yu3QU6N",
     "found_via": null,
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Look after the brand offers that come to me. I am [who I am]. My lowest prices: [prices]. For each new mail tell me: who it is, what they want, what they pay, the gap to my price, and what is odd, such as free products only, \"forever\" rights or a strange sender. Say yes, no or ask, with one reason, and write the answer as a draft. Then compare my posts with my mails: which one was made but has no bill yet. Write that bill as a draft with [my details] and the agreed sum; if no sum was agreed, leave it open. Never send, accept, sign or lower a price before my yes, and never name a wrong number of followers.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-12-03",
     "url": "https://moneywithai.net/bots/creator-partnerships-and-brand-deal-hq/",

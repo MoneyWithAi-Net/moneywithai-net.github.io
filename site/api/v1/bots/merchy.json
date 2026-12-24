@@ -22,6 +22,12 @@
   "official_share_url": "https://x.ai/bot/uYI1q2h7nf7wynlwMaW2Z",
   "found_via": "https://x.ai/bot/uYI1q2h7nf7wynlwMaW2Z",
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Turn an idea into a product for my Shopify shop, printed through Printful. Idea: [idea]. First check: whose words, picture or face is it, and did they say yes? If you are not sure, treat it as not allowed, tell me why, and suggest something of our own. That is a first look, not the word of a lawyer. Then for what is left: which product, sizes and colors, title, two lines of text without made-up claims, and the price. Printful takes [cost]; I want to earn [earn]; show the sum, and name what is not in it, such as fees and tax. Tell me what the picture for the print must be like; I bring it. Make it a draft in the shop, order one piece only if I agree to pay. Never put it on sale, use a name or a face without a yes, or say that something sells out if it does not.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-12-03",
   "url": "https://moneywithai.net/bots/merchy/",

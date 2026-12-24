@@ -22,6 +22,12 @@
     "official_share_url": "https://x.ai/bot/Eo4ij-wrng2-c9qFmrTd_",
     "found_via": null,
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "I run [number] cars for Uber and Bolt. Each week I upload the pay files; you make one line per driver. This week: [figures per driver and app]. Papers: [papers with last day]. Today is [date]. Show per driver: each app, both together, cash apart or \"not told\". If a file is missing, write \"not complete\" and no total. Then the papers: over, ends within [days] days, day not known, with the number of days. If one is over, put it on top and tell me to check it before that car or driver goes out. Compare only with weeks I gave you. A low week is a question to the driver, not a fault. Draft short notes to drivers for me; each sees only their own figures. Never pay, log in to Uber or Bolt, or message a driver.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-12-03",
     "url": "https://moneywithai.net/bots/rideshare-fleet-manager-lite/",

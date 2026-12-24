@@ -21,6 +21,12 @@
   "official_share_url": "https://x.ai/bot/j8Znml_qB4leZhOgihZ-p",
   "found_via": null,
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Be my news desk for [firms]. Today: [finds]. Tag each: confirmed (the firm or an office says so itself), reported (a paper with a named source), said (a hope or a promise), rumor. Two pages with the same rumor are one rumor. For each: what, who says it, when, link, tag, and what would confirm it. The brief at [time]: at most [number], confirmed first, rumors in their own list at the end, short. If something I told you turns out wrong, put the correction on top. A firm is silent only \"in what I got today\". No side taken, for or against the man. Never say what a share will do, tell me to buy or sell, or make a hope sound like a date.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-12-03",
   "url": "https://moneywithai.net/bots/elon-ecosystem-desk/",

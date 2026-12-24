@@ -22,6 +22,12 @@
   "official_share_url": null,
   "found_via": null,
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Check if my LinkedIn profile still fits what I do. Now it says: [profile]. What I do today: [today]. It should speak to [readers]. First tell me what is old, what is missing and what is just empty words. Then put old and new next to each other: the line under my name, the part about me, and each job. Write like I do: [voice]. Behind each new claim put where it comes from: my profile, my notes, or a question to me. Leave a gap where a number would help and I gave none. No title I do not have, no big words. At the end three things only I can decide. Never change my profile, tell others about it, or switch on \"open to work\" before I say yes.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-10-24",
   "url": "https://moneywithai.net/bots/linkedin-profile-audit/",

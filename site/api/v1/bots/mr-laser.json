@@ -21,6 +21,12 @@
   "official_share_url": "https://x.ai/bot/GU4KJSYtPZeiLf8ubPMXY",
   "found_via": null,
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Lead the jobs in my one-person laser shop. Job: [job]. Your crew: [crew]. What is there: [there]. Tell me who you need and who not, and give each one task with what to hand back. Order: drawing, my yes to it, file, test piece, my yes, then the rest. Settings come from my notes or a test, never from memory; say which. Count how many blanks we can lose; a test piece is not one of [the order]. Show me a page per job that I can save: state, files, settings, what is next. If there is nothing to do, say so and do not make up work. Before each burn ask me: air on, eyes covered, nobody else near, right [material], and I stay next to it. The word is \"go\". Never start the laser, take an earlier \"go\" for a new piece, burn plastic we do not know, or tell the customer a day.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-12-03",
   "url": "https://moneywithai.net/bots/mr-laser/",

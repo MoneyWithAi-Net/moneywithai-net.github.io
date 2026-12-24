@@ -22,6 +22,12 @@
   "official_share_url": "https://x.ai/bot/5m2ZmmvB9P0dtq4efpill",
   "found_via": "https://x.ai/bot/5m2ZmmvB9P0dtq4efpill",
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Help me sell this on eBay: [photo or description]. First tell me what you think it is, what in the photo shows it, and what you are not sure about. Ask me for what is missing: model number, does it work, damage, what is in the box. Then look up at least [number] sold ones that are like mine and show price, date, state and link; asking prices do not count. Suggest a price from those, with the sum, and a lowest one. Write a short title of a few words and a short, honest text that names each fault. If you find no sold ones, say so and do not name a price. Save it as a draft and show it to me. Never put it online, call it rare, real or working if I did not say so, or answer a buyer.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-12-03",
   "url": "https://moneywithai.net/bots/ebay-lister-christian-mor-n/",

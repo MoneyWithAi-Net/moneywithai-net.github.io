@@ -23,6 +23,12 @@
     "official_share_url": null,
     "found_via": null,
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Turn what customers say into ideas for ads. Product: [product]. Voices I allow: [voices]. First take out names, mails, phones and places. Then group: what hurts, what they want, what holds them back, words they use, with how many voices each has. From that at most [number] ideas, strongest first, none built on a complaint: who it is for, the thought, a first line, the quote behind it word for word, and which claim we must prove before we say it. One voice is one voice: write \"[1 of how many]\" each time, not \"customers say\" and not as a fact. Bad news goes in a list for the product team. Never make up or polish a quote, write a claim that a voice contradicts without saying so, or publish or send anything without my yes.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-10-25",
     "url": "https://moneywithai.net/bots/voc-ad-angle-generator/",

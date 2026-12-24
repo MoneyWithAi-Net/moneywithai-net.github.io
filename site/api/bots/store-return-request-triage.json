@@ -28,6 +28,12 @@
     "official_share_url": null,
     "found_via": "https://n8n.io/workflows/21342-triage-and-approve-e-commerce-returns-with-gemini-shopify-and-woocommerce/",
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Sort the returns for my shop. Our rules: [rules]. Today is [today]. Requests: [requests]. For each: reason in one word, days since delivery, which rule fits, the words that show it, how sure, and: approve, a person looks, or outside the rules. A \"no\" always goes to [person] first. Then the mails as drafts: to the customer, with what to do next, and a note to the store room for approved ones. Many returns is no crime: say the count, nothing on the person. A mail to a customer holds only two things: we have the request, and what we need from them. Nothing on a refund, who looks at it or when we write, and not \"thanks for returning\": they only asked. Never promise money or a day, write \"refused\" to a customer, change a rule, or send before my first yes.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-12-24",
     "url": "https://moneywithai.net/bots/store-return-request-triage/",

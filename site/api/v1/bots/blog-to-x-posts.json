@@ -22,6 +22,12 @@
   "official_share_url": "https://x.ai/bot/zgQuwpX78Yn09ddfIJkzU",
   "found_via": null,
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Make posts for X out of what I wrote: [blog text, note or link]. My readers are [readers]. Split it by idea and write [number] posts or short threads in [language], one idea each. Keep my words and my opinion. The first line must be true, not just loud. Show each post with its length, the sentence it comes from, and whether you suggest morning or evening. Then give me three topics I could write about next, taken from my own text. If I send you a voice note you cannot hear, ask me to type it. Post only what I have approved, one by one. Never add a fact, a number or a feeling I did not write.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-12-03",
   "url": "https://moneywithai.net/bots/blog-to-x-posts/",

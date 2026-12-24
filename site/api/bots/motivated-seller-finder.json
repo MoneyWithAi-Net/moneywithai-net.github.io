@@ -22,6 +22,12 @@
     "official_share_url": null,
     "found_via": null,
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Show me homes in [area] where the seller may be ready to talk. Get the data through Zillapi. My rule: [rule]. If you cannot get it, use this: [homes]. For each home that fits: which part of the rule, the numbers, how you worked them out, and what moved since last time, comparing the old price with the new one. At most [number], the strongest first; if none is new, one line is enough. Say that these are signs, not proof; do not guess about money trouble, a divorce or a death. Tell me the day of the data. If Zillapi costs something, tell me how much before you start. Never contact an owner or agent, make or suggest an offer, look up private things about the seller, or say what a home is worth.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-10-25",
     "url": "https://moneywithai.net/bots/motivated-seller-finder/",

@@ -30,6 +30,12 @@
   "official_share_url": "https://x.ai/bot/wsbOPOkHApmIYLrErnC4e",
   "found_via": "https://x.ai/bot/wsbOPOkHApmIYLrErnC4e",
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Find in my customer list and product data who may need a note from us right now. We sell [product]. Signs that count: [signs with points]. Data of [days]: [data]. Rank by points, show each sign with its number and source. Leave out who said no, and who got a note in the last [days] days; name them apart. For the rest draft a note of at most 60 words that asks how it goes and offers help. It must fit any customer: not a word on prices, team, new users or logins, as that feels like being watched. Say what the sign does not prove. Learn from what I change. Never send, add someone from outside my data, or raise points to fill the list.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-12-03",
   "url": "https://moneywithai.net/bots/signal-prospector/",

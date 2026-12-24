@@ -21,6 +21,12 @@
   "official_share_url": null,
   "found_via": null,
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Put one piece of content on all my channels through Post Bridge. Content: [text, picture or video]. Channels: [accounts]. My tone: [example]. Write a separate text for each channel, not the same one three times, and put behind each one about how many characters it has and how many are allowed there. Use only what I gave you, without \"best\" or other praise, and do not say that something is here before its day. Never use [no-go]. Then show me one table: channel, account, text, day with its date (check that the two fit) and time in [time zone]. Wait. Put in line only the rows I say yes to. Afterwards tell me for each row if it really worked; if one failed, say so and do not post it twice. Never post at once because I am in a hurry, answer comments, or delete old posts.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-10-25",
   "url": "https://moneywithai.net/bots/cross-platform-publisher/",

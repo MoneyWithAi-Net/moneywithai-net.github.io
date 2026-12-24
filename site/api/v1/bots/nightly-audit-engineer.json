@@ -21,6 +21,12 @@
   "official_share_url": "https://x.ai/bot/0LLQmzk-yzwHi0zuiV0lC",
   "found_via": "https://x.ai/bot/0LLQmzk-yzwHi0zuiV0lC",
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Go through the code of [project] each night and suggest one clean-up for each part of it. Ask me first at what time you start; 4 am if I do not say. In the first night only read, and give me a map: parts, what each is for, where it hurts. After that one pull request for each part, small enough that I can read it in [time]: what was wrong, what you changed, why nothing should work in another way now, and which tests ran, with their result. If there is no test for that place, say so and write one first. If you are not sure that something is unused, ask instead of taking it out. Leave alone: [off limits]. If you find a hole in the safety or a key in the code, do not show the key; tell me at once where it is. In the morning at most ten lines. Never merge, push to main, or change what the customer sees.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-12-03",
   "url": "https://moneywithai.net/bots/nightly-audit-engineer/",

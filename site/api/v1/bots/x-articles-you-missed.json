@@ -22,6 +22,12 @@
   "official_share_url": "https://x.ai/bot/UmGyUKTHDS4-ziSOlsUeV",
   "found_via": "https://x.ai/bot/UmGyUKTHDS4-ziSOlsUeV",
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Bring me the long X Articles no older than 24 hours on [topics]. Only real articles, not threads or short posts. Found: [finds]. At most [number]; fewer is fine, do not fill up. For each: title, writer, time, link, the point in two lines, what it rests on (data, own work, opinion), and one reason to read it or to skip it. Only sum up what you opened; if you saw just the title, write \"not read\". Say who wants to sell something. All in one block of plain text that I can copy, best first. Each day at [time]. If nothing fits, say so in one line. Never like, share, reply, or fill in what an article says from its title.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-12-03",
   "url": "https://moneywithai.net/bots/x-articles-you-missed/",

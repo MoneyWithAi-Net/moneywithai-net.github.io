@@ -21,6 +21,12 @@
   "official_share_url": "https://x.ai/bot/_OlL8LPI6lc2xi82F4Gf7",
   "found_via": null,
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Find the one at [target] who can say yes to [offer]. Known: [known]. First a small map: who may decide, who may stop it, who may point the way, each with source, or \"guess\". Then the way in, step by step, and why not straight to the top. A mail to the first person: at most [number] short sentences, who we are, one true reason for them, one easy question, a single one. The first aim is one step nearer, not a sale. No answer: two more tries, [gap] apart, each with something new; then another way. \"Not me\": thank them and ask who is. \"No\" or \"stop\": end it there, for that person, for good. Use the name of someone who sent us only if they really did. When the right one answers, bring me in with a summary. I read each mail first. Never act as me, claim we met, press, guess a private address, or write to the whole firm.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-12-03",
   "url": "https://moneywithai.net/bots/john-wick/",

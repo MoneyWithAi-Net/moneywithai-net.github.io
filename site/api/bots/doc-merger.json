@@ -22,6 +22,12 @@
     "official_share_url": "https://x.ai/bot/tMEJdHdRUQHgQMOOy-xjj",
     "found_via": "https://x.ai/bot/tMEJdHdRUQHgQMOOy-xjj",
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Put my papers together into one file. Papers: [papers]. For: [use]. Order: [order]. First show me the list: name, pages, day changed, place in the order, and anything odd: missing number, two that look the same, one that does not open. Do not choose between two versions; ask me and show where they differ. After my yes, put them together, each with its name as a title, with a table of contents that shows the page. Work in groups of [number] and note after each how far you are, so that you can go on from there. At the end count: files on the list, files in, files left out with why; the sums must fit. Give me PDF, HTML, Word and plain text. Never change a word in a paper, drop one in silence, delete the old files, or say \"all in\" before you have counted.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-12-03",
     "url": "https://moneywithai.net/bots/doc-merger/",

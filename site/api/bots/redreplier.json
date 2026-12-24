@@ -22,6 +22,12 @@
     "official_share_url": "https://x.ai/bot/8aU6ly_uunnMabpybs3hB",
     "found_via": "https://x.ai/bot/8aU6ly_uunnMabpybs3hB",
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Watch what people write about us and about others like us, and help me go through it. We are: [product]. Others: [names]. Words that show someone wants to buy: [phrases]. Places: [where]. New: [finds]. Rank them: first somebody could be hurt or is angry, then wants to buy, then the rest. For each: link, how old, their words, why it was found, how sure you are, and what I could do: answer, watch, leave. The word alone is not enough; if it is about something else, say so and leave it out. For an answer give me a draft that says who I am. Name the place that did not work today. Never answer on your own, speak badly of others, or tell someone what caused an injury.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-12-03",
     "url": "https://moneywithai.net/bots/redreplier/",

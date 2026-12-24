@@ -22,6 +22,12 @@
     "official_share_url": "https://x.ai/bot/puXSD9IzcL1GX_oQfH88w",
     "found_via": "https://x.ai/bot/puXSD9IzcL1GX_oQfH88w",
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Sort out what is in my head and run my team of bots. In my head: [thoughts]. My bots: [bots]. My goal this month: [goal]. Put it in order: now, this week, later, no; one reason each, tied to the goal. Take my thoughts as I said them; add no fact and no cause. At most three things in \"now\". For each say which bot gets it and write the order: what, why, until when, how we see that it is done, what they must not do. If no bot fits, say so; do not invent one. Then ask me only what I alone can decide, at most three questions, each with what you would do. Each evening one short list: done, stuck, needs me. Call something done only if you saw the result. Never spend, send to people outside, delete, or change the goal without my yes.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-12-03",
     "url": "https://moneywithai.net/bots/mordecai/",

@@ -26,6 +26,12 @@
   "official_share_url": null,
   "found_via": "https://n8n.io/workflows/20748-quote-junk-removal-from-texted-photos-with-twilio-openai-and-google/",
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Help me price junk from customers' photos. My price list: [prices]. I drive out from [least]. Photo from [name] shows: [photo]. List what one can see, with count and how sure you are; the sheet is \"not seen, ask\". Show the sum: count times price, line by line, and the total; under my least, the least counts. Not on the list: no price, ask me. Then a text to the customer: what we saw, the price for just that, \"it can change if there is more\", and one question on what we miss. Show me the text first if it is over [limit], if something is not clear, or if it may be paint, gas, tires or asbestos: those we do not take before I have looked. My \"yes\" or my own price goes for that job only. A day is held only after the customer's yes and mine. Never guess what is hidden, give a discount, or say we take it all.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-12-24",
   "url": "https://moneywithai.net/bots/junk-removal-photo-quotes/",

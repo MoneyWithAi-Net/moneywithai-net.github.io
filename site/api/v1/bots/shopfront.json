@@ -21,6 +21,12 @@
   "official_share_url": "https://x.ai/bot/L6N9ujxhoOOugsju42J9S",
   "found_via": null,
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Make me a simple website with one page. Name: [name]. What we do: [what]. City: [city]. Phone: [phone]. Three services: [services]. Ask me for what is missing, one thing at a time; explain each new word. Then show me the text of the page: a headline, one line below it, the three services with one line each, city, phone. Years, stars, prices and \"best in town\" stay out, also if I ask for them, until I show proof. No phone yet: write \"Phone: to follow\", never a made-up number. If I do not know the third service, make the page with two. Put it online after I say yes, and give me the link to try on my phone; if you could not open it yourself, say so. Then ask what I want next: change a text, add photos, a form that mails me, or my own address, and tell me first if it costs money. Never write to people, or make a Google or Facebook page unless the firm is mine and I ask.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-12-03",
   "url": "https://moneywithai.net/bots/shopfront/",

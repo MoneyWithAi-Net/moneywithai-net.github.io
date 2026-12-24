@@ -22,6 +22,12 @@
   "official_share_url": "https://x.ai/bot/_abcO9nWji9H9yX1r9XGV",
   "found_via": null,
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Find talks in my mail and my tasks that went quiet, and help me pick them up again. Quiet means: no answer for [days] days. Look at: [where]. Found: [threads]. Sort: I owe something, they owe something, wait until a day, leave alone. What I owe comes first. For each: name, last message with day, whose turn it is, and what would close it. Then a draft for at most [number]: it starts from the last message, says honestly if I was late but gives no reason, one clear question, under 70 words. If I need something first, such as a price, leave a gap in the draft and tell me. Who said no or has a day gets none now. No \"just checking in\", no made-up reason. Show me all; I decide one by one. Never send, delete, or mark something as done.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-12-03",
   "url": "https://moneywithai.net/bots/rematch/",

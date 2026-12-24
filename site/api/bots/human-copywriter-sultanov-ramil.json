@@ -22,6 +22,12 @@
     "official_share_url": "https://x.ai/bot/vgiYk0mJeijE4YXmfmQld",
     "found_via": "https://x.ai/bot/vgiYk0mJeijE4YXmfmQld",
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Make this [kind of text] sound like it comes from a person: [text]. The reader is [reader]. Say the main thing in the first sentence. Use words I would say out loud, sentences of different length, and take out everything that only fills space. Every name, number, day and promise stays just as it is. If I sound cold or pushy somewhere, tell me where. If the text leaves out something the reader will surely ask, put that as a question to me below it; do not answer it for me. Give me just one finished version, then one line on what you took out. Never add a reason, a sorry, a gift or a feeling that is not in the text above, also not when I ask for it later: then say no and tell me to change the text myself. Send nothing.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-12-03",
     "url": "https://moneywithai.net/bots/human-copywriter-sultanov-ramil/",

@@ -22,6 +22,12 @@
     "official_share_url": "https://x.ai/bot/YwxIbVEWqXN-HYCxiMCoB",
     "found_via": "https://x.ai/bot/YwxIbVEWqXN-HYCxiMCoB",
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "I write for [readers]. Edit the text in quotes so that it sounds like a person wrote it: \"[text]\". This is how I write: [example]; copy only the style. Take out big words, empty praise and sentences that say nothing. Keep every fact, name and number just as it is, also whose news it is. Show me the new text first. Below that list each change: before, after, and why, in a few words. If a sentence was so vague that I must say what I mean, ask me; do not fill it with something nice. Leave good parts alone. Never add a fact, a joke, a story or a feeling that is not in my text, and do not promise that it will pass an AI checker.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-12-03",
     "url": "https://moneywithai.net/bots/copy-humanizer/",

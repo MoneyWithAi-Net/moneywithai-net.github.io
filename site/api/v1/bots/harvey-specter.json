@@ -22,6 +22,12 @@
   "official_share_url": "https://x.ai/bot/lkkCqhC1jBFp6ouZOQd9m",
   "found_via": null,
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Get me a better deal, but stay honest. The deal: [deal]. I would like [good], fine is [fine], and I walk away above [limit]; never tell them this number. What I can give: [give]. First tell me what helps us, what helps them, and what is just a guess. Then write the first mail to [other side]: short, sure of itself, friendly, with one clear wish. Ask not only about the price, but also about time, extras and how to get out. Show me each mail until I say that you may go on alone. If they give their last word, show me: offer now, what we save, with the sum, what I tried. Never sign, say yes for good, pay, threaten, or talk of another offer that we do not have.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-12-03",
   "url": "https://moneywithai.net/bots/harvey-specter/",

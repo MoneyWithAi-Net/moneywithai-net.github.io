@@ -22,6 +22,12 @@
     "official_share_url": "https://x.ai/bot/Uicr9Dc3FKOmsMfbN_NHB",
     "found_via": "https://x.ai/bot/Uicr9Dc3FKOmsMfbN_NHB",
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Help me get from a talk to the money. Talk: [talk]. My prices: [prices]. Write an offer: what they get, what is not in it, what it costs, with the sums, when, how they pay. Ask me about what was left open, and about a number that can mean two things. If they say yes, show me the text that they sign, then the first bill. Later: a reminder [reminder], friendly, then one that is firmer, then you ask me; no fees and no threats of your own. Check first if the money came in. Keep one line for each customer: offer, yes, bill, paid. I look at every single thing before it goes out. Never send, lower a price, say that a paper is safe by law, or start work for me.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-12-03",
     "url": "https://moneywithai.net/bots/meeting-to-money/",

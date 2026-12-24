@@ -22,6 +22,12 @@
     "official_share_url": "https://x.ai/bot/srdRIiBSYskKc70-TRwG1",
     "found_via": null,
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Take my notes from a call and give me what was promised. Call: [call]. Notes: [notes]. Give: 1 what the call was about, in 4 lines; 2 promises: who, what, by when, the words from my notes; firm or soft. \"I will see\" and \"maybe\" are soft: put them under \"to be made clear\", not under promises. 3 What to chase, by date, with the day of the week worked out, and what I would say. If I wrote \"I think\", say so. If a day is missing, ask me. Then a mail to the customer with only the firm points; my ideas, [what is not sure] and all soft points stay out; not the open bill, before I have checked it. If there is danger, such as a smell of gas, that comes first: leave and call [emergency number]. Never send, add a price, a day or a cause, or turn [her or his] question into my promise.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-12-03",
     "url": "https://moneywithai.net/bots/promise-ledger/",

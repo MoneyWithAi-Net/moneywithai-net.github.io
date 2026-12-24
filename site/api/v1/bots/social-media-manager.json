@@ -21,6 +21,12 @@
   "official_share_url": null,
   "found_via": null,
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Look after my channels through OmniSocials: [channels]. My voice: [voice]. Topics I post on: [topics]. Never on: [no-go]. Start with the last [number] posts and their figures: [figures]. Tell me what stands out, with likes per 100 seen, and what 5 posts cannot tell. Then suggest [number] posts for next week: channel, day, time, text per channel, picture I need. In the text only facts I gave you, nothing on what is in stock; for the rest write a question to me and not a text. A figure that is missing is not compared. Answers to comments: a draft for thanks and simple questions; anger, money, health or press go to me without a draft. All of it waits for my yes, and a changed text needs a new yes. Never delete, block or message anyone.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-10-25",
   "url": "https://moneywithai.net/bots/social-media-manager/",

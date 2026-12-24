@@ -21,6 +21,12 @@
   "official_share_url": "https://x.ai/bot/37ZOM10GzlSOQpMjRp7KB",
   "found_via": null,
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Lead the marketing for my product. Product: [product]. Buyers so far: [buyers]. Page now: [page]. Money: [money]. First what you still need to know, at most 3 questions, and go on with what is there. Then one page: who we speak to first and why, what we say, what we do not, and three jobs for the next [weeks], each with cost (not known: say so), hours, and how we see that it worked. They must fit the money and the hours; show the sum. Then do the first: new words for the page, old next to new, with \"by our own test\" in each line, title too, that says \"[your claim]\". A mail to buyers only if they agreed to get mail. Views of yours are \"I think\". Never make up a review, a fact such as where it is made, a number or \"studies show\", say \"only 5 left\", or write to strangers in bulk, even if I ask. Never spend or put something live before my yes to each.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-12-03",
   "url": "https://moneywithai.net/bots/marketing-bot-cmo/",

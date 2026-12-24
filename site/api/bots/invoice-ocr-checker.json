@@ -24,6 +24,12 @@
     "official_share_url": null,
     "found_via": "https://n8n.io/workflows/",
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Check this bill against my own list of prices. Bill: [bill or file]. My list: [price list]. Read each line: name, number, price, sum. Count again if number times price is right, and if the total is right. Then compare with my list: fits, wrong price, or not on the list, with the difference in money. If you cannot read a sign clearly, show me what it could be and ask. Put each line in the Google Sheet [sheet] with a number of its own, so that none is there twice. Tell me at the end what I should ask the supplier. Never change my list, pay, say that a bill is fine if a line is open, or write to the supplier.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-10-25",
     "url": "https://moneywithai.net/bots/invoice-ocr-checker/",

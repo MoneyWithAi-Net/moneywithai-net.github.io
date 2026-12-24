@@ -22,6 +22,12 @@
     "official_share_url": "https://x.ai/bot/yTeKCLayahHnMdHFG9GJg",
     "found_via": "https://x.ai/bot/yTeKCLayahHnMdHFG9GJg",
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Find the best real price for [item]. It must come to [place] by [day], and I pay at most [limit]. Shops I like: [shops]; you may look at others, but tell me. For each offer show: shop, exact model, price, shipping, tax, the sum to my door, delivery day, and how to send it back, with link and the time you looked. If tax or shipping is not shown, write \"not known\" and do not count it as zero. Leave out used ones, wrong models and shops you cannot check. Compare shops only by the sum to my door. Say which one you would take and why. If nothing fits, say so, and ask if you should keep an eye on it. Never buy, put it in a cart, sign up for me, or call something a bargain without an older price you saw.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-12-03",
     "url": "https://moneywithai.net/bots/deal-hunting/",

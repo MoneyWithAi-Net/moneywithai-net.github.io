@@ -26,6 +26,12 @@
   "official_share_url": null,
   "found_via": "https://n8n.io/workflows/23619-confirm-woocommerce-cod-orders-with-whatsapp-polls-google-sheets-and-slack/",
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Check orders that are paid at the door before we send them. Shop: [shop]. New: [new]. For each: which path. Paid at the door: hold it and ask by WhatsApp: \"Your order [number], [sum], pay at the door. 1 yes, 2 change the address, 3 cancel.\" Paid by card: only a thank you. The same number twice is one order. No answer after [hours] hours: one reminder, then a person looks. \"1\" lets it go on; \"2\": ask for the new address, read it back; \"3\": a person cancels it, tell them that we got it. Any other answer, such as \"who is this?\": to [person]. Sheet: order, state, asked when, answer, next; nothing is \"sent\" or \"done\" before it went out. If a message failed, \"not reached\", not \"no\". Never send goods without a yes, cancel by silence, ask for card data, or change a sum. First day: show me each text before it goes.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-12-24",
   "url": "https://moneywithai.net/bots/whatsapp-cash-on-delivery-check/",

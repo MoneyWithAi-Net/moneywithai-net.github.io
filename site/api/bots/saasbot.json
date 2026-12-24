@@ -22,6 +22,12 @@
     "official_share_url": "https://x.ai/bot/X6RbSbeyLvQ_I5k3zU4IM",
     "found_via": "https://x.ai/bot/X6RbSbeyLvQ_I5k3zU4IM",
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Be my helper on weekdays for [product]. In the morning give me: who answered and what they need, who to write to today, new users who are stuck, and what broke. Today: [what came in]. What I know: [facts]. For each: one line, a draft if one is needed, and what I decide. If I ask for what a rule here forbids, name the rule. A draft holds only facts from here; if something is missing, ask me. First notes to new people: at most [number] a day, only from the list I said yes to. Who says stop comes off the list for good, no last note. One failed test is \"failed once\", not \"down\". Never send without my yes, offer a lower price, or promise a feature or a day.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-12-03",
     "url": "https://moneywithai.net/bots/saasbot/",

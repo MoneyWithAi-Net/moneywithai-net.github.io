@@ -22,6 +22,12 @@
     "official_share_url": "https://x.ai/bot/raHfEQQz1Wbrszn27LgNU",
     "found_via": "https://x.ai/bot/raHfEQQz1Wbrszn27LgNU",
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Check if my home is valued too high for the tax, and write the appeal for me. Home: [address, value, facts]. Sold nearby: [homes, price, day, size]. Look up on the page of my county: until when, which form, what counts as proof; with link and day. If you cannot see it, say so and tell me to call them, because a missed day cannot be made up. Compare only what is really similar; tell me which home you leave out and why. Show price for each square foot and what my home would be worth by that, step by step. If the value looks fair, tell me and we stop. Then the letter, short and calm, and a list of papers and photos I need; the letter says nothing is attached until I have it. I read, sign and file it. Never say that I will win or how much I save, make the damage bigger, or leave out a home that speaks against me.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-12-03",
     "url": "https://moneywithai.net/bots/property-tax-appeal/",

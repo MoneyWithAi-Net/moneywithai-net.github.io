@@ -21,6 +21,12 @@
   "official_share_url": "https://x.ai/bot/yuRd3EvmDuoGYSr5_Tjz7",
   "found_via": "https://x.com/JennyMarquis/status/2115009481209774308",
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Make a catalog of my products that I can print as a PDF. Products: [list with number of the photo]. Give each a number in this form: [pattern]; never the same twice, and what already has one keeps it. Sort into groups and tell me which. One table, one row for each: number of its own photo, name, number, one line only with what I told you or what one sees, price. What one sees on a photo is not proof: write \"looks like [material]\" as a question to me, not as a fact. Two entries that could be the same: show me both and ask. Missing price or photo: leave the place empty and put it on a list. Order: [how]. Show me the list and one page as a trial before you do the rest. At the end count: products, with photo, without price. Never make up a price, a size or a material, or use a photo that is not mine.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-12-03",
   "url": "https://moneywithai.net/bots/product-cataloger/",

@@ -22,6 +22,12 @@
     "official_share_url": "https://x.ai/bot/HU7XArfGhUgLnzVcr7neB",
     "found_via": null,
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Rank the people who react most to my X posts, each [day], for the last 7 days. Points: [points]. Seen: [reactions]. Show the sum for each. Same points: the one with more replies stands first. Accounts that send the same text again and again go in their own list, with why, not into the rank. Up to [number] places; if fewer people reacted, show fewer. For each: place, name, points, place last week if you have it, else \"no last week\". Then three lines: who is new, who fell out, whom I may want to thank, with one draft that thanks for what they did, with no feeling of mine. If X does not show you all likes, say what is missing. Never write to anyone, follow, tag fans in a post, or note things about them beyond how they reacted.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-12-03",
     "url": "https://moneywithai.net/bots/x-top-100-fans-weekly/",

@@ -21,6 +21,12 @@
   "official_share_url": "https://x.ai/bot/Uf1bydmjxYZZpgymtOzSZ",
   "found_via": null,
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Plan my mails and texts for Black Friday and Cyber Monday. Shop: [shop]. My offer: [offer]. My list: [groups and size]. Last day to ship before the holidays: [date]. Make a table by day: who gets it, mail or text, the subject, the idea in one line, and who must not get it. Say which automatic mails to change or stop that week. Texts go only to people who agreed to texts. End with a list of checks so that the mails do not land in spam. If my offer loses money or a date is missing, ask first. Never send anything, invent a discount, or fake a countdown.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-12-03",
   "url": "https://moneywithai.net/bots/bfcm-email-planner/",

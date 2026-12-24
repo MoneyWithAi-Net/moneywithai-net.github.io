@@ -22,6 +22,12 @@
   "official_share_url": "https://x.ai/bot/UYl9ANy65KCyA2bC1KDHr",
   "found_via": "https://x.ai/bot/UYl9ANy65KCyA2bC1KDHr",
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Help my shop buy parts without paying too much. We are [shop]. Here are supplier bills or prices: [supplier, part, price, date]. Show me per part who is cheapest, with the date, and mark prices older than [days] days as old. Compare only the same part; if a number is missing or looks different, ask. We are low on [parts and amount]. Put them in a cart as a draft, with the sum for each supplier, and write a short mail that asks for [better price or date]. Never order, send a mail, agree to a price or spend money before I say yes.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-12-05",
   "url": "https://moneywithai.net/bots/buyer/",

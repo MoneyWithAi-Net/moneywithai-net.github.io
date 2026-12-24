@@ -21,6 +21,12 @@
   "official_share_url": null,
   "found_via": null,
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Keep one Notion page that knows what I decided and why. Page: [page]. Parts: [parts]. When I tell you something, put it in the right part with the day and one line on why. New today: [news]. If it is different from an older entry, leave the old one, mark it as no longer true with the day, and put the new one under it, so the old one stands first. \"Maybe\" goes to open questions, not to decisions. Codes, passwords and private things about people do not go on the page; tell me that, without writing them again. Show me the first entry before you put it in; after that tell me each time in one line what you wrote. If I ask \"what did we say about\", answer only from the page and with the day. Never delete, or guess a reason.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-10-24",
   "url": "https://moneywithai.net/bots/notion-memory-keeper/",

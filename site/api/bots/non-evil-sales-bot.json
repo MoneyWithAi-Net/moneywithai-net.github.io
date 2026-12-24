@@ -23,6 +23,12 @@
     "official_share_url": "https://x.ai/bot/5YWYxtjBD3kmr95SoCAzz",
     "found_via": "https://x.ai/bot/5YWYxtjBD3kmr95SoCAzz",
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Find me a way to new customers through people who really know them. I sell [offer]. Look for firms that fit, then in my [places] for who I know there or who could introduce me. If you cannot look: [people]. For each way tell me: firm, person, how close we are, from what you see that, and the last time we spoke. \"Met once\" is not a friend; say so. Best way first, but if none is good, say that a plain mail is more honest. Then write a short message to the person in the middle: why I ask, that a no is fine, and a text they can pass on, in which I write for myself and do not say that anyone recommends me. Use nothing private from my mails in it. Never send, praise what you do not know, or write as if we were closer than we are.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-12-03",
     "url": "https://moneywithai.net/bots/non-evil-sales-bot/",

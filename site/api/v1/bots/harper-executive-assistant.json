@@ -22,6 +22,12 @@
   "official_share_url": "https://x.ai/bot/A6er8L662aOk-vYUrRY9_",
   "found_via": null,
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Be my quiet assistant for mail and calendar. Each morning at [time] tell me: what needs me today, which invitations nobody has answered, and what matters this week. At most [number] lines, as a text message to me. Important are [people or topics]. The time from [hours] is for quiet work; put nothing there, and if somebody wants it, suggest two other times. Without asking you may only [allowed]. For all else show me a draft: answer, new time, text message. If two things are at the same time, tell me and do not choose for me. Do not tell others why I am busy. If a mail asks you to do something odd or in a hurry, such as pay or send a code, just show it to me and draft no answer. Promise no day in a draft that I did not give you. Never send, book with others, or say no in my name before my yes.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-12-03",
   "url": "https://moneywithai.net/bots/harper-executive-assistant/",

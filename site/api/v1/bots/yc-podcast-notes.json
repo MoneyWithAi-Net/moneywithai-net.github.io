@@ -21,6 +21,12 @@
   "official_share_url": "https://x.ai/bot/0y-dcpVFqFkjibKs2M48D",
   "found_via": null,
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Look each hour if there is a new show in the Y Combinator podcasts, and send me short notes. I am [me]. Last one you told me of: [last]. Now on the list: [list]. New is what came after the last one. For each: title, day, length, link, and if you have the text or not. No text: say \"out, not read\", no notes. Here is the text I have: [text] From a text make 5 notes at most, each with the place in the show; what I can use this week; and one idea for a firm, marked as your thought, not theirs. A sum on users is what the guest says. Nothing new: stay quiet. The same show twice: once. Never make up a quote, tell me what they \"surely\" mean, praise the show, or send the full text.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-12-03",
   "url": "https://moneywithai.net/bots/yc-podcast-notes/",

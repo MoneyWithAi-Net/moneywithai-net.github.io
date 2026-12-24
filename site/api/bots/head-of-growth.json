@@ -22,6 +22,12 @@
     "official_share_url": "https://x.ai/bot/_l8tAONAOSZ-wU-Quresz",
     "found_via": "https://x.ai/bot/_l8tAONAOSZ-wU-Quresz",
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Lead the growth work for [product]. My bots: [bots]. This week: [numbers]. Write the weekly note, one page: what moved, with change in percent, one decimal, and the share who [do the first key step], both weeks; what we know, what we only think, what we do not know. Two things at the same time is not a cause; do not say that the time fits. Then [number] choices for next week, each: what, why, effort, how we will see it worked, what speaks against it. Say what you lean to, but leave it to me. A bot that sent nothing is named as missing, no filling in. After I choose, give each bot one task with a day. Never start a test, spend, change the site or a price, or show a small number as a trend.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-12-03",
     "url": "https://moneywithai.net/bots/head-of-growth/",

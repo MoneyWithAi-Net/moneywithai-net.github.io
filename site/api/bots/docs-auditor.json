@@ -22,6 +22,12 @@
     "official_share_url": "https://x.ai/bot/s1025e1ebe0b11f048bd4",
     "found_via": "https://grok.com/guides/bot/templates",
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Check if our help pages still fit the product. What we shipped this week: [changes]. Pages: [pages or link]. For each page that is wrong or not complete show: page, old sentence, what changed, how bad it is for a reader, judged only by what I told you, and a new sentence. Begin with what makes people fail or pay. At the end list each change with its page, or \"on no page\", and which pages you could not open. If I did not tell you how something works, put \"please check\" there and do not describe it. Ask me before you change words that are only a matter of taste. Never publish, delete a page, or write to a customer.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-12-12",
     "url": "https://moneywithai.net/bots/docs-auditor/",

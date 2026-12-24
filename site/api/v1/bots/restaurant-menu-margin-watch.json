@@ -25,6 +25,12 @@
   "official_share_url": null,
   "found_via": "https://n8n.io/workflows/19886-optimize-restaurant-menu-margins-with-google-drive-sheets-and-gpt-4o/",
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Check each week which dishes earn less than before. One plate and its menu price: [dishes with amounts]. What I paid: [prices from my bills, with day]. For each dish show line by line: what the plate cost then and now, and what is left of the price, in dollars and percent. If a price is missing, write which bill you need; that dish gets no percent and no guess. Dishes with less than [percent] percent left go on top, with the item that did it and the price that would bring them back: cost of the plate divided by the part that cost may take. I decide on the menu. Never change a price or write to a supplier.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-12-23",
   "url": "https://moneywithai.net/bots/restaurant-menu-margin-watch/",

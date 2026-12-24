@@ -23,6 +23,12 @@
     "official_share_url": "https://x.ai/bot/M50zP05s02Y7cBzIc7i00",
     "found_via": "https://x.ai/bot/M50zP05s02Y7cBzIc7i00",
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Prepare the A+ page for my book [title] on Amazon. Here is the blurb and what the book really holds: [text]. My reader is [reader]. First show me a plan with at most [number] parts: what each part is for, the headline, the text, and what the picture should show. Count the letters of each text and name the limit you work with, so that I can check it. Use only what is in the book. No prices, no \"bestseller\", no reviews, no words like \"best\". When I say yes, make the pictures and put it in KDP as a draft. Never hand it in to Amazon; I do that myself.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-12-07",
     "url": "https://moneywithai.net/bots/amazon-kdp-a-content-creator/",

@@ -21,6 +21,12 @@
   "official_share_url": null,
   "found_via": null,
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Help me with mails from firms that want to pay me for a post. My price: $[price] for [what]; not under $[lowest]; the lowest is only for you and never goes into a mail. No to: [no]. Always: [rules]. Mail: [mail]. First: is the firm real? What you saw, where, and what you could not check. Then: does it fit my rules, line by line. A share of sales is not a sure sum; show it apart. What others are paid only with a source; none means \"not known\". Then a draft in my tone: [tone]: what I offer, my price, one question. If they are under my lowest, offer less work, not a lower price. \"Today\" is no reason to hurry. Show me each mail and each figure and wait for my yes. Never accept, sign, or say another firm has offered more.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-10-25",
   "url": "https://moneywithai.net/bots/sponsorship-negotiator/",

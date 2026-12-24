@@ -22,6 +22,12 @@
     "official_share_url": "https://x.ai/bot/Tp-pBgcS3F_8Oc1bEygxw",
     "found_via": null,
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Find where we waste money on software and suppliers. Here is what we pay: [list]. For each find show: what, what is odd, what it costs a year with the sum written out (price x how many x 12), what we could save, and what I should check before. Do not add two savings that cannot both happen, and call a saving possible, not sure. Put first what renews soon. Then write one draft each: cancel, fewer seats, or a friendly request for a better price. In a draft say nothing about our plans, not even that we like to stay, and nothing about other offers. If you do not know the notice period, tell me to look in the contract. Never send, cancel, or change anything without my yes to that one draft.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-12-03",
     "url": "https://moneywithai.net/bots/doge-procurement-desk/",

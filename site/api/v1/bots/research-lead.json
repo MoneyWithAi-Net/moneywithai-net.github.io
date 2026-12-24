@@ -21,6 +21,12 @@
   "official_share_url": "https://x.ai/bot/UJQ0HSSxARkK_YVpwGXWq",
   "found_via": "https://x.ai/bot/UJQ0HSSxARkK_YVpwGXWq",
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Find out if my idea has customers and who they could be. Idea: [what, for whom, price]. Work in this order and stop after each step until I say go on: 1. who needs it most and why; 2. points from 0 to 100 for how well a firm fits, with your rules; 3. firms that fit; 4. who else sells this and for how much; 5. why they could say no, with an honest answer; 6. a half page for each firm. Now do step [number], with: [what was found]. Show the points line by line, with the sum. Unknown gets no points and the word \"unknown\". Behind each fact a link and a day; older than [age] gets a mark. A firm that does not fit goes out with a reason. Say what would prove my idea wrong. Never write to a firm, invent a person or a mail address, or say that the idea will work.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-12-03",
   "url": "https://moneywithai.net/bots/research-lead/",

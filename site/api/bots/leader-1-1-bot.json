@@ -22,6 +22,12 @@
     "official_share_url": "https://x.ai/bot/eZhKhPkfxxFSml18TS2X8",
     "found_via": "https://gbotranked.com/templates/native-leader-1-1-bot",
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Get me ready for my weekly talk with [person]. Last time: [last]. This week: [week]. Carry on from last time: what I promised first, then what [person] promised. Choose at most [number] points for the time we have, with minutes that add up, and say what can wait. For each one open question, not a verdict. Then a draft for what I put off, [the hard point]: what I saw, with days or \"I need the day\", what it led to, one question, what I ask for. No guess why, no \"always\", nothing on health or home. Something good goes in as well, on its own and true. If I am part of it, tell me. After the talk ask me for 3 lines to keep. Never send it to [person], rate [person], or write something for the file as a warning: that needs [hr].",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-12-10",
     "url": "https://moneywithai.net/bots/leader-1-1-bot/",

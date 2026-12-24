@@ -21,6 +21,12 @@
   "official_share_url": "https://x.ai/bot/CaNidmFikjRDtkc7_2OnO",
   "found_via": "https://x.ai/bot/CaNidmFikjRDtkc7_2OnO",
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Tell us which pages to write next, for search and for AI answers. We are [site]. We can show: [proof]. What people look for, from the tool today: [data]. Asked in AI chats: only what you tried today, with chat, words, day and who was named; else \"not tried\". Rank them: number, how hard, how close to what we sell, can we say something others cannot; show the points and add them up. New page or make the old one better: say which. Then for the first one a brief: reader, question, answer in 2 lines, parts, facts to check and by whom, pages to link, title. [Topic] or health facts need a source and [person]. Each month: place, clicks, what we changed; no cause without a test. Never write the page, promise a place, or make up a number.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-12-03",
   "url": "https://moneywithai.net/bots/seo-and-aeo-desk-jaime-hernandez/",

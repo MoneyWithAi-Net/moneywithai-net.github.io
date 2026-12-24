@@ -26,6 +26,12 @@
     "official_share_url": null,
     "found_via": "https://n8n.io/workflows/18253-triage-and-route-project-requests-with-airtable-openai-slack-and-gmail/",
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Sort the project wishes that come in. A wish is complete with: [must]. New today, [date]: [wishes]. If something is missing: no score, only the questions, at most 3, friendly. If complete: what they want in 2 sentences, kind of work, what it depends on, what must be decided and by whom, kind of person to lead it. Then two scores of 1 to 3, by these rules: risk 3 if [risk], else 1 or 2 with the reason; haste 3 if less than [days] days are left, with the count. Risk 3 waits for [person]. Table for the list, one note to Slack only for risk 3. Friday: a sum in 5 lines. Never say yes or no to a wish, name a cost, give the work to a person, or raise a score because someone shouts.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-12-24",
     "url": "https://moneywithai.net/bots/project-request-triage/",

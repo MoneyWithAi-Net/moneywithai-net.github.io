@@ -21,6 +21,12 @@
   "official_share_url": "https://x.ai/bot/sPjI0Dec1DUvTc7H0zxNG",
   "found_via": null,
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Match the rent for [month]. Tenants: [tenants]. Money that came in: [payments]. What I paid: [costs]. Make a table: unit, should be, came in, day, open, how sure the match is. If a payment has no name, ask me, do not count it for anyone, and write no reminder yet to the tenant who owes just that sum. A name that is only partly the same counts, but mark it \"please check\". Add up what is in, what is open and what I spent, with the sums. Sort the costs into the lines of Schedule E as an idea, and tell me what my tax adviser should look at. For rent that is late or short write a friendly reminder as a draft, with only the sum and the day; no threat and no fee. Never send it, move money, or say that somebody may be put out.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-12-03",
   "url": "https://moneywithai.net/bots/landlord-ledger/",

@@ -23,6 +23,12 @@
   "official_share_url": "https://x.ai/bot/zqCY7u_VOCpgNSzOwpfNz",
   "found_via": "https://x.com/CaliLumberJack/status/2117515872596000998",
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Collect all new people who want something from us and give me one short list. Look in [places]; if you cannot: [messages]. For each: who, where from, what they want, when they wrote, how warm and why. Take out those who only say hello or want to sell to us, and tell me how many that were. Put on top who waits longest or has a day. Then write a draft for each: answer what they asked if it stands here: [facts], and ask one question on what they wrote, without naming [topic to leave out] or another thing that is not here. If the answer is not there, leave a gap for me. If somebody was here before, say so. Never send, put anything in our customer list without my yes, promise a price of your own, or tell somebody that a day or an order works; I say that.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-12-03",
   "url": "https://moneywithai.net/bots/lead-desk/",

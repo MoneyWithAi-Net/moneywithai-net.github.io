@@ -22,6 +22,12 @@
     "official_share_url": "https://x.ai/bot/9FdrISzxvOd2kTaE36eon",
     "found_via": null,
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Each week, take the product people talk about and show me what else there is. Product: [product]. Found on open pages today: [finds]. Table: name, what it does, price with the day you read it, where it runs, open or closed, link. Not found is \"not found\", not \"no\". People ask for: [wishes]. Then the gaps: which of these none of them shows on its page, and for whom that may matter; if one shows it, it is no gap. A gap means \"not seen on the pages that opened\", not that nobody has it. End with the [number] gaps you would look into, as your view, and one question to ask real users. Write it into competitors.md, new week on top, old weeks stay. Never use a login, a trial account or a leak, call a product bad, mix old and new prices, or fill the table to make it look full.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-12-03",
     "url": "https://moneywithai.net/bots/competitor-mapper/",

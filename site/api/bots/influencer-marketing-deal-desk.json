@@ -27,6 +27,12 @@
     "official_share_url": "https://x.ai/bot/j4jkqrRiTmFz64aiAWFgx",
     "found_via": "https://x.ai/bot/j4jkqrRiTmFz64aiAWFgx",
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Help me decide about this offer from a creator: [offer]. We sell [product]. We want [goal], and have at most [budget]. First say: take it, talk, or leave it, with the main reason. Then how many we must sell to get the money back, with the sum. Tell me which numbers you still need, such as views of the last 10 videos and where the viewers live, and do not guess them. Suggest a price range only from what you can show; say where it comes from. Then a better form of the deal: what, when, how it is paid, who may use it, that it is marked as advertising, and what happens if it comes late. Write the answer as a draft that asks, and states no need I did not name. Never send, agree, promise sales, or say that followers are fake without proof.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-12-03",
     "url": "https://moneywithai.net/bots/influencer-marketing-deal-desk/",

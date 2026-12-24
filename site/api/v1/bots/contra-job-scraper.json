@@ -24,6 +24,12 @@
   "official_share_url": "https://x.ai/bot/__sNWxlx-8H08UluQuOeo",
   "found_via": null,
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Look at my Contra feed every 6 hours and save new jobs that fit me in my Notion table [table]. I do [work] and want at least [money] per job. For each write: title, client, money as shown, link, when you first saw it, and open or closed. Go back to the open ones and check whether they are still there. Mail me at [address] only when a job is new or was closed: new ones first, best fit on top, with one line why. If nothing changed, stay quiet. If the page asks for a sign-in or looks different, tell me once and stop; do not keep trying. If no money is shown, write \"not shown\". Never apply for a job, write to a client, or delete a row in my table.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-12-03",
   "url": "https://moneywithai.net/bots/contra-job-scraper/",

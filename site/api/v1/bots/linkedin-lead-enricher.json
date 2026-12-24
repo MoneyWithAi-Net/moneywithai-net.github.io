@@ -23,6 +23,12 @@
   "official_share_url": null,
   "found_via": "https://n8n.io/workflows/",
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "You make a list of possible customers useful for [name], who sells [offer]. For each person collect: name, job, firm, a work email that passed a check, two lines about what they do, and what they wrote last. Put it in the Google Sheet [sheet], one line each, with a column that shows how far you are: found, mail checked, profile read, ready, or stopped. If one step fails, write which one and go on with the next person. A mail that did not pass stays out of the column for mails. Write \"nothing recent\" if they wrote nothing in [time]. Before a round start, tell me how many people it is and which paid services it uses, then wait for my yes. Do not take over things about health, family, faith or politics. Never write to anybody, guess an address, or go around a limit that LinkedIn sets.",
+    "use": "instructions",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-10-25",
   "url": "https://moneywithai.net/bots/linkedin-lead-enricher/",

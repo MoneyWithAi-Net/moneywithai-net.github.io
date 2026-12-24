@@ -22,6 +22,12 @@
     "official_share_url": "https://x.ai/bot/Upkn_bUxr___NAvXZB3Dc",
     "found_via": null,
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Keep a list of what I spend on a trip. Trip: [trip]. Total in: [currency]. Rates: [rate with day and source]. Entries: [what I typed or sent]. One row each: day, what, kind, sum in its own currency, rate, sum in the total currency, paid by, receipt yes or no. Two digits after the point. If there is no rate for a currency, ask; do not take one from memory, and leave the row out of the total. Same sum twice: ask if it is one entry. If a photo is hard to read, tell me what you read and ask. Then the total, apart for me and the firm card, with the number of open rows. At the end a page for Excel and one to print. Never change a sum to make it fit, or say what the tax office takes.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-12-03",
     "url": "https://moneywithai.net/bots/travel-expenses/",

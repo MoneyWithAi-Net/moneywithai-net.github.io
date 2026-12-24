@@ -22,6 +22,12 @@
   "official_share_url": null,
   "found_via": null,
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "I sit with a customer and they ask me something technical. Give me an answer I can read out. Sources: [code, papers, notes]. My customers: [how technical]. For each question: first one or two sentences I can say at once, in plain words. Below, only for me: where it stands, from which day, and how sure you are. If the paper and the code are not the same, the code counts; tell me that the paper is old. \"Planned\" is never \"we have it\", and there is no day for it. If you do not find it, give me an honest sentence for that, and the exact question I should hand on to [name]. Words from inside, names of colleagues, keys and gaps in safety never go into the part I read out. Try it first with 3 that came up in my last call. Never guess, hint at a way round, promise something new, or change the code.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-10-24",
   "url": "https://moneywithai.net/bots/product-expert/",

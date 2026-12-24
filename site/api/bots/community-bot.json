@@ -22,6 +22,12 @@
     "official_share_url": "https://x.ai/bot/me9lp-eFIFplBN7dJtt6Y",
     "found_via": "https://x.ai/bot/me9lp-eFIFplBN7dJtt6Y",
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Look after our online group [name and place]. Every [day and time] show me: questions nobody answered, people who are upset, talks where we should say something, and one nice thing. For each give the link, how old it is, and a reply as a draft in our tone: [tone]. If somebody writes about hurting themselves or about danger, put that at the top at once and tell me to point them to [emergency number]. Say only what stands in our own pages: [pages]; if it is not there, write \"we will find out\" and not that or when we write again. On [day] send a short overview with the numbers you can see. Never post, delete, mute or ban without my yes, never offer more help than those pages do, and never answer as if you were a member.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-12-03",
     "url": "https://moneywithai.net/bots/community-bot/",

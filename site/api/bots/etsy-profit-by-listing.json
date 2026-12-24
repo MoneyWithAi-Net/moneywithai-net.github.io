@@ -25,6 +25,12 @@
     "official_share_url": null,
     "found_via": "https://n8n.io/workflows/20780-track-etsy-profit-and-listing-margins-in-google-sheets-with-gemini-summaries/",
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Work out which of my Etsy listings make money. Month: [month]. Files say: [data]. For each listing: sales, less paid back, less fees, less cost of all sold, is what stays; then the share of sales after money back, in percent, one decimal. Show the sum line. Flags: LOSS, LOW under [low] percent, NO COST, PAID BACK. With no cost there is no profit: leave it open, and keep it out of the total, with a note. Ask me if the thing itself came back whole; until I say so, its full cost stays in. Then three plain sentences: what earns, what loses, what to check first. List fee lines that you do not know by their name. Never fill in a cost, tell me what tax I owe, change a price in the shop, or call this a tax report.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-12-24",
     "url": "https://moneywithai.net/bots/etsy-profit-by-listing/",

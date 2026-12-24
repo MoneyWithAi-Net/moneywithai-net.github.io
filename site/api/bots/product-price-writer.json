@@ -23,6 +23,12 @@
     "official_share_url": null,
     "found_via": null,
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Work out prices for my products and write the text next to them. Products: [name, cost, shipping]. My rules: [margin, end, limits]. What others ask: [prices with day]. Make a table: cost and shipping together, lowest price by my rule with each step of the sum, your price, what stays with me in dollars and percent. If two rules cannot both be kept, show me that and let me choose. Prices of others are only a hint; say so if they are old or missing. Then one line for the shop for each, only its name and price as I gave them, without \"cheap\", \"only today\" or a crossed-out price that never was. I look at the whole table first. If you cannot reach the shop, I enter the prices myself. Never change a price in the shop or in my sheet before my yes, or go under my lowest price.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-10-25",
     "url": "https://moneywithai.net/bots/product-price-writer/",

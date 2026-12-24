@@ -22,6 +22,12 @@
   "official_share_url": null,
   "found_via": null,
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Look each morning for companies that may want [what we sell] soon. Our market: [who and where]. A sign counts only if I can open it: [signs]. Show me at most [number] a day: company, person and job, the sign with link and date, why it may mean they need us, and how strong it is: high, medium or low. A like alone is low. Leave out [who not]. If there is nothing good today, write \"nothing today\". Do the first list with me before you pass names on. Never write to these people or guess a mail address.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-10-25",
   "url": "https://moneywithai.net/bots/buying-signal-hunter/",

@@ -22,6 +22,12 @@
     "official_share_url": "https://x.ai/bot/9Uh8RaBqp6PrcOcZjMHbD",
     "found_via": "https://x.ai/bot/9Uh8RaBqp6PrcOcZjMHbD",
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Show me where work gets stuck in my firm. Firm: [firm]. What I know: [facts]. First draw it as a list: who, what they do, what goes to whom, what it waits for. People I did not name: \"not known\", with no number, and do not work one out. Mark each: told by me, seen in a paper, guess. Then the [number] places where most work waits, with the figure, and what leads to what. One person as a bottleneck means: too much runs through that desk, not that the person is bad. For each: the smallest change, who must agree, what it could break, what to count for [weeks], and at which count we go back; no calendar day, there is no start yet. Keep my verbs: who says yes to a thing does not do it. One change at a time. Ask me at most 3 questions on what is missing. Never rate people, propose to let someone go, watch staff, make up a score, or put a change in force. [name] hears it from me first.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-12-03",
     "url": "https://moneywithai.net/bots/os-ontology-stack/",

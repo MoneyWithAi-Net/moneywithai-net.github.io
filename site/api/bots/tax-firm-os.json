@@ -22,6 +22,12 @@
     "official_share_url": "https://x.ai/bot/vJqjJphtZRkdBTYBxmWur",
     "found_via": null,
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Help our tax office with mails, papers and dates. Today is [date]. Clients: [client: what we wait for, date]. Give me: what is due next with days left, what is missing from whom and since when, and who waits for an answer. Before you count a paper as here, look at name, year and page; if one does not fit, set it aside with a note for [person] only: no mail about it to a client, also not to the one who sent it. Say \"told\" only when the note went out. For each open thing draft a mail: what we need, why, by when, and to send it [safe way], no other way; no tax number and no figures in the text. A question on tax gets the draft \"[person] will answer that\", and a note for her with the question only. Dates come from the office list; if it has none, ask. \"Sent in\" is written only when somebody showed me proof. Never send, sign, file, give tax advice, or tell a client about another one.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-12-03",
     "url": "https://moneywithai.net/bots/tax-firm-os/",

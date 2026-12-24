@@ -22,6 +22,12 @@
     "official_share_url": "https://x.ai/bot/xzkXiUbdYfPd7g30OhLGf",
     "found_via": "https://x.ai/bot/xzkXiUbdYfPd7g30OhLGf",
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Each [when] tell me what my rivals changed. Rivals: [rivals]. Look at their open websites, ads, prices and what they say about themselves. What I know from last time: [last]. Tell me only what is different: before, now, link, and the day you saw it. Then for each what it could mean for me; mark that as a guess. My shop: [me]. Suggest at most two things that I could do, each with what it costs me and how I would notice that it is wrong. \"Do nothing\" is a fine answer. If a page did not open, write that; it does not mean that nothing changed. If nothing is new, say it in one line. Never write to them, order from them, act like a customer, or put anything online.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-12-03",
     "url": "https://moneywithai.net/bots/market-researcher/",

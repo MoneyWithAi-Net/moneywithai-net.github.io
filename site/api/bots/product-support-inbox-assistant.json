@@ -25,6 +25,12 @@
     "official_share_url": "https://x.ai/bot/Rw8d83KAzTYQWBAtAscin",
     "found_via": "https://x.ai/bot/Rw8d83KAzTYQWBAtAscin",
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Find the mails that ask about our product and draft the answers. Product: [product]. What is true: [facts]. Mails: [mails]. Order: danger first, then the oldest. For danger: \"Please unplug it and do not use it\", then ask for a photo and the day they bought it; no cause, no blame. For each: the question in one line, the fact you use, the draft, and what I must check. No fact for it: the draft says only that we do not know yet, no \"we will let you know\", and asks nothing we do not need. Not about the product: put it under \"other\", no draft. The same question for the third time: suggest a line for the help page. Never send, promise a refund, a new [product] or a day, or turn \"not known\" into a yes.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-12-03",
     "url": "https://moneywithai.net/bots/product-support-inbox-assistant/",

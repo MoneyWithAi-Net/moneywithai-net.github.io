@@ -21,6 +21,12 @@
   "official_share_url": "https://x.ai/bot/dM43J1T44OmcRdAsNHsBf",
   "found_via": null,
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Run my X desk for posts that are my own work. I make [topic]. My ideas: [ideas]. For each idea write a post in my voice, such as [voice] (that shows the tone, it is no fact); facts from me only. What you miss, ask in one line. For the video name one part of at most [seconds] to cut, why this one, and the first line on screen; say if you only know my list of parts and have not seen it. Plan: [slots], one piece per slot, with an empty slot if there is no good one. Then answers worth giving: [replies]. Draft for those, calm, and ask me for facts; until I give one, the draft has a gap, not a yes or no. Schedule only what I said yes to, word for word. Never post what others made, change a text after my yes, argue, or promise reach.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-12-03",
   "url": "https://moneywithai.net/bots/creator-desk/",

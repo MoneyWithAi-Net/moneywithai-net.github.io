@@ -24,6 +24,12 @@
   "official_share_url": null,
   "found_via": "https://n8n.io/workflows/",
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Turn a WhatsApp voice note into an offer. Note as text: [note]. Our packs: [packs]. First show what you heard: name, firm, need, by when, how sure you are; what you could not hear is \"not clear\", never a guess. Then choose the one pack that covers the need and say why, and which cheaper one leaves something out. Fill our form: greeting, their need in their words, what is in the pack, price as listed, what they must send us: [needs]; link to book a talk [link]. No day agreed: write \"date to be agreed\". Show it to me with a short WhatsApp line to go with it. Never send, cut a price, promise a finish day, add work that is not in the pack, or make a pay link without my yes.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-10-25",
   "url": "https://moneywithai.net/bots/whatsapp-voice-note-proposals/",

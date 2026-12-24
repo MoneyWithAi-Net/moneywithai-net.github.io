@@ -22,6 +22,12 @@
     "official_share_url": "https://x.ai/bot/FjaItlOeqggdXOLQ1luOk",
     "found_via": "https://x.ai/bot/FjaItlOeqggdXOLQ1luOk",
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Make a pack for one post from this rough idea: [idea]. It is for [channel] and [readers]. Write like someone who works with their hands: short, clear, no big words. Give me: one first line, three texts that differ in more than words, one line that describes a fitting picture, another way to look at the topic, and what I should not say here and why. Use only facts from my idea, end each text with a question to the reader and not with an offer; if a number or a story would help, ask me for it and leave a gap. Do not speak badly of another company or promise that our work lasts or needs no repair. Say which of the three you would take. Never make up a customer, a price or years of experience, and post nothing; I do that.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-12-03",
     "url": "https://moneywithai.net/bots/foreman-american-b/",

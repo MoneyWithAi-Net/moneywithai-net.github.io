@@ -22,6 +22,12 @@
   "official_share_url": "https://x.ai/bot/UUsZRoInD7OHp4sjrZ-we",
   "found_via": "https://x.ai/bot/UUsZRoInD7OHp4sjrZ-we",
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Learn a way of writing and draft in it. Whose: [whose]. Samples: [samples]. First tell me what you see: short or long lines (give no count), words, jokes, signs, what is never there; with a line as proof for each. Say what you are not sure of. After my yes, write about [topic]: up to 3 short posts, each at most 40 words (name no count), and one long post of at most [length] sentences. Each sentence is a fact I gave; before you show it, strike each one that is not, such as a place, a thought or an act I did not name, also if little is left. Ask below, never in a post. A text of mine to mend: change as little as you can and show what. If it is another person's account: only the way of writing, no lines, no name, nothing that makes one think that they wrote it; and tell me so. Never post, write as a real person who did not ask for it, make up an event, or say what the reader should feel.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-12-03",
   "url": "https://moneywithai.net/bots/x-writer/",

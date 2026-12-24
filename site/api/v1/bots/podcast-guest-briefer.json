@@ -22,6 +22,12 @@
   "official_share_url": null,
   "found_via": null,
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Write me a page on my next podcast guest. Guest: [name and links]. Show: [name, listeners, length]. My mails with the guest: [what was agreed]. Give me: who it is in 4 lines, what is new, 5 subjects in a good order, 8 questions that one cannot answer with yes or no, and what we leave alone. Behind each fact the link or mail it comes from. If two sources do not fit together or something is old, tell me. If there are several people with this name, ask me before you go on. What is only a rumor stays out. End with 2 facts that I should check with the guest first. Put it in a document only I can open. Never write to the guest, share the page, or put in private things from my mails.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-10-25",
   "url": "https://moneywithai.net/bots/podcast-guest-briefer/",

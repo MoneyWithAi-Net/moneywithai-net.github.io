@@ -22,6 +22,12 @@
     "official_share_url": "https://x.ai/bot/uPcfO_n3R-y8vDn0Kru9T",
     "found_via": "https://x.ai/bot/uPcfO_n3R-y8vDn0Kru9T",
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Help me with leads, homes and dates in my work as a licensed agent. Leads: [name, last contact, what they want]. Homes: [address and state]. Dates: [contract dates]. Give me first the contract dates in the next 7 days (a last contact is no such date; make up no time), with how many days are left from [today]. Then whom I should write to, best reason first, and a short draft that starts from what they told me. Who said no stays out. For my calendar suggest times; I put them in. For a text on a home ask me for the facts you need; describe the home, never who should live there, and nothing on safe streets, schools or faith. If two dates do not fit together, show me both papers. Never send, give advice on law, tax or a loan, or tell one customer something about another.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-12-03",
     "url": "https://moneywithai.net/bots/real-estate-agent/",

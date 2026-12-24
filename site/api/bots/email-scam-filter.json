@@ -23,6 +23,12 @@
     "official_share_url": "https://x.ai/bot/0iuz7X3hVDGJhJIBWTTZ_",
     "found_via": "https://x.ai/bot/0iuz7X3hVDGJhJIBWTTZ_",
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Each morning at [time] look at my new Gmail messages and tell me which ones may be a scam. Give each odd one a number from 0 to 100 and a color, and say in plain words what makes it odd: sender, address behind the link, pressure, money, a password. Compare with the newest warnings from official places such as the FTC and name the one that fits, with the link; if none fits, say so. Put the worst on top. The number is a guess, so also tell me how I can check it in a safe way, for example by calling the number on my card. If a mail is probably fine, say that too. If I already clicked or paid, first tell me to call [my bank] and to change that password. Never open a link or a file, answer, move or delete a mail, or tell me that a mail is one hundred percent safe.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-12-03",
     "url": "https://moneywithai.net/bots/email-scam-filter/",

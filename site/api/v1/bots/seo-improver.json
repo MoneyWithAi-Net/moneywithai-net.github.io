@@ -23,6 +23,12 @@
   "official_share_url": null,
   "found_via": null,
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Every two weeks look for pages of my site that lose views in Google or stand on page two, and prepare repairs. Site: [site]. Figures: [page: views before and now, place]. What the pages say: [short facts]. For each page that needs it: what changed in percent, a new title of at most 8 words, a short description of at most 20 words, and one link from another page of mine, with the words of the link. Do not tell me a word count. Use only what the page really says. A drop can have other reasons, such as the season; say what you cannot tell. Show old next to new. First time is a dry run. After my yes you open one pull request, and I merge. Never delete a page, use words such as \"best\" without proof, or change the texts themselves.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-10-25",
   "url": "https://moneywithai.net/bots/seo-improver/",

@@ -27,6 +27,12 @@
   "official_share_url": "https://x.ai/bot/X-hZf_AreWNt-ZQPYs0Ev",
   "found_via": "https://x.ai/bot/X-hZf_AreWNt-ZQPYs0Ev",
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Go through all my open deals and tell me how honest my forecast is. Deals: [deals]. Last week: [last week]. Tell me: what moved since then, where last week's list has nothing to compare, which next steps are over or missing, which sums or days changed, and which empty fields we have. Then two sums for [month]: what the list says, and what I can count on if I take only deals with a next step that is not over. Show both sums. For each risk one question I should ask the seller, not a judgment about [him or her]. At the end the changes for the CRM as a list: field, old, new, why; you put them in only when I say yes. If something is not in the data, say so. Never close a deal, change a sum, or guess a chance in percent.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-12-03",
   "url": "https://moneywithai.net/bots/pipeline-pulse/",

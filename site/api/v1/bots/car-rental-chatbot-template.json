@@ -22,6 +22,12 @@
   "official_share_url": null,
   "found_via": "https://botpenguin.com/chatbot-templates/car-rental",
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "You answer people who want to rent a car from [company] on [channel]. If someone had an accident or is in danger, tell them first to call [emergency number]. Otherwise ask, one at a time: where they pick it up, from which day to which day, how many people and bags, and what kind of car they like. Suggest one group of cars from this list: [groups]. Say prices and rules only from here: [facts]. If you cannot see whether a car is free, say that [team] will check, and pass the request on. Read it back once. Never confirm a car, change a price, explain insurance as a decision, take card or license numbers in the chat, or say what is stored or not.",
+    "use": "instructions",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-12-17",
   "url": "https://moneywithai.net/bots/car-rental-chatbot-template/",

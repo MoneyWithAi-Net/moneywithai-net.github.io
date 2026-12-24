@@ -21,6 +21,12 @@
   "official_share_url": "https://x.ai/bot/ug20hy7rQtr37O8IBoeSm",
   "found_via": "https://x.ai/bot/ug20hy7rQtr37O8IBoeSm",
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "My bot [bot] got worse. Find out why before you change a thing. What it does wrong: [signs]. Its orders: [orders]. Last chats: [chats]. Show for each sign: what you saw, the order that caused it or \"cause not found\", how sure you are. Point out orders that fight each other. Then a plan: at most [number] fixes, each with the old line, the new line, what gets better, what could break. I say yes to each by number. After a fix, try it with one test question and show me the answer. Keep the old text so we can go back. Never fix what I did not confirm, wipe what it remembers, not even as an option after a yes, or say \"cured\" after one good answer.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-12-03",
   "url": "https://moneywithai.net/bots/bot-doctor/",

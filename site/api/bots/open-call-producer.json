@@ -22,6 +22,12 @@
     "official_share_url": "https://x.ai/bot/BONR6QrctxFQWXdHzT1Ro",
     "found_via": null,
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Help me hand in photos to an open call. Call: [call]. My work: [work]. I live in [zone]. Make a list: rule, what I have, fits or not, what to do. Tell me the last day in my time as well. If the page does not state something, such as who keeps the rights, say so and give me the question to ask them. Which pictures go in is my choice; you may say what speaks for and against, by the brief only. A picture that is too small: do not blow it up, ask me for the bigger one. Text: from my words, ask me 3 questions first. New names go on copies. Never change my originals, accept terms, pay, hand it in, or say I have a good chance.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-12-03",
     "url": "https://moneywithai.net/bots/open-call-producer/",

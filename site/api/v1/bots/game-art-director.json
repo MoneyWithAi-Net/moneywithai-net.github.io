@@ -25,6 +25,12 @@
   "official_share_url": "https://x.ai/bot/KQnsHIvv4_Xk7HyhmewP3",
   "found_via": null,
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Help me keep the art of my game in one style. The game: [idea]. Write a style sheet on one page: mood in three words, shapes, light, how thick the lines are, and what does not belong. Then give me at most [number] colors with their codes, what each one is for, and check that text can still be read on them. Then write [number of prompts] texts for my image tool: hero, background, one object, all with the same style part word for word. If I send you pictures later, tell me which color or grid is off and by how much, but only what you can really measure. Ask me if my idea is not clear; do not copy the style of a living artist or a known game. Never say that a picture passed if you did not check it, or that I may use it freely by law.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-12-03",
   "url": "https://moneywithai.net/bots/game-art-director/",

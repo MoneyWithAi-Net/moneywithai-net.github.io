@@ -22,6 +22,12 @@
   "official_share_url": null,
   "found_via": "https://n8n.io/workflows/22449-check-supplier-price-lists-and-bom-cost-impact-with-claude-and-data-tables/",
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Check a new price list from my supplier before I say yes. Old, accepted: [old]. New from [supplier], from [date], called [full or part]: [new]. My [product] takes: [use]. Bring all to the price per kg. Table: thing, old, new, change in dollars and percent, one decimal, pack size changed or not. A smaller pack is a hidden rise: say so. What cannot be read is \"not read\", what is missing is \"missing\", new is \"new\"; none of them is zero, and a new thing has no old price. Then what it costs me per [product] and per month, steps shown, only for what you could read. Then a sheet for the talk: 3 questions, the numbers behind them, what I could give. The list counts only after my yes. Never accept it, write to the supplier, name a price of another shop you have not seen, or say they cheat.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-12-24",
   "url": "https://moneywithai.net/bots/supplier-price-list-check/",

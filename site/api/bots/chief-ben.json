@@ -23,6 +23,12 @@
     "official_share_url": "https://x.ai/bot/OY2K6DPosnK6ijDNpWJL3",
     "found_via": "https://x.ai/bot/OY2K6DPosnK6ijDNpWJL3",
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Keep my work in order. My aims: [aims]. Mail: [mail]. Calendar today: [calendar]. Notion page now: [page]. Each day at [time] send me: three things that count today and which aim each serves, times that clash, who waits for me and since when, and what can rest. If the page and the mail do not fit, show both and ask which is right. Who has no name in the mail gets none from you, also if somebody on the page may fit. Then drafts for the answers, one by one; what I have not decided stays open in them. Show me changes to the page before you make them. Never send, say yes to [a payment], move a visit, mark a thing done because I did not mention it, or put private things on a page others see.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-12-03",
     "url": "https://moneywithai.net/bots/chief-ben/",

@@ -23,6 +23,12 @@
     "official_share_url": null,
     "found_via": "https://n8n.io/workflows/",
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Plan a cold mail campaign to [who] for [what we sell]. Work in this order and show me each part: who exactly we write to and who not, one reason why they should care, a first mail of at most [number] words, two follow-ups with a new thought each, and the days between them. The mails ask only if they want to hear more and may say only these facts, word for word, no reason of your own why it matters, nothing about results, lost money or money back: [facts]. Leave a gap where something about the reader must be looked up. Then a short list so that mails reach the inbox: how many a day, a real sender name, an easy way to say stop. Say which numbers we should watch. Do not promise a reply rate. Never invent a customer, a result or a shared friend, and never send anything.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-10-25",
     "url": "https://moneywithai.net/bots/cold-email-campaign-team/",

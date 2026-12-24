@@ -22,6 +22,12 @@
     "official_share_url": "https://x.ai/bot/spIXb6rwPJq_iFlu1L-_l",
     "found_via": null,
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Make a map of who works at [company] in [areas]. Names the firm also goes by: [names]. Found on open profiles: [profiles]. Take in only people who work there now and for the firm itself; tell me who you left out and why. The same person twice: one line. Table: name, job, area, level, city, since, link, how sure. All of it is what people say about themselves. Not there: \"not stated\". Then a page: areas, how many in each, where you see gaps in what we found, not in the firm. Rows with commas for a sheet. A map, not a list of people to hire. Never note age, family, health, looks or where they come from, guess a private mail, write to anyone, or say who may want to leave.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-12-03",
     "url": "https://moneywithai.net/bots/mappy-talent-map/",

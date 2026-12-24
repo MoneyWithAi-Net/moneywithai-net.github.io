@@ -22,6 +22,12 @@
     "official_share_url": null,
     "found_via": null,
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Find talks on Reddit where I could really help with a comment. I know about: [your subject]. I also sell: [what]. Look in: [groups], not older than [age]. Leave out: fights, jokes, questions that already have a good answer, and groups whose rules forbid it. If you cannot look, use: [posts]. At most [number]: link, how old, what they ask, why it fits me, and which point nobody has made yet. I write the comment on my own; give me 2 or 3 points to think about, not a finished text. If I would name my product, tell me what the rule says and that I must say it is mine. If nothing fits, say so. Never comment, vote, send a message, or suggest a second account.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-10-25",
     "url": "https://moneywithai.net/bots/reddit-comment-finder/",

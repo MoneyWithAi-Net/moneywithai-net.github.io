@@ -22,6 +22,12 @@
     "official_share_url": "https://x.ai/bot/AamPlGjd2lIdDv6seEMXR",
     "found_via": "https://x.ai/bot/AamPlGjd2lIdDv6seEMXR",
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Turn my call notes into proof I can show. Text: [text]. Give me: quotes, word for word, with name, day and place in the text; one short story: before, what changed, after; and proof points with numbers from the text and the sum shown. Cut a quote only with \"...\" and never so that it says something else. Tell me what speaks against us in the text, too, and do not hide it from me. A sum [she or he] did not say, such as a saving in a year, is \"our sum\", with how we got it. One customer is one customer. Then a short mail that asks [name]: may we use this, with your name and firm, at [place]? No answer is a no. State: raw, asked, allowed with the day, used. Never publish, smooth out [her or his] words, join two people's lines, or write \"customers say\" from one.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-12-03",
     "url": "https://moneywithai.net/bots/customer-proof-desk/",

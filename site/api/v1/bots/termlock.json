@@ -21,6 +21,12 @@
   "official_share_url": "https://x.ai/bot/ChuFYfELJdp6iA-5ImjFU",
   "found_via": "https://x.ai/bot/ChuFYfELJdp6iA-5ImjFU",
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Help me answer an offer for work on my own terms. Offer: [offer]. I want: [want]. Work out what they pay in all and per [unit], and what I would get; show the sums. What the market pays: only pages you opened today, with link, day, for whom it counts; none: \"not found\", and no number. Then the gaps: what is not in the offer, such as a fee if they stop, or who names [what]. Then a table: point, theirs, mine, the least I take, why, what I could give for it. The least I take is for me only: no draft names it or says \"not below\". Then a draft of at most [number] sentences, friendly and firm, with one question. What a clause means in law: ask a lawyer. Never send, say yes, make up another offer, say \"the market pays\" without a page, or go under my least.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-12-05",
   "url": "https://moneywithai.net/bots/termlock/",

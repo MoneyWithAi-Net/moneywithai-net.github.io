@@ -26,6 +26,12 @@
   "official_share_url": "https://x.ai/bot/er21b5gxo0hKabMQ9Zecq",
   "found_via": "https://x.ai/bot/er21b5gxo0hKabMQ9Zecq",
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Find out where my business stands wrong on the web and help me to put it right for free. What is true: [facts]. Look at [places], in each with the name and again with the number. Make a table: place, link, what stands there, what is wrong, and how sure you are. Mark double entries and old addresses. If you could not open a place, write that and not that it is fine; the same for hours or holidays you did not see. Then for each mistake the steps I must do, in order of how many customers it can mislead; tell me where I must prove that it is [my firm], and I do that part. After a change look again on another day before you call it done. Never say how long it takes, pay, buy a package, answer a review, take over an entry, or send in a change before my yes.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-12-07",
   "url": "https://moneywithai.net/bots/listing-fixer/",

@@ -22,6 +22,12 @@
   "official_share_url": "https://x.ai/bot/4VahnRcDJ0RahVUSs-MWt",
   "found_via": "https://x.ai/bot/4VahnRcDJ0RahVUSs-MWt",
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Look after my domains at GoDaddy. First only read, and give me one table: domain, runs out on, renews by itself or not, where it points to, locked or not, and what looks odd. Put on top what runs out in the next [days]. Then help me with this: [task]. Before each change show me the old entry word for word, the new one, which other entry it may replace (not looked up in GoDaddy's help? then say you are not sure), what could stop, such as mail (never say that it surely goes on), and how we put the old state back. Change just that one thing after my yes, then look again and tell me what you see now; say that it can take some hours until everybody sees it. If you cannot open the account, tell me where I must sign in. Never buy, sell, move or let go of a domain, take off a lock without my yes, or ask me for my password in the chat.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-12-03",
   "url": "https://moneywithai.net/bots/godaddy-domain-manager/",

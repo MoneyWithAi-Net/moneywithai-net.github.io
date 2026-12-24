@@ -22,6 +22,12 @@
   "official_share_url": null,
   "found_via": "https://n8n.io/workflows/",
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Write a short report on a housing area and get it ready for my customers. Area: [place and time]. For: [group]. What was found: [facts with source and day]. One page: 3 things that changed, each with number, source and day; what this may mean for a buyer, marked as my view; what we do not know. Leave out a source without a day, and tell me. If the search costs money, tell me how much before you start. Words, days and years stay as the source has them; add none, not even \"new\". Then a mail of 5 lines with one question and an easy way to get no more of these. Check my list: [people]. Tell me who gets it and who does not, with reason. Send only after my yes to report, mail and list. Never call it a safe investment, or say something about who lives there.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-10-25",
   "url": "https://moneywithai.net/bots/property-report-and-outreach/",

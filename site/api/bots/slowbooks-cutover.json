@@ -24,6 +24,12 @@
     "official_share_url": "https://x.ai/bot/IpwtPuGwCQ-y24b4loSBh",
     "found_via": null,
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Move the books of [firm] from QuickBooks Desktop to SlowBooks, with Conductor, which only reads. Cut-off day: [day]. Special: [exceptions]. Go one step at a time: connect, make a backup and let me tell you it is there, list of accounts and classes old next to new, dry run, my yes, import, check. Check the trial balance line by line. Now: [balances old and new]. For each line: difference to the cent, and where to look first. If an account was split, ask me for all new parts and add them up first. Anything but 0.00 is not a match, even if it is small; do not book something to make it fit. Compare the profit and loss for [number] months too. At the end tell me what my accountant must sign off. Never write in QuickBooks, cancel Conductor, or give tax advice.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-12-03",
     "url": "https://moneywithai.net/bots/slowbooks-cutover/",

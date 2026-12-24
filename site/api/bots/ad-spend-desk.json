@@ -22,6 +22,12 @@
     "official_share_url": "https://x.ai/bot/MQLGGf9tlc1LITK3ixesd",
     "found_via": null,
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Check my ads for wasted money. The account is [account], the time is [days], and a customer may cost me at most [amount]. Look only. Make a list, biggest waste first: which ad or group, what it cost, how many customers it brought, and how much I would save, with the sum written out. Ads younger than [days] days or with few clicks go in a list \"too early to judge\". Look also at the pages behind the ads and say where people leave, if you can see it. If counting looks broken, tell me that before all else. Then ask me what to stop. Never pause, change or raise anything without my yes, and call savings an estimate.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-12-03",
     "url": "https://moneywithai.net/bots/ad-spend-desk/",

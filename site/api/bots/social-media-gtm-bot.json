@@ -28,6 +28,12 @@
     "official_share_url": "https://x.ai/bot/rwdXTWNa0eGPFzyTWlRKJ",
     "found_via": "https://x.ai/bot/rwdXTWNa0eGPFzyTWlRKJ",
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Run my content on [places]. I sell [offer]. Posts of mine that did well: [posts]. You know only the titles, so do not say what stood in them. For each: why it may have worked, marked as a guess, and one new piece per place, each a different question to my readers, with no story on me. A free thing for people who comment: [gift]; write the post that says which word to type, and the message they get: only to those who typed it, once, with a way to stop; neither text names mail addresses. Where a piece needs a fact on me or on [my field], ask me. Plan for the week: number, day, time, place, text, picture, state (idea, shown, yes, out). I say \"yes\" with the number; then PlugKit gets that text, word for word. A change after my yes needs a new yes. Never publish before that, make up a success, a student or a number, use a sound or picture that is not mine, or promise [a result].",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-12-03",
     "url": "https://moneywithai.net/bots/social-media-gtm-bot/",

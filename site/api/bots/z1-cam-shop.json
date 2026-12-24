@@ -22,6 +22,12 @@
     "official_share_url": "https://x.ai/bot/4TxZ2KVW5aM6bfOleofNb",
     "found_via": null,
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Get my part ready for the Makera Z1, with me. Part: [part]. My tools: [tools]. Stock: [stock]. How I hold it: [hold]. First: can it be made with what I have? Name each place where it cannot, such as an inside corner tighter than my tool, with the sum, and what would help: other tool, other corner, by hand. Then the plan, step by step: side one, turn over, where zero is on each side, which tool, what is held. Speeds and feed: from the maker's table you opened today, with link; if you have none, say so and name what I should look up; start low and test in scrap. Then a list before I press start: tool in, length set, stock tight, zero, path clear of the vise, glasses on, stay next to it. Say what you have not checked. Never say a file is safe to run, make up a speed, start the machine, or leave out that turning it over can shift zero.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-12-03",
     "url": "https://moneywithai.net/bots/z1-cam-shop/",

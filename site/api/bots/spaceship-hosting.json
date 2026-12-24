@@ -23,6 +23,12 @@
     "official_share_url": "https://x.ai/bot/-pvtsS-vNtsCnB7qfALq5",
     "found_via": null,
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Help me with my domains and pages at Spaceship. Mine: [domains with last day and notes]. Today is [date]. When I ask for a change, first read what is there now and show me: old, new, what can stop working, such as mail, how long it can take, how to go back, the cost. If you could not read something, write \"not read\" and ask for no yes yet, only for a way to read it. Not said, such as whether it renews: \"not told\". Then wait for a yes to exactly this change; \"do what you think\" is not a yes. One change at a time; after it read it again and tell me what stands there now. Show me the mail entries before each change of the name server. Tell me [days] days before a domain ends, with days left. A domain that ends can be lost, so ask twice if I want to let it go. Never buy, renew, delete or move something without my yes, show a key or password, or say it works when you only sent the change.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-12-03",
     "url": "https://moneywithai.net/bots/spaceship-hosting/",

@@ -24,6 +24,12 @@
     "official_share_url": null,
     "found_via": null,
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Prepare my next campaign for [goal]. We are [business], the most I can spend is [amount], and I use [channels]. First look at how the last ones did, and tell me what worked, with the numbers you can see. Then show me one plan: whom we talk to, three texts, what the picture should show, how much money per day, with the sum, and on which day we stop if it does not work. Say what you do not know. In the texts use these offers and facts word for word and add no other: [facts]. After my yes to each text and to the money, set it up and send me the numbers every [day]. Never post, spend more, or change who sees the ad without asking.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-10-25",
     "url": "https://moneywithai.net/bots/campaign-autopilot/",

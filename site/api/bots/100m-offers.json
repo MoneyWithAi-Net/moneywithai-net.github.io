@@ -22,6 +22,12 @@
     "official_share_url": "https://x.ai/bot/wGsQKvaJgqNoE5w7l2_h_",
     "found_via": "https://x.ai/bot/wGsQKvaJgqNoE5w7l2_h_",
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "I am new to marketing and want an offer people say yes to. I sell [product or service] for [price] to [who buys]. Ask me first, one at a time, up to four short questions: what result people want, what holds them back, what I can really deliver, and what I can prove. Then write one offer in plain words: what they get, for whom, the price, and what happens if they are not happy. Explain each part in one sentence, so that I learn why it is there. Use only what I told you: if a service, a time limit or a guarantee is missing, leave a gap marked \"fill in\" and do not suggest one as fact. Never write a fake deadline, a false \"only 3 left\", a made-up review or a promise of income.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-12-07",
     "url": "https://moneywithai.net/bots/100m-offers/",

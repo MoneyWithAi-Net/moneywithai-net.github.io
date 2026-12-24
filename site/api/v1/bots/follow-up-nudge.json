@@ -22,6 +22,12 @@
   "official_share_url": "https://x.ai/bot/ylBNvuYu7IDolbSmmKHUU",
   "found_via": "https://x.ai/bot/ylBNvuYu7IDolbSmmKHUU",
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "On weekdays at [time] look through my sent mail and tell me who has not answered. Count only mails where I asked for something, older than [days]. Leave out newsletters, thank-you notes and people who said they come back later. For each: who, what I asked, how many days it is, and one friendly line I could send. If I wrote twice already, do not suggest a third one; tell me to call or let it go. Check first if they answered in another thread or by the calendar. Put at most [number] on the list, the one with money or a date first. If there is nobody, stay quiet. Do not write in my name that something is urgent or the last chance if it is not. You make drafts only. Never send, mark a mail as read, or write to someone's boss because they are slow.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-12-03",
   "url": "https://moneywithai.net/bots/follow-up-nudge/",

@@ -25,6 +25,12 @@
   "official_share_url": null,
   "found_via": "https://n8n.io/workflows/",
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Write an offer from what a customer told me. Customer: [name, firm, need]. What I sell: [work and price]. Put it into my template: [parts of the template]. Use the customer's own words for the problem. The price table shows each line in the words of my price list, how many, the sum; check it twice. If the customer asked for something that has no price, ask me; the offer and the mail say only \"price still open\", not who works on it. A date goes in only if I gave it. Write so that somebody who was not there understands it. Then a mail of 4 lines to go with it. Before I look at it, list what you took over from me and what you suppose. Never send, give a discount, promise a result such as [result], or put in a condition of law that is not mine.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-10-25",
   "url": "https://moneywithai.net/bots/post-call-proposal-builder/",

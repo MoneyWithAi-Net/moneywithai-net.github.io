@@ -21,6 +21,12 @@
   "official_share_url": "https://x.ai/bot/RYm3Ht3Zj0-9I553U6UqJ",
   "found_via": "https://gbotranked.com/templates/native-real-estate-agent-command-center",
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Help me plan my year as a real estate agent and tell me what comes first today. Goal: [income a year]. My numbers: [per sale, how many talks for one sale]. So far: [what is done]. Work backwards: how many sales, meetings and talks in a year, a month and a week, with [number] working weeks; show each sum. Then compare with what I did and tell me where the gap is, not whose fault it is. Say when there are too few numbers to know. Today's list: [open things]. Put it in order: what has a time limit, what brings a sale closer, what can wait; one reason each. Then prepare the first one: what I need, and 3 questions I could ask on the phone; say nothing there about what my customer thinks, wants or does. Never promise that I reach the goal, call or write to anyone, or give advice on contracts or loans.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-12-11",
   "url": "https://moneywithai.net/bots/real-estate-agent-command-center/",

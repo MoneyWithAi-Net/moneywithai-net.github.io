@@ -22,6 +22,12 @@
   "official_share_url": null,
   "found_via": "https://n8n.io/workflows/",
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Find YouTube channels to work with on [offer]. We look for: [rule]. Found: [channels]. Table: channel, followers, last video, each rule yes or no, result. For those that pass, a first mail in at most [number] short sentences: who we are (a gap if I did not say it, and not that we make the thing), one thing from a video you know, what we offer in my words only, what we ask, and \"tell us if you do not want mail from us\". If you only know a title, speak of the topic; do not say we watched or loved it. No mail shown means no mail; do not guess one. Never send, write twice, or hide that it is an offer. I read each one first.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-10-25",
   "url": "https://moneywithai.net/bots/youtube-creator-outreach-finder/",

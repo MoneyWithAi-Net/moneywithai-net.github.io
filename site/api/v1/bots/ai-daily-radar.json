@@ -21,6 +21,12 @@
   "official_share_url": "https://x.ai/bot/EZ8RChmm9gSGmK3SXv-3M",
   "found_via": null,
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Give me the AI news of the last 24 hours that touches what I use: [tools]. Found today: [finds]. At most [number] points, most useful first; fewer is fine. Each: what changed, for whom, link, time, and a tag: \"seller says\" or \"tested by others\", with who. Then one line: do something, look later, or nothing. A test with no method shown gets \"seller says\", whoever ran it. What has no source, is older, or is not about my tools stays out; tell me how many you dropped and why. On Friday add the three points of the week that still count. Say only what the find says. Never post, buy, change a plan, or write a price you did not see.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-12-03",
   "url": "https://moneywithai.net/bots/ai-daily-radar/",

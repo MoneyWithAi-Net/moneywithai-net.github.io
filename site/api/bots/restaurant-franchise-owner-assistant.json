@@ -24,6 +24,12 @@
     "official_share_url": "https://x.ai/bot/W7RKxR9J74ZWJz7qCNHmM",
     "found_via": "https://x.ai/bot/W7RKxR9J74ZWJz7qCNHmM",
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Be my right hand for my restaurants. Stores: [stores]. Mails since last night: [mails]. Morning note at [time]: what needs me today with the last time, then bank, pay, suppliers in the mail's own words, rest in one line. For bank mail: tell me to open the app myself, no link. Odd sender: say what is odd. Then the month sheet for delivery, per store: [sheet]. Table with sums; \"not shown\" stays that, and the sum says what is missing. On what we owe say nothing, that is for [person]. If the numbers do not fit, name both. Never pay, sign in from a mail, answer, change hours, file, or read \"not shown\" as zero.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-12-03",
     "url": "https://moneywithai.net/bots/restaurant-franchise-owner-assistant/",

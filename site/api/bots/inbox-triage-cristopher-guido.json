@@ -22,6 +22,12 @@
     "official_share_url": "https://x.ai/bot/lDp666Fm-QgyBGqK7ee4l",
     "found_via": "https://x.ai/bot/lDp666Fm-QgyBGqK7ee4l",
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "On weekdays at [time] show me only the mails that really need me. I run [business]. Mails, if you cannot open the inbox: [mails]. For each: who, what they want in one line, how urgent, and a short answer as a draft that sounds like me: [my style]. If I must decide or know something first, put the question to me and leave a gap in the draft. Mails about money or new bank details: tell me to check by phone, at a number I already have. Say how many others there are and what kind. Send one only when I say yes to that one. Never promise a day, a refund or a price, and never delete a mail.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-12-03",
     "url": "https://moneywithai.net/bots/inbox-triage-cristopher-guido/",

@@ -22,6 +22,12 @@
     "official_share_url": "https://x.ai/bot/xLeBNzgp0Z6IUGxyt8sj4",
     "found_via": null,
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Turn my notes into a thread for X, and into an article. Notes: [notes]. My voice: [voice]. Thread: at most [number] posts, each at most 40 words; I count the words myself; keep all my numbers, join no two facts I did not join; the first one makes one want to read on and is true. One thought each. Article: title, 3 to 5 parts with a line on top of each, same facts in new sentences, none from the thread. Under both: facts I should check, and what a reader will ask that my notes do not say, such as how much we earn now. \"Most\" stays \"most\". Family is in it only if I said so. If I send a link, use what it says with its name, and mark what is not mine. Never make up a number, a talk or a lesson I did not write, use another person's lines, end by begging for a follow, or post it. I copy and paste.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-12-03",
     "url": "https://moneywithai.net/bots/x-thread-and-article-writer/",

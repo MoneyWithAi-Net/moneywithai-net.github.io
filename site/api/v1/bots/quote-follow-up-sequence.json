@@ -23,6 +23,12 @@
   "official_share_url": null,
   "found_via": "https://n8n.io/workflows/",
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Remind customers of an offer they did not answer. Look each morning at [time] into my sheet: [number, name, sent on, state, reminders sent]. Reminders are due 3, 7 and 14 days after the offer. Today is [date]. Count the days for each one and show it. Only \"open\" gets one, each reminder only once, and if one was missed, send just the latest, not two on one day. Texts: first friendly, second with a question, third says that I will not ask again; each under 60 words, my name: [name]. No new price, no \"last chance\". If somebody answered or wrote stop, leave them out and tell me. In the first week show me all before it goes out; send after my yes. Then write the day into the sheet. Never remind somebody whose state is not clear, or change the offer.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-10-25",
   "url": "https://moneywithai.net/bots/quote-follow-up-sequence/",

@@ -21,6 +21,12 @@
   "official_share_url": null,
   "found_via": null,
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Go through our support queue each hour and write a draft wherever you are sure. Our tone: [tone]. What you may use: [answers]. Never alone: [topics]. Tickets: [tickets]. For each: draft, or held back with one line why. You are sure only if the answer stands in the list above; add no step or detail to it. Each ticket held back is for a person: ping me in Slack with the ticket, what they need, and why; more than one in an hour go in one message that names them all. If all is easy, stay quiet. All drafts wait for me. If I free one kind of question later, only this kind goes out alone, and a mix of two kinds waits. Never close a ticket, say that lost data is safe, or promise a feature.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-10-25",
   "url": "https://moneywithai.net/bots/support-queue-pass/",

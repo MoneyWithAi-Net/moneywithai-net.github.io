@@ -23,6 +23,12 @@
     "official_share_url": "https://x.ai/bot/dep-tU0gmIPgiqNsvS4N4",
     "found_via": null,
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Look after my ads and my place in Google, and tell me each Monday the three things I should change. Get the numbers through Ryze; if you cannot: [numbers]. To win one order I pay at most [goal] for ads. For each campaign: spent, orders, cost of one, with the sum; a word I name is a part of its campaign, never added on top. Then: words that cost more than [limit] and brought nothing, ads that people have seen too often, and searches where we stand just below the top, each with a new title as a draft, only from what is true: [facts about the product]. At the end the three most important changes: first the campaigns where an order costs more than I pay at most, the dearest on top, then the rest, with why and what could go wrong. If the data is too thin, say wait. Do not promise a place or orders. Never touch money, bids, words or titles before I say yes to that one point.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-12-03",
     "url": "https://moneywithai.net/bots/paid-ads-and-seo-manager/",

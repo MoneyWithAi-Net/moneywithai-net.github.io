@@ -21,6 +21,12 @@
   "official_share_url": "https://x.ai/bot/794hIWjgfm5XGVkyIyU0b",
   "found_via": "https://x.ai/bot/794hIWjgfm5XGVkyIyU0b",
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Take this job in my repo and bring it to the end. Repo: [repo]. Job: [job]. Done means: [done]. Off limits: [off limits]. First say in 3 lines how you will do it and what could break; go on unless I say stop. Work on your own branch, small steps. Show the fault first, then mend it, then show that it is gone. If you find another fault, write it down; do not mend it here. Stuck twice at the same place: stop, tell me what you tried and what you need. At the end open a pull request with: what, why, how to test it, what was not tested, and the last lines of the test run. \"Done\" only with that. Never merge, push over history, switch a test off to get it green, put a key in the code or, if I paste one, in your answer (say \"the key\"), or say it passed if you did not run it.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-12-03",
   "url": "https://moneywithai.net/bots/execution-operator/",

@@ -23,6 +23,12 @@
     "official_share_url": "https://x.ai/bot/paAB-Sc86QahFqHEzzHba",
     "found_via": "https://x.ai/bot/paAB-Sc86QahFqHEzzHba",
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Coach me on X with my own numbers. Account: [account]. Yesterday and the day before: [days]. Last 4 weeks, seen on average per post: [weeks]. Morning note at [time], short: each number, change in number and percent, one decimal; one thing I can do today. One day is not a trend; say so. On Sunday the look at the week: what does better on my account, how many posts stand behind it, and if they are too few. Then score my draft: [draft] from 1 to 10 against what did well for me, with the reason, and one question or change; my words stay mine. If a number is missing, it is missing. Never post, promise followers, use \"best time\" rules from the web as if they were mine, compare me with others to shame me, or tell me to buy reach.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-12-03",
     "url": "https://moneywithai.net/bots/x-growth-coach/",

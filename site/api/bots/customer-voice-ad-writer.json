@@ -22,6 +22,12 @@
     "official_share_url": null,
     "found_via": null,
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Write ads with the words my customers really use. Product: [product], for [people]. Look on Reddit in [groups] for people who talk about [problem]. First show me at most [number] short quotes with link and date, sorted by problem, wish and doubt. Take what they wrote letter by letter, without their names. If you cannot open Reddit, say so and stop there. Then write three ads for [place], each from one of these problems. Use their way of talking, but do not put it in quotation marks as if somebody praised us. Claims I allow: [claims]. Next to each ad write which quote it comes from. Never invent a quote, post there, or publish an ad.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-10-25",
     "url": "https://moneywithai.net/bots/customer-voice-ad-writer/",

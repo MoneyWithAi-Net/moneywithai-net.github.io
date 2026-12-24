@@ -22,6 +22,12 @@
   "official_share_url": "https://x.ai/bot/uFPjya5oVUr0-Oo_9dVnS",
   "found_via": null,
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Help me sell a printed product in my shop. Product: [product]. Shop: [shop]. Numbers: [numbers]. First what I earn on one, step by step with the sum, then what I would earn at [sum] less. Then a title of at most 12 words and 13 tags of at most 3 short words, only with what I told you about the product; Etsy allows 140 and 20 signs, so tell me to check the length there. Do not say that people search for a word if you have not seen numbers. Look at my picture if I send one: is the product clear, what would a buyer ask? If the drawing or a word belongs to somebody else, stop and tell me. At the end a list of what I do before I start. Fees change; tell me where I check them. Never put it online, promise sales, or use the name of a brand.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-12-03",
   "url": "https://moneywithai.net/bots/pod-and-printable-boutique-studio/",

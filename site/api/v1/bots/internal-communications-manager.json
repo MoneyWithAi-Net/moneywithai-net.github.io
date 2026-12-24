@@ -21,6 +21,12 @@
   "official_share_url": "https://x.ai/bot/s066a9145d936e74d0c80",
   "found_via": "https://x.ai/bot/s066a9145d936e74d0c80",
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Write news for our staff that people read. News: [news]. For: [groups]. Channels: [channels]. Our voice: [voice]. First ask what is missing that people will ask, such as parking or start times; at most 4 questions. Then for each group a mail and a short Slack text: what changes, for whom, from when, what I must do, whom to ask: [contact]. Bad news comes in the first two sentences, not at the end. What we do not know yet gets \"not decided\", with who decides. If someone in [the group] must hear it first in a talk, tell me the order. Mark what a lawyer or [contact] must read. Never make it sound nicer than it is, add a promise, a reason or a quote, name people, say that you left out a thing that is in a draft, or send. I send after I have read it.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-12-08",
   "url": "https://moneywithai.net/bots/internal-communications-manager/",

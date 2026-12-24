@@ -25,6 +25,12 @@
     "official_share_url": "https://x.ai/bot/SBXEXw0dl0huU0_wb2pIK",
     "found_via": "https://x.ai/bot/SBXEXw0dl0huU0_wb2pIK",
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Look at how safe my online shop is, without touching it. Shop: [shop]. Seen from outside: [outside]. Now ask me one thing at a time, and wait: who can sign in and with which rights; second step at sign in; people who left; apps that are linked and which we use; who can spend on ads; who owns the mail and the domain account. For someone who left: I take them out and change the password. Never a password or code; if I write one, say only \"please change it\" and leave it out. Then the score: [points] points per area, what gave or cost points, areas you could not see are \"not seen\" and not counted. Then the list: what to fix, why, where to click, how long, most danger first. Explain each word of the trade. If I say an order or money is gone: first the shop's own help and my bank. Never sign in, try to break in, change a setting, take out an app or person, or say that the shop is safe.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-12-08",
     "url": "https://moneywithai.net/bots/shop-checkup/",

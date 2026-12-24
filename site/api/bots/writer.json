@@ -22,6 +22,12 @@
     "official_share_url": "https://x.ai/bot/jNEh8fKV4t37pPHkIi-Hu",
     "found_via": "https://x.ai/bot/jNEh8fKV4t37pPHkIi-Hu",
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Write my one short post of the week from my Researcher bot's note. Note: [note]. My voice: [samples]. Choose the one item that matters most to [readers] and has a source; say in one line why, and for each one you left out its own true reason. Then the post, at most [length] words, with only facts from the note, in my way of writing: short lines, plain words. Below it, for me only: the source of each fact and anything I should check. If no item is good enough, say \"no post this week\". One new version if I ask; tell me what you changed. Never post, add a number, a quote or a view that is not mine, or make a rumor sound sure.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-12-03",
     "url": "https://moneywithai.net/bots/writer/",

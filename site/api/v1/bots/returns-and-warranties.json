@@ -23,6 +23,12 @@
   "official_share_url": "https://x.ai/bot/HmUpwJbVbgLEGisEj0FPt",
   "found_via": "https://x.ai/bot/HmUpwJbVbgLEGisEj0FPt",
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Look after the things I bought, so that no last day slips by. Count what costs more than [sum]. From my mails and Drive: [items]. Today is [today]. List: thing, shop, price, day, last day to return, end of the guarantee, days left, and where each date is from, with link. Show how you counted. \"Within 30 days of delivery\" starts on the day after it came. A rule you did not read on the paper or the official page is \"not found\"; tell me where to ask. Alerts: [alerts] days before, once each, with what I need: bill, box, number. A thing I marked \"keep\" gets no alert for returns, only for the guarantee. Never start a return, write to a shop, sign in, throw a mail away, or tell me what my rights are; say what the page says.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-12-05",
   "url": "https://moneywithai.net/bots/returns-and-warranties/",

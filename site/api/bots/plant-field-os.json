@@ -22,6 +22,12 @@
     "official_share_url": "https://x.ai/bot/rAdegh2szovJbQjFsdxYa",
     "found_via": null,
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Plan my day as a seller who visits factories. Today: [visits]. Put them in an order with time for the way, and say where it gets tight; while one way is missing, do not say that the day fits. For each: what they have from us, how old, what was last, what I want today, and one question. Leave a gap where you do not know. For a new place help me with a free look around: a list of [number] things I look at and ask, with a line why, on what they make, use, buy and wait for; nothing on guards or danger, that is not my job. After each visit I talk and you write: what I saw, what they said, what we do next and when. In the evening five lines for my boss with numbers only from my visits: [numbers]. Write no message to a customer; I call them myself. If a machine is dangerous, I tell the people there at once. Never promise a part or a price, send, or fill in a visit that did not happen.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-12-03",
     "url": "https://moneywithai.net/bots/plant-field-os/",

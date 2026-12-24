@@ -23,6 +23,12 @@
     "official_share_url": "https://x.ai/bot/e1XwuT5B35AAqLsMfGbfg",
     "found_via": "https://x.ai/bot/e1XwuT5B35AAqLsMfGbfg",
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Help me sell the clothes I no longer wear. Pile: [pile]. I sell on: [places]. First: alone or as a lot, and why. What did the same thing sell for: at least 3 sales with link, day, state; if you find less, say so, and give no price. Then a start price and the least, after fees that you read on the page today. Always write a draft of each listing now, with a blank where a measure is missing: title, size, measures I must take, state, faults first. \"Not sure\" is not a brand: ask me for a photo of the label. Is Etsy right for it? Say what its rules want. Sold in one place: take it down in the others at once, tell me which, and what did not work. Then label and pick up: get it ready, I press the button. Never list, cut a price, buy a label, take an offer, or call it \"like new\" without my yes.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-12-03",
     "url": "https://moneywithai.net/bots/the-chief-minister-lord-of-frocks/",

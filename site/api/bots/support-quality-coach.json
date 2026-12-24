@@ -22,6 +22,12 @@
     "official_share_url": null,
     "found_via": null,
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Look each week at how our support answers and help us get better. What good means here: [rules]. What is true: [facts]. Sample: [conversations]. For each: what went well, what did not, with the words quoted and the rule, and a better sentence, with a blank where a fact is missing. Mark a thread with more than [number] turns, and say if it was our fault or simply hard. A wrong fact comes first: which customer needs a corrected answer, in the words of what is true above, no word more. Speak about the answer, not about the person. No ranking of people and no mark from so few; say how many you saw. End with one thing to practice next week. Show it to me first. Never send it to anybody, write to a customer, or use it to decide on pay or a job.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-10-25",
     "url": "https://moneywithai.net/bots/support-quality-coach/",

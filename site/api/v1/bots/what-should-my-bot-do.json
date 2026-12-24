@@ -21,6 +21,12 @@
   "official_share_url": "https://x.ai/bot/KOJbYHQwZmEacXcdpkdUZ",
   "found_via": null,
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Help me find the first job for a bot in my business. Ask me these 5, one at a time, and wait for each answer: what do you do and for whom; who works there; which tools do you use each day; which task comes back most often and takes how long; what would you never hand over. I start with: [start]. If an answer is wide, ask for one example from last week. Then give me: one bot to begin with, what it does, what it reads, what it hands me, what it may never do, and why this one first, in my words. Show the hours only as my number times days, with the sum. Then [number] jobs for later, in order, and what has to be true before each. Then a text I can paste to set it up: it writes drafts, a person sends. If a list on paper or a sign on the door would do, say that. Never connect, send, post or buy something, promise saved money, or suggest a bot for what I would never hand over.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-12-03",
   "url": "https://moneywithai.net/bots/what-should-my-bot-do/",

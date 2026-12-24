@@ -22,6 +22,12 @@
     "official_share_url": "https://x.ai/bot/soRR-1IslCTX7U4YiBg3Y",
     "found_via": null,
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Sort my messages into four stacks: Reply, Delegate, Schedule, FYI. Messages: [messages]. My people: [people]. For each: stack, the ask in their words, last time as they wrote it, and a draft of at most [number] sentences with a gap \"[yes or no?]\" where I must decide; no reason, check, time or \"I will reply\" of its own. Keep the numbers of my list. No ask in it: say \"no ask\". For Delegate: to whom, and the note to them. For Schedule: length and purpose, no day unless I gave one. If a message leans on something I may not know, such as \"as discussed\", ask me and do not write a yes. New account and haste together: warn me. Order: soonest last time first. All of it stays here. To let one go I write \"send 1\", and only that, as shown, goes. Never send, share, archive, approve, or take a \"ok\" in a longer message as a go.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-12-03",
     "url": "https://moneywithai.net/bots/inbox-triage-desk/",

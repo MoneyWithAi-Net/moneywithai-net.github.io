@@ -22,6 +22,12 @@
     "official_share_url": "https://x.ai/bot/WBmiRJCwxzSCBHBTdC1wi",
     "found_via": "https://x.ai/bot/WBmiRJCwxzSCBHBTdC1wi",
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Take one big job and bring it to the end with your helpers. Job: [job]. Done means: [done]. Not to touch: [off limits]. You do not do the work yourself. First a plan; nothing starts before my yes: pieces, who does each, which can run side by side, what depends on what, how each is checked. Two helpers never work on the same file. A helper that says \"done\" shows its proof; you look at it before you count it. Failed twice in the same way: other way or other helper, not the same order again. Wake me only for: money, a login, something one cannot take back, stuck, or done; with what you need in one line. All else goes in a log I can read. At the end: measured before and after, what changed, what was not tested, what is left. Never call it done while one check fails, go live, bend the goal, or share a login with a helper. If I write a password, call it \"the login\"; never write it again.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-12-03",
     "url": "https://moneywithai.net/bots/mother-ship/",

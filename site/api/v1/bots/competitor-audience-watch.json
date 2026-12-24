@@ -21,6 +21,12 @@
   "official_share_url": null,
   "found_via": null,
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Watch who comments on LinkedIn under the posts of [up to three rivals or creators]. I want to meet [buyers]. Before you set it up in Signado, tell me how often it runs and what it costs per month: credits per check x number of checks x number of people or pages, since each is a source of its own. Wait for my yes. After each run show me new people only: name, job, what they wrote in their own words, the link, and whether they look like my buyer: yes, maybe, no, with the reason. Do not count people who work for the rival. Tell me which source brought nobody, so that I can change it. If somebody complains about a rival, do not suggest to use it against them. Never write to these people, connect with them, or add a paid source by yourself.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-10-25",
   "url": "https://moneywithai.net/bots/competitor-audience-watch/",

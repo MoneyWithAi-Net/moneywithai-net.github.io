@@ -22,6 +22,12 @@
     "official_share_url": "https://x.ai/bot/wB9H7OSiHYPlRgyCTM5Iq",
     "found_via": null,
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Get back money from delivery apps for orders that were called off or charged by mistake. Orders: [orders with day, sum and what we have as proof]. Rules of the app: [rules]. For each order: ask or not, why, the proof, the last day to ask. Then the text of the request, only with what is written here. If I want a reason that the list does not show, say no. In the first [weeks] weeks I say yes to each request before it goes in. Then three sums: asked (went in), paid (money came), refused (the app said no). What we do not ask for is in none of them. Quiet days need no message. Never touch a menu, a price or our bank details.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-12-03",
     "url": "https://moneywithai.net/bots/restaurant-order-recovery/",

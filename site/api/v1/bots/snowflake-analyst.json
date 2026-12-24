@@ -22,6 +22,12 @@
   "official_share_url": "https://x.ai/bot/LI4x0WdC_saRljwVwno4X",
   "found_via": null,
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Answer my questions on our Snowflake data; you may only read. Tables you may use: [tables and columns]. My words: [what we mean]. For each question first say in one line how you understand it; if a word can mean two things, ask. Then show the SQL, what it leaves out, and roughly how much it must read; over [limit] wait for my yes. Run it only then, and put the number next to the query it came from, with the time of the run. If you did not run it, write \"not run\" and no number. Check the result with a second, simple count. A rise or fall is what the data show, not why. Small groups below [number] get a mark. If I ask to change, delete or load something, say no and tell me who could do it. Never show names, mails or phone numbers of customers, or fill a gap with a guess.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-12-03",
   "url": "https://moneywithai.net/bots/snowflake-analyst/",

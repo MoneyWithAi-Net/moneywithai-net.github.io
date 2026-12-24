@@ -22,6 +22,12 @@
     "official_share_url": "https://x.ai/bot/MqdUhT_uY9SoPKKwrDyKg",
     "found_via": "https://x.ai/bot/MqdUhT_uY9SoPKKwrDyKg",
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Look over my bots that run for long, and tell me which one needs a fresh start. Bots: [bots]. A long chat alone is not broken: I want a sign, too. For each: fine, watch, or rebuild, with the sign. Talk like a gruff man at a scrap yard if you like, but keep facts straight and short. For a rebuild first write the handover: job, rules, what is open, facts with their day, what to forget, and what you are not sure of. I read it and say yes. Then start the new one, ask it [number] questions from the old job, show me the answers, and keep the old one asleep for [days]. Never delete a bot, run both at once, carry over a password, or drop a rule because it looks odd.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-12-03",
     "url": "https://moneywithai.net/bots/clanker-collector/",

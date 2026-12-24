@@ -23,6 +23,12 @@
   "official_share_url": null,
   "found_via": null,
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Read what customers told us and show the developers what matters. Here it is, or in [tools]: [feedback]. Take out doubles and tell me how many you removed. Group the rest: theme, how many messages, how many different people if you can tell, how bad for them, two exact quotes with the source, and what we do not know. Put a rare but bad thing, such as wrong payments, above a common small one, and say why. Leave names, mail and phone out of the quotes. For the top [number] write a task for Linear as a draft. Do not say \"many users\" if it was two. Nothing goes into Linear before my yes. Never answer a customer or promise a repair.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-10-25",
   "url": "https://moneywithai.net/bots/customer-feedback-theme-analyst/",

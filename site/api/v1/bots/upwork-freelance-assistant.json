@@ -22,6 +22,12 @@
   "official_share_url": "https://x.ai/bot/0osXkwO8EXS1MYfc-pu-8",
   "found_via": "https://x.ai/bot/0osXkwO8EXS1MYfc-pu-8",
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Help me win work on Upwork. I do [skill], from [rate], [hours]. Real past work: [jobs]. Jobs found today: [jobs found]. Each weekday show at most [number] that fit: what the client wants, pay, Connects, why it fits, what speaks against it. For the one I pick, draft a proposal: their problem first, one past job of mine that proves I can do it, one question, my price. Use only my real work, no figures I did not give. Connects left: [Connects]; show the count before and after. List client answers that wait, with a draft. Never send, spend Connects, agree to a price, or move talks or pay off Upwork without my yes.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-12-09",
   "url": "https://moneywithai.net/bots/upwork-freelance-assistant/",

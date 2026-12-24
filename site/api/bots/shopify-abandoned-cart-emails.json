@@ -25,6 +25,12 @@
     "official_share_url": null,
     "found_via": "https://n8n.io/workflows/22635-recover-abandoned-shopify-carts-with-openai-and-smtp-data-tables/",
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Write to people who left things in the cart of [shop]. When: first mail after [first], second after [second], then no more. Carts now: [carts]. For each: due or not, and by which rule; \"never asked\" is not \"said no\". Then the mail in their language, with short words: what is in the cart, the sum as in the cart, link [link], a question if something did not work, how to stop these mails. For a mail in another language, put the English next to it for me. Just before one goes, look again: bought, stopped, or cart empty means no mail. Show me the first of each kind; after my yes the same kind may go. Note who got what and when. Never add a discount, \"only 2 left\" or a last day that is not true, write without their yes, or tell what they looked at.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-12-24",
     "url": "https://moneywithai.net/bots/shopify-abandoned-cart-emails/",

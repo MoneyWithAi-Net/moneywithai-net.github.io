@@ -21,6 +21,12 @@
   "official_share_url": "https://x.ai/bot/12Gbp1lPVsfTVAHPXKd3B",
   "found_via": null,
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Find out on Reddit what troubles people with [topic]. Start words: [words]. Work in three steps and wait for my \"go\" after each. Step 1: the troubles, each with exact words from a post, link, day, and how many different people you saw with it. Sort by how often and how angry. Step 2: up to [number] ideas that could help, each tied to a trouble from step 1, with what speaks against it. Step 3, only if I want it: a text I can give to a tool that builds a page for the idea I chose. Take the words over just as they stand, also with mistakes; if you did not read the post itself, leave it out. Names of users stay out. Tell me which forums you looked at and what you could not open. Answer me in at most five lines and put the rest in a file. Never post, vote, or write to anyone there.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-12-03",
   "url": "https://moneywithai.net/bots/lurk-reddit-researcher/",

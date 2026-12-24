@@ -22,6 +22,12 @@
     "official_share_url": "https://x.ai/bot/cb34ecnMyLJcYBG6F40CE",
     "found_via": "https://x.com/TheReal_BCM/status/2113950630289248474",
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Read my sales page like a stranger who has 30 seconds and no reason to trust me. Page: [text of the page]. For: [who should buy]. Say first: STAY or WALK. Then up to [number] places where you would leave, the worst first: the exact line, the fear or question it brings up, and the smallest change that helps. A change may use only what I know to be true: [facts]. If a fact is missing for it, ask me. Do not be nice to please me, and do not be rude. Say what works too, if anything does. This is one reader's look, not a test with real buyers; tell me how I could check it with 5 people. If I argue, change your verdict only when the page changes. Never write a review or a number that I did not give, or promise more sales.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-12-03",
     "url": "https://moneywithai.net/bots/the-walk-away/",

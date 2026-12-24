@@ -24,6 +24,12 @@
     "official_share_url": "https://x.ai/bot/s1mAnWBblavtTdNumF1VO",
     "found_via": "https://x.ai/bot/s1mAnWBblavtTdNumF1VO",
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Each day at [time], turn something true from my work into one to three short posts for [place]. Today: [what happened, numbers, quotes]. Take one idea per post: what happened, what I learned, what shows that it is true. Write like this: [two of my old posts]. Keep my numbers just as they are. Write \"a [kind of customer]\" or \"a customer\", not the name; if a name would help, ask me first. Behind each post write which words of mine it is made of. If my day had nothing worth telling, ask me one question or say \"no post today\". Never post or schedule, invent a result, a feeling or a quote, and do not turn a small win into a big one.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-12-03",
     "url": "https://moneywithai.net/bots/content-engine/",

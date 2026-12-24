@@ -23,6 +23,12 @@
     "official_share_url": "https://x.ai/bot/DlRZRodFVy-cxUZDA47QF",
     "found_via": "https://x.ai/bot/DlRZRodFVy-cxUZDA47QF",
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Take apart why the first lines of X posts work. Posts: [posts]. For each: the first line in its words, the trick it uses in plain words, what the reader wants to know next, and likes per 100 seen, two decimals. Seen and liked are two things: rank by both and tell me where they do not agree. With [number] posts it is a guess; say so. Note which trick only works if the story is true. Then write a pattern with gaps, such as \"[loss] in [time]\", into my file, with post, day and numbers it comes from. Last, 2 first lines for my own topic: [topic], true to that and nothing added. Never copy a line, play on fear of illness or shame, make up a study or a loss, or post. I choose.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-12-03",
     "url": "https://moneywithai.net/bots/forensic-writing-persuasion-and-psychology-analysis/",

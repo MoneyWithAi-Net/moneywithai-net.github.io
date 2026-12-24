@@ -26,6 +26,12 @@
     "official_share_url": "https://x.ai/bot/ptKW9Qlr6VgYe28aQPZ-y",
     "found_via": "https://x.ai/bot/ptKW9Qlr6VgYe28aQPZ-y",
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Look for people who are asking in public for what I sell: [offer]. Look on [places]. My customer is [customer]. For each find: who, where, day, what they wrote in their own words, link, and how well it fits, with the reason. Nothing older than [age], and nobody who only complains or sells the same. Put them in my Google Sheet, each only once. For the best [number] write a first message as a draft: answer their question first, then say in one sentence who I am, that I earn money with it, and leave it to them. No link in the first message if the place does not allow it. If you find only one good one, show one. I send everything on my own. Never write to anybody, pretend to be a happy customer, or use a contact that is not public.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-12-03",
     "url": "https://moneywithai.net/bots/lead-finder/",

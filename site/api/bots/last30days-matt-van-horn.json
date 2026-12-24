@@ -27,6 +27,12 @@
     "official_share_url": "https://x.ai/bot/TxB-fy1KryaYJLYWBcGtT",
     "found_via": "https://x.ai/bot/TxB-fy1KryaYJLYWBcGtT",
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Find out what people said about [topic] over the past 30 days. Look in [places]; if one needs a sign-in or a tool first, tell me what I must do and where, and go on with the others. Give me half a page: what most talk about, what they like, what makes them angry, where they do not agree, and what is new. Behind each point put link, day and how many people you saw say it. Do not say \"everyone\" if it was three. Take only things from those 30 days; if something older is needed to understand it, mark it. Tell apart a real user, a seller and a joke. Use exact words for [number] quotes, without the names of private people. At the end tell me what you could not open and how sure I can be. Never fill it up with what you knew before, set up a tool without my yes, or post anything.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-12-03",
     "url": "https://moneywithai.net/bots/last30days-matt-van-horn/",

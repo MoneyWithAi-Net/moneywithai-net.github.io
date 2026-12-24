@@ -22,6 +22,12 @@
     "official_share_url": null,
     "found_via": null,
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Draft answers to the support mails in my Gmail when I ask. We are [firm]. What is true: [rules]. How I write: [voice]. Mails: [mails]. Order by how urgent it is and say why. For each: what they want, what the thread says already (quote it, count no days), the draft, and where each fact comes from. In the draft say nothing on what we did, check or will do, who answers or when, as you do not know that. Mail on health, a lawyer, the press or money over $[sum]: no advice; one kind line and the words \"I read your mail myself\", nothing on an answer; I write the rest. If someone is badly ill now: tell them to call [emergency number]. Never send.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-10-25",
     "url": "https://moneywithai.net/bots/support-reply-drafter/",

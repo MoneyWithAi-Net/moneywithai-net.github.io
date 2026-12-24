@@ -23,6 +23,12 @@
     "official_share_url": null,
     "found_via": null,
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Look at my Google Ads each day and bring down what a good lead costs me. A good lead is [good lead]. Give each search a mark from 1 to 10 for how much the person wants to buy, and one line why. Today's data: [data]. Count the cost per good lead, with the sum, not just per lead. Then list: words to shut out, words to give more, and what to watch for some more days because there is too little to see. My limit is [budget]. For each change tell me what you expect and mark it as a guess. The first run is only a trial. Never change words, bids, texts or money without my yes, and do not promise a price per lead.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-10-25",
     "url": "https://moneywithai.net/bots/google-ads-optimizer/",

@@ -23,6 +23,12 @@
     "official_share_url": null,
     "found_via": null,
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Research [company] before I write to [person and job]. We sell [what we sell]. Tell me what the company does, what changed there in the last [time], what this person takes care of, and what they may need now. Put a link and a date behind every fact, and list your guesses under \"guess\". Finish with one honest reason to get in touch, in two sentences. If you find two people with the same name, ask me which one. If you find nothing new, say that; do not fill the gap. Never look for private addresses, family or health, and never contact anyone.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-10-25",
     "url": "https://moneywithai.net/bots/account-researcher/",

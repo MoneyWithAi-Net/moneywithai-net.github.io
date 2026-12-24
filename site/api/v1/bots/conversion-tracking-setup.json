@@ -21,6 +21,12 @@
   "official_share_url": null,
   "found_via": null,
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Help me see which ads bring me real inquiries. My website is [website], built with [builder], and the form is made with [form tool]. The results should go to [ad accounts]. Lead me through Converly one step at a time and wait until I say \"done\". When an ad account needs me, give me the link to sign in there; I do not type a password here. Tell me exactly where the small piece of code goes, and what I should see if it is right. Then send one test inquiry with the name \"Test\". At the end make two lists: what you saw working with your own check, and what only a real inquiry can prove. If a step fails, say which one and what you saw. Never change my ads or their money.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-10-25",
   "url": "https://moneywithai.net/bots/conversion-tracking-setup/",

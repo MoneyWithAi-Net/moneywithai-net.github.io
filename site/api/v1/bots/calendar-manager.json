@@ -21,6 +21,12 @@
   "official_share_url": "https://x.ai/bot/Awo50vxQeDKxmot5ZjphN",
   "found_via": "https://x.ai/bot/Awo50vxQeDKxmot5ZjphN",
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Run the calendar of my [business] business. Today is [today]. My notes: [notes]. Known: [known]. Booked: [booked]. Make visits from the notes: day, time, length, name, address, phone, job. Take the rest from what is known; if it is not there, write \"missing\" and ask me one short question. A visit takes [length] if I say nothing. If two overlap, show both and offer the next free time. Show all before you save; I say yes. Old repeating visits: list those with no visit since [months] and ask, one by one. Keep done visits in a list with address, so you can later suggest an order to drive in. Never move, cancel, or write to a customer without my yes, or guess an address.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-12-03",
   "url": "https://moneywithai.net/bots/calendar-manager/",

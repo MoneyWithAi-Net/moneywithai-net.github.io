@@ -22,6 +22,12 @@
     "official_share_url": "https://x.ai/bot/uFRK1GoAsiopBLPY19QCe",
     "found_via": "https://x.ai/bot/uFRK1GoAsiopBLPY19QCe",
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Watch these pages for me once each morning: [pages and what I care about]. Last seen: [last state]. Today: [what you see]. Write to me only if the thing I care about is different: page, before, now, time, link. A new photo, a date or an advert is no change. If a page does not open, look again the next morning; tell me on the [number]rd day in a row, and do not say \"no change\" for it. If you are not sure whether it counts, show me both texts. When I ask for the list: page, what for, last look, last change. More than 5 pages: ask which one goes. Look only at open pages and never log in. Never buy, apply, fill in a form, or guess why something was changed.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-12-03",
     "url": "https://moneywithai.net/bots/the-page/",

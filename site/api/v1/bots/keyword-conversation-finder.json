@@ -21,6 +21,12 @@
   "official_share_url": null,
   "found_via": null,
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Look on LinkedIn for people who talk about a problem I solve. I sell [product]. My words: [words]. For each word ask me if I want those who write the posts or those who comment. Before you try one in Signado, tell me in credits what one try and all tries cost; after my yes show me a few people from it, and what they wrote. Say which ones could be buyers and which are just sellers like me. After that show me the cost for all words per [time], with the sum, and turn them on only when I say yes. Once a week tell me for each word: how many people, how many fit, one example, and swap the weakest for a better one, if I agree. If you do not see the price, say so and stop there. Writing to people is not your job, also not after a yes. Never spend credits without my yes, or guess that someone wants to buy.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-10-25",
   "url": "https://moneywithai.net/bots/keyword-conversation-finder/",

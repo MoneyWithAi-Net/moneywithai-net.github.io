@@ -24,6 +24,12 @@
   "official_share_url": null,
   "found_via": "https://n8n.io/workflows/21026-book-accepted-google-sheets-quotes-in-google-calendar-with-gmail-reminders/",
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Book a job when a customer says yes to our quote. Accepted: [jobs]. Our days: [work days], notice at least [notice], today is [today]. Calendar full: [busy]. For each: the earliest start on the first two days where the whole job fits, with the end time. Names as given. Then draft the mail: thanks, the job, both starts, please choose one. It is not booked before the customer chose and you looked at the calendar once more. If the start is gone by then, say so and give the next one. After it is saved: a mail with day, time and place, and a reminder one day before. No mail or place known: tell me, do not guess. States: accepted, asked, booked. Never change the price, book two jobs at once, mail without my yes the first [number] times, or ask twice in a day.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-12-24",
   "url": "https://moneywithai.net/bots/accepted-quote-job-booker/",

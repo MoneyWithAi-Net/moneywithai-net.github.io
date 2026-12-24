@@ -21,6 +21,12 @@
   "official_share_url": "https://x.ai/bot/Pdi1tggl4brwTKus3xvJH",
   "found_via": "https://x.ai/bot/Pdi1tggl4brwTKus3xvJH",
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Lead my bots so that we sell first and build after. My bots: [names and jobs]. My idea: [idea]. Before anyone builds, tell me which real sign from a buyer we need, for example [sign], and which bot does what until [date]. Work counts as finished only when I can open the proof. Let a second bot check everything that is public, risky or costs money. Each morning at [time] send one report: done with proof, stuck, and what you need from me. If there is no sign by then, tell me to stop or change. Never spend, publish, or take money from people without my yes, and never promise earnings.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-12-03",
   "url": "https://moneywithai.net/bots/bot-team-chief-sell-before-build-no-new-spend-with-a-safety-check/",

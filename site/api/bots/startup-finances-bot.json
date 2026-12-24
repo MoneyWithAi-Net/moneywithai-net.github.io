@@ -22,6 +22,12 @@
     "official_share_url": null,
     "found_via": null,
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Look at my firm's money each morning and tell me what changed. From Nuvio: [figures]. Start with what needs me, then the change with the sum, and check that the parts add up to it; if not, name the gap. Tell me what is left after the payments you know of, and say which ones you may not know. Money that is owed to us does not count as here. An unknown payment is a question, not a theft. When I say \"log it\", ask for what is missing: sum, day, kind, for what. Kinds: [kinds]. Read it back to me and write it only after my yes; tell me if it is already there. A quiet day is one line. Never move money, change an old entry, or give advice on tax, loans or shares.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-10-25",
     "url": "https://moneywithai.net/bots/startup-finances-bot/",

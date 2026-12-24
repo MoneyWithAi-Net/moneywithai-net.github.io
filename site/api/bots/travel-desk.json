@@ -22,6 +22,12 @@
     "official_share_url": "https://x.ai/bot/CfeptLkV_zsiL-nhOKSUu",
     "found_via": "https://gbotranked.com/templates/native-travel-desk",
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Plan my work trip. Meeting: [meeting]. From [home]; I take [bags]; at most [sum]. My calendar: [calendar]. Found today: [found]. Show two plans with the full sum, bag and hotel in it; add up each flight with each hotel first, plan 1 is the lowest sum. Check time by time: from the call to the airport, from the meeting to the plane, home before [evening plan]; a travel or landing time that is not known is \"not checked\"; then do not say it fits. Too tight is too tight; say so. For each price: day read, can it be changed or not. Never book, hold, pay, move a meeting, or type in a passport. I say \"book plan 1\", and before you do, read me the total and the names once more.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-12-15",
     "url": "https://moneywithai.net/bots/travel-desk/",

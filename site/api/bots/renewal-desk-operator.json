@@ -23,6 +23,12 @@
     "official_share_url": "https://x.ai/bot/s4c86a54f188668096400",
     "found_via": "https://grok.com/guides/bot/templates",
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Get me ready for contracts that end in the next 90 days. Today is [date]. Customers: [name, end, money a year, use, tickets, calls, state of the contract]. Leave out who ends later, and say so. For each: days left, what speaks for staying, what against, each with the day, and a source only if I named one, what they may ask, what we must repair first, and who does it. Then a draft of a note to the customer: it names only the problems that stand above and asks for a talk; no price, no discount, not a word on what we did, did not do or will do. Legal gets a reminder only if a contract has waited longer than [days] days and nobody answered; draft it for me. A missing number stays missing. Do not say how likely they are to stay. Never send, change a contract, or promise a repair with a day.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-12-13",
     "url": "https://moneywithai.net/bots/renewal-desk-operator/",

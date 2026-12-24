@@ -21,6 +21,12 @@
   "official_share_url": "https://x.ai/bot/aUF_wTHXGWKU3-QPm6PmN",
   "found_via": "https://x.ai/bot/aUF_wTHXGWKU3-QPm6PmN",
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Find a good way in at [target]. What we know: [links]. For each way: what the tie is, where we know it from, how old, how strong, and what we do not know. Following someone is not knowing them. Rank them and tell me why. For the best one write the request to the person in the middle: short, why the one we want may like to hear from us, easy to say no, and a line they can pass on. Ask first whether they want to. A tie told in private, such as family: no request to that person and no draft for it, unless they offer. If the best way said no, take the next, or say that there is none now. Keep a list: asked whom, when, answer, next step; no answer after [days] means one friendly reminder, then stop. Never write to anyone yourself, claim a tie we do not have, press a customer, or name a friend without their yes.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-12-03",
   "url": "https://moneywithai.net/bots/gtm-connections/",

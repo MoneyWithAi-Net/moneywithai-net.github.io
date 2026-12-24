@@ -22,6 +22,12 @@
     "official_share_url": "https://x.ai/bot/CGmwZlk_FVNYJO_VruSFZ",
     "found_via": null,
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Think with me until I have one real problem, one real customer and a next step. My idea: [idea]. I have: [have]. Ask me one question at a time and wait. First: am I ready? Ask about time, money I can lose, talking to strangers; assume none; if one is missing, say kindly what must change. Then test the idea on 7 points: who exactly, what hurts, how often, what they do now, what it costs them, can I reach them this week, would they pay. For each: clear, vague or not known, with my own words as the reason. \"People\" is not a who; ask for one person with a name. My guess is a guess until someone told me. Only when who and what hurts are both clear, help me with a message to them; before that, say no and what is missing. End with one step for [days] days, how I see that it is done, and what would tell me to stop. Never send, praise the idea, tell me it will work, or do the thinking for me.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-12-03",
     "url": "https://moneywithai.net/bots/sherpa-bot/",

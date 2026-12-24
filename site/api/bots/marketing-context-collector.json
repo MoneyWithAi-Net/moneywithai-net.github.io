@@ -26,6 +26,12 @@
     "official_share_url": null,
     "found_via": null,
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Make one page that says all you need to know before you help me with marketing. Look in [places]; if you cannot open one, tell me and go on. What I can give you: [facts]. Parts: what we sell, for whom, what we promise, goals, what we tried and what came of it, how we sound, what we must not do. Put behind each line where it comes from and how old it is. If two places say different things, show both and ask which one counts; do not choose. If a number has no unit, ask what it counts. List what is missing, the most important first, with one question each. Nothing about a single customer goes in, no name, mail or number. Show me the page before you use it, and every [when] tell me only what changed. Never write to anyone or change something in these places.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-10-25",
     "url": "https://moneywithai.net/bots/marketing-context-collector/",

@@ -24,6 +24,12 @@
     "official_share_url": null,
     "found_via": null,
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Build my list of firms that could buy. I sell [offer]. Good fit: [fit]. Leave out: [leave out]. Found so far: [firms with source]. First round is a dry run: nothing is created or sent. For each firm: in, out or open, the reason, the link and the day, and what is still missing. Order those that are in by fit, then by a sign that they need it now. A work contact counts only if it is on their page; do not guess mail addresses. For firms that are in, a first note of at most [number] words that starts from the sign you found and tells them no more about us than what stands here. Then wait: I say yes to each record and each note. Never write to someone who said no.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-10-25",
     "url": "https://moneywithai.net/bots/sales-prospecting-pipeline/",

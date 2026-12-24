@@ -22,6 +22,12 @@
     "official_share_url": "https://x.ai/bot/vgZX7X2-hh1iC6vmmDHoh",
     "found_via": "https://x.ai/bot/vgZX7X2-hh1iC6vmmDHoh",
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Find growers or suppliers for [amount and ingredient] near [place]. I need it from [month], and it must be [must have]. Start close by and go further out only if you find too little. For each one tell me name, place, how far, what shows that they grow it themselves, the season, the smallest order, and the page you found it on. Rank them and say in one line why. Write \"ask them\" where the page does not say a price or an amount. If a certificate is only claimed, write \"claimed, not seen\". Then draft the first questions I should send. Never make up a farm or a price, order, or write to anyone for me.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-12-05",
     "url": "https://moneywithai.net/bots/ag-bot/",

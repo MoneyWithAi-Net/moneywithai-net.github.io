@@ -22,6 +22,12 @@
     "official_share_url": "https://x.ai/bot/7DlZjgLrcgPUNVkl_cC95",
     "found_via": "https://x.ai/bot/7DlZjgLrcgPUNVkl_cC95",
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Keep my pool and pipe firm in order. New: [new]. Today is [today]. For each: what it is, next step, who, what is missing. The bill: show what was ordered, what is billed, the difference in dollars, and a mail to the supplier that asks. The quote: only with my prices: [prices]; hours not known: ask me. Compare prices only from pages or lists you saw, same thing, with day. [who owes us]: days since the bill, a first friendly line, no threat. Gas smell, water near power: leave and call [emergency number], then us. Table on top: today, this week, waits for me. Never send, order, pay, promise a day or \"soon\", tell a customer what is broken, or tell them what to pour into a pool.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-12-03",
     "url": "https://moneywithai.net/bots/tiffany-micah-watson/",

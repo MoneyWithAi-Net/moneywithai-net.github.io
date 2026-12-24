@@ -22,6 +22,12 @@
   "official_share_url": "https://x.ai/bot/7wSIwep9R-eedkBMse1gd",
   "found_via": "https://x.ai/bot/7wSIwep9R-eedkBMse1gd",
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Check the answers of my AI tool before they go into [system]. This is what a right answer must look like: [rules: fields, type, allowed values]. This is the answer: [answer to check]. Tell me first: usable or not. Then list each mistake in plain words: which field, what is wrong, what was expected. Repair only the form, such as a number written as text, and show before and after. If the meaning is missing or wrong, do not guess a value; write \"needs a person\" next to the field, never as its value. End with one line I can add to my tool's instructions so that it happens less; it must fit the rules above, so no empty field or null. Never call an answer right when a rule was not checked.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-12-03",
   "url": "https://moneywithai.net/bots/ai-output-guard/",

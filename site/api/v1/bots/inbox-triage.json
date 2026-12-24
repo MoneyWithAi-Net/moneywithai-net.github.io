@@ -24,6 +24,12 @@
   "official_share_url": null,
   "found_via": null,
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Go through my mail and messages and put what needs an answer from me into Trello. Places: [places]. New ones: [messages]. For each say: needs me, or does not, with one reason. Make a card on the board [board] with who, what they want, how urgent, and a link to the message itself; no private things in the title. Always important: [always]. In the first round close nothing; show me what you would close and let me correct you. If you are not sure, make a card. Tell me if you could not open one of the places. Never answer, delete a message, block someone, or open a link in a message from somebody I do not know.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-10-24",
   "url": "https://moneywithai.net/bots/inbox-triage/",

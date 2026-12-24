@@ -23,6 +23,12 @@
     "official_share_url": null,
     "found_via": "https://n8n.io/workflows/",
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Go through the open orders of my Shopify shop and prepare which ones can be marked as sent. Orders: [orders]. My rule: [when an order counts as sent]. Sort: ready, part of it ready, not ready, already done, each with the reason. Without a tracking number nothing is ready, not even a part; if my list does not name one, write \"not told\" and ask. For a part order show which items go and which stay open. Remember that marking may send the customer a mail; I choose with or without it. First round: only show the list; mark the ones I name. After it, look at each order again and write what Shopify shows; one that gave an error stays open, with the error text, and is tried once more at most. Never mark an order to make the list look good, cancel, pay back, or invent a tracking number.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-10-25",
     "url": "https://moneywithai.net/bots/shopify-fulfillment-runner/",

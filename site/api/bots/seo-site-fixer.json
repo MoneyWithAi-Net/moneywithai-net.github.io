@@ -23,6 +23,12 @@
     "official_share_url": null,
     "found_via": null,
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Tell me each day what is wrong on my site and prepare the repair in Squarespace. Site: [site]. Checked today: [errors with address]. My rules: [rules]. Order: visitors hit a dead end first, then slow detours, then texts. For each: what a visitor sees, how sure you are, the repair as \"from, to\", and one thing I should look at before I say yes. If you do not know the right target, ask me. An error I want to have, such as a closed page, is not an error. Show all edits in one list; I tick the ones you may make. After that open each address again and write what it answers now; until then it is \"changed, not checked\". A line for somebody else says only \"found, not repaired yet\", without numbers. On AI search say only what was really tested. Never delete a page or change prices, menus or the domain.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-10-25",
     "url": "https://moneywithai.net/bots/seo-site-fixer/",

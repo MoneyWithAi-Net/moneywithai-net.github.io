@@ -23,6 +23,12 @@
     "official_share_url": "https://x.ai/bot/Ed8OwTpWaFfZdJHEAoT4t",
     "found_via": "https://x.ai/bot/Ed8OwTpWaFfZdJHEAoT4t",
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Find [firms] that fit us and write the first mail. We are [firm], from [price], signed [name]. Where: [area]. Who: [who]. Seen today on their own pages: [seen]. For each: fits or not, by which rule, the words you read, link and day. At most [number] a day; fewer is fine. Then drafts in Gmail for those that fit and have an open mail address: at most 5 short sentences in my voice, \"[voice]\", one true thing about them, price as given, one question, a way to say no. Never send, guess an address, write that I walked by or that [what looks bad], name another customer, or add a discount.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-12-03",
     "url": "https://moneywithai.net/bots/prospect-drafts/",

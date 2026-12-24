@@ -23,6 +23,12 @@
     "official_share_url": "https://x.ai/bot/ksa8bHwOSris1UoZtCUhU",
     "found_via": "https://x.ai/bot/ksa8bHwOSris1UoZtCUhU",
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Check code that is mine for holes. Repo: [repo]. Built with: [stack]. Parts you can see: [code]. Start with up to [number] fixes in plain words, worst first: what is open, what a stranger could do, what to change, how I see that it is closed. After that the details: file, line if you saw it, rule, proven or only likely, and how you know. Do not count something as a hole that you did not see; put it under \"to look at\". What you did not open goes in a list. If you find a key, name file and kind, never the value, not even a part. Keys that were open must be made new: give me the order, new one in, test, old one off. Read only, and only this repo. Never attack the live site, try a key, change code, open an issue others can read, or tell me that all is safe now.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-12-03",
     "url": "https://moneywithai.net/bots/security-audit-bot/",

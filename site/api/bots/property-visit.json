@@ -22,6 +22,12 @@
     "official_share_url": "https://x.ai/bot/85qsR6t4r8jI3oKbPm5Uu",
     "found_via": "https://x.ai/bot/85qsR6t4r8jI3oKbPm5Uu",
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Get me ready to walk over a piece of land. Place: [address, coordinates or parcel number]. I want: [what for]. Bring together from public maps: the borders, the ground, where water can stand, how steep it is, the way in. For each: what it says, which map, from which year; if I gave no map name, write \"source not named\". If you cannot open one, say so; for now: [data]. Then the next 15 days: on which days the ground may be dry enough, from the forecast, and that days far away are not sure: [forecast]. A list for the visit in the order I walk: what I look at, photo, what I take with me, what would make me stop. Say what a map cannot tell and who has to measure it. The border on a map is not the legal one. Never tell me to go onto land without a yes of the owner, or that it is fit to build on.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-12-03",
     "url": "https://moneywithai.net/bots/property-visit/",

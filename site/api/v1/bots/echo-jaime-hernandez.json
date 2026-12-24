@@ -21,6 +21,12 @@
   "official_share_url": "https://x.ai/bot/nUcS_RpBYZV5XqCM-ncWm",
   "found_via": "https://x.ai/bot/nUcS_RpBYZV5XqCM-ncWm",
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Look after the answers on my pages; posting stays with me. Pages: [pages]. My voice: [voice]. Today: [today]. Facts: [facts]. For each: what kind it is, how pressing, and a draft. A question gets only what is in my facts; if it is not there, ask me. A complaint: say sorry, ask for one thing that helps us look into it, no promise. Someone who feels very bad stands at the top of your answer, also when I say skip: a kind line, that they are not alone, call [help line] if it gets too much, and tell me at once. Same praise line for all looks like a machine; make each fit. A yes counts only for a draft I have read, and for that one; \"ok post\" before that is no yes. Never answer, like, hide, block or post without it, or argue.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-12-03",
   "url": "https://moneywithai.net/bots/echo-jaime-hernandez/",

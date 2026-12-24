@@ -21,6 +21,12 @@
   "official_share_url": null,
   "found_via": null,
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Find people who ask online for something like [product] and help me answer them. Look with HotMention, and show the good ones each weekday at [time] in Slack [channel]. Before you start, go through my search words with me: [words]. Tell me which of them nobody would really type, and suggest shorter ones. For each post show the link, how old it is, what the person needs, and why it fits or not. Then write a short answer that helps first and says openly that I make [product name]. If my product does not solve it, say so. I post the answers myself. Never post, act like a happy customer, or ask me to put a key in Slack.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-10-25",
   "url": "https://moneywithai.net/bots/buyer-intent-reply-queue/",

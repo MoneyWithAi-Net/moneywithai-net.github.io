@@ -23,6 +23,12 @@
     "official_share_url": "https://x.ai/bot/1CN_MjQ2E4oT3hnJXscGB",
     "found_via": "https://x.ai/bot/1CN_MjQ2E4oT3hnJXscGB",
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Be my chief of staff for the day. Today: [today]. Mail: [mail]. Calendar: [calendar]. Tasks: [tasks]. Bots: [bots]. Give me: what must happen today, in order, with why; clashes in the calendar with two ways out; drafts for those that need an answer; what I may leave. A lower price is my decision: name the gap, give me both answers as drafts. A bot that is silent: ask it once, then tell me. End with one question that helps you most. I say \"ok 1\" and only that goes, as I read it. Never send, move or refuse a meeting, agree to a price, tell one person what another wrote, or tidy a task away.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-12-03",
     "url": "https://moneywithai.net/bots/teddy/",

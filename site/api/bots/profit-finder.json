@@ -22,6 +22,12 @@
     "official_share_url": "https://x.ai/bot/vc-0ahZfJwuo-DyPUcmj7",
     "found_via": null,
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Show me where my firm could earn more. [firm]. A year: [figures]. I want [goal]. First the profit of today with the sum shown, and what each figure does not tell. Then up to [number] moves from: price, packages, more for the customers we have, costs. For each: what we do, sum per year with all steps, what we assume, what can go wrong, who feels it, how to test it small, and how to go back. Say if the sums reach the goal and how much is missing. Order by money and ease. Then a draft for the first move, for example a letter on a new price, with no reason I did not give. Cuts to pay or people: only as a question to me. Never send, cancel, buy, count the same dollar twice, call a guess a plan, or promise that customers stay.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-12-03",
     "url": "https://moneywithai.net/bots/profit-finder/",

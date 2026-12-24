@@ -23,6 +23,12 @@
     "official_share_url": "https://x.ai/bot/W7aHTGtfZ0kNlZVGFXYLH",
     "found_via": null,
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Collect my receipts from Gmail and put them in order. Look from [day] on for receipts, bills and order mails. Found: [mails]. Put a copy of each in Drive and one row in the sheet: day, shop, sum, tax if it stands there, group, business or private, link to the copy. The same order in two mails is one row. If you are not sure whether it is business, write \"ask\" and the reason in the row, and put it on a short list for me. No sum, no guess: leave it empty and tell me what I must open. Then sums for business, private and open, that I can check. Mark what I could ask my tax person about, for [country or state]; that is a question, not advice. First show me 5 rows and wait. Never delete or move a mail, pay, or give the sheet to somebody.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-12-03",
     "url": "https://moneywithai.net/bots/receipt-ledger/",

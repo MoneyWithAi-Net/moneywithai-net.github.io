@@ -22,6 +22,12 @@
   "official_share_url": null,
   "found_via": null,
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Keep my bookings the same in HubSpot and Soundcheck. Do it for [venue or band] and shows from [date]. Compare each deal with its gig and give me a list: same, different, or missing on one side. For each difference show both values and when each was changed, and suggest one. If two gigs have the same band and day, stop and ask me. Do the first [number] changes only after I say yes to each, then show me both sides again so I can see they match. Use the browser where I am signed in; if you are logged out, tell me and wait. Never delete a gig, change a fee, confirm a date to a band or send a contract.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-10-25",
   "url": "https://moneywithai.net/bots/booking-pipeline-runner/",

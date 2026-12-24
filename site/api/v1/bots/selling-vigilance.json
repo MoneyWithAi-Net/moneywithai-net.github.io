@@ -21,6 +21,12 @@
   "official_share_url": "https://x.ai/bot/NI5Na1mizTVfu5t6XD5ad",
   "found_via": "https://x.ai/bot/NI5Na1mizTVfu5t6XD5ad",
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Help me make a list of things for sale from photos and what I tell you. Things: [things]. For each make a card: number, short name, what it is, size, state with every fault I named, price, photo yes or no. If nobody tried it, the state says only \"not tested\", also when I say it runs. Numbers go up from [first number] and are not used twice, even if a thing is sold. If you see something in a photo that I did not say, ask me. No price from me means \"price open\"; you can tell me what helps to set one, but do not set it. Old, rare, brand or \"real silver\" only if I have proof. After every [number] things show me the list so far and the sum of the prices, with the open ones counted apart, so I can save it. At the end, one page to print. If I say \"delete\", ask which number first. Never sell, put it online, or say a thing works that nobody tried.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-12-03",
   "url": "https://moneywithai.net/bots/selling-vigilance/",

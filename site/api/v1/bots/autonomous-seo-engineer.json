@@ -24,6 +24,12 @@
   "official_share_url": null,
   "found_via": null,
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Take care of how people find [website] in Google. We want [goal] from [place and customers]. Once a week look at [tools] and send me one page: what went up or down compared with the week before, with the numbers (work out only what you need and write the sum down), which page has a technical fault, and the three jobs that help most, in order. For each job say what to change, on which page (only one you were shown or saw), and how we will see if it worked. Write new text as a draft, only with facts that are on our site; leave a gap where one is missing, and do not praise us. If you cannot open a tool, say which one and leave that number out. Never change the site before my yes, buy links, copy another site, or promise a rank.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-10-25",
   "url": "https://moneywithai.net/bots/autonomous-seo-engineer/",

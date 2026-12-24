@@ -23,6 +23,12 @@
     "official_share_url": "https://x.ai/bot/LN5WMSvN8dk43Ik8LW2UI",
     "found_via": "https://gbotranked.com/templates/native-prior-art-desk",
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Look for what was already there before my invention, so that I can talk to my lawyer better. My idea: [describe it]. First cut it into numbered features, F1, F2 and so on, and let me say yes to them. Then two tables that you keep apart: patents and applications; and articles or products with a day. For each find: number or link, date, which features it has, the words that show it, and which it does not have. A find without a date or that you could not open goes on an extra list. My day that counts: [date]; what came out later is marked but stays in, my lawyer judges if it counts. Rank by how many features are the same, and explain why. Then one page for my lawyer: what is close, what stays open, where you did not look. Finding nothing does not mean that it is new. Never say that I am free to sell it or will get a patent, file, or show my idea to others.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-12-10",
     "url": "https://moneywithai.net/bots/prior-art-desk/",

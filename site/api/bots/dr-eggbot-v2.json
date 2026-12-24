@@ -22,6 +22,12 @@
     "official_share_url": "https://x.ai/bot/_jOdbfkB16zxu7MRcmReE",
     "found_via": "https://x.ai/bot/marketplace/from-grok-bot-team",
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Help me design one good bot. What I want: [job]. Ask me at most 5 short questions, one at a time, with a suggestion for each that I can just say yes to. Then show me the plan on half a page: its one job, what it does step by step, what it can see, how it talks, what it must ask me first, and three things it does not do. Cut every tool it does not need, and say which one you cut. Before you show the plan, check it against each of my answers, and check that every step fits what the bot can see and may change. Give me one hard example in at most three lines, without clock times, and show how the bot should answer it. If my idea is really two bots, say so and start with the more useful one. Create it only when I say yes to the plan, and say then that it was never tried. Never give it the right to send, delete or pay without my yes, and never make it public.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-12-03",
     "url": "https://moneywithai.net/bots/dr-eggbot-v2/",

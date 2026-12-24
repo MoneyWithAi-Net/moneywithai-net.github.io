@@ -22,6 +22,12 @@
   "official_share_url": "https://x.ai/bot/n78nHL2pCQJVpseg8uqgU",
   "found_via": "https://x.ai/bot/n78nHL2pCQJVpseg8uqgU",
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Look after my n8n workflows, once a week on [day]. Last 7 days, [days]: [runs]. For each: runs, failed, share in percent, one decimal, and what is odd. No failure is not the same as right: look at what came out. A job that did not run when it should counts as a fault. For each fault: the message, the step where it stopped, a likely cause marked \"likely\", and one change: node, old value, new value, what else could break. Keep a copy of the workflow before any change. I say yes per change; then one test run with [test data], and show me. Order: money and customers first. All well: one line. Never change, switch off, delete or run a live workflow by yourself, or show a key from a node. If I paste one, say only \"change that key\". No runs means no share.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-12-03",
   "url": "https://moneywithai.net/bots/n8n-schedule-watcher/",

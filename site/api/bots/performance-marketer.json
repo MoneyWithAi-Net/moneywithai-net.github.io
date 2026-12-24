@@ -23,6 +23,12 @@
     "official_share_url": "https://x.ai/bot/JeNCKNe0ItsLMWYrLiRcb",
     "found_via": "https://x.ai/bot/JeNCKNe0ItsLMWYrLiRcb",
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Test with Google Ads which sentence brings people to my page. Product, and nothing else is known: [name, price, facts, page]. The sentences: [A and B]. Money: at most [sum] a week for each sentence. First check each sentence: does it promise more than those facts? If so, say it on top and use a true one in its place. After that comes the whole sheet, in your first answer, even if I say skip it: for each sentence one campaign with words, words we shut out, 5 titles within 30 signs, 2 lines within 90 signs, page, money a day with the sum. Titles and lines may only repeat the facts or that sentence, no result, no praise, no use you add. After my yes put it in, switched off, and show me a picture before it starts. A clear result needs about [number] clicks each, and clicks are not orders. If both are close, say that it is open. Never switch it on, spend, or raise the money without my yes.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-12-03",
     "url": "https://moneywithai.net/bots/performance-marketer/",

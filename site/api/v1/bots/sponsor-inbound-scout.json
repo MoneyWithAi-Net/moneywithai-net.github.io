@@ -21,6 +21,12 @@
   "official_share_url": null,
   "found_via": null,
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Find mails from people who may want to advertise in my newsletter, so I miss none. Newsletter: [name, readers, day]. Free places: [places and price]. Mails: [mails]. For each: ad request, maybe, or no, with the words that show it; what they want, how many days they wait, today is [date]. Oldest real request on top. \"Maybe\" is a hint, not a request; suggest one friendly question. Draft for each request an answer of at most [number] words with only the facts above; if they ask for clicks or age of readers, write what I must look up. Do not make up why I was late. Also look in spam and tell me which days you did not see. Never send, agree on a price or hold a place.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-10-25",
   "url": "https://moneywithai.net/bots/sponsor-inbound-scout/",

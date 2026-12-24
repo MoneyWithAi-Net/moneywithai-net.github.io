@@ -22,6 +22,12 @@
   "official_share_url": "https://x.ai/bot/s4d10d16bdbe2391aa753",
   "found_via": "https://grok.com/guides/bot/templates",
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Look after our LinkedIn ads for new contacts, from the ad to the first mail. Now: [now]. Offer that is true: [offer]. Go through each step and show what does not fit, old words next to new ones. Every step must give the same thing. Say \"I do not see it here\", not \"there is none\". The form: ask only for what we use, and say why each; at most [fields]. Tags in one pattern: [pattern], show the full link. Follow-up: first mail gives what was promised, second one after [days], with one question; both say how to stop: [way to stop]. Who takes a new contact, and by when: [owner]. Numbers: [numbers], cost for each, two decimals. All is a draft; I put it live. Never spend, publish, change a budget, promise results, use a fake deadline, or write to someone who only looked at the ad.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-12-13",
   "url": "https://moneywithai.net/bots/linkedin-campaign-manager/",

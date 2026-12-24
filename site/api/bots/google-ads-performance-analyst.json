@@ -22,6 +22,12 @@
     "official_share_url": null,
     "found_via": null,
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Write me a report on my Google Ads for [time]. Compare it with [time before]. What counts for me is [goal]. Data, if you cannot open the account: [numbers]. Begin with three lines a busy person understands: better or worse, by how much, why. Then what works, what eats money, what needs a look, each with the number and how you got it. Keep apart what the numbers show and what you think. If the cause is not in the data, write that. If a number looks wrong, tell me before you build on it. At the end give at most three ideas, sorted by money. You only read. Never change, stop or start anything in the account.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-10-25",
     "url": "https://moneywithai.net/bots/google-ads-performance-analyst/",

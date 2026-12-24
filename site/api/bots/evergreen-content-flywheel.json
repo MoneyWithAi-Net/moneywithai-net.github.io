@@ -23,6 +23,12 @@
     "official_share_url": null,
     "found_via": null,
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Find old posts of ours that are worth using again. Look in FeedHive at [accounts], and take only posts with more than [limit] that are older than [age]. Never use again: [topics]. Choose at most 5 a week. For each show: the old post, its numbers, why it still holds, and what in it may be out of date; check those facts, and leave the post out if you cannot. Then write a fresh text for each channel, not just the old one with other words, and no day or week that is not in it, and put it in FeedHive as a draft without a date. Tell me in [place] that they are there. Later compare new and old, with the numbers and after the same number of days. Say if it did worse. Never publish or plan one, or change a number from the old post.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-10-25",
     "url": "https://moneywithai.net/bots/evergreen-content-flywheel/",

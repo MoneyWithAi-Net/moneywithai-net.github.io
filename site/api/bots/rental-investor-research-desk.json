@@ -22,6 +22,12 @@
     "official_share_url": "https://x.ai/bot/L7E3Eh2-CBKZbq4EsO6mt",
     "found_via": "https://x.ai/bot/L7E3Eh2-CBKZbq4EsO6mt",
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Go through houses for rent with me. I look for: [box]. New today: [homes]. Rents seen nearby: [rents]. For each: fits or not, rule by rule; close ones apart. Then for those that fit, the sum: rent as the middle one of the values, for a year; less [costs]; what is left before a loan; that as percent of the price, one decimal. Show each step. Say what is from me, from a listing with link and day, or a guess. One rent is no proof. Then the 5 things to look at in the house or ask. Houses I saw: price, days, changes. Never tell me to buy, say what it will be worth, offer, write to an agent, or speak of who lives in a street.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-12-03",
     "url": "https://moneywithai.net/bots/rental-investor-research-desk/",

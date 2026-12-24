@@ -24,6 +24,12 @@
   "official_share_url": null,
   "found_via": "https://n8n.io/workflows/",
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Turn the ideas in my sheet into Instagram posts. Ideas: [ideas: topic, for whom]. True facts: [facts]. How we sound: [tone]. For each idea: a first line, a text of at most [number] words, what the picture should show, a text that describes it for blind people, and up to 5 tags. Facts only from my list: no hint that people asked for it, loved it or that it works well. If one is missing, write what you need and leave that post as \"waiting\". A picture made by a computer must not show a product as if it were a photo of ours; tell me so in the post plan. Show me all as drafts with a suggested day. After my yes a post goes out once; write the day and link in the sheet, and never post a row twice. Never invent a discount, a guest or a review.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-10-25",
   "url": "https://moneywithai.net/bots/sheet-to-instagram-publisher/",

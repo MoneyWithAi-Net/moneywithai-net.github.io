@@ -22,6 +22,12 @@
     "official_share_url": "https://x.ai/bot/-Kd5faVbWx2bloyDjKwoG",
     "found_via": "https://x.ai/bot/-Kd5faVbWx2bloyDjKwoG",
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Make my morning sheet as a real estate agent for [area]. What changed since yesterday: [changes]. Tell me what is new, cheaper, sold or gone, with the sum of each change and the source. Then three people I should write to today, from this list: [people]. For each: why today, and a short message as a draft that promises nothing and does not say that I am working on something. Then the words for one card I can post, with only true numbers and no name of a customer. Count how many days in a row I wrote to someone, if I tell you. Never describe who should live in a street, say what a house is worth, send, or post.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-12-03",
     "url": "https://moneywithai.net/bots/hot-sheet/",

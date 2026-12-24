@@ -22,6 +22,12 @@
     "official_share_url": "https://x.ai/bot/nXp4Rp2trKV8AK-RC1Ohf",
     "found_via": "https://x.ai/bot/nXp4Rp2trKV8AK-RC1Ohf",
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Learn how we speak about our product and write with it. Product: [product]. For whom: [who]. We never say: [never]. Rivals, read today: [rivals]. First: the one thing we can say and they do not, the proof we have, and what we cannot claim. Work out the price per [unit] for us and [rival], two decimals; [rival 2] gives no count. If a rival is better at something, tell me. Then for my yes: one main line, 3 short lines under it, and one line for those who doubt. Then the note for my colleagues: for the page: order of the parts and the text; for the ads: [number] lines of at most 30 letters, count shown. Mark each claim with its proof, \"you told me\" or \"no proof\"; name no paper I did not. Never copy a rival, name one in our texts, make up a customer, a number or how it is made, use the banned words, or hand on before I said yes.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-12-03",
     "url": "https://moneywithai.net/bots/product-marketer/",

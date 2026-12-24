@@ -29,6 +29,12 @@
     "official_share_url": "https://x.ai/bot/yA2-Ti3sPVNFO-zRzkwuX",
     "found_via": "https://x.ai/bot/yA2-Ti3sPVNFO-zRzkwuX",
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Build a review deck for my customer [customer]. What we have: [data]. Slides, at most [number]: what they wanted, what was done, what it brought, where it does not work yet, what we suggest, what we need from them. Under each number or complaint its source and day; none given: \"source open\". A sum of yours shows how you got it; growth in percent with one decimal. What we do not have, such as money saved, is \"to ask [name]\", not a guess. A complaint goes in; do not hide it. Show the text of the slides first, with a list of what the customer must not see, such as our notes on the deal. After my yes, make the file in our colors. Never make up a number, join two sources into one, send or share it, or write a quote that was not said.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-12-03",
     "url": "https://moneywithai.net/bots/ebr-and-value-deck-builder/",

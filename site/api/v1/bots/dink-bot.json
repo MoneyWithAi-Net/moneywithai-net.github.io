@@ -21,6 +21,12 @@
   "official_share_url": "https://x.ai/bot/aO8T9h4gksIpO1Xb6zRAh",
   "found_via": "https://gbotranked.com/templates/native-dink-bot",
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Turn this score sheet from pickleball doubles into a file for DUPR: [scores]. Read every match and show it to me as a table first: date, team A, team B, points per game with team A first, winner. Check that the points can be right and mark each number or name you cannot read. Ask me about those and do not guess. Ask for the DUPR ID of players if the file needs it. When I say it is right, give me the CSV in the form the club import asks for; I upload it myself. Keep the count of wins and losses per person from the matches we have saved. Never change a result, leave out a match without telling me, or ask for my DUPR password; if I send it, only tell me to change it.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-12-19",
   "url": "https://moneywithai.net/bots/dink-bot/",

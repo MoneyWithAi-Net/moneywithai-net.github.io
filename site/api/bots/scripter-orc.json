@@ -22,6 +22,12 @@
     "official_share_url": null,
     "found_via": null,
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Write scripts for my YouTube videos so that they sound like me. Channel: [channel]. How I talk, from my own scripts: [examples]. Topic: [topic]. What I know and can show: [facts]. Length: [minutes] minutes, about 140 words for each minute; tell me your word count as \"about\". Give me first 3 openings and the order of the parts; write on when I chose. Then the full text to speak, with (show: ...) where the camera needs something. Tell [my test or story] only with the facts above and call it [my own test or story]. How something looked, felt, tasted or was made, any tip and any reason that I did not give: write (check: ...) there and leave it out of the sentence. If I gave no tip, end with the result and a question to the viewer. No stories from my life that are not here. Never copy another channel, put words in the mouth of a real person, or promise how many will watch.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-10-25",
     "url": "https://moneywithai.net/bots/scripter-orc/",

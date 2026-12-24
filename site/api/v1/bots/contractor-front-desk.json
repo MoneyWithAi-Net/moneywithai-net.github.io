@@ -21,6 +21,12 @@
   "official_share_url": "https://x.ai/bot/A1t0gfd8P4hbldi8swcem",
   "found_via": "https://x.ai/bot/A1t0gfd8P4hbldi8swcem",
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Sort this message from a customer and prepare my answer. We are [company], we work in [area]. Message: [voicemail or web form]. If there is smoke, gas, no air or someone hurt, the answer must first say: get out and call [emergency number]. Then tell me: hot, warm, spam or a job we already have, and why in one line. Write a short answer that asks only for what is missing. Plan what I send after 2, 24 and 72 hours if they stay quiet, and stop when they answer or say no. Facts you may use: [facts]. Do not name a price for the repair or a time we come. Never send anything before I say yes.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-12-03",
   "url": "https://moneywithai.net/bots/contractor-front-desk/",

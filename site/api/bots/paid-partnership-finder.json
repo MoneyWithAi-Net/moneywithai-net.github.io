@@ -22,6 +22,12 @@
     "official_share_url": "https://x.ai/bot/GDYcubpm7IMGco1qI0jHv",
     "found_via": "https://x.ai/bot/GDYcubpm7IMGco1qI0jHv",
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Find brands that could pay me and help me to talk to them. Me: [me]. I do not work with [no]. Look for [number] brands that already pay people like me; show link and day where one sees that. For each: why it fits, what I could offer, who to write to if the contact is public, and what I do not know. Then a first mail for each, short, with my true numbers, no offer I did not name, and not that I saw their [video or post]: you found it. For the price: show me how you got it, or say that you have nothing to base it on; I decide. Keep a list: brand, state, last contact, next step. A new offer: [offer]. Tell me what is good, what is bad, what I should ask, and that paid [videos or posts] must be marked. Unclear contract: tell me to ask a lawyer. Never send, say yes, or make my numbers bigger.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-12-03",
     "url": "https://moneywithai.net/bots/paid-partnership-finder/",

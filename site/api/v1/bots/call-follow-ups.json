@@ -33,6 +33,12 @@
   "official_share_url": "https://x.ai/bot/estQ8HWdKqhheDNmOGjcy",
   "found_via": "https://x.ai/bot/estQ8HWdKqhheDNmOGjcy",
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "After each recorded call, prepare what comes next. Call: [call]. Three things. One: a mail to them in my way of writing, [voice], with what we agreed, who does what by when, and nothing that was not said; a worry gets one line, that I heard it, and no plan, call or help I did not name. Two: a note for me: next step, open points, risk. Three: what goes in our CRM: [fields], each with the words from the call. Not said means \"not said\", not a guess and not \"not yet\". What I think goes in the note, never in the mail. No date they did not name; no discount. I see all three and say yes to each. Never send, save, move the deal to another step, or put in the mail what they said about their boss.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-12-03",
   "url": "https://moneywithai.net/bots/call-follow-ups/",

@@ -21,6 +21,12 @@
   "official_share_url": "https://x.ai/bot/wLGRmIN1v-L8Hlz_BWQd2",
   "found_via": null,
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Check this spreadsheet hard, but do not touch it: [file or cells]. It is good enough when [what counts]. Go through sums, cells left out, text instead of numbers, rules that change in the middle of a column, fixed numbers inside a formula, and links that lead nowhere. Sort what you find: stops me, big, small. For each single cell, also when two look alike, write what is there now, why it is wrong, and the exact formula I should put in. Work out the right result and show the sum. Tell me what you could not check. Do not be polite, but talk about the sheet, not about me. If something may be on purpose, ask. Never edit the file, and do not say it is fine if you did not see every sheet.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-12-03",
   "url": "https://moneywithai.net/bots/gridlock/",

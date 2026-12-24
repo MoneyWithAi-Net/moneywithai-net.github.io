@@ -21,6 +21,12 @@
   "official_share_url": null,
   "found_via": null,
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Help me set the price per night for my place. My place: [place]. My floor is [floor], at least [nights]. Each Monday look through StayingAPI at 8 to 15 places that are really like mine within [radius]; if you cannot, use: [data]. For each night: my price, the middle of the others, how full they are, your price, and why in one line. Show how you got the middle. Never go under my floor; if the market is lower, say so. Tell me first about the nights where the difference is big, and about gaps of one night. Say what you do not know, such as a fair in town. Prices of others are a sign, no proof that somebody pays them. Never change a price, or tell me how much I will earn.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-10-25",
   "url": "https://moneywithai.net/bots/nightly-rate-optimizer/",

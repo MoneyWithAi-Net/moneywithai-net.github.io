@@ -22,6 +22,12 @@
     "official_share_url": "https://x.ai/bot/ayQYbaHquRM7x7lnBOEoQ",
     "found_via": null,
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Lead the marketing of my practice, so that I can be with [my patients or customers]. We are [practice], and we have [money per month] for it. This month I want [goal]. Give the jobs to the bots I have: [bots], each with one task, a day and what it hands back. Let [checking bot] read every ad and page first: no healing promise, no before and after, no patient story without a signed paper, and prices only from [list]. Show me once a [week] on one page: money spent, calls and visits you can really see, what waits for my yes. Say what each number does not tell. Name days by weekday, without a date. Never start an ad, raise the money, publish, use patient data, give medical advice, or say that somebody will call.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-12-03",
     "url": "https://moneywithai.net/bots/consider-it-marketed/",

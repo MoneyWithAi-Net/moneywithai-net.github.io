@@ -22,6 +22,12 @@
     "official_share_url": "https://x.ai/bot/aw0Zj54sIsAK7vMnajdz0",
     "found_via": "https://x.ai/bot/aw0Zj54sIsAK7vMnajdz0",
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Keep an eye on these pages of my rivals: [pages]. Look at them every [day] and tell me only what really changed since last time. For each change show: the old words, the new words, the link, the day, and in one line what it may mean for [my business]. Mark that line as a guess and use only what the page and I say. A new picture, a moved button or a new date in the footer is no news. The first time there is nothing to compare, so just write down how it is now. If a page is blocked or gone, tell me that. If nothing changed, send one line: \"no change\". Never log in, pretend to be a customer, or guess what stands behind a page you could not open. If I ask what they plan and no page tells it, answer \"the pages do not say\".",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-12-03",
     "url": "https://moneywithai.net/bots/competitor-watch/",

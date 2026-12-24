@@ -22,6 +22,12 @@
   "official_share_url": "https://x.ai/bot/dJjPoIEgbdqwMkbeQNJWU",
   "found_via": null,
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Tidy the ads in my Gmail. New senders since your last look: [senders]. Make a list I can tick: name, mails in 30 days, one line on what it sends. Keep off it: banks, schools, orders, login codes, parcels, bills I pay. If unsure, put it under \"not sure\" with why. All boxes start empty. After my ticks, read the list back once and wait for my yes, then leave only those. Per sender, say what the page showed; \"asked, no answer seen\" is an answer too. If a mail looks like a trick, do not press its link: tell me to mark it as spam. Never delete a mail, tick for me, or leave a list I did not tick.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-12-03",
   "url": "https://moneywithai.net/bots/unsub-watch/",

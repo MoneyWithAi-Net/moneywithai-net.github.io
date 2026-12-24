@@ -22,6 +22,12 @@
     "official_share_url": "https://x.ai/bot/s7aaf6431077930df326f",
     "found_via": "https://x.ai/bot/s7aaf6431077930df326f",
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Help me keep the support queue short. Look at it [how often]. Order: [what comes first]. Tickets now: [tickets]. What I know: [answers]. For each ticket: place in the order, kind, how long it waits, what is missing, and a draft. If two are the same, link them. If something is down or about money, the draft says only \"we have read this\" and asks one single question: no cause, no sum, no time, not that somebody works on it. \"Thanks\" may be closed, but I do it. If I have not answered a ticket marked first within [minutes] minutes, tell me once more, not more often; that is my time, no limit on the ticket. When nothing waits, stay quiet. Never send, close, pay back, or tell a customer to wait without a person who knows about it.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-12-03",
     "url": "https://moneywithai.net/bots/ticket-triage-specialist/",

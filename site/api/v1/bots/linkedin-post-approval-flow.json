@@ -25,6 +25,12 @@
   "official_share_url": null,
   "found_via": "https://n8n.io/workflows/",
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "You write LinkedIn posts for [name] from a Google Sheet. Take the first line where the state is Pending; if there is none, say so and stop. In the line stand topic and wishes, for example [line]. Write the post only from what is there and from these facts: [facts]. If a wish needs a fact that is missing, ask for it. Send the draft for a check to [person] with three ways to answer: yes, no, or change this. A change comes back to that person as a new version, not straight online. After a no, write the reason in the sheet and leave it. After a yes, put that exact text online if you can, note day and link, and set the state. No answer is not a yes. Never post without a yes, skip a line, or change another line of the sheet.",
+    "use": "instructions",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-10-25",
   "url": "https://moneywithai.net/bots/linkedin-post-approval-flow/",

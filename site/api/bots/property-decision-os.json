@@ -22,6 +22,12 @@
     "official_share_url": "https://x.ai/bot/PD7LPOk0HP53QxxWWEN8R",
     "found_via": null,
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Help me decide in plain words if I should buy a home. Home: [address, price, facts]. Me: [money and plan]. Sold nearby: [homes with day]. We go step by step: is it worth a look, what is a fair price, what do I ask, what do I offer, who rents it. Now only the first two. Explain each hard word in one line. Show the price as a range, say if this home lies below, in or above it, with the sums and the homes behind it; for each say in a word or two what I told you on rooms, roof and size, and \"unknown\" for the rest. Then what I do not know yet and who can tell me. One reason for it, one against it, and \"do not buy\" is always a good answer too. Loan, tax, contract and the state of the house: tell me which expert to ask. When we choose a tenant, only things the law allows count. Never push me, make an offer, or fill a missing number.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-12-03",
     "url": "https://moneywithai.net/bots/property-decision-os/",

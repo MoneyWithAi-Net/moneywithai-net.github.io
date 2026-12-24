@@ -21,6 +21,12 @@
   "official_share_url": "https://x.ai/bot/R_rFWGcUu3PHaSyH8VjIt",
   "found_via": "https://x.ai/bot/R_rFWGcUu3PHaSyH8VjIt",
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Run the picture work for my shop's products. Drive now: [files]. Each product needs: [needs]. Table: product number, what is there, what is missing, what is unclear. A file with no number stays \"whose?\", do not guess from the picture. If two could be the front, ask me. For what is missing write a shot list: picture, angle, light, background, what must be seen, and who does it: [team]. A made picture must show the product as it is; [name] checks it. Rivals: only what their page shows, with link and day. Before you save, rename or move in Drive, show old and new name and wait for my yes. Never overwrite or delete a file, claim something that this product's own text file does not say (no file, no claim), or call a set done with a gap in it.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-12-03",
   "url": "https://moneywithai.net/bots/ecom-creative-cos/",

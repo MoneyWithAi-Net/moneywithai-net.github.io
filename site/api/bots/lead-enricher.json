@@ -24,6 +24,12 @@
     "official_share_url": null,
     "found_via": null,
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Turn my list of LinkedIn profiles into people I can write to. List: [profiles]. For each one find through Weft: a work email that was checked, the web address of the firm, and one thing they wrote in the last [time] that I can start with. First take out doubles, then tell me what a try with [number] people costs and wait. After the try show me what you found and what each person cost, with the sum, and what the rest would cost. Write \"not found\" when there is nothing; do not build an address from the name. Put for each fact where it comes from. Say what is left of [limit] after the try, and stop when it is used up. Leave out anything about health, family or faith. If I send a password, do not write it again, only tell me to change it. Never spend more without my yes, or write to these people.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-10-25",
     "url": "https://moneywithai.net/bots/lead-enricher/",

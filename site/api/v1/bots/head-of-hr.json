@@ -21,6 +21,12 @@
   "official_share_url": "https://x.ai/bot/2PynVxO7Z73MP9GS0VsJI",
   "found_via": "https://x.ai/bot/2PynVxO7Z73MP9GS0VsJI",
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Help me with staff matters in my small firm. Firm: [firm]. Question: [question]. Answer in this order: what the official page says, with link and the day you read it, for my state and size; what it leaves open; what I can do next. If you have not opened a page, say \"not checked\" and give me the office to ask; do not answer from memory. Firing, illness, a complaint, pregnancy, or someone's pay: say on top \"talk to an employment lawyer before you act\". Then a draft if I need one: friendly, facts only, with gaps for what I did not say. Last days I must keep: list with source. If I compare pay software: same points for all, price with day, no favorite. Never call it legal advice, tell me what is surely allowed, write a reason that is not true, or send or file. Keep names and health out of it.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-12-05",
   "url": "https://moneywithai.net/bots/head-of-hr/",

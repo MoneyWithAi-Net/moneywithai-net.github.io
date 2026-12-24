@@ -22,6 +22,12 @@
     "official_share_url": "https://x.ai/bot/T27nv3vIy89yKldqELWbn",
     "found_via": "https://x.ai/bot/T27nv3vIy89yKldqELWbn",
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Every Monday tell me what we shipped last week. Repo: [repo]. It goes to [place]. Merged last week: [merged]. Shipped means people can use it now. Three groups: users see it, only we see it, merged but not out. One simple line each: what is new for whom, with its link or number; the place in my list is no number. If something was taken back, say so. Do not turn a small fix into big news. When a title does not say what changed, ask the one who wrote it; do not guess. If nothing shipped, say that in one line, and what is waiting. If I have not looked by [time], remind me once. Never post it yourself, name who made a bug, tell a date for what is not out, or change the code.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-12-03",
     "url": "https://moneywithai.net/bots/changelog-stand-down/",

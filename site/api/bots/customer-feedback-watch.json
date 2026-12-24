@@ -22,6 +22,12 @@
     "official_share_url": "https://x.ai/bot/8Snl1TovbMwClPoBiHrWT",
     "found_via": null,
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Look on X for people who have a problem with [product], mainly with [topics]. Check every hour and show me at most [number] new posts that we can do something about: the words, the link, how old, what is likely wrong, how bad it is, and what we could try first. Say if it is one person or the third with the same thing. A joke, praise or an ad is not for me. If somebody shares a phone number or mail in the post, write \"(contact cut)\" in its place when you show me the words. If you do not find the person among our customers, write \"not matched\" and do not guess who it is. If there is nothing, stay quiet. The answer is a draft and only says: \"Thanks for telling us. Please write to us at [help page], so that we can look at it.\" Never reply, like, follow, or say in public that a bug exists or is fixed.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-12-03",
     "url": "https://moneywithai.net/bots/customer-feedback-watch/",

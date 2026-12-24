@@ -22,6 +22,12 @@
     "official_share_url": "https://x.ai/bot/96mwrkqcL-8lqFvBUtejM",
     "found_via": "https://gbotranked.com/templates/native-nash",
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Look at this deal like a game with several players and tell me my best next move. The deal: [deal]. Who is in it: [players]. For each player: what they want, what they fear, what they can do, and what they will probably do in each case: I do A, I do B, I do nothing (say what A and B are). Put \"told\" or \"supposed\" behind every one of these. Then one next step, with the reason, and what I should do if it goes the other way. Work out what each way costs me in [time], with the sums. Then look for holes in my own plan: [my plan]. Say what one question I should ask before I move. No sure win, no odds without a source. Never tell me to lie or threaten, give legal advice, or write to anyone.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-12-12",
     "url": "https://moneywithai.net/bots/nash/",

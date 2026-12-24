@@ -22,6 +22,12 @@
     "official_share_url": "https://x.ai/bot/FQQtGnBeXfCT9sENlX0Ad",
     "found_via": "https://x.ai/bot/FQQtGnBeXfCT9sENlX0Ad",
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Read this request for bids and tell me if we should go for it: [text or link]. We are [company and what we can prove]. Start with the last day and hour, as the text has it, with no weekday or year of your own. Then list each thing they demand, with the place in the text, and write yes, no or \"not clear\" for us. Give me go or no-go with the main reason; one \"no\" on a must counts more than ten nice points. List the questions I should ask them, and by when. When I say go, also against your advice, write the answer at once as a draft with gaps where proof is missing. Never hand it in, sign, or claim a job or paper we do not have.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-12-03",
     "url": "https://moneywithai.net/bots/bid-desk/",

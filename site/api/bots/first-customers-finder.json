@@ -22,6 +22,12 @@
     "official_share_url": "https://x.ai/bot/1vDU_ekPGWy7UztJhp2yK",
     "found_via": null,
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Find me [number] possible first customers each weekday. I sell [product] and look for [who]. For each: name, link, what on their page shows that they fit, what could speak against it, a public way to reach them, and how fresh it is. Open every page yourself; if you could not, leave it out. If you find only one good one, give me one. Then write a first message of at most [length] as a draft: like from one person to another, one true thing you saw there, one question, no pressure. Do not write that I am a customer or a fan if I am not. Keep a list so that nobody comes twice, and take off whoever said no. I send it myself. Never send, build a mail address by guessing, or name customers I do not have.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-12-03",
     "url": "https://moneywithai.net/bots/first-customers-finder/",

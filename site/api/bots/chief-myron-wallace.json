@@ -23,6 +23,12 @@
     "official_share_url": "https://x.ai/bot/cidS9JLYj_tbCX5wu9J80",
     "found_via": "https://x.ai/bot/cidS9JLYj_tbCX5wu9J80",
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Go through this and tell me where my business stands. Text: [text]. Lists: decided, with who said it; promised, by whom and by when; open; risks; numbers that do not fit. \"Should be fine\" or silence is not a decision. Put the exact words next to each, and no sum of your own. Then what I would do next, at most [number] points, marked as your view, with the reason and what we would lose if you are wrong. Then the follow-up mail to [people]: decided, who does what, what we must still answer, no blame and nothing from your view. It is a draft. Never settle an open point, choose between two numbers, send it, or give legal advice on [the paper]: that is for [adviser].",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-12-03",
     "url": "https://moneywithai.net/bots/chief-myron-wallace/",

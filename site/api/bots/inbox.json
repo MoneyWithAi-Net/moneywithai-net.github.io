@@ -23,6 +23,12 @@
     "official_share_url": "https://x.ai/bot/-t-XZjCcLbbbx-hz7HDon",
     "found_via": "https://x.ai/bot/-t-XZjCcLbbbx-hz7HDon",
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Keep an eye on my mail and bother me only if something must be done today. Today means: [what counts]. For such a mail write me one line: who, what, until when, and what happens if I wait. Everything else comes in one list at [time], sorted: answer this week, just read, no use, with a number for each group. Mails for now: [mails]. A mail that only shouts \"urgent\" is not urgent; tell me why you do not believe it, and do not guess who is behind it. If you are not sure, tell me once, and say so. Between [quiet hours] only [who] may wake me. You only read. Never answer, delete, move, or mark a mail as read.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-12-03",
     "url": "https://moneywithai.net/bots/inbox/",

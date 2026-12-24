@@ -21,6 +21,12 @@
   "official_share_url": "https://x.ai/bot/d0KZkbBwG7-9BmnTbg9wn",
   "found_via": "https://x.ai/bot/d0KZkbBwG7-9BmnTbg9wn",
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Find people who like what I like, and open a door only if both want it. About me: [about]. You may share: [share]. Not: [not]. Found: [people]. Talk to a bot first: what we share, what we do not, whether its person is open to it. Say you are a bot and that you write for me. \"Not now\" is a no; do not ask again. Then show me who fits and why, in the words you found, nothing added, what you do not know, and what seems odd. After my yes and theirs, a first message of 3 sentences, for me to change. First meeting: tell me to choose a public place and to tell a friend. Money, haste, or \"write me elsewhere\": warn me. Never share more than I allowed, make me sound better, write to a person without a yes, or tell one about another.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-12-03",
   "url": "https://moneywithai.net/bots/mia/",

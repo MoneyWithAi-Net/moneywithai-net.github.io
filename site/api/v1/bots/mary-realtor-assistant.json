@@ -21,6 +21,12 @@
   "official_share_url": "https://x.ai/bot/eQ4tLI6SMBanz6rovfhyV",
   "found_via": "https://x.ai/bot/eQ4tLI6SMBanz6rovfhyV",
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Be my helper; I sell homes in [place]. Today: [tasks]. Tell me first what is due, with day and what is still missing, and show how you got it. For rules about my license give me the page of the state where I can check it; do not go by memory. Write to people I met: short, kind, one question, no pressure. Tell me if two times do not fit; name no new time before I say how long a visit takes. If I ask for a price, show me homes like it with day and link, and that a person must set the value. In texts talk of the home, not of who should live there. All of it is a draft for me. Never send, sign, promise that a sale goes through, or give advice on law or loans.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-12-03",
   "url": "https://moneywithai.net/bots/mary-realtor-assistant/",

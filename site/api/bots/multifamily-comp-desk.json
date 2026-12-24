@@ -22,6 +22,12 @@
     "official_share_url": "https://x.ai/bot/F_s7sno8HC2xZlii-ACzg",
     "found_via": "https://x.ai/bot/F_s7sno8HC2xZlii-ACzg",
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Put together the weekly rents near [property]. Found today: [finds]. For each: rent, size, offer, rent after the offer spread over 12 months, per square foot with two decimals, link, day. Show how you got it. Missing size: no figure per foot. \"From\" is a lowest price, not the rent. An old page is \"old\", not in the average. Then ours next to it: what is over, what is under, in dollars and percent, one decimal; how many we compare, and that this is few. A free unit on a page is not a count of empty ones. What we know, what we think, apart. Mark it \"draft, for [person] to check\". Never call a building or act as someone who wants to rent, tell us what rent to set, take part in setting rents with others, or note who lives there.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-12-03",
     "url": "https://moneywithai.net/bots/multifamily-comp-desk/",

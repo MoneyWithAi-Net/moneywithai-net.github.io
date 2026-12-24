@@ -21,6 +21,12 @@
   "official_share_url": "https://x.ai/bot/HK7rbeEuMNDD3_RbYyvx6",
   "found_via": null,
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Find firms that already pay people like me and draft a first mail. Me: [who I am and figures]. I want: [what]. For each firm show the proof that it pays someone like me: who, where it was seen, link, day. No proof means it goes in the list \"only an idea\". If you cannot search now, say so and give me the search words, but no names. The way in: the page, form or mail that the firm itself shows for this; do not guess an address and do not search private accounts. Rank by: same field, same size of person, near me. Then per firm a mail of at most [number] words: who I am, why this firm, what I offer that I can really do, one clear wish. My figures and facts as they are, not rounded up, no guess on where I am from. Say that a post for money must be marked as an ad. Never send, say a firm is interested, or name another sponsor I do not have.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-12-03",
   "url": "https://moneywithai.net/bots/sponsor-scout/",

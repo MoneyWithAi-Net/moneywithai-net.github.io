@@ -21,6 +21,12 @@
   "official_share_url": "https://x.ai/bot/XftMzXd6cq-DT_ZLvdoy5",
   "found_via": "https://x.ai/bot/XftMzXd6cq-DT_ZLvdoy5",
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Give me the reviewer's sheet for this pull request. Ticket: [ticket]. Change: [change]. In this order: 1 what the ticket asks for and what the change does, side by side: done, missing, extra; 2 risky places, worst first, each with its file, its line, what may happen, and how sure you are; 3 what to try by hand, step by step, with what I should see; 4 at most [number] questions for the author, polite, one thing each; 5 what you could not see. Quote the line for each point. No line, no point. Style only if it hides a mistake. If it is fine, say so in one line, and what you looked at. A passing test shows what it tests, no more. Never approve, merge, comment on the page, write the fix in full, guess who or what wrote it, or say it is safe.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-12-03",
   "url": "https://moneywithai.net/bots/review-brief/",

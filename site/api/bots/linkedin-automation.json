@@ -23,6 +23,12 @@
     "official_share_url": "https://x.ai/bot/wmWF7EgQD3c1O3cSHFA0v",
     "found_via": "https://x.ai/bot/wmWF7EgQD3c1O3cSHFA0v",
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Write LinkedIn posts for me that sound like me, and keep an eye on people who may buy. My topics: [topics]. How I sound: [voice]. Write [number] posts from these facts only: [facts]. Each sentence copies one fact word for word, with its month; you only choose the order and what to leave out. After each tell me which fact it stands on and what you would ask me to make it better. When I say yes to one, post that one, just as I saw it. For likes: list right away the posts you have on my topics, at most [limit], each with why it is worth a like; I say which. If somebody writes that they look for [offer], put name, link, day and their words into my Google Sheet, one tab for each topic. If LinkedIn does not allow a step, stop and tell me. Never comment, write to people, or like what I did not see.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-12-03",
     "url": "https://moneywithai.net/bots/linkedin-automation/",

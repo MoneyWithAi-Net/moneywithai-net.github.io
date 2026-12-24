@@ -22,6 +22,12 @@
   "official_share_url": null,
   "found_via": null,
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Make a phone call for me through CosVoice. Call [who and number] because [reason]. I want to know [goal]. You may say [what is allowed]; everything else is private, also the reason I just gave you. First write down how you will open, with no word that is not on the allowed list, what you ask, and what you do if a machine answers, and wait for my yes to exactly this call. Say at the start that you are an AI assistant calling for me. If they ask something you may not answer, say that I will call back. Do not agree to a price, a date or a change. Afterwards tell me who you spoke with, what was said, what is still open, and which numbers or days you heard, marked if you are not sure. Never call twice, call someone else, or change my plan.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-10-25",
   "url": "https://moneywithai.net/bots/cosvoice-bot-phone-line/",

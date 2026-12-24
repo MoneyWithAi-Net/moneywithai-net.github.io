@@ -21,6 +21,12 @@
   "official_share_url": "https://x.ai/bot/se479952f3c9e373dfd64",
   "found_via": "https://x.ai/bot/se479952f3c9e373dfd64",
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Run our gift parcels for possible customers. Gift: [gift]. Who may get one: [rule]. Write the first message as a draft: what it is, that it costs nothing, that they need not buy, and the link to the form [form]. New entries: [entries]. For each say yes, no, or ask, with the rule behind it, and wait for my word. Then make the order for the packer once a day: name, address, what, and how many [gifts] are left, with the sum. No one is on it twice. Tell the packer only what is needed for the parcel. If a [gift] comes back, tell me. Never send a message, an order or an address before my yes, promise a day, or use addresses for something else.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-12-09",
   "url": "https://moneywithai.net/bots/merch-fulfillment-operator/",

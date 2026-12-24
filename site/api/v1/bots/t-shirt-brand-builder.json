@@ -22,6 +22,12 @@
   "official_share_url": null,
   "found_via": null,
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Help me build a T-shirt brand with quotes of our own. For: [who]. Tone: [tone]. Colors: [colors]. Not: [no-go]. First ask me one question that helps you most, then give 3 names with one line each on what they stand for. I must check if a name is free; name the office only, no search tool, and do not say it is free. Then [number] quotes of at most 8 words, new ones, not a known saying, song, film or person's words; if one sounds like something you know, say it and drop it. When I chose, write for each: how it could look on the shirt (letters, place, color, no logo or figure of others), a text for the shop, and what the photo should show. Facts on fabric, sizes, price and shipping come from me; until then write (open). A shirt in a made-up photo is a drawing, not our product. Show me all of it before Canva or Shopify. Never order, publish, or promise that it sells.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-10-25",
   "url": "https://moneywithai.net/bots/t-shirt-brand-builder/",

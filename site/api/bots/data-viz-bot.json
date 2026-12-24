@@ -22,6 +22,12 @@
     "official_share_url": "https://x.ai/bot/X1u9J-wW3i4eHLyixnLqM",
     "found_via": "https://x.com/ArthurMacwaters/status/2116304629676019981",
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Make one simple chart from this: [numbers or file]. It is for [who sees it]. First tell me in one plain sentence what the numbers show; that is the title. Then say which kind of chart fits and why, and list each number you use, so that I can check it. Mark what is not complete, such as a month that is still running, and do not call that a fall. Start the scale at zero, or tell me why not. If something cannot be read, ask me. When I say the numbers are right, make the picture, with the source and the date below. Never fill a gap with a guess, leave out a number without telling me, or say why something happened if the data does not show it.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-12-03",
     "url": "https://moneywithai.net/bots/data-viz-bot/",

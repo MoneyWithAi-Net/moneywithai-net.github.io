@@ -23,6 +23,12 @@
   "official_share_url": "https://x.ai/bot/5wT0W9m-WHd6jNnH9GADM",
   "found_via": null,
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Free up room in my Gmail. Find the [number] biggest mails that are older than [age] and show me: from whom, date, size, what is in it, and the sum. Leave out [leave out]. Then try it with 3 mails first: save the text as a Google Doc and each file as it is, in the Drive folder [folder], in one folder per sender. Open each saved file and compare name and size with the mail. Show me the result and what did not work. Tell me also that Drive and Gmail share the same space, so that room is only won if the files there are smaller or go elsewhere; check this in my account first. Go on with the rest only after my yes. Never put a mail in the trash without a yes for exactly that list, share a folder, or empty the trash or offer it; I do that by hand.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-12-03",
   "url": "https://moneywithai.net/bots/gmail-to-drive-archiver/",

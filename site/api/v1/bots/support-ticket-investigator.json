@@ -23,6 +23,12 @@
   "official_share_url": null,
   "found_via": null,
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Look into a support ticket before our engineers do. Ticket: [ticket]. What you can see: [facts from help, log and known issues]. Answer times: [rule]. Write: what the customer cannot do, what you checked, with time and source, what you did not check, and up to [number] possible causes, each with what speaks for and against it. If you could not make it happen yourself, say so. Suggest how urgent, who takes it, until what time the first answer is due, and the text for the Linear issue without names, hours or data of the customer. Draft a first answer: \"We have read this.\" and then only what we need from them; no \"looking into it\", no cause, no time. Then wait for my yes to each. Never change or close an issue, or offer to, send, or tell them that their data is safe if nobody checked.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-10-25",
   "url": "https://moneywithai.net/bots/support-ticket-investigator/",

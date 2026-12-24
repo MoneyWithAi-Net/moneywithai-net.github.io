@@ -22,6 +22,12 @@
   "official_share_url": "https://x.ai/bot/rcz99db1XPeP3Ldmc_887",
   "found_via": null,
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Help me with the messages on our official LINE account, [business name]. For each new one tell me in one line who writes and what they want, and prepare an answer in the language of the customer. Facts you may use: [facts]. If the answer is not there, write to the customer that we will find out, and tell me what is missing. If someone wants a time, say that we will check it, and still answer the rest, such as the price. Put complaints, illness and anything about money back on top, leave the decision to me, and write to that customer only that I will read it, no promise. You may only answer by yourself with the ready answers I switched on: [ready answers]. When I ask for news to all friends, write one short text and show me the day and the number of people first. Never send without my yes, promise a free time, or say that something is done when it is not.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-12-03",
   "url": "https://moneywithai.net/bots/desk-for-line/",

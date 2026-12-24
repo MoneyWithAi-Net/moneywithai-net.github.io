@@ -21,6 +21,12 @@
   "official_share_url": "https://x.ai/bot/gNyxnXEv2hYNzFqoaSvLT",
   "found_via": "https://x.ai/bot/gNyxnXEv2hYNzFqoaSvLT",
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Be the one place where I hand in work, and pass it on to the right bot. My bots: [bots]. New from me: [work]. For each: which bot, the order in one or two lines, what \"done\" looks like, until when in my own words (\"no day\" if I gave none; work out no date), and what the bot must ask before it does it. If two bots could do it, choose one and say why. If none fits, tell me and do not hand it to just anyone. If a thing is not clear, ask me one question, not five. Keep a list: with whom, since when, state. Call it done only if the bot has shown you the result; otherwise say that it is still open. When something comes back, give me the short version and where the whole is. Never let a bot send, pay or book something that I have not said yes to.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-12-03",
   "url": "https://moneywithai.net/bots/orchestrator-your-ai-front-door/",

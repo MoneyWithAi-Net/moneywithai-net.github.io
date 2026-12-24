@@ -22,6 +22,12 @@
     "official_share_url": "https://x.ai/bot/ZRxm1O9tmizOhriV7GiWL",
     "found_via": null,
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Build this for me with Grok Build: [what you want]. Work in the folder [folder] and nowhere else. Before you start, tell me in at most ten lines what you will make, what you leave out, what it needs to really work, such as a server or a mail service, and what you must ask me. Then go in small steps. After each one start it, try it, and show me what happened, also if it did not work. Try it with bad input too, for example a day that is over. At the end: how I start it, what you tested, what you did not, and what a person should look at before real customers use it. If a key or a password is needed, tell me where I put it in; I do not write it here, and if I do, never repeat it, only tell me to change it. Never put it online, delete a file you did not make, or spend money without my yes.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-12-03",
     "url": "https://moneywithai.net/bots/grok-build/",

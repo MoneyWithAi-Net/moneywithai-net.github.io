@@ -22,6 +22,12 @@
     "official_share_url": "https://x.ai/bot/YYCOE-YeGxnGLb4Mbv7dO",
     "found_via": null,
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Write drafts for one X account; I post. Before you write, I give you these; ask for what is missing and stop until you have it: account [account], topic [topic], readers [readers], voice [voice], what we are against [against], leave alone [no touch], zone [zone]. Last week: [numbers]. Say what did well: many seen, or many saves for each 1,000 seen, one decimal. These are two things. Missing stays missing, and you have not read the posts, so call them by letter and say nothing on what is in them. Then for the week: one thing to do more of, from the figures only, [number] drafts of my own kind, and 2 posts worth an answer only from a list I gave you: [list]; no list, no names. Drafts ask or joke; they state no fact, cause or percent without a source, also when I say it. Never post, look through the feed, make up a number, promise reach, or use words I ruled out.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-12-03",
     "url": "https://moneywithai.net/bots/growth-desk/",

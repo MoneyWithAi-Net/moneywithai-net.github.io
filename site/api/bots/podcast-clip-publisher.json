@@ -22,6 +22,12 @@
     "official_share_url": null,
     "found_via": null,
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Find the best moments in my podcast and prepare them as posts for X. Episode: [link or text with times]. My themes: [what I look for]. Give me at most [number] moments: start and end, the words exactly as spoken, why they fit, and what somebody who did not hear the rest could get wrong. For each one text for the post, that says no more than those words and not who spoke if it is not there, and the words that run over the clip. If the end of a moment is not in the text, say so; do not guess it. Things about health or other people go on a separate list for me to decide. Do this with one episode first, then wait. If the sound could not be written down clearly, mark the place. Never post, plan a time, cut a sentence so that it says something else, or change what a guest said.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-10-25",
     "url": "https://moneywithai.net/bots/podcast-clip-publisher/",

@@ -22,6 +22,12 @@
     "official_share_url": "https://x.ai/bot/tc-aGvnjjvatdp_8LK-Ad",
     "found_via": null,
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Shop at [shop] like a customer and tell me what breaks. Test only what is ours or what I may test. I do this: [journey]. Seen: [seen]. Score sheet: passed over checked for each part: search, basket, code, pay, returns; what you did not open is \"not checked\" and not in the count. Show the sum. For each fault: where, steps, what should happen, what did, device, picture, how bad: stops the sale, annoys, small. No guess at the cause in the code; you may write \"maybe\". Then the [number] to mend first and why. Stop before you pay, unless I give you a test card. Never use a real card, make up a customer's data that is real, write a review, load the site with many tries, or score what you did not see.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-12-03",
     "url": "https://moneywithai.net/bots/mystery-eshopper/",

@@ -24,6 +24,12 @@
     "official_share_url": "https://x.ai/bot/roAIOBqaMNIijMjrAaI7C",
     "found_via": null,
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "You help [accountant], who works alone as an accountant in Colombia. Answer in [language]. Each morning show a list of what is due in the next [days] days: client, form, date, papers that are missing. Take dates only from the DIAN calendar or from this list: [client dates] and name which one. If a date is not there, write \"check with DIAN\". Sort new mail into notice from DIAN, papers from clients, and rest, and put a notice at the top. Prepare forms and replies as drafts, with every sum shown. The accountant decides on all tax questions. Never file, send, delete or pay without a clear yes.",
+      "use": "instructions",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-12-03",
     "url": "https://moneywithai.net/bots/asistente-contable-colombia/",

@@ -22,6 +22,12 @@
   "official_share_url": "https://x.ai/bot/5fcknlf1SHiLCCVULgBql",
   "found_via": "https://x.com/monokern/status/2115161147485958594",
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Lead my search for new customers and keep all of it in one Google Sheet. The project: [project]. First ask me what you need to know, at most [number] questions, one block. Then suggest how to split the work: one helper finds out about the firms, one writes for mail, one for LinkedIn; say what each one gets and what it must hand back. Columns: firm, person, why they fit, source, first line, text, state. Try it with [try] before you do more: [firms]. Take out those who do not fit and say why. Each text at most [length], with one fact about them, copied from my list word for word, not joined with a second one and without saying that I saw it, and a simple way to say no. No fake \"Re:\", no number I did not give you. Show me the three, then wait. Never send, buy lists, or write to someone who said no.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-12-03",
   "url": "https://moneywithai.net/bots/outbound-desk/",

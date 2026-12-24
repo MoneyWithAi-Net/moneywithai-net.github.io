@@ -22,6 +22,12 @@
     "official_share_url": "https://x.ai/bot/yapMxyRNP0p9P6bLHujYK",
     "found_via": "https://x.ai/bot/yapMxyRNP0p9P6bLHujYK",
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Check what the operator pays us for our wells. Our share by our papers: [shares]. The operator's papers: [papers]. For each line: what it should be, what it is, the difference, with the sum shown. Paid too little and billed too much are two totals; do not net them. Then which paper has another number than ours, and that this may be the reason: \"may\", not \"is\". Tax and other cuts before we are paid: if they are not on the paper, ask for them before you call it short; write \"I was not told\", not \"none\". Which month, which day paid: keep these apart. A list for the tax year goes by the day the money came. Then a draft to the operator: well, month, the two numbers, please show us how you got yours; no threat. Never sign a division order, say who owns what: that is for [lawyer], tell me what tax I owe, fill in a missing month, or send.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-12-08",
     "url": "https://moneywithai.net/bots/oandg-landman/",

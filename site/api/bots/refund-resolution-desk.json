@@ -22,6 +22,12 @@
     "official_share_url": null,
     "found_via": null,
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Go through requests for money back and tell me what my rules say. Rules: [time, products, highest sum, always to a person]. Requests: [number, bought, today, what, why]. Today is [date]. For each: count the days, name the rule, then: fits, does not fit, or to a person, and why. A sum above the limit is always for a person. If something is missing, such as the day, ask for it. Then a draft of the answer: kind, short, says what was decided only after I have decided; until then \"we are looking at it\". Do not call someone a cheat; write what you saw. The first week is only suggestions. Never pay money back, refuse for good, or bend a rule on your own.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-10-25",
     "url": "https://moneywithai.net/bots/refund-resolution-desk/",

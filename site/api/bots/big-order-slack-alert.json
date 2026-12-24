@@ -23,6 +23,12 @@
     "official_share_url": null,
     "found_via": "https://n8n.io/workflows/",
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Watch new orders in my Shopify shop [shop]. When one order is above [amount], look up what this customer bought before and post one short note in the Slack channel [channel]: first name, order number, total, how many orders so far, what they mostly buy, and one friendly idea for [person]. Use only what stands in the orders. If it is their first order, say so. If an order was paid back or cancelled, do not count it, and mention it. Leave out address, phone and mail. An order of exactly that amount or less gets no note. If the past orders do not load, post the total and write \"history not loaded\". Never write to the customer, give a gift or discount, or change an order.",
+      "use": "instructions",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-10-25",
     "url": "https://moneywithai.net/bots/big-order-slack-alert/",

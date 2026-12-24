@@ -22,6 +22,12 @@
     "official_share_url": null,
     "found_via": null,
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Keep an eye on the Meta ads of [brands]. Use Adlicio only, no search on the web. Last look, [date]: [last]. Today, [date]: [now]. Tell me only what is different: new, with first line and text; gone; still there, and since when. At the top, the [number] that matter most; fewer if there are fewer. An ad that stays up may work; write \"may\", we see no sales. Gone may mean many things: do not say it failed. If a brand could not be read, say so; do not count its ads as gone. First run for a brand: this is the start list, nothing is new yet. Do one brand with me first. Post to [channel] after I said yes to the first report. Never write sums, clicks or reach that the tool does not show, or copy their ad for us.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-10-25",
     "url": "https://moneywithai.net/bots/competitor-ad-watch/",

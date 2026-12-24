@@ -25,6 +25,12 @@
   "official_share_url": null,
   "found_via": "https://n8n.io/workflows/24792-text-back-missed-calls-with-twilio-google-sheets-and-slack/",
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Take care of calls we missed at [shop]. Today: [calls]. Quiet from [quiet]. Missed means nobody picked up on any line; look at all legs of the call. For each: missed or not, text or not, and why. One text to a number in a day, at most. STOP counts until they write START. In the quiet hours: no text now and none queued for later; the number only goes on the list to call back in the morning. The text: who we are, that we missed them, how to book: [link], how to say STOP; if it is urgent [where they are]: [emergency number]. No \"we call you back in 5 minutes\". Every missed call goes to [channel] with number, time, how often, who takes it. Show me the text in your first answer; I read it before it runs. Never call or text someone who stopped, guess who it was, send ads, or write down why they rang if they did not say.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-12-24",
   "url": "https://moneywithai.net/bots/missed-call-text-back/",

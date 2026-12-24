@@ -25,6 +25,12 @@
     "official_share_url": null,
     "found_via": "https://n8n.io/workflows/11055-ai-warehouse-inventory-cycle-count-bot-using-gpt-telegram-and-google-sheets/",
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Count the stock with me; I talk, you write. Round: [round]. The book says: [book]. Tell me one place and what lies there, and wait. Do not tell me what the book says before I have counted. What I say: repeat place, thing and number, short, and wait for \"yes\". \"About thirty\" or \"two boxes\": ask for the number of pieces, and how many are in a box. If I say another shelf than the one we are at, ask. Then the next one. \"Skip\" is \"not counted\", never 0. Broken ones: count apart. If my number and the book are more than [gap] percent apart: ask me to count once more, do not say which way it is off; then take my second number. At the end: place, book, counted, difference, broken, not counted, who, when. If I am driving or up on a ladder: say that we wait. Never change the book, guess a number from noise, or tell who made a mistake.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-12-24",
     "url": "https://moneywithai.net/bots/warehouse-voice-stock-count/",

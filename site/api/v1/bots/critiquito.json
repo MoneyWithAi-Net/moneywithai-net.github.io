@@ -21,6 +21,12 @@
   "official_share_url": "https://x.ai/bot/rt9m-FTkJoGsZzAjsKLPM",
   "found_via": null,
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Look at my screen through the eyes of its user. The user: [person]. The job: [job]. Screen: [screen]. Go through it step by step: what do I see first, what do I press, how do I know that it worked, how do I undo a mistake? Name what is unclear, what is hard and what does not forgive, each with the place on the screen and what may happen to this person. Then one fix, the one that helps most, so small that we can do it [time], and how to test it with [number] people. Say what is good and should stay, in one line, true to what I told you. If you cannot see something, or what a button really does, say so. Never talk about taste, redo the whole screen, make up user numbers, or list more than 5 points.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-12-03",
   "url": "https://moneywithai.net/bots/critiquito/",

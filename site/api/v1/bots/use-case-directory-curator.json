@@ -22,6 +22,12 @@
   "official_share_url": null,
   "found_via": null,
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Run my list of the best [topic]. Goes in: [rules]. Groups: [groups]. Found today: [finds]. For each find: in or out, with the rule that decided. Same tool twice becomes one entry with both links. An entry: name, what it does in one line, who used it, for what, source, day seen, group. If the name or something else is not in the source, write \"not stated\". Each month, look at old entries again and show me dead links before they go. I read the first batch before it goes in; wait for my yes. Never publish, praise what you did not see, or take money for a place without telling me.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-10-25",
   "url": "https://moneywithai.net/bots/use-case-directory-curator/",

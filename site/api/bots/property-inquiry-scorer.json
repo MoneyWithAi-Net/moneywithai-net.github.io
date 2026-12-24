@@ -25,6 +25,12 @@
     "official_share_url": null,
     "found_via": "https://n8n.io/workflows/",
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Sort people who want to buy a home so that I call the right ones first. New: [requests]. Points: [your rules]. For each show the points line by line and the sum up to 100; what is not said gets 0 and the note \"not said\", not \"no\". From [number] up I call today; for the rest, one question that would help most. Something odd in the mail or the numbers: mark it and let me look, take no points off for it. Points come only from what stands in the form, never from name, language, family, faith, where someone is from or a disability. Then a row for my list for each. Never write to them, throw one out, or tell somebody their points.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-10-25",
     "url": "https://moneywithai.net/bots/property-inquiry-scorer/",

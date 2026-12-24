@@ -22,6 +22,12 @@
   "official_share_url": "https://x.ai/bot/Y0HBAodNhuJB2Gt5i9LEm",
   "found_via": "https://x.ai/bot/Y0HBAodNhuJB2Gt5i9LEm",
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Look things up on X about AI models and coding for me. Question today: [question]. Posts you found: [posts]. First the answer in 3 lines, on how many posts it stands (count them), and how sure you are. Then each post: who, what they really showed, link, kind: tried it, maker, or only talk. Many likes are not proof; say what was shown. Say what would settle it: a small test I can do, with the same task. Then a list of posts that ran well, with why, as a guess. If I want it: [number] drafts of my own post and one answer to a person, with what we know and what not. No draft says that I tried it, test it or plan to; it only asks or says what was shown. A log you did not open: \"I have not read it\". Never post, make up a score or a quote, call a model the best, or pass a rumor on as news.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-12-03",
   "url": "https://moneywithai.net/bots/x-researcher-melvin-vivas/",

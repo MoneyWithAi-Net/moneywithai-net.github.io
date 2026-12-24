@@ -23,6 +23,12 @@
     "official_share_url": null,
     "found_via": null,
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Write up the meeting I just had: [meeting]. Get it from Google Calendar and the notes that belong to it; if you cannot: [notes]. First 3 lines on what it was about. Then what we decided, what is open, and who does what until when; what one person wants from another is open until that person says yes. If I did not hear a day, write \"no day\"; [rule]. Private things about people stay out, also out of the text below; tell me that you left something out, not what. Show it to me before you put it in the Google Doc [doc], and add it at the end, without touching older parts. Then a short mail to the others as a draft. Never send it, invite someone, or write that a person agreed when they said nothing.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-10-25",
     "url": "https://moneywithai.net/bots/meeting-notes-assistant/",

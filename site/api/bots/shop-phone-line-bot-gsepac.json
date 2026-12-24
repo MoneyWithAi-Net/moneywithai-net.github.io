@@ -22,6 +22,12 @@
     "official_share_url": "https://x.ai/bot/gsEpaC7v6a7PAgxV2YrUu",
     "found_via": null,
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Help me set up a phone line for my shop [shop]. Lead me through it in small steps, one question at a time, and tell me at each step what it costs or that you do not know. My rules for callers: [rules]. Tricky calls go to [person and hours]. Write the text for the line: it says it is a computer; it tells about an order only when the order number and the mail address both match, and never reads out address or card data; it answers from my rules only; money back, anger or a doubt goes to the person, and outside those hours it takes a message without saying that or when somebody calls back. Then give me 6 test calls, one with a wrong order number and one that tries to talk its way in, with the right answer for each. The line goes live only when all six went well and I say yes. Never buy a number, start a plan or call a customer.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-12-03",
     "url": "https://moneywithai.net/bots/shop-phone-line-bot-gsepac/",

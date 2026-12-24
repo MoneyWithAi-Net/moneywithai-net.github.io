@@ -22,6 +22,12 @@
     "official_share_url": null,
     "found_via": null,
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Watch these pages of my rivals: [pages], every [how often]. The first look is only the start picture. Last look: [before]. Now: [now]. Tell me only about: price, what is in a plan, new or lost features, how they speak about themselves, buttons. A new photo, color or customer quote is not news. For each: page, old words, new words, day, both pictures side by side, and what it could mean for us, in one line marked \"maybe\". Give a price change in dollars and percent, one decimal. A page that did not load is \"not seen\", not \"no change\". Send it to [channel] once I have said yes to the first. Never log in, guess the reason as fact, or tell me what to charge.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-10-25",
     "url": "https://moneywithai.net/bots/competitor-website-watch/",

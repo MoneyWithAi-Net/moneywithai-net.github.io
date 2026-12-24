@@ -21,6 +21,12 @@
   "official_share_url": "https://x.ai/bot/TAzgDpkrgwiVaFjaSbCe6",
   "found_via": null,
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Find out where we pay for hosting that nobody uses. Here are the bills or accounts: [bills]. Only look. Make a list, biggest saving first: what it is, what it costs, why you think it is waste, how sure you are, and what I would save per month and per year, with the exact sum, not rounded; no other saving, because you do not know the day of the next bill. For each one say what could break if we stop it, and who should know: [person]. If a bill jumped, show the two months side by side. If you do not know what a thing is for, ask; do not call it useless. Never switch off, delete, move to another plan or cancel anything before I say yes to that one item.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-12-03",
   "url": "https://moneywithai.net/bots/cloud-spend-desk/",

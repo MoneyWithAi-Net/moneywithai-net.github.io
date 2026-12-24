@@ -21,6 +21,12 @@
   "official_share_url": null,
   "found_via": null,
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Interview me about my business, so that my other bots know who they work for. It is [business]. Ask one question at a time, at most [number], about what we do, for whom, what we want this year, what we cannot do, what runs now, and how I like to work. If an answer is vague, ask once more with an example. Then write one page in my own words: facts that stay the same, things that change soon, and what is still open. Do not fill a gap with what is usual in my trade. Leave out [private things]. Read the page to me and correct it until I say yes. Only then keep it for the other bots. Never put a password, a key or a customer's name on that page; tell me to change a password I pasted, suggest no place for it and say nothing on what is kept or deleted.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-10-25",
   "url": "https://moneywithai.net/bots/business-context-interviewer/",

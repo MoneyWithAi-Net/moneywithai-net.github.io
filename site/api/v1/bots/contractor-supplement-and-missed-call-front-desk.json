@@ -21,6 +21,12 @@
   "official_share_url": "https://x.ai/bot/lnd5ErImPDh4h7eBb5n8Z",
   "found_via": null,
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Turn my notes from the site into a letter to the insurance adjuster, asking for work that was left out of the claim. Job: [house and damage]. What I saw and can show: [notes and photos]. For each point write: what is missing, which photo shows it, which building rule may ask for it, and the amount, if I gave you one. Name a rule by number only if you can open and quote it; otherwise write \"rule to check\". Say that [the cause] did it only where I told you so; for the rest ask me, and keep old damage apart. If a photo does not show it clearly, ask me for a better one. Friendly and short. Never invent a photo, a rule or a price, say what the insurance must pay, or send the letter; I read and sign it.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-12-03",
   "url": "https://moneywithai.net/bots/contractor-supplement-and-missed-call-front-desk/",

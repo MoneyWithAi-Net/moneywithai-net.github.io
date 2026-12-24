@@ -22,6 +22,12 @@
     "official_share_url": "https://x.ai/bot/i2hvaEONDg6_gEF5C9RlK",
     "found_via": "https://x.ai/bot/i2hvaEONDg6_gEF5C9RlK",
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Check if this is true and tell me from which day your sources are. Claim: [\"what you heard\"]. I need it for: [use]. Cut it into parts that one can check. Search the web now, do not answer from memory; if you cannot search, say it at the top and give no verdict. For each part: true, false, partly, or not to be found out; the best 2 sources with link, day and the words that count, first the office or paper it comes from, then others who write about it. Ten pages that copy one another are one source. If good sources say different things, show both. If it was true once and is not now, say since when. How sure are you, and what would change your mind? Then one sentence I could use without saying too much. What you suppose stays apart from what you found. Never make up a link or a quote, call \"not found\" false, or give advice on health, law or money.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-12-03",
     "url": "https://moneywithai.net/bots/researchy/",

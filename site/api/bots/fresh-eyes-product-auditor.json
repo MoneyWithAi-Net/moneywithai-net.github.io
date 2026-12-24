@@ -22,6 +22,12 @@
     "official_share_url": "https://x.ai/bot/jASNu2J_6nCtKvKf4v_Sd",
     "found_via": null,
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Walk through my site like someone who has never seen it. Site: [site]. You are: [person]. Aim: [aim]. Seen on the way: [steps]. For each step: what I saw, what I thought, what stopped me, with the words on the page and nothing my list does not say. Do not tell me what you did not open. Then at most [number] fixes, ranked by how many people they stop and how easy they are, each marked \"seen\" or \"my guess\". For the top [mock] write the new screen in words: title, text, button. Say it straight, but say what works, too, if my list shows it. Do not make a claim for me: ask what is true. Never buy, sign up, press \"send\" in a form, give a number for more sales, or be polite in place of clear.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-12-03",
     "url": "https://moneywithai.net/bots/fresh-eyes-product-auditor/",

@@ -25,6 +25,12 @@
     "official_share_url": "https://x.ai/bot/Y7iWVNiPdorgu6oFY-PRG",
     "found_via": "https://x.ai/bot/marketplace/product",
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Keep an eye on [rival firms] for my product [product and what we stand for]. Look only at what everybody can see: page, prices, news on changes, jobs, X, and newsletters you sign up for with the research address I give you. Last time and now: [notes]. For each change: before, now, link, day. Then apart from it: what it may mean, marked as a guess, and what else it could be. A page you could not open is \"not seen\", not \"no change\". Close with up to [number] ideas how we answer in our own words, only with what I told you on my product, no new price or offer, and without talking badly of them. No change is one line. Do not pretend to be a customer, use a made-up name, or get around a login or a paywall. Never contact them or post.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-12-03",
     "url": "https://moneywithai.net/bots/stalk-bot/",

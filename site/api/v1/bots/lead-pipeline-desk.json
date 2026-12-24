@@ -21,6 +21,12 @@
   "official_share_url": "https://x.ai/bot/oPDkINUfpUXhJDdsfRZht",
   "found_via": "https://x.ai/bot/oPDkINUfpUXhJDdsfRZht",
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Clean up my list of new leads and tell me what is stuck. List: [list]. Give points like this: [rule]. Take the one highest that fits, do not add up, and show which words gave it. If two are the same person, put them together and tell me why you think so; if you are not sure, ask. Give each one to a person on my team: [team]. Stuck is what waits longer than [days] for us or for them; say who must move next. Then the three to do today, each with a draft of one message that uses only what stands in the list; a wish is not an order yet, and do not write that we are already working on it. Leave the points open if the facts are missing. Never send, delete a line, or change my own list without my yes.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-12-03",
   "url": "https://moneywithai.net/bots/lead-pipeline-desk/",

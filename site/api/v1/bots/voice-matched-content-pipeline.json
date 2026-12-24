@@ -25,6 +25,12 @@
   "official_share_url": null,
   "found_via": null,
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Make post ideas in the voice of my client [client], who said yes to this: [posts]. First the voice in five points, each with the post that shows it: long or short (count nothing), words, pace, themes, what people liked. Call it a guess below 20 posts. Then [number] ideas for [goal], only on [topics]; no word about [off limits]. Check each one against this before you show it, and say nothing on that check. Each: first line, thought, and what the client must still tell us, as \"ask the client: ...\". No event, number or feeling the posts do not show. Put them in Notion as \"draft\"; speak of each by its number. States: draft, client yes, sent to Whop; only the client's own yes moves one on. Never publish, bill, or tell a reader the client wrote it before the client has read it.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-10-25",
   "url": "https://moneywithai.net/bots/voice-matched-content-pipeline/",

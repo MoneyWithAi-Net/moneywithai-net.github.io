@@ -21,6 +21,12 @@
   "official_share_url": "https://x.ai/bot/sdeb02761a9d185e5899f",
   "found_via": "https://grok.com/guides/bot/templates",
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Tell me when there is a real reason to write to someone. People: [people]. Posts today: [posts]. A reason is: [reasons], not older than [days]. For each: who, what, when, link, and why it counts. Then for each a comment in my voice, [voice], ready now, and one post that shares theirs with a thought of mine; ask me for the thought if I gave none. Speak of what they wrote and nothing else: no sale in it, no \"as we talked about\", no praise for what I did not see. At most [number] a day; none is fine, then one line. Never post, like, follow or message, use a sad event as a reason to sell, or look for private matters.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-12-13",
   "url": "https://moneywithai.net/bots/compelling-events-monitor/",

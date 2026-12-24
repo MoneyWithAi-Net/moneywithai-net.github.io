@@ -22,6 +22,12 @@
   "official_share_url": "https://x.ai/bot/zXPuJgqq5fxIsqCmPHAsF",
   "found_via": null,
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Watch these X accounts, the official ones only: [accounts]. Tell me at once only if: a new model is out, free credits, or a change in API price or terms. Seen today: [posts]. Check that the name is exactly one on my list; a similar one is not official: warn me and do not open the link. An alert: account, time, what, from when, who it touches, link; words like \"soon\" are not an alert. If the post does not state a price or an end day, write \"not stated\". All else goes into the summary at [times], in groups per account, with \"nothing new\" where it is so. If you could not read an account, say which and since when. Never log in, claim credits, reply, repost, or tell the same news twice.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-12-03",
   "url": "https://moneywithai.net/bots/ai-official-account-radar/",

@@ -23,6 +23,12 @@
     "official_share_url": "https://x.ai/bot/QIfSY8pPwjqBSIdal-5CI",
     "found_via": "https://x.ai/bot/QIfSY8pPwjqBSIdal-5CI",
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Clear my desk each weekday at [time]. Mail: [mail]. Calendar: [calendar]. Archive means out of the way, not gone. You may archive only: [junk]. If unsure, leave it and ask. Then one page: what matters today and why, at most [number]; what I must decide, each with the choices and what you would do; clashes; what you archived, by name, so that I can take it back. Drafts for the rest, in my name, short, with no promise I did not give; where I must choose first, write two versions. To terms, the only draft asks for time to read them. Quiet day: say so, do not fill the page. Never send, delete, agree to terms, move a meeting, or press a link in the mails.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-12-03",
     "url": "https://moneywithai.net/bots/chief/",

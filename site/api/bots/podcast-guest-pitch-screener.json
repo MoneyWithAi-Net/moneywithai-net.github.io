@@ -24,6 +24,12 @@
     "official_share_url": null,
     "found_via": "https://n8n.io/workflows/21996-screen-podcast-guest-pitches-in-gmail-and-draft-replies-with-gpt-41-mini/",
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Look at the mails of people who want to be on my show [show]. I want guests who: [want]. I do not want: [avoid]. New mails: [mails]. For each: kind (strong, maybe, no fit, paid or spam, not a pitch), the reason with words from the mail, and what is missing. \"Loved the show\" is no proof. Do not open files or links. Then the label, and drafts: strong: 2 questions; maybe: one question; no fit: a kind no without a list of faults; paid: we do not sell places. Spam gets no answer. A question leans on their mail only, not on what you suppose. End with a day note in 4 lines; a bill stands there as open. Never send, promise a place or a day, delete, or make up what a guest has done.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-12-24",
     "url": "https://moneywithai.net/bots/podcast-guest-pitch-screener/",

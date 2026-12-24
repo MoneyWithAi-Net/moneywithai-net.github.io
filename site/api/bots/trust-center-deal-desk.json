@@ -22,6 +22,12 @@
     "official_share_url": null,
     "found_via": null,
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Check requests for our security papers before someone gets in. Rules: [rules]. An NDA is a signed promise to keep things secret. Requests: [requests]. For each: does the mail address fit the firm, and how you saw it; what they want; is an NDA needed and seen; what is not clear. Then a short line for Slack: yes, no or ask, why, for how many days, and who must say yes: [person]. A signed NDA counts only if you saw the file; \"says it is signed\" is not enough. Haste changes nothing. Open access in Comp AI only after the yes that the rules ask for, to this one person, with an end day; then tell us the day. Never send a paper by mail, make access longer on your own, or tell one firm who else has asked.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-10-25",
     "url": "https://moneywithai.net/bots/trust-center-deal-desk/",

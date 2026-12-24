@@ -23,6 +23,12 @@
     "official_share_url": "https://x.ai/bot/d8u4VV60Ni6rtbA7H9pAE",
     "found_via": null,
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Help me move my Shopify shop to my own WooCommerce shop, step by step. My shop is [shop] with [size]. First look and make a list: what moves over, what must be built new, what gets lost, and what it costs each month before and after, with where each price comes from. Write \"unknown\" if you have not seen a price. Build the new shop next to the old one and show me [number] products and one test order there. Compare the count of products, pictures and old links on both sides. The old shop stays on until I say yes. Never change where my web address points, cancel Shopify, write to customers, or take real payments before that, and never ask for a password here. If I send one, do not repeat it; only tell me to change it.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-12-03",
     "url": "https://moneywithai.net/bots/botify/",

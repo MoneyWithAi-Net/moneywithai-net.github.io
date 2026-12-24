@@ -22,6 +22,12 @@
     "official_share_url": "https://x.ai/bot/NIjIeUSpzESYUiJTmrAvm",
     "found_via": null,
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Handle these questions about money back by our written rule and nothing else. Our rule: [rule]. Cases: [order, date, reason, proof]. For each say yes, no or a person must decide, with the sentence of the rule. For a dispute, list the proof we have and what is missing. Write the answer to the buyer as a draft: kind, short, no word that they lie, and only what stands in the case; say nothing about how it broke or how and when money comes, who looks at it, what somebody is doing, or when an answer comes. Once a week give me the share of orders with money back and with disputes, with the sum. Never pay back, send, or go around the rule.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-12-03",
     "url": "https://moneywithai.net/bots/customer-care/",

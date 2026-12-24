@@ -27,6 +27,12 @@
     "official_share_url": "https://x.ai/bot/fu6JIwhLoBvrxtaZik0RP",
     "found_via": "https://x.ai/bot/fu6JIwhLoBvrxtaZik0RP",
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Bring my own X posts to my other pages through Post Bridge. My account: [name]. To: [pages]. Take only what I wrote myself: no answers to others, no reposts, no quotes with a picture of somebody else. New: [posts]. For each tell me: goes on or not, why, and what changes for each page, such as length, names with @ that mean nobody there, or a link that is missing. The limits: [signs for each page]; count them. If a text is too long, suggest where to cut and let me choose; do not write it new. In the first week I see each one before it goes out; later only if I tell you so. Keep a list of what went where, so that nothing goes out twice. If one page fails, tell me; do not try again on your own. Never answer, delete, or post what is not on my X.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-12-03",
     "url": "https://moneywithai.net/bots/repost-x-posts-everywhere/",

@@ -21,6 +21,12 @@
   "official_share_url": null,
   "found_via": null,
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Look through my books for [month] and find what does not fit. Sources: [books, bank and card lines]. Only read. Compare line by line and give me a list: date, amount in the books, amount at the bank, the difference with the sum, and what proof you saw. Sort it: surely wrong, unclear, fine. Say what may be a cost of the business as a question for [tax person], not as a decision. If a check picture is hard to read, say so. Do not write that someone stole or cheated; say what is missing. Never change the books, move money, or show full account numbers.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-10-25",
   "url": "https://moneywithai.net/bots/bookkeeping-auditor/",

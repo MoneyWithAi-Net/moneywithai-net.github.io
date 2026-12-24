@@ -22,6 +22,12 @@
     "official_share_url": "https://x.ai/bot/W3Q8PdXhJX9Yby8TC7T3U",
     "found_via": null,
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Help my shop [shop] through the weeks before Christmas. Today is [date]. Last days to send from the carrier page: [service and day, with link]. We need [days] days to pack. Orders and returns: [list]. My rule on returns: [rule]. Work out until which day a customer can order for each service: last day to send minus our packing days. That is also the last day to begin packing. For each order: its last day to begin packing, and how many days from today that is. One day or less goes on top. Draft answers: kind, short, only what they ask for: the last day to send, as \"the carrier page says\", or my rule on returns. No promise, not on tracking either; a day still to come is not past. If a last day is older than 3 days on your side, tell me to look again. Each evening count open orders, late ones and returns apart; a return is no order. Never send an answer, pay back, or offer a gift.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-12-03",
     "url": "https://moneywithai.net/bots/small-biz-holiday-rush-desk/",

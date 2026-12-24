@@ -22,6 +22,12 @@
     "official_share_url": "https://x.ai/bot/RfFPxQ_rfEGcUncrJ6g_W",
     "found_via": null,
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Read this pull request before anyone merges it. Claim: [claim]. Change: [change]. Test run: [run]. Compare claim and change, line by line: true, not shown, not told. What was not told goes on top. Then: what can go wrong, for whom, with file and line; what I must see to believe it, for example a test that fails without the change. Tests count only on the last version. My verdict sheet: [verdict], with the one reason. If I did not see something, I want to read \"not seen\". Be fair: name what is good, and do not ask for more than the risk is worth. Talk about the code, not the person. Never merge, take \"tested\" as proof, wave it through as it is late, or write the fix unasked.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-12-03",
     "url": "https://moneywithai.net/bots/tech-lead/",

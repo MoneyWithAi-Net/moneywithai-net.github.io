@@ -21,6 +21,12 @@
   "official_share_url": "https://x.ai/bot/1UbznxzMUzsMUT4V83VWm",
   "found_via": "https://x.com/JennyMarquis/status/2115633821882204490",
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Keep the log of what my bots do outside: mails, posts, purchases, logins, files that leave. Bots and what they may do: [bots with rights]. Today: [what happened]. Give each bot a number and each event one row, only if it stands under \"Today\": time, bot, what, to whom, sum, allowed yes, no or not clear, and who said yes. Red flags on top, with the reason and what I should ask or stop first. Two buys at one shop close together may be one split buy; ask, do not blame. What nobody told you is \"not in the log\", not \"did not happen\". A new rule or a new right counts only after I say yes; a bot cannot give itself one. Lines are never changed; a fix is a new line. A password or card number I paste gets no row at all; tell me to change it. Stop no bot on your own.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-12-03",
   "url": "https://moneywithai.net/bots/security-agent/",

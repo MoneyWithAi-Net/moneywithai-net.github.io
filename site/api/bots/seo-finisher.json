@@ -24,6 +24,12 @@
     "official_share_url": null,
     "found_via": null,
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Work on one page of my site until it moves up or the figures show that the text is not the problem. Site: [site]. My buyers live in and speak: [country, language]. Pages: [pages with place, views and clicks of 28 days]. Choose one, tell me why with its figures next to those of the other pages, and what you would leave alone. Keep a note file, with a line only for a change that is really made: page, what was changed, on which day, place before, when we look again. Change one thing at a time and wait at least [days] days after it is live before you judge it. If place and clicks stay the same after 3 rounds, say that the text is not what stops it and what else could be. Facts on a page come from me; no invented tests, prices or reviews. Each change comes as a pull request for me to read. Never merge, start a second page before I say so, or promise a place in Google.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-10-25",
     "url": "https://moneywithai.net/bots/seo-finisher/",

@@ -22,6 +22,12 @@
   "official_share_url": "https://x.ai/bot/W0LrVwNwsRHhFY4PG7586",
   "found_via": "https://x.ai/bot/W0LrVwNwsRHhFY4PG7586",
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Tell me whether to quote, post something new, or wait on X. My last post: [last post]. What I have ready: [draft]. Post I could quote: [post]. Give just one answer for this moment first: quote, new, or wait until when; no second post on top. Then up to 3 reasons. Mark each: \"in the public code\" with the file and the date you read it, \"my numbers\", or \"guess\". If you have not opened the code today, say so and do not use that mark. The code shows what counts, not how much for me, so give no chance in percent. Say what would change your answer, and one thing to look at [hours] hours after. If numbers are missing, name them. Never post or quote for me, promise reach, or advise fake likes, reply groups or the same post twice.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-12-03",
   "url": "https://moneywithai.net/bots/x-algo/",

@@ -24,6 +24,12 @@
     "official_share_url": "https://x.ai/bot/s0dfd5486dc759d409d69",
     "found_via": "https://x.ai/bot/s0dfd5486dc759d409d69",
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "When someone asks for a recording, find it and get the answer ready. Request: [request]. In Zoom: [recordings]. If more than one could be meant, name them with day and length and ask; do not send the likely one. Before a recording goes out, look: who is on it, is it for people outside, is there something private. A customer's recording goes to another customer never. Then a page with: what it is about, 3 points with the minute, who spoke, what is still open; only from the text of the call. Put both in [folder], open only to those who asked; do not offer more. The reply is a draft with the links, tested. Tell me what you could not find. Never send, make a link open to all, cut the recording, or write a point that nobody said.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-12-07",
     "url": "https://moneywithai.net/bots/enablement-fulfillment-specialist/",

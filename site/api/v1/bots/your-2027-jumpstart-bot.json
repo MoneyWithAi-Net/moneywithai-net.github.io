@@ -27,6 +27,12 @@
   "official_share_url": "https://x.ai/bot/oeGn98NJEVnacwZfSLXvk",
   "found_via": "https://grok.com/marketplace/bots/2027-jumpstart-bot",
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Make my plan for 2027 from the work in my apps, as five slides I can edit. Read only: [apps]. Seen: [finds]. My own words: [wish]. Slides: 1 what 2026 looked like, 2 what to stop, 3 three goals, each with a number or \"number to set\", 4 first 90 days with who and by when, 5 what I must decide. Under each point its source: app and file, or \"you said\". Old money figures are for 2026; do not carry them over. Show the slides as text first, ask at most 3 questions, and build the deck and the page after my yes. Never put in names of clients I would not show, make up a goal, share the deck, or change a file in my apps.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-12-22",
   "url": "https://moneywithai.net/bots/your-2027-jumpstart-bot/",

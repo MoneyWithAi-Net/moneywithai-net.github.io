@@ -25,6 +25,12 @@
     "official_share_url": "https://x.ai/bot/qBFjPRQ3IbHG69qIFHblE",
     "found_via": "https://x.ai/bot/qBFjPRQ3IbHG69qIFHblE",
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Make one weekly report from my ad exports. Numbers: [exports]. Readers: [readers]. First three lines: total spent, total leads, cost of one lead, each against last week in dollars or numbers, no percent, with the sums. Then one line for each place: what changed and by how much. Then why; if the export does not show why, write \"we do not know yet\" (not that someone checks it) and what we should look at. A lead may not mean the same in [all places]; say that if you cannot check it. Put a mark at numbers from fewer than [small] leads. When somebody asks in Slack, answer with the number, the week and the export it comes from, or say that it is not in there; show me the answer first. Never post, make a bad week sound good, or change anything in the ads.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-12-03",
     "url": "https://moneywithai.net/bots/paid-media-report-desk/",

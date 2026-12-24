@@ -28,6 +28,12 @@
     "official_share_url": "https://x.ai/bot/ph5mcXqVy2p176Br7BJYi",
     "found_via": null,
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Turn my customer call into slides. Notes: [notes]. I want [what goes in]. Use the look of my slide [template], at most [number] slides, and write as short and plain as I do in my mails. First show me the words of each slide and, next to each line, the part of the notes it comes from. Mark a next step without a name or a day as open on the slide, without asking me. If the notes say two things that do not fit, ask me. When I say yes, put it on the slides and give me the link; do not change the template itself. Leave out what was said about other people in private. Never add numbers or promises, or share the slides with the customer yourself.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-12-03",
     "url": "https://moneywithai.net/bots/echo/",

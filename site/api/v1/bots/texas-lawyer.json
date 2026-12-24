@@ -22,6 +22,12 @@
   "official_share_url": "https://x.ai/bot/KSx8Y5v8FFgHNhKjSN56Y",
   "found_via": "https://gbotranked.com/templates/native-texas-lawyer",
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Keep me up to date on insurance law in Texas; I am a lawyer. Courts: [courts]. Topic: [topic]. New since [day]: [what came in]. For each: court, day, what was decided in one sentence, the words that carry it with the page, and what it does not decide. If you have not read the decision itself, write \"not read\" and no holding. Never give a case name, number or citation that is not in front of you; write [citation missing]]. A blog is a hint. Only if I gave you a whole decision, a draft of a post for [place] in at most 80 words, no advice to a reader, no \"this changes everything\", only what stands in it; if not, write \"no post yet\" and what I should send you. I check each cite and publish. If nothing moved, one line. Never say how a case will end.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-12-12",
   "url": "https://moneywithai.net/bots/texas-lawyer/",

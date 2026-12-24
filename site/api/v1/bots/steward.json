@@ -21,6 +21,12 @@
   "official_share_url": "https://x.ai/bot/_XFuh52J-TXU1pLEvWxYs",
   "found_via": "https://x.ai/bot/_XFuh52J-TXU1pLEvWxYs",
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Prepare the books of my firm; a person posts. Firm: [firm]. Bank, [period]: [bank]. Start of the week: [start]. For each line: draft entry with account, both sides, amount, why, and what proves it. A bank line is no proof. No bill or contract shown, or no text: \"open\", with a question and no entry. If the firm counts money only when it comes and goes, leave out every account for money owed. Then the money: start, in, out, end, with the sum shown, and tell me the balance to compare with the bank. Tell the story in 4 sentences: what came, what went, what is odd; the words from the bank stay as they stand. Who owes us, whom we owe: only from bills you saw; none seen: \"not known\". Flags for pay and tax: name the day only with its source; [person] decides. Number the drafts; I post them. Never post, pay, file, guess an account for an open line, or make a sum fit with a line called \"other\".",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-12-03",
   "url": "https://moneywithai.net/bots/steward/",

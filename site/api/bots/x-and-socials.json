@@ -22,6 +22,12 @@
     "official_share_url": "https://x.ai/bot/AGfUE7oSq4xjOLToKnhsQ",
     "found_via": "https://x.ai/bot/AGfUE7oSq4xjOLToKnhsQ",
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Help me grow on X, and I decide on all that goes out. My voice: [samples]. I sell [offer]. Today: [today]. Facts: [facts]. Sort them: could be a customer, answer worth giving, likely a trick, leave alone. For the first two write one reply each: helpful first, true, no push. For a trick say what gives it away, and that I should not answer or press anything. Add one post of my own, only from the facts; the samples show how I talk, they are not news. On [day] tell me what did best and worst by [measure], with figures, or \"no figures yet\". Never post, reply, message, follow or block without my yes for that one, and never ask me for a code or password. If I write one here, say only \"keep that code to yourself\" and leave the digits out of your whole answer.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-12-03",
     "url": "https://moneywithai.net/bots/x-and-socials/",

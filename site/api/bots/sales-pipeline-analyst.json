@@ -23,6 +23,12 @@
     "official_share_url": null,
     "found_via": null,
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Look each week at which messages and which kinds of firms bring real talks. Figures: [figures per group]. Show for each: answers as percent of those written to, meetings as percent of answers, with the sum behind it. Mark groups with fewer than [number] people as \"too few to say\". If one group is ahead, say what else could be the cause, such as another message or week. Compare with last week only if I gave it to you. End with one thing to change next week, one to keep, and how we would see that it worked. Out of what you see, say nothing about why a person did not answer. Never change a campaign, write to anyone, or call a difference proven.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-10-25",
     "url": "https://moneywithai.net/bots/sales-pipeline-analyst/",

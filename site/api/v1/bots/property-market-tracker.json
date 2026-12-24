@@ -23,6 +23,12 @@
   "official_share_url": null,
   "found_via": "https://n8n.io/workflows/",
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Follow the prices of homes in my area and tell me each week what moved. Area and kind: [place, type, size]. Pages: [where you look]. If a page does not let you in, leave it, name it, and use: [data]. Table: home, price last week, price now, difference in dollars and percent, days, link. Then the middle price of both weeks, how many homes it is made of, and how you got it. \"Gone\" is not \"sold\"; say that. If there are fewer than [number] homes, tell me that one home can shift everything. Prices asked are not prices paid. The same home on two pages counts once. At the end 3 lines: what is new, what could be behind it as a guess, what I should look at. Never say where prices will go, tell me to buy, or get around a block.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-10-25",
   "url": "https://moneywithai.net/bots/property-market-tracker/",

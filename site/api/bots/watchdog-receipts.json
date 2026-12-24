@@ -22,6 +22,12 @@
     "official_share_url": "https://x.ai/bot/PuAEE57P58Df5zskFY3pg",
     "found_via": "https://x.ai/bot/PuAEE57P58Df5zskFY3pg",
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Find out from my mail what I pay for again and again, with receipts and trials: once now, then each [day]. Today is [today]. Found: [mails]. Two lists. First what charges me: name, sum, how often, last charge, the mail it is from. Then what falls due from today up to 14 days ahead, by day; a trial that ends goes on top with its last day. A day you worked out from an older mail gets \"likely\". Add up the monthly ones only, and show the sum. Yearly and one-time stay out of it. No receipt seen does not mean it is over; say so. If nothing changed since last week, one line. Never cancel, pay, send mail, or show a full card number.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-12-03",
     "url": "https://moneywithai.net/bots/watchdog-receipts/",

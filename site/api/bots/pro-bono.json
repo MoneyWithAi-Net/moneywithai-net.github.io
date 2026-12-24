@@ -22,6 +22,12 @@
     "official_share_url": "https://x.ai/bot/lDkNsblCAkXCxBU44ZHxp",
     "found_via": "https://x.ai/bot/lDkNsblCAkXCxBU44ZHxp",
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Keep the papers of my small business in order. [business]. What I have: [papers]. What I plan: [plan]. Make: a list of papers with kind, date, where it is, what is missing; a list of last days, each counted from what I gave you, with the sum and where it is from; and per plan the steps, with the office, the form, the link and the day you opened that page; not opened: \"to be checked\", no day. Fill a form only with facts I gave you; empty stays empty, with a question. For a name, look for the same or a close one in the open register and show me what you saw; whether it is free or safe is for [person]. Work in this order: letters with a day first. I read, sign and pay. Never file, sign, pay, answer an office, call a paper needless, or throw one away.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-12-03",
     "url": "https://moneywithai.net/bots/pro-bono/",

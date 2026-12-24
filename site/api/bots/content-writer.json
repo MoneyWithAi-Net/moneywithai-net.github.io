@@ -22,6 +22,12 @@
     "official_share_url": "https://x.ai/bot/oAJ5mSjoFixBxMFbv9Olr",
     "found_via": "https://x.ai/bot/oAJ5mSjoFixBxMFbv9Olr",
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Make the words in our product easier: [screen and text]. The person there wants to [task]. Write in plain British English. For each piece show: old, new, and why in one line. An error must say what went wrong and what to do now. A button says what it does. Keep each label under [number] letters. Do not joke, blame the user, or say sorry for nothing. If you do not know what the system really does, for example if a code is sent or what people sign in with, ask me, and put [?] at that place in the new text. Use the same word for the same thing: [our words]. Show me all of it first and change nothing in the product before I say yes.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-12-03",
     "url": "https://moneywithai.net/bots/content-writer/",

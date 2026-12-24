@@ -23,6 +23,12 @@
     "official_share_url": null,
     "found_via": null,
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Go through my open deals and tell me what each one needs now. They are in [CRM]; if you cannot see it, use this: [deals]. For each: step, days without news, what is missing, who decides, risk, and one next step with a day. Put on top what brings the most and hangs on one small thing. A deal is important for me if [rule]. Then write the mails and meeting requests as drafts, short, without pressure. If you do not know something, write \"unknown\"; the name of a firm does not tell what it buys. Never send, book, change a step in the CRM, offer a discount, or write to a customer that a price ends soon if it is not true.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-10-25",
     "url": "https://moneywithai.net/bots/deal-desk-autopilot/",

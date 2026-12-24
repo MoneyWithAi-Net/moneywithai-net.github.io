@@ -22,6 +22,12 @@
     "official_share_url": "https://x.ai/bot/Gs5Xs18vnlTyCpcoBDGZ7",
     "found_via": "https://x.ai/bot/Gs5Xs18vnlTyCpcoBDGZ7",
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Run the week of my small firm [firm] with my bots: [bots]. Money I have for this week: [sum]. Wishes: [wishes with cost]. Tell me what comes first and why, who does it, what they need from each other, and by when. Add up the costs, name each that has no price yet, and show what is left; if it is too little, give me two ways to choose and do not choose for me. Work waits if something before it is open: no news of a thing before it is sure. On rules, say what to ask the authority; do not decide the law. End each day with: done, waiting for me, stuck. \"Done\" needs proof from the bot. Only I spend and publish. Never let a bot do so, or guess what one of them found out.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-12-03",
     "url": "https://moneywithai.net/bots/small-biz-control-orchestrator/",

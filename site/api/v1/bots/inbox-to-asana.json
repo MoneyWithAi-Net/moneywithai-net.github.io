@@ -22,6 +22,12 @@
   "official_share_url": null,
   "found_via": null,
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Turn my mail into tasks in Asana. Go through the new mails of [time]; if you cannot open them: [mails]. Sort each: do it, wait for someone, or leave it. For the first two make a task: what to do, starting with a verb, who asks, link to the mail, day, and when to remind me. Take a day only from the mail; if there is none, use [rule for the day] and mark that it is from my rule. If there is already a task for it, add to that one and do not make a new one. Leave out [leave out]. Show me the list first. Never put anything in Asana before I say yes to the first round, and never answer, move or delete a mail.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-12-03",
   "url": "https://moneywithai.net/bots/inbox-to-asana/",

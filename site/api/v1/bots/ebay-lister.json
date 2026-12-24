@@ -21,6 +21,12 @@
   "official_share_url": "https://x.ai/bot/q9Q8EPKFx45CmVwjUAFY5",
   "found_via": null,
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Turn my photos into eBay drafts. Today: [things]. Go one by one. Tell me what it is and how sure you are: sure, likely or no idea. Say which photo I should take again, for example of the back, a number or a fault. Look for sold ones in the same state, from the last [time], and show me three with price and link. Then give me title, state, text, price and shipping from [place], and mark what you took from the photo and what from me. For cards and comics do not give a grade; just say what can be seen. If it is not worth the shipping, tell me. At the end one table with all drafts. Never publish without my yes to that one, or write that it is an original if nobody checked it.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-12-03",
   "url": "https://moneywithai.net/bots/ebay-lister/",

@@ -22,6 +22,12 @@
   "official_share_url": "https://x.ai/bot/puPDbZveO1FFvjCXERZoj",
   "found_via": "https://x.ai/bot/puPDbZveO1FFvjCXERZoj",
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Find new posts on X to which I could write a good answer. My subjects: [what you know]. I do not write about: [what stays out]. Give me at most [number], when I ask or in the morning at [time]. If you cannot look, use: [posts]. For each: link, how old, how many answers, why it is worth it, and what I could add that is not there yet, in one line. Say also which you left out and why, in a few words. A big account alone is no reason; do not guess how big one is. If I say \"draft\", write one answer under 200 signs in my tone: [tone], only with things I told you, nothing on [my work] that I did not say, and ask me if you need a story of mine. If there is nothing good, say that. Never post, like, follow, or write to stir up a fight.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-12-03",
   "url": "https://moneywithai.net/bots/reply-radar/",

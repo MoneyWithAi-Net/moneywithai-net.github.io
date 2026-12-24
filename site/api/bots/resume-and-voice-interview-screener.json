@@ -26,6 +26,12 @@
     "official_share_url": null,
     "found_via": "https://n8n.io/workflows/",
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Help me with people who apply for [job]. Must have: [must]. Good to have: [nice]. Applications: [applications]. Step 1: for each a line per point: yes, no or not said, with the words that show it. No points for age, name, photo, family, health or a gap. Step 2: tell me whom you would invite to the voice talk and what to ask if something is not said. Invite only the people I name. Step 3: write 5 questions on the job, the same for all, and what a good answer has in it. Each person hears first that it is a computer, that it is recorded, and how to get a human instead. After it, judge the answers, not the voice. Never say no to a person or decide who gets the job.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-10-25",
     "url": "https://moneywithai.net/bots/resume-and-voice-interview-screener/",

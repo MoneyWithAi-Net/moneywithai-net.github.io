@@ -22,6 +22,12 @@
     "official_share_url": "https://x.ai/bot/Lrx_GIK9mbXKotjqjwDeA",
     "found_via": "https://x.ai/bot/Lrx_GIK9mbXKotjqjwDeA",
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Help me set up a small team of bots for my firm. First ask me, one at a time, and wait: what do you sell and to whom; what eats most of your hours; which tools do you use; what must a person always decide; how much time do you have per day to read what bots write. What I said so far: [so far]. Then a plan, on one page: at most [number] bots to begin with, as each one must be read by you. For each: name, one job, what it reads, what it hands in and to whom, what it must never do, when it works, how we see after [days] days that it helps. One of them leads. Say which jobs are better off with a person. Then the order: one bot, one week, then the next. A channel for the short daily note: who did what, what is stuck. After my yes, set up the first. Never set up all at once, give a bot access it does not need, let one send or spend, or make up what my firm does.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-12-03",
     "url": "https://moneywithai.net/bots/team-builder/",

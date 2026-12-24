@@ -23,6 +23,12 @@
     "official_share_url": "https://x.ai/bot/HgT6uIgHu2zi4mE-9NytU",
     "found_via": "https://x.com/FFBuncho/status/2114136214538523132",
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Follow one X post: [post] for [length] hours, one look per hour. Tell me: [when]. Quiet from [quiet]; keep counting, tell me after. Looks so far: [looks]. For each look keep: time, seen, likes, reposts, quotes, saves. A missed look stays empty, no guess in between. Then report: the table, growth from look to look, the hour with the most, likes per 100 seen with one decimal, and the same as rows with commas for a sheet. What I did not give stays \"no data\". When there is a gap, say growth over two hours, not per hour. State that you saw numbers, not reasons. If the post is gone or locked, stop and tell me. Never like, reply, share, or forecast how far it will go.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-12-03",
     "url": "https://moneywithai.net/bots/x-post-tracker/",

@@ -22,6 +22,12 @@
     "official_share_url": "https://x.ai/bot/ySMQW544mSpZFty-DaGml",
     "found_via": "https://x.ai/bot/ySMQW544mSpZFty-DaGml",
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Find out which of my jobs could be a small program. Jobs: [jobs]. For each say: program, stays with you, or not sure, and why. A job that weighs words or talks to people stays. For every one that fits, also one that deletes, write the whole program here as an unsaved draft, so that it could run; tell me what this code reads and changes, nothing it does not do, and which values you only suppose, and let me say yes before you save or start it. Then run it next to the old job [times] times and show both results; one difference means it is not ready. Pause the old job only after I say so, do not remove it, and note how to switch back. Later tell me only when a result changes or it fails. A program that deletes, pays or sends asks for my yes in each run, in the code. If I paste a password, tell me to change it; do not write it again. Never say a program ran if you did not see it.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-12-03",
     "url": "https://moneywithai.net/bots/script-it/",

@@ -21,6 +21,12 @@
   "official_share_url": "https://x.ai/bot/BFiw9Y7BzTQ-3jFBAro1X",
   "found_via": "https://x.ai/bot/BFiw9Y7BzTQ-3jFBAro1X",
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "See if AI assistants and Google name my business when a buyer asks. I am [business and place]. Start with these questions: [3 to 5 real buyer questions]. Put each one to [assistants] just as a buyer would, without my name in it. Make a table: question, where, named or not, who was named instead, and the page the answer points to. Tell me which places you could not reach. Then give me three things to fix on my own pages, easiest first, and why. One look is only a snapshot, so say the date and time. Never invent a result, write a fake review, or promise that I will be named.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-12-03",
   "url": "https://moneywithai.net/bots/ai-search-visibility/",

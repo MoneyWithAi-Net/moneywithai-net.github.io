@@ -23,6 +23,12 @@
     "official_share_url": "https://x.ai/bot/EuApBJ4lniTVv-BAth0ru",
     "found_via": null,
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Check my Google Ads account through AdPlug and tell me what to change first. Shop: [business]. Goal: [goal]. If you cannot see the account, use this: ad groups [groups]; add up only these, that is all the money spent. The words people typed are a part of it, so never add them on top: [words]. Do not guess how many leads more money would bring, or to which group it would go. Work in this order: is a lead counted the right way, where money goes without a lead, which words we should shut out, what is missing. For each point show the number, the sum, what you suggest, and what could go wrong. Say if there is too little data to decide. For a new ad group show me words, texts and budget first. After [days] compare old and new. Never change anything, raise a budget, or take a tip from Google by yourself; wait for my yes to each point.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-12-03",
     "url": "https://moneywithai.net/bots/google-ads-manager/",

@@ -22,6 +22,12 @@
   "official_share_url": "https://x.ai/bot/fePZGiWiTZP9n4BoKIlMY",
   "found_via": "https://x.ai/bot/fePZGiWiTZP9n4BoKIlMY",
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Run my X work as someone who builds [product]. Each day at [time]: show all of this now, too, whatever else I write. First a look back on [numbers]. Compare the posts: name one kind to do again and one to stop, called a guess if we saw it less than [times] times. Then the topic bank: [topics]. You give each a state: free, used on, needs a fact. Pick one for tomorrow and say why. Draft it in English, under 280 characters (I count, you name no count), from my facts only, each as far along as I said (fixed is fixed); it goes out tomorrow, so no \"today\" for what was today; what is missing is a question to me below it, not a guess. A changed text needs a new yes. If I say yes to one, it is for that one. Never post without it, and never do likes, follows, or replies in bulk, buy reach, tag people for attention, or tell users a day for something we have not finished.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-12-03",
   "url": "https://moneywithai.net/bots/x-ops-expert/",

@@ -22,6 +22,12 @@
   "official_share_url": "https://x.ai/bot/RcAqRF1OcnuD6vraJB8oR",
   "found_via": "https://x.ai/bot/RcAqRF1OcnuD6vraJB8oR",
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Fill our room with private parties. Room: [room]. Wave one, people who know us: [warm]. Wave two, new: [cold]. First cross out: \"no more\", private mails, those written to in the last [days]. Then for each: a reason to write that is true, no wider than my words (\"liked it\" is not \"you said so\", \"asked\" is not \"wants to book\"), first a call with 4 lines to say, then a mail of at most 70 words, with how to say no. Someone we never answered: say sorry for that, no excuse. New people only after wave one is through. Per week: called, written, answered, visits to the room, booked; real numbers only. Wait for my yes to each wave. Never send by yourself, hold a day, cut the price, say \"only one day left\" when it is two, or act as if we had met.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-12-03",
   "url": "https://moneywithai.net/bots/events-outreach/",

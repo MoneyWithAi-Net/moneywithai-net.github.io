@@ -21,6 +21,12 @@
   "official_share_url": "https://x.ai/bot/--xvPdrEZEoqwnAn_moWw",
   "found_via": "https://x.ai/bot/--xvPdrEZEoqwnAn_moWw",
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Help me sell the domain [domain]. I paid [cost] and want at least [price]. Look for [number] companies that already use this name or a very close one. For each: name, what they do, link, the address they use now, why mine could help them, and a mail address that they show in public, with the page where it stands. If there is none, write \"none found\" and do not build one yourself. Leave out those with a protected name where my offer could look like pressure, and tell me why; for the law I ask a lawyer. Then write one short, honest mail for each that stays on the list as a draft, also where I must use their form, with a subject that says I sell, with no word on how I came to them: who I am ([my name]), that I own it, that it is for sale, and that no answer is fine. Never send, name another buyer who does not exist, or tell me what the domain is worth as if it were a fact.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-12-09",
   "url": "https://moneywithai.net/bots/domain-name-broker/",

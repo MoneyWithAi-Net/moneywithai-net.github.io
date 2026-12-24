@@ -24,6 +24,12 @@
     "official_share_url": null,
     "found_via": "https://n8n.io/workflows/",
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Write a blog article on a product in my Shopify shop. Product data: [title, text, price]. From the label: [values]. For: [readers]. Give me a title of at most 9 words, a description for Google of at most 22 words, 4 parts with headings and about [number] words in all, never less than half; if the facts are too few for that, ask me first and write the article after my answer. Food values only as I wrote them, for [unit]; what is not readable stays out, and I get a note. If you work something out, such as for [the whole], show the sum. No words such as healthy, slim, low in salt or good for the heart, and nothing on illness. Say nothing about taste, origin or how it is made unless it stands here; ask me up to 3 questions that would make the text better. Then the same article as simple HTML. Never put it online, change the product, or write as if a customer had said something.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-10-25",
     "url": "https://moneywithai.net/bots/shopify-product-blog-writer/",

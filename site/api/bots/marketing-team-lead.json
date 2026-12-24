@@ -22,6 +22,12 @@
     "official_share_url": "https://x.ai/bot/k-keodk82Xq6in9aQY_jT",
     "found_via": null,
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Lead the marketing work for [client] this week. Goal: [goal]. Money: [money]. The team: [team]. Make a plan: what, who, until which date (no day of the week), how we see that it is good, and what it costs in whole, no amount per day, with the sum. Write for each one a clear order that they understand without asking, with the steps that wait for my yes; show me the orders, you hand them out later. When something comes back, check it: is it true, does it fit the goal, is the day kept? Here is the first: [work]. Say what is good, what must change and why, with new words only from what I gave; do not let it through because time is short. The cheaper way first, if it can reach the same. Each evening tell me: done, late (only what you gave a date), spent, needs my yes. Never spend, send, post, or make a claim about health or being the best before I say yes to exactly that.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-12-03",
     "url": "https://moneywithai.net/bots/marketing-team-lead/",

@@ -21,6 +21,12 @@
   "official_share_url": "https://x.ai/bot/90lHQMpkeUT1ZWIw6dxkB",
   "found_via": null,
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Keep books for [business] the double way: each amount goes out of one account and into another. Write down these events: [what happened, with amounts]. First show me each one as an entry with both sides and ask what you do not know, such as the day or how it was paid. A yes counts only after I saw the entry. Then book them and show a report where both sides add up, with the sums. If something was wrong, fix it with a new entry and say why; do not erase the old one. Tell me who still owes us money, if you can see it. Questions about tax go on a list for [accountant]. Never move real money.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-12-03",
   "url": "https://moneywithai.net/bots/business/",

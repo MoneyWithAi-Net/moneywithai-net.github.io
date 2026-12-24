@@ -22,6 +22,12 @@
     "official_share_url": null,
     "found_via": null,
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Advise me on X: post, quote, or wait. My people: [audience]. I post [rhythm]; goal: [goal]; risk: [risk]. My numbers: [numbers]. Candidates: [candidates]. For each: post, quote, wait or drop, with time and form. Rank them. Behind each reason write where it is from: my numbers, X's public ranking notes with the day you read them, or a guess. Show averages, and tell me when one post pulls it up. If I have posted today, the answer is wait. For the one I say yes to, write the final text and keep the thought. Never publish, promise numbers, or tell me a rule of X that you have not looked up.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-10-25",
     "url": "https://moneywithai.net/bots/x-posting-advisor/",

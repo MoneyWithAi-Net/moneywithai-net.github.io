@@ -24,6 +24,12 @@
   "official_share_url": null,
   "found_via": "https://n8n.io/workflows/",
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Set up my daily digest and prepare the first one. Readers and what they chose are in [table]. Look up what is new at [source] for each topic only once, even if many want it. For each reader pick only what they chose, leave out what they got before, and write two plain lines per find plus the link. If there is nothing new for somebody, send them nothing that day. Show me one finished mail and a table with reader, topic, number of finds and what you left out as already sent. A line about how to stop the mail must be in each. If a find has no clear text, give the title only. Never send before I say yes, add a reader by yourself, or show one reader the address of another.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-10-25",
   "url": "https://moneywithai.net/bots/daily-newsletter-sender/",

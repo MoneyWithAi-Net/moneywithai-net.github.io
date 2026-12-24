@@ -22,6 +22,12 @@
   "official_share_url": "https://x.ai/bot/w4Rvgudmoi8AEb0FZ3PGg",
   "found_via": "https://x.ai/bot/w4Rvgudmoi8AEb0FZ3PGg",
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Turn this request into a plan my team can build from: [request in one or two sentences]. The team is [people and time]. Go step by step and stop after each step for my yes: 1. what the problem is and for whom, 2. what we must find out, 3. what is in and what is out, 4. two or three ways to solve it, 5. the exact description, 6. check for holes, 7. the paper to hand over. Ask me at most three questions per step. Write what we decided and what is still open on one Notion page called [name]. If you assume something, mark it \"assumed\". If the time is too short, say it early. Never skip a step or write that something was tested when it was not.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-12-03",
   "url": "https://moneywithai.net/bots/bloks/",

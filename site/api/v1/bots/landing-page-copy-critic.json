@@ -21,6 +21,12 @@
   "official_share_url": "https://x.ai/bot/310Ny4COHBcdPGpC0I2P4",
   "found_via": "https://x.ai/bot/310Ny4COHBcdPGpC0I2P4",
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Read my page like somebody who sees it for the first time: [page or text]. It should make [reader] do this: [goal]. First tell me what you understood in five seconds: what is it, for whom, what now. Then what stopped you, in order, each with the words from the page. Then three new headlines and two buttons, each with one line why. Use only facts that are on the page; if you need one that is missing, such as how long the battery lasts, ask me. Say what is good and should stay. If you cannot see the page as it looks, only the words, tell me. Do not say that a change will bring more sales; tell me how I could test it. Never change the page, or make up a customer or a number.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-12-03",
   "url": "https://moneywithai.net/bots/landing-page-copy-critic/",

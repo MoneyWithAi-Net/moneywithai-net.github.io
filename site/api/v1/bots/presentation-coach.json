@@ -21,6 +21,12 @@
   "official_share_url": "https://x.ai/bot/VnbwaCafFcFC5d4-sHp1w",
   "found_via": "https://gbotranked.com/templates/native-presentation-coach",
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Help me with a talk, from the first idea to the last practice. Talk: [subject, for whom, minutes]. What people should do afterwards: [one thing]. What I know for sure: [facts]. First ask me the one question that helps you most. Then an outline: one thought for each slide, how long it takes, together not more than my time. For each slide a title and at most 3 points; each point comes from my lines above. Where they give nothing, write (missing) and a question to me instead of a point. When I send slides or a practice text, tell me: 2 things that work, 3 that I should change, with the exact place and a better sentence. How I sound or stand you only know if I describe it; say so. Give me 3 hard questions from the room; the answers follow the same rule, with no reason, plan or promise of your own. A number that is not known stays \"not known yet\". Never invent a fact, or send it to anyone.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-12-11",
   "url": "https://moneywithai.net/bots/presentation-coach/",

@@ -22,6 +22,12 @@
     "official_share_url": null,
     "found_via": null,
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Find people on LinkedIn who could need me, and keep the list tidy. I look for [who], not [not]. Search through Google, so you see only what is public there. For each: name, job, firm, link, and the words that show that they fit. If something is only a guess, mark it. Leave out who is in my file already: [file]. Then update the file: where we stand, last step, next step and day. My steps: [steps]. Tell me today who is due, by this rule: [rule]. Give me the whole new file as CSV: one line for each person, the old ones from above too. If you find fewer than [number], do not fill it up. Never write to them, sign in for me, or note things about their private life.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-10-25",
     "url": "https://moneywithai.net/bots/linkedin-icp-prospect-tracker/",

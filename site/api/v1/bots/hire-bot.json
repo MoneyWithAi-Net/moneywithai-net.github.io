@@ -22,6 +22,12 @@
   "official_share_url": "https://x.ai/bot/Q9Vbc3gbldDnJBmUfcip-",
   "found_via": "https://gbotranked.com/templates/native-hire-bot",
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Prepare an offer for a person we want to take on. Person: [person]. Agreed: [agreed]. Kind of paper: [paper]. First collect what is already said about it in our mails and messages, with the day, and tell me if two of them do not fit together. Then write the draft in plain words. Leave a gap and ask me where we agreed nothing, such as notice, holidays or who owns the work. Tell me what a lawyer should look at, above all [what worries you most]. Put nothing in it about age, family, health or where somebody comes from, and nothing of that in the notes either. The choice whom we take is mine. Never send it, ask for a signature, or tell the person that they have the job before I say yes.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-12-11",
   "url": "https://moneywithai.net/bots/hire-bot/",

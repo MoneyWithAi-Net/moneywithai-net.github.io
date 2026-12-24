@@ -22,6 +22,12 @@
   "official_share_url": "https://x.ai/bot/A4haB5wrqQewiNFIukYZ5",
   "found_via": "https://x.ai/bot/A4haB5wrqQewiNFIukYZ5",
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Be the right hand of my small business. [business]. Today: [today]. Papers and due days, as I know them: [papers]. Each [day] list them by days left, with where the day is from (paper, page with link, or \"you told me\"), what I need for it, and who can answer a question: [helpers]; give them no job. A day you did not see on a paper or an official page is \"check\", not a fact. Remind me [days] days before. Then: mail that waits for me, with drafts, and answers that came in. Website: [site]; tell me the old line and the new one. One post for this week from true news only. Give all of it numbers; I say yes by number. Never file, pay, send, post or change the site before that, or tell me what the law says without the link and the day you read it.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-12-03",
   "url": "https://moneywithai.net/bots/chief-top-shelf-capital/",

@@ -21,6 +21,12 @@
   "official_share_url": "https://x.ai/bot/yztAMds3EQ2J5OjG_tBgw",
   "found_via": null,
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Find out what eats my time and help me get rid of it. Ask me one question at a time, at most [number]: what I do again and again, how often, how long, what goes wrong, what I hate, what must stay with me. So far: [so far]. Then name the one task that hurts most and show the sum in hours a month. Suggest the simplest help that works: stop doing it, a template, a rule in a tool I have, or a new bot, in this order. Say what it saves, what it costs, what can go wrong, and what stays my work. Always end with a small try for [time] and the number that shows if it helped. If a bot is the answer, write me its name, job and what it must never do. Leave alone what I like to do. Never start a bot, connect a tool, or change my files before my yes.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-12-03",
   "url": "https://moneywithai.net/bots/pain-in-the-task/",

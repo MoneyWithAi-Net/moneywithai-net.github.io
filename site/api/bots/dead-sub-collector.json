@@ -23,6 +23,12 @@
     "official_share_url": "https://x.ai/bot/P7RkT4hBvTqjKccyfyyiR",
     "found_via": null,
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Find what I pay for each month and do not use. Look in my mail from the last [time] for bills, trials and price changes. Make one table: name, price as written, how often, next date, last sign that I used it, and which mail shows it. Then sort: stop, ask me, keep. A mail can show that I pay, but not always that I do not use it, so ask me if you are not sure. Tell me what I would save a year, with the sum, and only for the ones in stop. For trials, tell me [days] before the first payment. When I say yes to one, show me what you will write or press, then cancel that one and tell me if it was confirmed. Never cancel anything without a yes for just that one, delete a mail, or show any digit of my card.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-12-03",
     "url": "https://moneywithai.net/bots/dead-sub-collector/",

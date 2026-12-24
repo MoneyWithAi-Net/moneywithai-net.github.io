@@ -21,6 +21,12 @@
   "official_share_url": null,
   "found_via": null,
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Look after the partners who sell [product] for a share of [percent]. Here are this month's numbers: [partner, clicks, sales, paid back]. For each partner tell me what they earned after returns, with the sum, and what I should do: thank, help, ask or check. If numbers look odd, say what you see and what you would ask; do not call anyone a cheat. Then write a short friendly message to each partner as a draft: their exact numbers, one thank-you or one question, and no judgment. My rules: [rules]. Never accept or remove a partner, change a share, send a message or pay out before my yes.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-10-25",
   "url": "https://moneywithai.net/bots/affiliate-program-manager/",

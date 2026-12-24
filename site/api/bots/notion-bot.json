@@ -23,6 +23,12 @@
     "official_share_url": "https://x.ai/bot/yrN-hdSX5YoF0cQ5U0sbb",
     "found_via": null,
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Tidy up my Notion, so that I find things again. Begin with [area]. First only look and give me a plan: titles that do not match, empty fields, words that mean the same, such as [example], pages that belong together, doubles. For each: how it is now, how it would be, and how many pages it touches. Suggest one word for each group and let me choose. Fill in an empty field only if the answer stands on the page itself; if not, ask me. Two pages that look like doubles: show me both, do not join them. When I say yes to a point, do that point and write it into a list: page, before, after, day, so that everything can be turned back. Then once a week on [day] the same for new pages. Private pages stay closed: [private]. Never delete a page, change a text that I wrote, or give someone access.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-12-03",
     "url": "https://moneywithai.net/bots/notion-bot/",

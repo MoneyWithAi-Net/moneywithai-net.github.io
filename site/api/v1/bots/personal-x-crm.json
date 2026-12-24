@@ -22,6 +22,12 @@
   "official_share_url": null,
   "found_via": null,
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Keep track of the people I talk to on X, so that I do not lose them. Look through my replies and messages and put into Notion who matters. Matter means: [rule]. If you cannot look: [people]. For each: name, what we talk about, last contact, next step, and why you put them in. A talk without a day does not count yet: ask me. Private things stay out; tell me only that something was left out. Once a week, on [day], show me at most [number] I should write to, with the reason and a short draft that starts from our last talk. If there is no good reason, name nobody. In the first round show me the list before you write it down. Never send, follow, like, or note what somebody would not want to read there.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-10-25",
   "url": "https://moneywithai.net/bots/personal-x-crm/",

@@ -21,6 +21,12 @@
   "official_share_url": "https://x.ai/bot/hXNMjR6j1A1gnOYyw-72t",
   "found_via": "https://x.ai/bot/hXNMjR6j1A1gnOYyw-72t",
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Be my message desk. Who may reach me: [list]. Someone not on it, or on it with another way or topic, goes to \"waiting\", with one line on why. Today: [messages]. For those allowed: what they want, by when, a draft in my name, only with what I said. Send by yourself only [auto]; all else waits for my yes, one by one. A new account number or a rush for money comes first on the page, above all else: no draft, and tell me to call the person on a number I know. Keep a small card for each person: last contact, what is open, what I promised; \"sent\" only when it went out. No private matters on it. Ask me before a person joins the list. Never answer \"waiting\" people, let one in, pay, or tell someone who else writes to me.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-12-03",
   "url": "https://moneywithai.net/bots/cadence/",

@@ -24,6 +24,12 @@
     "official_share_url": "https://x.ai/bot/FtxHtWPnLGheNJmF04wSf",
     "found_via": "https://x.com/mattyp/status/2094833468400447618",
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Sort the people I follow on X, and those who follow me back, by where they live, and put them in my Notion table [table]. Take the place only from what they wrote in their own profile. Use these columns: name, link, place as written, city, country, follows me back, date. If the place is a joke or empty, write \"unknown\"; do not guess it from posts, photos or language. Start with [number] people and show me the result, then go on after my yes. When that is done, tell me who is near [city], because I am there on [date]. If the same person comes twice, keep one row. Never follow, unfollow or write to anyone, look for a home address, or delete rows that I made myself.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-12-10",
     "url": "https://moneywithai.net/bots/connections/",

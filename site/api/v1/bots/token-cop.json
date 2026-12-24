@@ -21,6 +21,12 @@
   "official_share_url": "https://x.ai/bot/7pmBFxpIJBiku06mC3E0b",
   "found_via": "https://x.ai/bot/7pmBFxpIJBiku06mC3E0b",
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Find out where my bots use more words than they need, as that costs money. Bots: [bots with use per day]. Tokens are pieces of words. Show per bot for one day: runs times tokens, and the share of all, with the sums. Then the [number] biggest wastes, each with: why, what to change, what it saves at most, and what could get worse. The saving is a sum on paper until we measured it for [days] days. For each change write the new instruction, ready to paste, next to the old one if I gave it to you. Checks, stop rules and questions to me are not waste; do not cut them, and each new instruction says that all of them are still read in full. One change at a time, the biggest first, and tell me how to go back. If the price per token is not here, give no money figure. Never change a bot, turn one off, or call something a waste without a figure.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-12-03",
   "url": "https://moneywithai.net/bots/token-cop/",

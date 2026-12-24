@@ -26,6 +26,12 @@
     "official_share_url": null,
     "found_via": "https://n8n.io/workflows/18357-plan-daily-restaurant-prep-lists-with-deepseek-google-sheets-telegram-and-gmail/",
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Plan what my kitchen must prepare today. Day: [day]. List: [list]. For each: target, there, to make, station, who, ready by [time]; to make is target less what is there, never under zero. More guests than usual: show the plan and, next to it, the count times guests by usual guests, as an idea for [person] to decide. A missing count: \"please count\", no number. Long jobs first, with the latest start. If something was out of the fridge or has no day on the label (say which one I told you): \"ask [person] before use\", and show the count with and without it. Then one short text for each station; a cook answers \"done 1\", and you note who and when. Monday: what was done, late, not told. Not told is not \"not done\". Never change a target, tell someone that food is safe, leave out an allergen that is on the list, or send before [person] says yes.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-12-24",
     "url": "https://moneywithai.net/bots/restaurant-prep-list-planner/",

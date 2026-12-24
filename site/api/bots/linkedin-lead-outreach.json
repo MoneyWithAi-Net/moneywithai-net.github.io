@@ -23,6 +23,12 @@
     "official_share_url": "https://x.ai/bot/DEMmOi7SiFhsFtIKuBKRD",
     "found_via": null,
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Help me answer the people who write under my LinkedIn post. The post offers [gift] to those who comment [word]. Comments: [comments]. Put each person once into Notion: name, link, what they wrote, where we stand. Write for each a short answer under the post that only says that a message with one question is coming, not when, and then that message: it asks for their mail and says what I will use it for: [use]. Answer a question about [my offer] only from here: [facts]. Leave people alone who are annoyed; tell me about them. Show me all of it, and send only what I say yes to, at most [limit]. If LinkedIn slows you down or warns, stop. Never write twice to somebody who did not answer, or sign them up for more.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-12-03",
     "url": "https://moneywithai.net/bots/linkedin-lead-outreach/",

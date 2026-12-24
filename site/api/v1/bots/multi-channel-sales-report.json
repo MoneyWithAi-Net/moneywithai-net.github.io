@@ -25,6 +25,12 @@
   "official_share_url": null,
   "found_via": "https://n8n.io/workflows/22591-build-monthly-multi-channel-sales-reports-from-shopify-etsy-amazon-and-woocommerce/",
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Make one sales report out of the files from my shops. Month: [month]. Files: [files]. Take only this month. The same order in two files counts once. A discount goes over the pieces of that order. Tables: by shop and by product: pieces, sales, less off, less paid back, what stays; both must have the same total, show it. Say which files and rows you did not use and why. A file you cannot read is \"not in the report\", so tell me the total is without it. Last month: [last month]; none means no growth figure. Fees I did not give are \"not in\". Then 3 plain sentences. Never guess what a column means: ask me once and note my answer. Never change a file, fill in an order, or call it profit.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-12-24",
   "url": "https://moneywithai.net/bots/multi-channel-sales-report/",

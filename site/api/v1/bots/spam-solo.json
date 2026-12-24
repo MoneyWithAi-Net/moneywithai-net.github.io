@@ -21,6 +21,12 @@
   "official_share_url": "https://x.ai/bot/KQf4Oh2_pqo-lIlJBAsWy",
   "found_via": "https://gbotranked.com/templates/native-spam-solo",
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "I just started a firm and get a lot of mail that looks official. Help me sort it. Firm: [firm and state]. Mails, texts and calls: [what came]. For each: real, junk, may be a scam, or cannot tell, with one line why. \"Real\" only if the official page says so; give me that page and let me type the address myself, not from the mail. If I must do something, say what and until when, only if an office says so. Never call the number in the message; look for the one on the official page. If I already paid or gave a code, tell me first to call my bank. For stop lists and complaints fill in the form and let me send it. Never answer, pay, delete or click for me, or give legal or money advice.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-12-11",
   "url": "https://moneywithai.net/bots/spam-solo/",

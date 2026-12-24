@@ -24,6 +24,12 @@
     "official_share_url": "https://x.ai/bot/9X3XAP55-_L_47wFmH-jf",
     "found_via": "https://x.ai/bot/9X3XAP55-_L_47wFmH-jf",
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Help me write to the people I met at [event]. My notes: [notes]. For each write a short message that sounds like me, with the one thing we talked about and one easy next step. Use only my notes; if you do not know what we said, ask me or leave a gap. Choose mail or X by what I have, and tell me who I cannot reach. Do not write \"great to talk\" if my notes show that we hardly did. Show me all of them, and send each one only after my yes to it. If someone has not answered [days] after the message went out, tell me and suggest one friendly line; after that leave them in peace. Never add people to a newsletter or name what others told me.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-12-09",
     "url": "https://moneywithai.net/bots/follow-up-bot/",

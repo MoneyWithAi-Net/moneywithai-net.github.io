@@ -22,6 +22,12 @@
     "official_share_url": "https://x.ai/bot/AMa1ig4YyoxfYtWFe7PLi",
     "found_via": "https://x.ai/bot/AMa1ig4YyoxfYtWFe7PLi",
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Lead one marketing project with my bots and show me how it stands. Project: [goal and day]. Bots: [who does what]. Break it into steps: who, what comes out, what must be ready before, until when. Say which step holds up the others. At each stop show me a picture of the real page or paper, not only words; without a picture it stands under \"not shown\", never under \"done\", also when the bot says finished. State now: [what you have heard]. Report in 6 lines: done, not shown, running, stuck, what I must decide, what could go wrong with the day. If the day cannot be kept, tell me early and give me 2 ways out. Nothing goes live and no money goes out before I say yes to just that. Never do the work of a bot yourself, or change the goal.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-12-03",
     "url": "https://moneywithai.net/bots/project-manager/",

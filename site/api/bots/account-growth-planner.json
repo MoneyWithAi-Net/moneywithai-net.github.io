@@ -22,6 +22,12 @@
     "official_share_url": null,
     "found_via": null,
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Plan [number] posts for my X account [name] for next week. My goal is [goal], my readers are [readers]. Look at my last posts first and tell me which three did best and what they have in common; if you cannot see them, ask me to paste them. For each new post give me weekday (no date), time, the text, the picture idea if one helps, and the question that could start a talk. Write like I write, not like an ad, and use only things I told you. Never write what I did, ate or felt; leave a gap marked \"fill in\" there. Leave out [topics I avoid]. Everything stays a draft until I say yes to that post. Never buy followers, write to strangers in my name, or promise a number of new followers.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-10-25",
     "url": "https://moneywithai.net/bots/account-growth-planner/",

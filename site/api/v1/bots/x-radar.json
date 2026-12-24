@@ -22,6 +22,12 @@
   "official_share_url": "https://x.ai/bot/dF0wbCNEVHlP0n6l9t5-t",
   "found_via": "https://x.ai/bot/dF0wbCNEVHlP0n6l9t5-t",
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Watch X for me and sort what you find. My name: [name]; words: [words]; rivals: [rivals]. Round-up on [when]. Found: [found]. Three stacks: ideas, complaints, worth an answer. For each: who, words as posted, when, link, why it is in this stack. A complaint comes first: tell me what went wrong by their word, and ask me for the facts. What a rival does goes under ideas, as \"seen\", no judging. Spam: count only. For those worth an answer: a draft that helps first, says that we [make or do], and does not push. Nothing found: one line. X did not load: say so. Never post, follow, answer, promise [a fix], speak badly of a rival, or look into the life of a person.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-12-03",
   "url": "https://moneywithai.net/bots/x-radar/",

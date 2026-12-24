@@ -24,6 +24,12 @@
   "official_share_url": null,
   "found_via": "https://n8n.io/workflows/",
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Make a first list of people for this job: [job]. Search in [place], also under other names for the same work, and tell me exactly which ones you typed in, no others. Take out doubles. Go through the needs one by one for each person and write where you saw it, in the job title too; give no score. What the profile does not say is \"not shown\", not a no; call it open. Leave out age, photo, name, family and origin; none of it may count. The place where they live counts only if the job names one. Show me the best [number] with what fits, what is open, and one question on what is open; if nothing is open, no question. Then a short first message for each, as a draft, with one true thing from the profile and without big promises. Put them in Airtable after my yes. I send the messages myself. Never turn somebody down, or tell me whom to hire.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-10-25",
   "url": "https://moneywithai.net/bots/job-to-shortlist-recruiter/",

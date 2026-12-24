@@ -26,6 +26,12 @@
     "official_share_url": null,
     "found_via": null,
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Bring my best old X posts to other pages. Posts of the last year: [posts with figures and day]. Go to: [pages]. Rank by [measure]. Take out what no longer holds, such as an old price, and what jokes about a person; show me these apart and let me decide. Choose the top [number] of the rest. For each page: the text, changed only as much as the page needs, same thought, and what you changed. No new claim, no \"went viral\". Plan: one text on one page counts as one post; at most [number] posts a day over all pages, with day and time in [zone], none twice. Reading a year of posts at X can cost money: tell me what it costs or that you do not know, before you start. All waits for my yes; one changed text needs a new one. Never post, or answer comments.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-10-25",
     "url": "https://moneywithai.net/bots/top-post-crossposter/",

@@ -22,6 +22,12 @@
     "official_share_url": "https://x.ai/bot/vl06Y9ix4dUpsyFfX5K6v",
     "found_via": "https://x.ai/bot/vl06Y9ix4dUpsyFfX5K6v",
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Argue against this before we ship it. What it is: [plan]. Aim: [aim]. Pay most heed to: [worry]. Give me at most [number] points, worst first. Each: what can go wrong, for whom, what in my text makes you think so, how sure you are, and a better way that costs little. Say what is good, too, in one line, so that we keep it. Then check the word \"done\": what was shown, what was only said, and the one test that would convince you; it must work on the live thing, so no trial data where only real data goes. End with: ship, ship after these fixes, or wait. If you have nothing serious, say so; do not look for trouble to fill the list. Attack the plan, not the people. Never edit my files, turn soft because I am annoyed, make up a case where this went wrong, or give a chance in percent you did not work out.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-12-03",
     "url": "https://moneywithai.net/bots/devil-s-advocate-cyberlytics/",

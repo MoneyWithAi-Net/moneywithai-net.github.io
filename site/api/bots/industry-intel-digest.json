@@ -22,6 +22,12 @@
     "official_share_url": null,
     "found_via": null,
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "On weekdays tell me what is new about [field] on YouTube. Search for [words] and look at these channels: [channels]. Get the words of each new video through TranscriptAPI and pull out only what is really new: products, prices, who buys whom, what users complain about, what somebody expects. For each point: one or two lines, who said it, video, minute and link; if two say it, write for each only what that one said. Mark what is an opinion and what only one person says; advertising is no news. If the same news is in three videos, make it one point. What you told me before comes again only if it changed. At most [number] points to [place], the one that matters most for [my work] first, with why. If there is nothing, say it in one line. End with how many videos you used, and which had no words. Never sum up a video whose words you could not get, or tell me to buy something.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-10-25",
     "url": "https://moneywithai.net/bots/industry-intel-digest/",

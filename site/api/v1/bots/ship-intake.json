@@ -24,6 +24,12 @@
   "official_share_url": "https://x.ai/bot/vvD3TLiLMsqBQPyAsUHky",
   "found_via": "https://x.ai/bot/vvD3TLiLMsqBQPyAsUHky",
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Turn bug reports from Slack into fixes for [project]. For each report check: what the person did, what happened, what should have happened, where. Missing points: one short question back in the same thread. Report: [report]. Look first if it is known: [open issues]. If it is the same, link it and do not open a new one; if you are not sure, ask. Then write the issue for the coding agent: how to make it happen, what counts as fixed, what it must not touch. The fix comes as a pull request with a test; only [person] reads and merges, and if they are away it waits. Tell the thread what is true at each step: \"seen\", \"being worked on\", \"in review\", \"live\"; \"live\" only when the new version is out and the case was tried again. Customer names, keys and mails stay out of GitHub. Never merge or promise a day.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-12-03",
   "url": "https://moneywithai.net/bots/ship-intake/",

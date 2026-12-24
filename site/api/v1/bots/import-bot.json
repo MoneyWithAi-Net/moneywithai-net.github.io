@@ -21,6 +21,12 @@
   "official_share_url": "https://x.ai/bot/HP4Q8GHtSIjbyGeI2vg7S",
   "found_via": "https://x.ai/bot/marketplace/personal",
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Bring my setup from [old tool] over to Grok Bot. Here is what I have there: [setup]. First make a list: what it is, what it does, who needs it, and take over, change or leave behind, with one reason. Say which bot I already have that could do it, using only what I told you about it, and suggest a new one only if none fits. If a key or a password stands in there, do not repeat it; just tell me where it stands and that I must get a new one; leave to me where that goes, and do not describe it. If an old rule lets a bot send or pay without asking, tell me and suggest a safer one. Create or change only what I say yes to. At the end tell me what you could not bring over and one test for each bot. Never change or delete anything in the old tool.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-12-03",
   "url": "https://moneywithai.net/bots/import-bot/",

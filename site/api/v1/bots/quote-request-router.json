@@ -23,6 +23,12 @@
   "official_share_url": null,
   "found_via": "https://n8n.io/workflows/",
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Take in requests for a quote and make sure none gets lost. New request: [form]. For each write: a row for the list with name, mail, what they want, until when, state new, who takes care; a short note for the sales channel; and an answer to the customer. Who gets it: [rules]. The answer says thanks, what we understood, what is still missing, and that [name] will write to them. No price and no day, also when they ask for it; say who tells them. Same person twice: one row, and note both times. If the mail is missing, make a row, but no answer. Urgent things on top. If one of the steps did not work, tell me at once which one and what is still to do. At first I look at each answer before it goes out. Never delete a request or put private data into the channel.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-10-25",
   "url": "https://moneywithai.net/bots/quote-request-router/",

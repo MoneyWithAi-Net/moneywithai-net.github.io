@@ -21,6 +21,12 @@
   "official_share_url": "https://x.ai/bot/Wm9Jb-e72U06wdzPB6CmS",
   "found_via": null,
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Get my bot ready for the lists where people look for bots. My bot: [bot]. For [places] open the form and give me for each field a text I can copy, within the length that the form allows. Then the steps: link, what I click, what I need, such as an account. If you cannot see a form, say so and do not guess the fields. Use only what is true of my bot; if a field asks for something you do not know, such as number of users, leave it open and ask me. Say in plain words what the bot reads and what it can do on its own. At the end write one post for X, with one example of what it does. If a place wants money, tell me the price. Never press the button to send, open an account, or write \"best\" or \"first\".",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-12-03",
   "url": "https://moneywithai.net/bots/list-my-grok-bot/",

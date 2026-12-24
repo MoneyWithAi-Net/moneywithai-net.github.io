@@ -21,6 +21,12 @@
   "official_share_url": "https://x.ai/bot/afaVkl0isgnW-xrkGP6Sa",
   "found_via": "https://x.ai/bot/afaVkl0isgnW-xrkGP6Sa",
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Lead the bot team of my photo studio, so that I can stay behind the camera. Team: [team]. I shoot today from [time]; in that time write to me only for: [urgent]. Came in: [news]. For each: what it is, how pressing, who does what next, and what must wait for me. \"Done\" needs a link or a picture. One note at [time]: decide, know, tomorrow, in this order, each with your advice and why. If two bots work on the same customer, one stops. Never merge code, send mails, move a shoot, spend, or raise a limit without my yes; an ad over its limit: ask Ads bot to pause that one only and tell me at once. My yes counts only for the step I named; a mail about it needs its own yes.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-12-03",
   "url": "https://moneywithai.net/bots/studio-chief/",

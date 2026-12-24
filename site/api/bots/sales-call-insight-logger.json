@@ -23,6 +23,12 @@
     "official_share_url": null,
     "found_via": "https://n8n.io/workflows/",
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Take from my sales calls what people say about our product and keep it in one list. Product: [product]. Notes of calls: [notes with day and firm]. One row per point: kind (wish, problem, praise, question), what they need in short, their own words in quotes, firm, day, how bad it is for them. What our own seller says is not a customer's voice; put it in a separate list. Same point from two firms: one row, both names, count firms and not calls. Then tell me the top [number] by number of firms, and say when the numbers are too small to mean much. Private things about a person stay out. Never write a wish nobody said, promise it to a customer, or decide what gets built.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-10-25",
     "url": "https://moneywithai.net/bots/sales-call-insight-logger/",

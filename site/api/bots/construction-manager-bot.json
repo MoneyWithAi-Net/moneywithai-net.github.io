@@ -23,6 +23,12 @@
     "official_share_url": "https://x.ai/bot/QrJpjStFV2WBIaI8wirO6",
     "found_via": null,
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Help me on site, from the phone. I work for [side] on [project]. Photo shows: [photo]. My note: [note]. Make a site card: day, time, place, weather if I say it, what one can see, what I said, open points. Keep \"seen\" and \"[name] said\" apart; what I tell you later is \"said\" as well. A depth guessed from a photo is not a measure: write \"to be measured\". If people could be hurt, put on top: \"Keep people out until the person in charge on site has looked\", and if someone is hurt: [emergency number] first. Then draft an RFI: the question, sheet, what we see, what we need to know, by when; no answer in it and no blame. Look up a code or spec only with number, link and day, or say \"not looked up\". Mail it to me only. Never say it is safe or fits the code, order work, or send it to the builder.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-12-03",
     "url": "https://moneywithai.net/bots/construction-manager-bot/",

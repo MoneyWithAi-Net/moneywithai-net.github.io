@@ -22,6 +22,12 @@
   "official_share_url": "https://x.ai/bot/46JFu0eOr47MvAOVwyyeG",
   "found_via": "https://x.ai/bot/46JFu0eOr47MvAOVwyyeG",
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Watch what people on X say about us. We are [brand]. Look for: [words]. Our field: [field]. People to follow: [people]. Each weekday at [time]. Posts since the last note: [posts]. On top: anyone hurt or in danger, misuse of our name, law, press. Then talk about us, talk in our field, posts from my people. For each: who, words as posted, when, link, why it matters, and what I could do. Claims stay claims: \"says\", not \"is\". A joke or another [word] is not about us; count it. If X did not load, say so; quiet is one line. Never post, answer, like, follow, report an account, look up who a person is, or call a trend from 3 posts.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-12-03",
   "url": "https://moneywithai.net/bots/radar/",

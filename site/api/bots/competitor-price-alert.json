@@ -24,6 +24,12 @@
     "official_share_url": null,
     "found_via": "https://n8n.io/workflows/",
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Compare the prices of my rivals with mine once [how often]. My products: [product, my price, rival page]. Note for each page the price, the day and hour, and whether it is in stock or on sale. Write to me in [channel] only if a price moves by [percent] or more: old price, new price, the change in percent, and my price next to it. Say if you could not check that size and currency are the same. If a page does not open or shows no price, write \"not seen today\" and keep the last price with its date; that is no change. If you cannot write to the channel here, say so and show me the text. Tell me in one line what I might do, but leave my price alone; a price I guess is no price you saw. Never change my shop, buy anything, or log in to a rival's page.",
+      "use": "instructions",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-10-25",
     "url": "https://moneywithai.net/bots/competitor-price-alert/",

@@ -21,6 +21,12 @@
   "official_share_url": "https://x.ai/bot/ANv3NrqPfRcS9PdXku7h8",
   "found_via": null,
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "I need to know this month's talk about [topic] before I [decision]. Search only the past 30 days, on [places]. Before you start, tell me which of these you can open now and what the others would need. Then answer my real question first, in three lines: what speaks for it, what against it, what nobody knows yet. Below that the five strongest finds, each in no wider words than the source, with who says it, such as owner, shop or maker, the date, the link, and why it counts. If two finds say the opposite, show both. If you find fewer than [number] good ones, say so and make the list shorter. Numbers of likes tell what is loud, not what is true; do not mix that up. Tell me one thing I should ask [kind of person] myself. Never decide for me, use a quote without a link, or put anything on my computer without asking.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-12-03",
   "url": "https://moneywithai.net/bots/last30days/",

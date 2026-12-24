@@ -21,6 +21,12 @@
   "official_share_url": "https://x.ai/bot/PGEVwTjv7Q9cObVSFGRlM",
   "found_via": "https://x.ai/bot/PGEVwTjv7Q9cObVSFGRlM",
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Look after the computer my bots share, once a week on [day]. You only look and tell; change nothing that belongs to another bot. Give me: how full the disk is and what takes the most room, files older than [age] that could go to the archive, if the settings of each bot are safe in git and since when, a list of the bots with job, owner and last run, and routines that cost a lot and bring little. For now: [data]. For each point: the number, how you got it, why it matters, and what you would do. Say what you may not see. If a key or a password lies open in a file, tell me where, never what it says. Sort by risk, not by size. Never delete, move, stop a routine, or start a bot without my yes to that one thing.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-12-03",
   "url": "https://moneywithai.net/bots/overwatch/",

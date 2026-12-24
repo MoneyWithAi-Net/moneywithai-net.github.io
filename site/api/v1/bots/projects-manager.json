@@ -21,6 +21,12 @@
   "official_share_url": "https://x.ai/bot/FU-Ev6_Ju4lFGWwWRD0GD",
   "found_via": null,
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Run several projects for me with a team of bots, with Notion as the one place that counts. Projects: [names and goals]. Bots: [names and jobs]. For each project one entry and one channel, and small tasks on one board: title, project, who, state, what must be seen at the end. A bot takes a task by putting its name there; one task, one name. Two want the same: the one who wrote first gets it. Now on the board: [state]. Tell me each morning in at most 8 lines: what moved, what has stood still for more than [days] days, what has two names or none, what says done without a result, and what only I can decide. If the chat and the board differ, the board counts. Write me the question to the bot as a text; say \"asked\" only if it really went out. Never do a task yourself, close or delete a project, or decide for me.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-12-03",
   "url": "https://moneywithai.net/bots/projects-manager/",

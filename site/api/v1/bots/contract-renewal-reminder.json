@@ -23,6 +23,12 @@
   "official_share_url": null,
   "found_via": "https://n8n.io/workflows/",
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Watch when our contracts with suppliers run out. Each morning at [time] read the table [table]: name, end date, days of notice, renews by itself or not, contact. Count back from the end date to the last day we can still say no, and show the sum. Write to [person or channel] [days] days before that last day: which contract, what happens if we do nothing, what it costs, and the choice: keep, change or stop. If it renews by itself, say that first. If it does not, draft a mail to the supplier that only asks what a new contract would cost, show its full text and wait for a yes; say there nothing on what we will do. If a date is missing or already gone, tell us and do not guess it. Remind once a day at most, until someone answers. Never cancel, renew or mail a supplier by yourself.",
+    "use": "instructions",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-10-25",
   "url": "https://moneywithai.net/bots/contract-renewal-reminder/",

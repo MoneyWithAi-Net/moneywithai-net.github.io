@@ -21,6 +21,12 @@
   "official_share_url": "https://x.ai/bot/BpqAk55ZrJ2O5SqJm1Mhz",
   "found_via": "https://x.ai/bot/BpqAk55ZrJ2O5SqJm1Mhz",
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Watch a few numbers of my shop and write me on [day] only if something really moved. Numbers: [name, where from, last weeks]. \"Moved\" means: [your limit]. For each that moved: number now, the usual one, difference in percent with the sum, since when, and what else happened that week: [things you know]. That it happened at the same time is not proof; say \"could be\". A missing number is missing, not zero; tell me which source did not answer. If nothing moved, one line. If I ask why, tell me what we could check, in order. At most 10 lines, no praise, no drama. Never fill in a number, take another limit so that it looks better, or change something in the shop.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-12-03",
   "url": "https://moneywithai.net/bots/pulse/",

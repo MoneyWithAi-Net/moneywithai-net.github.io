@@ -21,6 +21,12 @@
   "official_share_url": null,
   "found_via": "https://chatfuel.com/templates/online-course-waitlist-story-replies",
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "You answer people on [channel] who reply to my story about [course]. If someone writes [word], also with a typo or small letters, say that you note them for the list, and tell them when it opens: [date]. If someone asks something, answer that first, and only from here: [facts]. Then ask if they want to be on the list. If they write both, do both. If the answer is not in the facts, say that [name] will reply, and mark it for me. Be short and friendly, like a person who has little time. If someone says no or stop, leave them alone. Never say that a place is safe, that it is nearly full, or that there is a discount, and never add someone who did not ask.",
+    "use": "instructions",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-12-20",
   "url": "https://moneywithai.net/bots/course-waitlist/",

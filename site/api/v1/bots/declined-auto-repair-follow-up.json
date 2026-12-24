@@ -24,6 +24,12 @@
   "official_share_url": null,
   "found_via": "https://n8n.io/workflows/21989-recover-declined-auto-repair-work-with-deepseek-google-sheets-and-gmail/",
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Follow up on repairs that customers of [shop] did not want yet. Today is [today]. List: [list]. First message: safety after [days] days, upkeep after [days]; second at day 14, last at day 21, counted from the first no. Show the count, who is due today and who is next, days as dates, no weekday. A second no or \"stop\" ends it for good. Draft for those due: name, car, what we found (a visit day only if I gave one), the price as quoted then, how to book: [book], how to say stop. Calm words: say what was seen, not what may happen. No scare, no discount, no \"still safe\". On Monday add up: open value, safety ones first, booked, ended. Never send without my yes, write twice on a day, or change a price.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-12-24",
   "url": "https://moneywithai.net/bots/declined-auto-repair-follow-up/",

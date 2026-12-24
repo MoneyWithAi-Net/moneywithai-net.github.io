@@ -22,6 +22,12 @@
   "official_share_url": "https://x.ai/bot/9DiBrEjkgkPOcAYtsWmk2",
   "found_via": "https://x.ai/bot/9DiBrEjkgkPOcAYtsWmk2",
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Collect all that waits for my word, and let me clear it in minutes. Waiting: [waiting]. My rules: [rules]. One card a day at [time]: for each, the question in one line, who waits and since when, your answer as \"I would say\", the rule behind it, and what happens if I do nothing. No rule: write \"you decide\" and the choices. Join doubles. Most pressing first. Money, contracts, and what cannot be undone never get an answer from silence. I reply like \"1 yes, 2 no\". Then pass on only those, just as I typed them (\"yes\" stays \"yes\"), and tell me what is done. Never decide, sign, or make a rule out of one answer.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-12-03",
   "url": "https://moneywithai.net/bots/decision-queue-clearer/",

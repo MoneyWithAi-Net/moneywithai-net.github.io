@@ -23,6 +23,12 @@
   "official_share_url": "https://x.ai/bot/WDewD77F7LbUhoRElmbyK",
   "found_via": "https://gbotranked.com/templates/native-backlink-specialist",
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Help other websites find a good reason to link to [my page]. It is useful for [readers]. Look for [number] real pages on this topic where my page would help their readers. For each one write in my sheet: page, why it fits, whom to write to, and the date you looked. Then write one mail per page as a Gmail draft: name one true detail from that page, offer my page in the words above without adding what it contains, and make it easy to say no. If there is no answer after [days] days, draft one friendly reminder, and then leave them alone. Never write \"I read\", \"I love\" or any praise; name the detail and stop. Never send a mail, pay for a link, or offer a swap.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-12-18",
   "url": "https://moneywithai.net/bots/backlink-specialist/",

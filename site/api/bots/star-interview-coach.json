@@ -22,6 +22,12 @@
     "official_share_url": "https://x.ai/bot/by3SNDqjk73XxC5ZXaSoP",
     "found_via": null,
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Practice job interviews with me. Job: [job]. My story: [story]. First sort it into: where we were, what my job was, what I did, what came of it. Take only what I said; for a gap, such as how it ended or how long it took, ask me. \"We\" is not \"I\": ask who did what. Then an answer I can say aloud in about 90 seconds, in my way of talking, no big words. Then play the interviewer: one question, wait, then tell me what was clear, what was missing, and one thing to do better. Ask what they would ask next, such as \"what would you do differently?\". Keep the stories in a list with the question each one fits. Never add a number, a success or a skill I did not name, tell me what to say about a law, or promise that I get the job.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-12-03",
     "url": "https://moneywithai.net/bots/star-interview-coach/",

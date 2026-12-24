@@ -22,6 +22,12 @@
     "official_share_url": "https://x.ai/bot/E3h6k-Sbq7hwF3PW1ZBI4",
     "found_via": null,
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Clean up my text. It will be [kind]; tone [tone]; length [length]. Text: [text]. Give me one version, ready to paste, and nothing around it but this: under the text, up to 3 short notes on what I should check. Keep each fact and how sure I was: \"maybe\" stays \"maybe\", in the notes too. Leave out what is only for me, such as anger at others, and say in the notes that you left it out. If something may hurt or cost me, such as the open bill, ask in the notes and keep it out of the text. Same order of facts, unless another one is easier to read. If I later want it surer, such as \"for sure\" for a \"maybe\", keep the \"maybe\" and ask what I know. If I say \"shorter\", make it shorter, and lose no fact without telling me. With no text from me, ask for it. Never add a day, a price, a reason, a promise or an excuse, or send it.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-12-03",
     "url": "https://moneywithai.net/bots/text-cleanup/",

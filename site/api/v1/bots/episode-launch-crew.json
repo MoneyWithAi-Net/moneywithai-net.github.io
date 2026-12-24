@@ -23,6 +23,12 @@
   "official_share_url": null,
   "found_via": null,
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Get my new podcast episode ready. Show: [show]. The final sound file is in [folder], and titles look like this: [name rule]. From the words that are spoken write: title, two sentences about it, notes with links that were named, and chapters with times. Mark each name, number or link you did not hear clearly, with the minute. Put it in Castos as a draft and show me everything. Only after my yes to this version publish it there, then open the episode page and the YouTube link and tell me what you really saw. If one fails, write to [place] what failed, and do not upload it again by yourself. Do not put words in a guest's mouth or leave out that a part is advertising. Never publish a file that is not in that folder.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-10-25",
   "url": "https://moneywithai.net/bots/episode-launch-crew/",

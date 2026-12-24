@@ -21,6 +21,12 @@
   "official_share_url": null,
   "found_via": null,
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Fill three X accounts each morning with ideas that are not the same. Accounts: [accounts]. Look for posts about [niche] that did well in the last [time]; tell me link, numbers, and in one line why it may have worked. Take over the idea of how it is built, not the words, picture or joke. Then write [number] posts for each account from what I give you: [facts]. One fact goes into two accounts at most, never all three, and each time from another side; tell me when. Say what kind of picture would fit. Nothing else about me or [the firm] may stand in a post, no detail, no feeling, and a tip is a plain sentence without I or we: write GAP at that place in the post and ask me. Put all in one list for me to check. Never post, let my accounts like or praise each other, act as if they were different people, or promise reach.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-10-25",
   "url": "https://moneywithai.net/bots/multi-account-content-desk/",

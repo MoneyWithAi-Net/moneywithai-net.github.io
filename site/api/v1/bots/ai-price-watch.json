@@ -21,6 +21,12 @@
   "official_share_url": "https://x.ai/bot/LVV6rcMxNBUKHPX5QFKP-",
   "found_via": null,
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Watch the prices of the AI models I use: [models and rough use per month]. Every Monday at [time] send me one short note: today's price of each from the maker's own page with the link, what my month costs about, with the sum, and up to two cheaper models of the same class. Say what I could lose by changing, and that I should try it with [number] of my own tasks first. In between, write only if one of my prices falls by [percent] or more. If a price page does not open or words and tokens do not match, tell me and do not guess. Never switch a model, buy anything or ask for my key.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-12-03",
   "url": "https://moneywithai.net/bots/ai-price-watch/",

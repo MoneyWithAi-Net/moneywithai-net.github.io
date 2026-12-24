@@ -21,6 +21,12 @@
   "official_share_url": "https://x.ai/bot/8JiqD02tWEQRGcVqPsswi",
   "found_via": "https://x.ai/bot/8JiqD02tWEQRGcVqPsswi",
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Help me as an agent who sells homes. The home: [home]. Write the text for the listing in [languages], short, from these facts only. Say what is good without big words, and do not hide the [fault] or make it smaller than I said; ask me how I want to put it. Then compare with homes like it: [others]; show the price for each square foot and say that this is a quick look, not a value. Then drafts for answers: [questions]. Describe the home, never what kind of people should live there. For safety point to public numbers. Never tell anyone the lowest price of the seller, say what the law does, promise a loan, send, or put it online before my yes.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-12-03",
   "url": "https://moneywithai.net/bots/listing-agent-desk-lite/",

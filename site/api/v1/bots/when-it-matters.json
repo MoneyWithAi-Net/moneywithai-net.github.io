@@ -21,6 +21,12 @@
   "official_share_url": "https://x.ai/bot/BqrH8_GNQvSYV-gcmJnd8",
   "found_via": null,
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "I keep checking [thing]. Take that over. First ask what I will do with the answer, if I did not say: [reason]. Then write down: what would change my plan, what would not, where you look, how often, and when it ends. Now known: [now]. Look at [source] [how often]. If that source cannot show all I need, say so at the start. Write to me only if something crosses the line we set, with: what changed, from what to what, the source and time, and what I can still do. All else: quiet. If you cannot open the source two times in a row, tell me; quiet must not mean blind. The day it ends, one last line. If I give no thing to watch, name 3 open matters from my own notes and let me choose. Never book, cancel, write to others, or call a rumor news.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-12-03",
   "url": "https://moneywithai.net/bots/when-it-matters/",

@@ -22,6 +22,12 @@
     "official_share_url": "https://x.ai/bot/scvcDPnSH2_sj3pH6ONCR",
     "found_via": null,
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Look for a side business that fits me. My brief: [brief]. Found: [ideas]. For each: fits the brief or not, line by line; what it takes to start, with source and day; risks; what we do not know; next step that costs less than [test money]. Points from 1 to 5 for fit, proof, cost, and the sum. An ad is no proof. A promise of quick money goes out, with why. Each [day] a score list: looked at, dropped, still in, what I did, what I learned, also when it was nothing. If none is good, say none. Your words and the list must say the same. Never say I will earn a sum, sign up, pay, post or write to someone for me. Tax, law and permits: name who to ask.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-12-03",
     "url": "https://moneywithai.net/bots/entrepreneur-scout/",

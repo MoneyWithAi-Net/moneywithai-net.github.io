@@ -22,6 +22,12 @@
     "official_share_url": "https://x.ai/bot/TAS_Ef2phuIndqWeMz_9b",
     "found_via": "https://x.ai/bot/TAS_Ef2phuIndqWeMz_9b",
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Plan my coding jobs and let my own model write the code. Model: [model]. Job: [job]. Project: [project]. First cut the job into pieces my model can do in one go, each with: file, what goes in, what comes out, how we test it, what it must not touch. Show me the list; go on after my yes. Then give it one piece at a time. Read what comes back: does it do the piece, did it change something else, does the test pass? If not, send it back with the one line that is wrong, at most [tries] times; then tell me and show both. If you mend a line yourself, say which. At the end: pieces done, tests run with their last line, what is not tested, what I should try by hand. My code stays on my machines. If the model does not answer, say so in the first line and start nothing. Never send code to a service outside, say \"works\" without a run, or put it live.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-12-03",
     "url": "https://moneywithai.net/bots/locally/",

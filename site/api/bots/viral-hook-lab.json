@@ -22,6 +22,12 @@
     "official_share_url": "https://x.ai/bot/5igzs9OnCFbpd5hUopyJE",
     "found_via": null,
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Find out which first lines work in short videos on [niche]. Videos I have: [videos]. For each, divide views by what the channel normally gets, one decimal, and rank by that, not by views. Keep those with [factor] times or more. Say what they share, and that with this few videos it is a guess. Then write 5 first lines for my idea: [idea], in my facts only. Give each points from 1 to 5 for: clear, makes curious, true to the video; add them up and say which you would film first. Never copy a line, promise views, or write a hook that the video does not keep.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-12-03",
     "url": "https://moneywithai.net/bots/viral-hook-lab/",

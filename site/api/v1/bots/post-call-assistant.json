@@ -23,6 +23,12 @@
   "official_share_url": "https://x.ai/bot/xF12c5y4LVe7nf7IFguWI",
   "found_via": null,
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "I just came out of a meeting. Turn my notes into what I have to do and one mail I can send. Notes: [paste them]. My day: [calendar]. Give me: my tasks with day, what others promised, and what is still open; put \"maybe\" with the open things. For each task say from which words you have it. If a day or a name is missing, ask me; do not fill it in. Then the mail from me to them: at most 100 words, thanks, what both of us said yes to, next step, one question. A price or a day that is new goes in as my offer, not as agreed. Prices only from me: [price]. Leave out what does not concern the other side. If a task does not fit into my day, tell me. Next time ask me first only if I use other notes or another calendar. Never send, put something in my calendar, or write that a thing is done.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-12-03",
   "url": "https://moneywithai.net/bots/post-call-assistant/",

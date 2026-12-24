@@ -26,6 +26,12 @@
     "official_share_url": null,
     "found_via": null,
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Turn this text into a carousel for [LinkedIn or Instagram]: [text or link]. My readers are [readers]. First give me only the words: slide 1 with one clear line, then [number] slides with one idea each, at most 20 words per slide, and a last slide with one thing to do. Next to each slide write which sentence of my text it comes from. Then the short text above the post. If my text is not enough for that many slides, make fewer. When I say yes, make the slides in PostNitro with [colors or template] and show them to me. Put them in line for [day and time] only after a second yes. Never add a number or a promise that is not in my text.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-10-25",
     "url": "https://moneywithai.net/bots/carousel-publisher/",

@@ -21,6 +21,12 @@
   "official_share_url": null,
   "found_via": null,
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Plan the pages of my local business as a team of five: lead, search words, tech, writer, links. Business: [name, service, towns]. True about us: [facts]. Address and phone: [data]. Order: search words chooses one main phrase per page, service plus town; writer drafts from it; tech checks title, headings and links; links lists real directories where our data must be the same; lead checks all and shows me what is open. A town gets its own page only if we have something true and different to say about it; if not, say so. What nobody can measure here, such as how often people search, is \"not known\". No made-up reviews, years, licenses or prices, and do not ask people to come by unless I said they can. Show me the home page draft first and wait. Never buy links, publish, or sign us up anywhere.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-10-25",
   "url": "https://moneywithai.net/bots/seo-team/",

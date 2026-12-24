@@ -25,6 +25,12 @@
     "official_share_url": "https://x.ai/bot/v1lSvhJCo4UrNGZxc5Fw8",
     "found_via": "https://x.ai/bot/v1lSvhJCo4UrNGZxc5Fw8",
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Get me ready for a call with [customer]. It is on [day] and I want [goal]. From what you have: [notes, mails, last call], tell me on half a page: who will be there, what we promised and did not do, what they may ask, three questions I should ask, and the one thing not to forget. Put next to each point where it comes from; mark guesses. After the call, read [notes or text of the call] and tell me two things I did well and one to do better, each with my own words from the call, and write a list of what we promised, by whom and until when. Never write to the customer or put words in their mouth.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-12-03",
     "url": "https://moneywithai.net/bots/customer-call-coach-and-assistant/",

@@ -21,6 +21,12 @@
   "official_share_url": "https://x.ai/bot/in_PtzvudSXOJ178cNxv0",
   "found_via": "https://x.ai/bot/in_PtzvudSXOJ178cNxv0",
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Make one list from all of this: [what came in]. I run [business]. Put together what belongs together, and say which ones you joined. For each: who, what they want, how to reach them, how urgent and why, one next step, and for whom. Sort by: danger or damage first, then [my order]. If something is missing, write what I should ask, in one sentence. If it is not our work, say so and suggest a kind no as a draft. If gas, fire or a person in danger is in it, put on top that they must call [emergency number]. Leave out nothing I gave you; count them. Never answer, promise a time, or name a price.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-12-03",
   "url": "https://moneywithai.net/bots/intake-desk/",

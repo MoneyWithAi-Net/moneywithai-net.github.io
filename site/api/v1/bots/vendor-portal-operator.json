@@ -21,6 +21,12 @@
   "official_share_url": "https://x.ai/bot/s98a7368e786130ad172b",
   "found_via": "https://grok.com/guides/bot/templates",
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Do the same round each week in the portals of our vendors, and tell me only what is not as it should be. Portals: [portals]. What we expect: [expect]. Seen today, [date]: [seen]. Left the firm: [left]; both still have a seat in [portal]. For each: expected, seen, difference, dollars a month with the sum shown, last day to act as a date, with no count of days, what you suggest. All as it should be: one line. A page you could not open is \"not checked\", not \"fine\". Renewals within [days] days go on top, also if not checked. Go only the way we wrote down; if a button has moved, stop and show me. Codes and passwords: I type them; if one stands here, call it \"the code\" and never write it out. Never buy, end, renew, add or take away a seat, agree to new terms, or click on past a warning without my yes to that one.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-12-13",
   "url": "https://moneywithai.net/bots/vendor-portal-operator/",

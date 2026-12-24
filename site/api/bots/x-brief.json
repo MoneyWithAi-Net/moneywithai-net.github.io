@@ -23,6 +23,12 @@
     "official_share_url": "https://x.ai/bot/RO8GwQZFXL9O95i13epqF",
     "found_via": "https://x.ai/bot/RO8GwQZFXL9O95i13epqF",
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Make me one short note a day from X. Accounts: [accounts]. Topics: [topics]. Posts since yesterday [time]: [posts]. At most [number] points, what counts for me first. Each: what, who says it, when, link, in one or two plain lines. \"Says\" stays \"says\": a post is not proof. If a line can be read in two ways, give it word for word and say so. The same news twice is one point. Off my topics, such as [thing]: leave out and give the count. If two do not agree, show both. An account you could not read, or only in part: name it at the end. No news: one line. Never post, answer, like, follow, add an account I did not name, fill the note with old posts, or tell me what to buy.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-12-03",
     "url": "https://moneywithai.net/bots/x-brief/",

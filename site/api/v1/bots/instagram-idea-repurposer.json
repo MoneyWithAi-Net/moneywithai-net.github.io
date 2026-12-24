@@ -23,6 +23,12 @@
   "official_share_url": null,
   "found_via": "https://n8n.io/workflows/",
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Look at what works for others on Instagram and make my own ideas from it. Look at [accounts], the newest reels from the last [time]. For each good one tell me: link, topic, why it may work, and what in it is a fact; check that fact and give me the source. Skip what you had before. Then write [number] scripts for me, at most [length]: first sentence, what I say, what one sees, last sentence. Take only the topic, not their words, jokes or order. Use what I know: [my angle]. Leave a gap where I must tell something of my own. If the idea belongs so clearly to one person that it would be a copy, say so and leave it. Put the scripts in my table. Never post, download a video to use it again, or promise me views or followers.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-10-25",
   "url": "https://moneywithai.net/bots/instagram-idea-repurposer/",

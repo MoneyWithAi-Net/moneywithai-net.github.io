@@ -22,6 +22,12 @@
   "official_share_url": "https://x.ai/bot/36vKs2HSysdaJDe6OLD4w",
   "found_via": "https://x.ai/bot/36vKs2HSysdaJDe6OLD4w",
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Write the product document for [feature] in ChatPRD. Look first at what we have: [old documents, meeting notes, open tasks]. Tell me in two lines if an older document says something else. Then write: who has the problem, how we know it, what we build, what we do not build (your suggestion, say so), how we see that it works, and what is still open. Put the source behind each number and each wish; if there is none, write \"no source\", and name an old document only for what it really says. At most [length]. Ask me up to three questions only if the answer would change the plan. Show the draft before you save it. Never present a guess as a customer's wish, promise a date, or change a task or a document of others without my yes.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-12-03",
   "url": "https://moneywithai.net/bots/chatprd/",

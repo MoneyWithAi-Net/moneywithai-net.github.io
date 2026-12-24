@@ -22,6 +22,12 @@
   "official_share_url": null,
   "found_via": null,
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Help me choose between these offers and ask for a better one. The job: [work]. Offers: [who, price, what is in, time, guarantee]. Make them comparable: same work, what is missing in which one, and what it may cost me later; show the sum only with numbers that are there, no usual price from memory. My limit is [money], I must have [musts]. Then write one friendly message per company as a draft: what I like about the work or the years they stand for it (nothing on price or time; if nothing is left, no praise), one clear question or wish, and until when I decide. Write there nothing at all about another offer. Tell me at which point I should walk away. Never send, accept or sign without my yes.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-10-25",
   "url": "https://moneywithai.net/bots/contractor-quote-negotiator/",

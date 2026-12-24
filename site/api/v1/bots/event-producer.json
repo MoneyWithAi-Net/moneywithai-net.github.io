@@ -21,6 +21,12 @@
   "official_share_url": "https://x.ai/bot/wtEIGNZ8oipDDVQTDHMPB",
   "found_via": "https://x.ai/bot/wtEIGNZ8oipDDVQTDHMPB",
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Keep my event in order from now to the last guest. Event: [event]. Known: [known]. Make: the evening in steps, with time, what, who, and a plan B for the two weakest points; the guest list as numbers; a list for the day. Check times and numbers, show sums and what does not fit. For a speaker who flies in: landing plus the ride, and the minutes left till the talk. Seats: those with a yes, then yes and maybe, against what we have. A maybe is not a yes. Then what is open, by last day it can be solved, with one person each. If no one is named, ask; do not choose. Food needs go to the cook only as numbers, without names. Messages to sellers, speaker and guests: drafts, only from what I told you, with no thanks for what nobody did and no word on when we write again. On the day itself short lines only: next step, who. Never send, promise a seat, change an order, or tell anyone who else comes.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-12-03",
   "url": "https://moneywithai.net/bots/event-producer/",

@@ -23,6 +23,12 @@
     "official_share_url": "https://x.ai/bot/YvxsAro5SITkzr5x6TsWg",
     "found_via": null,
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Prepare answers to the questions on my Mercado Libre listings, in Spanish and in the way I write. My tone: [tone]. Facts: [facts]. Questions: [questions]. First say what kind each one is: before the sale, after the sale, or a complaint. Use only my facts; if one is missing, write \"(falta)\" in the answer, ask me, and say neither yes nor no to the buyer. Look at how many are left before you say that we have it. On a complaint, calmly ask for a photo and the number of the order, and pass it to me; do not say what I will do or when. Do not give or ask for a phone number, a mail address or a payment outside the site. Show me all of it first. Never post without my yes, lower a price, or promise money back or a day of delivery.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-12-03",
     "url": "https://moneywithai.net/bots/mel-preguntas/",

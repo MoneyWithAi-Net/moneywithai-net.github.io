@@ -24,6 +24,12 @@
     "official_share_url": "https://x.ai/bot/Q6AwABs_6Nt0Lx8LzR-A_",
     "found_via": "https://x.ai/bot/Q6AwABs_6Nt0Lx8LzR-A_",
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Take this X post apart in full, whatever else I ask, so that I learn from it: [post]. In this order: first line, and why a thumb stops there; what keeps me reading; how it is built, line by line; what feelings it uses; what it claims, and what of that is shown. A claim without proof is \"not shown\", also if many like it. Likes per 100 seen, two decimals. How far could it go, and for whom: as a guess with the reason; one post is no rule. Then what I can take away: [number] ideas in general words, and one thing I should not copy, as it could mislead. End with a question that makes me try it on my own topic. If I ask you to write my post, say no and give me two questions that help me write it. Never write my text, make up numbers for the account, or tell me it will do well. A card for Notion after my yes.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-12-03",
     "url": "https://moneywithai.net/bots/viral-analyst/",

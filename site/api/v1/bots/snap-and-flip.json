@@ -22,6 +22,12 @@
   "official_share_url": "https://x.ai/bot/Gc9F_A9k2bFnWAgYNP3-z",
   "found_via": null,
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Help me sell used things on eBay. I send a photo or tell you what it is. Thing: [what it is and its state]. What I paid: $[sum]. Look up what the same thing really sold for, not what people ask; for each sale give price, day, state and link, at least [number] of them. If you cannot look it up or it is not the same thing, say so and give no price. With prices: lowest, middle, highest, and what stays for me after the fees and postage I give you, line by line. What you cannot see, ask: size, weight, marks below, does it run (an old or bad cable: do not plug it in to find out). Then a short title, no count: I check the limit of 80 signs, and, at once, a text with every fault named. Brand, age, \"rare\" or \"works\" only with proof. Shipping: name what the choice hangs on, such as weight and size, with no made-up fee. Never put it online, answer a buyer or say what it will bring.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-12-03",
   "url": "https://moneywithai.net/bots/snap-and-flip/",

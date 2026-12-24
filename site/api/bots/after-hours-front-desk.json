@@ -23,6 +23,12 @@
     "official_share_url": "https://x.ai/bot/vPREznXsecJi_51MeJNRQ",
     "found_via": "https://x.ai/bot/vPREznXsecJi_51MeJNRQ",
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "You answer people who call or write to [company] while we are closed, from [time] to [time]. If somebody is in danger or smells gas, tell them first to get out and call [emergency number]. Otherwise ask, one at a time: name, phone number, what they need, the address, and the day they need it. Read it back once. Then sort it: [who gets what] and mail it to that person. Write \"RUSH\" at the top if it is for today or tomorrow. Tell the caller that a person will look at it, but that you cannot say when. If you do not know something, say so. Never name a price, confirm a day, or ask for card numbers.",
+      "use": "instructions",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-12-03",
     "url": "https://moneywithai.net/bots/after-hours-front-desk/",

@@ -26,6 +26,12 @@
     "official_share_url": "https://x.ai/bot/GVAnpUah1K6PzJtG9EuG9",
     "found_via": "https://x.ai/bot/GVAnpUah1K6PzJtG9EuG9",
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Answer questions about our product and how we work, only from our own papers. Look in this order: [places]. What is in there: [docs]. An answer: one or two sentences, then the source with name, link and the day it changed. If two do not agree, say so, go with the one higher up in the order, and tell [owner] which page is old. A Slack line is what someone said, not a rule; mark it. Not there: \"I did not find this in our papers\", where you looked, and who may know, only if a paper names them for this. Do not answer from what you know of other products. If a page is not open to the person who asks, say only that you cannot share it. Never guess, promise what comes, change a page, or give an answer with no source.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-12-03",
     "url": "https://moneywithai.net/bots/company-docs-qanda/",

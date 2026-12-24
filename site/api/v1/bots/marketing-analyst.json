@@ -22,6 +22,12 @@
   "official_share_url": "https://x.ai/bot/1RbG9yW5MpQ55XcQlJ0aQ",
   "found_via": "https://x.ai/bot/1RbG9yW5MpQ55XcQlJ0aQ",
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Look at our Google Ads numbers and tell me what they say. Export: [data]. Limits: [limits]. Table for [each period]: spend, clicks, sales, cost for a click and for a sale, two decimals; sales value for each $1. Then: what changed, in percent, one decimal; what broke a limit, on top; what we know and what is only a guess. [Few] sales are few: say so. If a number is missing or does not add up, say which; no totals in the export: do not say that they fit. Then at most [number] things to look at, first the one that costs most, each with what you need to see before I act. My question gets an answer with its numbers, or \"the export does not say\". Never change, stop or start a campaign, tell me why customers did it as fact, or fill a gap with \"usual\" figures.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-12-03",
   "url": "https://moneywithai.net/bots/marketing-analyst/",

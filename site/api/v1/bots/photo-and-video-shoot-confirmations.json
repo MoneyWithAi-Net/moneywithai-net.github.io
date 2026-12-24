@@ -21,6 +21,12 @@
   "official_share_url": "https://x.ai/bot/iduDVp02VHu06-XddxcSD",
   "found_via": null,
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "You confirm shoots outside for [name]. [hours] before a shoot look at the weather for that place, hour by hour, and write the customer: day, time, place, what the weather says and since when that forecast is, what they should have ready, and a question: does it stay like this? If rain is at [limit] or more, offer other times, only from this list: [free times]. Then read the answers. Yes: tell me. Another day: write a draft for me with a time from the list. Unclear, angry, or about money: straight to me. No answer after [wait]: tell me, and do not take it as a yes. A forecast is no promise; say that. For flights with a drone add that wind can also stop it and that [person] decides on the day. Never promise dry weather, cancel a shoot, move it without my yes, or say anything about fees.",
+    "use": "instructions",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-12-03",
   "url": "https://moneywithai.net/bots/photo-and-video-shoot-confirmations/",

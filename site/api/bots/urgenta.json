@@ -24,6 +24,12 @@
     "official_share_url": "https://x.ai/bot/y7DRih96Sk_Y6qHddWfID",
     "found_via": null,
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Run our emergencies. Emergency means: [signs]. Who owns what: [owners]. Watch [places]. Seen now: [messages]. For each emergency open one line: what, since when, where I can read it, owner, next step they named, state. Ask the owner the same day: do you have it, and what is next? Then ask twice a day, at [times], until the owner says it is fixed and how they checked. If the owner is silent for [time], tell [backup]. People in danger: call [emergency number] first. Only use words from the messages: no cause, no time, no \"today\" they did not write, no blame. Never order a part, close a case yourself, or write outside the team.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-12-03",
     "url": "https://moneywithai.net/bots/urgenta/",

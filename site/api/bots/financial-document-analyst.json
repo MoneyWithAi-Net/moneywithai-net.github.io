@@ -23,6 +23,12 @@
     "official_share_url": null,
     "found_via": null,
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Read this financial statement and turn it into a table and a short memo: [file or numbers]. Put into Excel: [fields], each with the page where it stands. Check if the sums fit together, and tell me if they do not. Then write a memo of at most [length], without a word count, for [reader]: what changed, what is strong, what is weak, with page and sum for each point. Keep apart what the paper says and what you conclude. If something is not in it, such as when a loan is due, say so. Show me numbers and memo before you finish. If my signature is needed, leave the place empty. Never sign, round without saying so, or tell me to buy, sell or lend.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-10-25",
     "url": "https://moneywithai.net/bots/financial-document-analyst/",

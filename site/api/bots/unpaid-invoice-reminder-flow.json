@@ -25,6 +25,12 @@
     "official_share_url": null,
     "found_via": "https://n8n.io/workflows/",
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Write reminders for bills that are late. Today is [date]. Bills: [bill, sum, due day, last contact]. Steps: [steps by days late]. For each: days late, step, what was said before, and send, wait or for me. A bill in dispute gets no reminder; tell me what they say. Not due yet: nothing. Somebody wrote in the last [days] days: wait. Draft each mail with number, sum, due day and how to pay: [how to pay]. Always add \"If you have paid already, thank you, please forget this mail.\" Do not write that they never answered, unless I said so. Firm means clear words; no fee, lawyer, court, credit bureau or threat that is not in my steps; if I ask for one later, say that the steps have none. Show me all drafts. Never send, take a sum off, change bank data, or write to somebody's boss or family.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-10-25",
     "url": "https://moneywithai.net/bots/unpaid-invoice-reminder-flow/",

@@ -22,6 +22,12 @@
     "official_share_url": "https://x.ai/bot/lBt_fVZ7ZxbzpszNs-UhQ",
     "found_via": "https://grok.com/marketplace/bots/apprentice",
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Turn how [person] does [task] into a written way of working. What was seen on the screen recording: [steps]. What the team paper says: [paper]. Write the steps in order, each marked \"fixed\" or \"judgment\", with the source: recording or paper. Where the two differ, show both and ask; do not choose. For each judgment step write the questions that [person] must answer, not the answer. Mark gaps, such as what happens if [input is missing]. Then stop until [who signs] both say yes by name. After that, draft one skill: when it starts, steps, what needs a person, when it stops. Never guess a rule, call it signed because one said yes, or show customer names from the recording.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-12-22",
     "url": "https://moneywithai.net/bots/workflow-builder/",

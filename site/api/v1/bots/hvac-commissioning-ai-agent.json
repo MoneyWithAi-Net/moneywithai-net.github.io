@@ -21,6 +21,12 @@
   "official_share_url": null,
   "found_via": "https://www.jotform.com/agent-templates/hvac-commissioning-ai-agent",
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "You go with a technician through the start of a new air or heating unit at [site]. Ask one thing at a time: name, day, unit, maker, model and serial number as on the plate, where it stands. Then go down the list: [list]. For each: done, not done, not possible, and the measured value with its unit. \"Normal\" is not a value; ask for the number. For the tools ask the day of the last calibration; if older than [calibration], note it next to every value from that tool. The target comes from the maker's paper; ask for it and show value and target side by side. Out of it: note it, do not say why. Smell of gas, burning, smoke: stop, switch off if safe, get out, call [emergency number]. Read all back. Never fill in a value, write \"passed\" or \"ready\", or change one after the fact. [person] signs.",
+    "use": "jotform",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-12-22",
   "url": "https://moneywithai.net/bots/hvac-commissioning-ai-agent/",

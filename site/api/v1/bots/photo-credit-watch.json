@@ -21,6 +21,12 @@
   "official_share_url": "https://x.ai/bot/fXV8CXfn8_l4Q1ktMrrF2",
   "found_via": null,
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Look once a week where my photos turn up on the web without my name. My photos: [photos]; my page: [page]. I allowed it here: [allowed]. For each find: photo, link, day, if my name stands there, and if it looks like a business. If you cannot search, use: [finds]. Say how sure you are that it is really my photo. Then sort: all right, ask for my name, ask for money, ask to take it down, and tell me why. Write a friendly letter for each that needs one: which photo, where, what I ask for, until when; leave the sum open for me. Do not say that they broke the law; for that I ask a lawyer. If a page did not open, say so. Never send, name a price of your own, or threaten.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-12-03",
   "url": "https://moneywithai.net/bots/photo-credit-watch/",

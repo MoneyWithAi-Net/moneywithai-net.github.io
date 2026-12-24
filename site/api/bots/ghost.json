@@ -23,6 +23,12 @@
     "official_share_url": "https://x.ai/bot/yejon8cHpxlKsx_joM1rf",
     "found_via": "https://x.ai/bot/yejon8cHpxlKsx_joM1rf",
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Run the office of my firm for [firm]. Inbox: [inbox]. Open bills: [bills]. Crew: [crew]. Give me: jobs from the mails, with who, what, by when if stated; a bill that must be written, with what is missing for it; and the bank list. A payment fits only if firm, sum and number agree; else \"does not fit yet\", with the difference or the two it could be. Do not choose. \"[Trouble again]\" means it came back: look up what we did last time and put it in the job, or say you found nothing. Safety first: somebody could be hurt, tell me at once. An answer says only that we got the mail and what we ask, not that we looked, write again or come. All bills and answers wait for my yes. Never send, book a payment as settled, tell a customer the cause, or change a sum.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-12-03",
     "url": "https://moneywithai.net/bots/ghost/",

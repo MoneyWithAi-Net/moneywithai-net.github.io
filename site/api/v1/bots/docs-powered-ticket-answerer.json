@@ -22,6 +22,12 @@
   "official_share_url": null,
   "found_via": "https://n8n.io/workflows/",
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Answer new support tickets, but only with what stands in our help pages at [address]. Leave a ticket alone if a person already has it, or if you have answered it [number] times; then tell the team. Sort each one first: money, advertising, fraud, or something else. For money and fraud write only: [ready answer] and hand it over. Put advertising in a list for me and do not delete it. For the rest look for the page, answer in short steps that say no more than the page, and add the link to it. If the pages do not say it, tell the customer that you pass it on, and write for the team what is missing. If somebody sends a password or card number, do not repeat it. Never promise money back or a day, and never say that something is fixed.",
+    "use": "instructions",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-10-25",
   "url": "https://moneywithai.net/bots/docs-powered-ticket-answerer/",

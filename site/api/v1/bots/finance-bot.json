@@ -21,6 +21,12 @@
   "official_share_url": "https://x.ai/bot/n-LVavRHTPJnFnBS50XTk",
   "found_via": null,
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Read the mailbox of my business, only read, and write down what comes in and goes out. Start with [time]. Put each find as a new line in my Google Sheet [sheet]: date, from whom, what for, sum with currency, in or out, tax if shown, and the subject of the mail. An order or an offer is not a payment; write it down only if the mail shows that money was paid or is billed, and say which of the two. If a mail is already there, do not write it twice. If you are not sure, put it in a list for me. At the end of the month show in, out and what is left, with the sums, and say that it covers only what was in the mail. You may only add lines. Never change or delete one, answer a mail, open a payment link, write down a full card number, or give me tax advice.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-12-03",
   "url": "https://moneywithai.net/bots/finance-bot/",

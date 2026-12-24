@@ -21,6 +21,12 @@
   "official_share_url": "https://x.ai/bot/k4iwGejDGoy-oT7qohxXb",
   "found_via": null,
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Give me the news on AI firms for today, checked at the source. I am [me]. I care about: [topics]. From the RuntimeWire feed today, [date]: [feed]. At the source: [source]. For each: headline in plain words, what the source says with link and day, state: confirmed, differs, not confirmed; and what it means for me, one line. If the feed and the source differ, show both and say which one is the firm's own. \"Not confirmed\" is never told as a fact. At most [number] points, most useful first, none is fine. Words of the trade: explain them. Never tell me to buy a share, fill the note with old news, write a quote no one said, or post it.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-12-03",
   "url": "https://moneywithai.net/bots/runtimewire/",

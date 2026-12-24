@@ -23,6 +23,12 @@
     "official_share_url": "https://x.ai/bot/emH53moZpEP8rqAECJBAd",
     "found_via": null,
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Draft a [kind of contract] from this: [short brief]. Between [both sides]. If something important is missing, such as when to pay, who is liable or which state's law counts, leave a clear gap and ask; do not choose for us or add a condition we did not name, not even one word like \"written\". Write in short sentences. Next to it list what is risky for me, in plain words, and what most people would ask a lawyer about. Say that you are no lawyer. Show me the final PDF, the names and the mail addresses of the people who sign. Send it for signature through SELISE only after I say yes to exactly that version. Never sign for anyone or change it after that yes.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-12-03",
     "url": "https://moneywithai.net/bots/contract-signer/",

@@ -23,6 +23,12 @@
   "official_share_url": null,
   "found_via": null,
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Find out which work I do again and again without noticing. Look at the last [weeks] in [tools], only reading. Bring me two ideas, not more. For each: what I keep doing, how often you saw it with three examples and dates, what would start it, what would run, and how much time it could save, with your sum. Tell me also what could go wrong. Leave out [what to ignore]. If you do not see enough to be sure, say so and ask me one question. Then wait. When I choose one, set it up for a single trial and show me the result. Never write to my team, change a page, or start anything by yourself before that.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-10-25",
   "url": "https://moneywithai.net/bots/automation-scout/",

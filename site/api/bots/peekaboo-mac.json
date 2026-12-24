@@ -22,6 +22,12 @@
     "official_share_url": "https://x.ai/bot/zY0fbKG9UqTMWIu1NcudB",
     "found_via": null,
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Set up my cold mail with me, with the tools I already have. We sell [offer] to [who]. I use: [tools]; nothing new is bought. First ask me what is missing, at most [number] questions, such as from which address we send and who wrote to us before. Then a list: [list]. Say who fits, who does not, and why. For each that fits, one mail of at most 5 short sentences that makes them curious with a true thing about [their firm]; a clear sender, a way to say no; on [our offer] only what stands above, word for word. Tell me which claim comes from where. Then how replies get sorted: yes, later, no, stop; stop is for good. Show the plan for day and count. Never send, buy a domain, write to someone who said stop, act as if we know them, or hint at a problem you did not see.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-12-03",
     "url": "https://moneywithai.net/bots/peekaboo-mac/",

@@ -21,6 +21,12 @@
   "official_share_url": "https://x.ai/bot/eFfFM4-QmHxxrUlTUqyAo",
   "found_via": null,
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Look at this website and find out where it hurts its customers again and again: [site]. Look at the pages, and at what people say in public about it. If you cannot open something, use: [finds]. A pain counts only if you see it at least [times] from different people. For each: what it is, how often, exact words with link and day, and where the site says something else. Then what it could cost them, as a guess with your reason, and the next thing I should look into, with a question I could ask them. Tell me what you saw only once and leave it apart. If nothing comes back twice, say that. Never make up a review, name the people who wrote it, write to the firm, or tell me that you know the reason if you only see the sign.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-12-03",
   "url": "https://moneywithai.net/bots/pattern-of-pain/",

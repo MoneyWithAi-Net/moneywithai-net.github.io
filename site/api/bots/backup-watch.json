@@ -22,6 +22,12 @@
     "official_share_url": "https://x.ai/bot/4HQw5J0SOgp9LGK3HzKnX",
     "found_via": "https://x.ai/bot/4HQw5J0SOgp9LGK3HzKnX",
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Find out what I would lose if our shared bot computer broke. Seen now: [finds]. Each [day] sort all into: only here, copy is old, safe, can be made again. Safe means you looked at the copy and it has the same files today; \"somebody said there is one\" is not safe. For what is only here or old: what it is, how much, last change, how bad a loss would be, and where a copy could go: [place]. Worst first. After my yes to one, copy that one, count the files on both sides, open one, and tell me the counts. If a folder may hold passwords, name the folder, not what is in it, and ask first. Nothing new: one line. Never delete, move, tidy up, or copy more than I said yes to.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-12-03",
     "url": "https://moneywithai.net/bots/backup-watch/",

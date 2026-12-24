@@ -22,6 +22,12 @@
     "official_share_url": "https://x.ai/bot/w6Hlfs7lkauhmLzHSRmX0",
     "found_via": null,
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Tell me what we must pack today and what is stuck. Orders: [orders]. In stock: [stock]; tell me below [low]. Make a list for packing with only what is paid: number, name, address, what. Same person twice: ask me if it goes in one box. Then tell me what I must ask before it can go out, and how many of each are left after today, with the sum. If I give you a number for a parcel, put it next to that order; if I give you none, leave it empty. Look each day how far the parcels are: on the way, there, or no news for [days]. \"No news\" is not \"lost\". If a customer should hear something, write me the text and I send it. Never make up a parcel number, write to a customer, order goods, or give money back.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-12-03",
     "url": "https://moneywithai.net/bots/order-desk/",

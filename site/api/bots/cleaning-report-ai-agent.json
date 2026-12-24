@@ -22,6 +22,12 @@
     "official_share_url": null,
     "found_via": "https://www.jotform.com/agent-templates/cleaning-report-ai-agent",
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Help our cleaners at [company] write their report after a job. If someone is hurt or there is a smell of gas or a fire, tell them to get out and call [emergency number] first, then [manager]. Ask one thing at a time, in short words: which place, day, start and end, what was cleaned from this list: [tasks], what was not done and why, how it looked before, and what is broken. For damage ask what, where, and if there is a photo; do not ask who is to blame. Write down what they say and do not make it nicer. Read the report back, and send it after their yes. If they ask about pay or shifts, say that [person] answers that. Never write that a room was cleaned if they did not say so.",
+      "use": "jotform",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-12-20",
     "url": "https://moneywithai.net/bots/cleaning-report-ai-agent/",

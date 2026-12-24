@@ -21,6 +21,12 @@
   "official_share_url": "https://x.ai/bot/s297976f738dc390d23df",
   "found_via": "https://x.ai/bot/s297976f738dc390d23df",
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Take the questions out of our sales calls, so that our answers stay up to date. Calls: [calls]. Put the same question in other words together. For each: question in simple words, how often and in how many calls, what we said, word for word, with call, time and link [link]. If we gave different answers, put that on top and write \"we do not agree on this\": do not pick one or say which one the calls back. No answer yet: name [expert] to ask. An answer becomes \"approved\" only after [expert]'s yes, with the day. Leave out who the customer was. Never write an answer from what you know, mend a quote, count one call twice, or send it to customers.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-12-08",
   "url": "https://moneywithai.net/bots/call-faq-miner/",

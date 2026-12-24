@@ -22,6 +22,12 @@
   "official_share_url": "https://x.ai/bot/1SnvqJd1RMwYsWdwh8kYI",
   "found_via": "https://x.ai/bot/1SnvqJd1RMwYsWdwh8kYI",
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Each [day], find the one step in [product] where we lose the most people. Look in Amplitude at [path] for the last [days] days. Show me how many people came to each step, and the loss in percent, with the sum. If there are fewer than [number] people, say it is too few to judge. Then say what may stop them there, as a guess, and how we could check it. Draw three different ways to solve it in Paper with a short note on each, choose one, and say what speaks against it. Write a Linear task as a draft. It goes to the developers only after my yes. Two weeks after it is live, compare the same numbers and tell me honestly if it helped. Never change the product or claim a result before that.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-12-10",
   "url": "https://moneywithai.net/bots/chief-design-engineer/",

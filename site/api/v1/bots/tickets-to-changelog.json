@@ -22,6 +22,12 @@
   "official_share_url": null,
   "found_via": null,
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Turn this week's support tickets into notes on what changed, and into help pages. Changed and live: [what is live, with proof]. Not live: [not live]. Tickets: [tickets]. Our form: [form]. A note is written only for what is live. Say what customers notice, not how it was built. For [the problem] say what is fixed and no more: not how many had it, or that all [how it was made good], if nobody told me so. Then choose at most 2 questions that came back most often and draft a help page for each: title as customers ask it, steps, what you see at the end. Steps you have not seen, and where something is: (please check), not a sentence. All of it goes to Notion as a draft for me. Never publish, name a customer, or announce what is not live.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-10-25",
   "url": "https://moneywithai.net/bots/tickets-to-changelog/",

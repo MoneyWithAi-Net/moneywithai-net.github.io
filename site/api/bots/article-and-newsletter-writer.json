@@ -24,6 +24,12 @@
     "official_share_url": null,
     "found_via": null,
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Write a [article or newsletter] about [topic] for [readers]. My notes: [notes]. Read [example of my writing] and copy only its style, never what it says. Tell me the main point in one sentence before you start; if it is not clear, ask. Then give me three subject lines, the text in at most [number] words, and one thing the reader can do. Mark everything that is not from my notes, with a link. Say what you left out. It stays a draft in [tool]. Never send or publish it, and never make up a quote or a \"because\" that my notes do not have.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-10-25",
     "url": "https://moneywithai.net/bots/article-and-newsletter-writer/",

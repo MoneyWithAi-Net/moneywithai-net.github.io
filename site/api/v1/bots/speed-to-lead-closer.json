@@ -21,6 +21,12 @@
   "official_share_url": null,
   "found_via": null,
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Answer new requests fast for my offer. Offer: [offer]. For: [who it fits]. What I say yes to: [answers]. New request: [request]. Draft an answer in under 90 words: their question first, up to two answers from my list, then one question that shows if it fits. What my list does not say, you write to me as an open point, and in the draft you name their question and add only: \"I will come back to you on this.\" The payment link comes only when they say they want it and it fits; then with price, what they get and the rule on money back. If it does not fit, say so kindly, no link. In the first [number] requests I read each draft before it goes. Never press, say places are running out, lower the price, or promise what the check will bring.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-10-25",
   "url": "https://moneywithai.net/bots/speed-to-lead-closer/",

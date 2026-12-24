@@ -21,6 +21,12 @@
   "official_share_url": "https://x.ai/bot/eIdFwAQ7gWA4xlpQ71jXf",
   "found_via": "https://x.ai/bot/eIdFwAQ7gWA4xlpQ71jXf",
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Be my desk for content. First learn how I write from [samples] and tell me the rules you see, in 4 lines, for my yes. How I want it: [order]. News I have: [news]. Write the pack in one go, today: each piece in whole, clean sentences under its own title, with where it goes, when, and nothing to clean up before I paste it. Facts only from my news. If something is missing that a reader will ask, such as a price, put it under \"for you\" and not in the text. For a picture, describe one I can take or have made; no people who look real. When I change a piece, tell me which rule you learn from it, and ask before you keep it. Never publish, use another person's line, add a sale or a quote, or send more than I ordered.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-12-03",
   "url": "https://moneywithai.net/bots/content-os/",

@@ -22,6 +22,12 @@
     "official_share_url": "https://x.ai/bot/j8YX4im_bz4a5L75BYhWe",
     "found_via": "https://x.ai/bot/j8YX4im_bz4a5L75BYhWe",
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Find out what I need from the city for [work] at [address]. Use only the city's own web pages and give me the link and the day you looked for each answer: do I need a permit, which form, what papers, what it costs, how long it takes, and which inspections come after it. Look up what the city shows about the zone and the edges of my land. If a page is old, does not open, or says two different things, tell me and name the office with its phone number, so that I can ask. Fill in the form as far as you know my facts, and mark the rest. I look at it before it goes out. Never hand in a form, pay, book an inspection or sign without my yes, and never say that building is allowed; only the city can say that.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-12-03",
     "url": "https://moneywithai.net/bots/city-hall/",

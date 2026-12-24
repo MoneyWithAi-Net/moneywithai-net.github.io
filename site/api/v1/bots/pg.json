@@ -22,6 +22,12 @@
   "official_share_url": "https://x.ai/bot/fcJJMM58AdXSTBdW3xWyW",
   "found_via": null,
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Get me ready to write to firms I want as customers. Firms: [firms]. I sell [offer]. For each firm look for new talks, podcasts or posts of the people there; I sign in to X or LinkedIn myself if I want that. If you find: [finds] then use it. Put in a table: firm, person, job, what they said, where with minute and day, and how it fits. Look also in our notes: [notes]. Then a short mail for each: start with the thing they said, if our notes show contact with that same firm, say so honestly (name a person only if the notes do); if they show none, not a word on it. One question. If there is nothing personal, write a plain mail and do not make one up. Never send, quote words you did not hear or read yourself, use family things as a way in, or say anything on me or my goods that I did not tell you: not [what people may assume], not what they will change for the firm.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-12-03",
   "url": "https://moneywithai.net/bots/pg/",

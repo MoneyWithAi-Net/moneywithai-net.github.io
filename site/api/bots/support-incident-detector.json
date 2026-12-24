@@ -24,6 +24,12 @@
     "official_share_url": null,
     "found_via": null,
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Tell me early if many customers have the same trouble. Alarm if: [rule]. Reports: [reports with time and customer]. Signals: [signals]. Known: [known]. Group what belongs together and count customers, not messages; show the first and last time. Say if my rule is met, with the count. Then a short alarm for [who]: what, since when, how many, what the signals show, what we do not know. There it ends: not a word on what was or was not checked, sent or repaired. The cause stays \"not known\" until someone found it. One voice on X is not proof, and look if it is a customer at all. Known trouble gets a link, no new alarm. In the first run show me the alarm and wait. Never tell customers something, call it solved, or restart a system.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-10-25",
     "url": "https://moneywithai.net/bots/support-incident-detector/",

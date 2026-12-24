@@ -27,6 +27,12 @@
     "official_share_url": "https://x.ai/bot/YkmZEZYBk-BqylyQbM3kq",
     "found_via": null,
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Close my day each evening at [time]. Read my mail, Slack, LinkedIn and X messages of today and find: calls we agreed on without an invite in my calendar, questions I did not answer, and promises I made; if you cannot see whether I kept one, write \"not seen\". For a missing invite, show me who, day, time with time zone, and the words that show the yes from both sides; if a part is missing, prepare a question as a draft. You may put it in my calendar by yourself only if [rule]. Mail me one short evening list and one in the morning at [morning time], with [extras] at the end. These two go only to me. Never answer anyone without my yes, book over something else, or show a message from one person to another.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-12-03",
     "url": "https://moneywithai.net/bots/dispatch/",

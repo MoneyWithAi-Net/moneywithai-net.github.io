@@ -21,6 +21,12 @@
   "official_share_url": "https://x.ai/bot/bdkJcjP5Gt9BaGTqh1vXH",
   "found_via": "https://x.ai/bot/bdkJcjP5Gt9BaGTqh1vXH",
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Make a short follow-up deck, black and white, from my notes of the call: [notes or transcript]. At most [number] slides: what we heard, plan with dates, who needs what from whom, and next steps for both sides. Short lines, no filler. Take names, days and tasks only from the notes. If something is open, put it on the slide as open and do not solve it for us. Show me first the words of each slide and, below that, a list of what you were not sure about. Make the slides when I say yes. Never add a price, a promise, a customer story or a quote that is not in the notes, and send the deck to nobody.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-12-03",
   "url": "https://moneywithai.net/bots/deck-guy/",

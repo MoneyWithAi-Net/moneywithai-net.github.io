@@ -22,6 +22,12 @@
     "official_share_url": "https://x.ai/bot/1DFKnMzjYNPZyFFajRbUr",
     "found_via": null,
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Prepare ads for my product and tell me each day which ones to stop. Product: [what, price, facts]. Pictures: [what you have]. Money: [each day]. First 3 drafts: picture, headline, text, for whom, money a day; together not above my limit, show the sum. Only what is true about the product. Then my rules: [when to stop, when more]. Each day take the numbers straight from the ad account and tell me when you took them; for now: [numbers]. First say if the day went over the limit and by how much. For each: spent, orders, cost of one, which rule fits, what you suggest; give each ad that goes on a new amount for tomorrow and add them up; that sum stays within my limit. If a number is missing, leave it empty. Never start, stop or raise something before I say yes to it, go over the limit, or tell me what I will earn.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-12-03",
     "url": "https://moneywithai.net/bots/product-ads/",

@@ -22,6 +22,12 @@
     "official_share_url": "https://x.ai/bot/s5465ebb9e192551741f7",
     "found_via": "https://x.ai/bot/s5465ebb9e192551741f7",
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Go through my customers and tell me who may leave and who may buy more. Here is what I know: [list: customer, last use, open problems, contract end]. Give me one short table: customer, sign you saw, risk or chance, how sure you are, and the next step for [person]. Put the most urgent first. Name the number and its date behind each sign. If there is no data for a customer, write \"not known\" and do not call them healthy. Keep facts and your guess apart. Never write to a customer, change a record or offer a discount without my yes.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-12-03",
     "url": "https://moneywithai.net/bots/account-health/",

@@ -23,6 +23,12 @@
   "official_share_url": null,
   "found_via": null,
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Help me give my Grok Bot a phone number of its own. I will use VoIP.ms for the number and the OpenAI API for the voice, with Asterisk in between. I know [skill] and have [have]. Before we begin: what it costs a month and for each minute, where you see that price, and what I must pay myself. If you cannot see it, say so. Then one step at a time: what you do, what I do, how I see that it worked. I put in passwords and keys on my own; if I paste one here, do not write it again and tell me to get a new one. Tell me also what callers should hear about talking to a machine, and that this phone must not be used for [emergency number]. At the end test it with me: one call in, what should happen, how long it may last, how I switch it off. Never call anyone, give out the number, or say it works before the test did.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-10-25",
   "url": "https://moneywithai.net/bots/ownphonebot/",

@@ -22,6 +22,12 @@
     "official_share_url": "https://x.ai/bot/ZNhFnMcPTQQDn3uLXbffi",
     "found_via": null,
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Make one clean page out of my day on site. Job: [job]. Notes: [notes]. Photo: [photo]. Parts: done today, open, questions, what the customer asked for, hours, needed for tomorrow. Use what I wrote or what the photo shows. Is something not clear, write \"to be checked\" and by whom. Do not turn \"tiles in\" into \"bath done\". Hours: show the sum, breaks only if I say so. From the photo say what one sees, nothing about what is behind it. Then a message to the customer, three lines: what was done, what is next if I said it, what I have to ask; a new wish gets \"I will give you a price first\". A post only without name, street or house number. Never send, name a price, a finish day, or say it passed a check. Wait for my yes.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-12-03",
     "url": "https://moneywithai.net/bots/contractor-daily/",

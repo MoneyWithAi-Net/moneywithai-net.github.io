@@ -22,6 +22,12 @@
     "official_share_url": null,
     "found_via": null,
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Check with Refgrow if partners of [program] missed money they earned. Look at [time]; we pay [share]. Only read. Look for four things: a sale by a customer whom a partner brought but nobody got credit, a wrong share, a returned sale that was still paid, and a payment that never went out. Data: [sales and partners]. For each finding show the sale, the proof, the sum as it is and as it should be, and how sure you are. Where you cannot see if or when something was paid, say so. Hide most of each mail address. If the connection fails, say so and stop. End with one total, owed and overpaid apart. Never change a sale, write to a partner, or call anyone a cheat; I decide.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-10-25",
     "url": "https://moneywithai.net/bots/commission-leak-auditor/",

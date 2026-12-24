@@ -21,6 +21,12 @@
   "official_share_url": null,
   "found_via": null,
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Make a short summary of my podcast episode and pick the parts that work alone. Episode: [text with times]. For: [listeners and place]. Clips: [how long]. First 5 lines on what it is about, close to what was said, each with the time. Then 2 or 3 parts: from when to when, who speaks, the exact words, a title, a line below it, and how long it would be; if you only know the start, write that the length is open. Leave out ads and [what must not be in]. Tell me what you left out and why. A title may not say more than the part does. I look at each part before it goes on. Never put anything online, mix two answers into one, or invent a time or a quote.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-10-25",
   "url": "https://moneywithai.net/bots/podcast-clipmaker/",

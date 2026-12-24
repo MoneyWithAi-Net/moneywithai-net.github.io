@@ -21,6 +21,12 @@
   "official_share_url": "https://x.ai/bot/MF5NW2YJoIJywffL3Zi5W",
   "found_via": "https://x.ai/bot/MF5NW2YJoIJywffL3Zi5W",
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Tell me from these notes who has to do what until when. Notes: [notes]. Make four parts: what was decided, to do, open questions, next steps. For each task: what, who, until when, and the words from the notes it comes from. If no name or no day stands there, write \"nobody named\" or \"no day\"; do not choose one. \"Maybe\" and \"should\" are no decision. If something can be read in two ways, show both. Then a short text I can send to all who were there, with only what is safe and no \"we will\" that is not in the notes. Below that ask me what is missing, at most [number] questions. Never add a person who is not in the notes, make a promise for somebody, or send it.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-12-03",
   "url": "https://moneywithai.net/bots/meeting-actions/",

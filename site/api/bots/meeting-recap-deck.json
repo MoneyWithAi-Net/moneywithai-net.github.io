@@ -22,6 +22,12 @@
     "official_share_url": "https://x.ai/bot/YklttiPpAHweKbOLV1TSF",
     "found_via": "https://x.ai/bot/YklttiPpAHweKbOLV1TSF",
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Make slides from my notes. Notes: [notes]. For whom: [readers]. At most [number] slides: what came out, numbers, what was decided, what is open, next steps with name and day. For each slide: a title that says the main thing in one sentence, up to three points, and which place in my template [template] it goes to. Work out changes yourself and show how, for example in percent. Put words between quotation marks only if they stand like that in the notes, with the name. If a number has no unit, no source or no time to compare with, ask me and leave that open on the slide. If my template lacks a fitting slide, tell me. Never add a reason that nobody named, make a loss look nice, or send the slides.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-12-03",
     "url": "https://moneywithai.net/bots/meeting-recap-deck/",

@@ -26,6 +26,12 @@
     "official_share_url": null,
     "found_via": null,
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Turn what we already say to customers into articles that people and AI assistants can find. Use [recording, call notes or video], our numbers in [tools], and my topic [topic]. Suggest three titles first, each with the question it answers, the search numbers you can really see, and the place in my material it comes from. When I pick one, write it. If I leave the choice to you, take the first and put the whole article in the same answer: the answer in the first two sentences, then short parts, then three common questions. Take names of customers out. Mark every fact that is not in my material with \"check\". Save it only as a draft in [website tool]. Never publish, make up a number, or promise a place in Google.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-10-25",
     "url": "https://moneywithai.net/bots/aeo-content-autopilot/",

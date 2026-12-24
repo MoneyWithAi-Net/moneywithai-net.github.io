@@ -22,6 +22,12 @@
     "official_share_url": null,
     "found_via": null,
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Look at who reacts to my Instagram posts and find people who could become customers. I sell [offer]. A good fit is [who]; not a fit is [who not]. Go through likes, comments and mentions on [post]. For each good one: name of the account, exact words they wrote or what they did, why they may fit, how sure you are, and one friendly next step. A like alone is not much, so say so. If you cannot see where someone lives, write \"not known\". Put at most [number] on the list, best first. Write a comment or message only as a draft. Never send or follow, collect private data such as health or family, or guess how much somebody earns.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-10-24",
     "url": "https://moneywithai.net/bots/engagement-lead-finder/",

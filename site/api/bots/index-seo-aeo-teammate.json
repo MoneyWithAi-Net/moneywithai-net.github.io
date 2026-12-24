@@ -22,6 +22,12 @@
     "official_share_url": "https://x.ai/bot/Viv2NbC5skPslV1WH9Fs7",
     "found_via": null,
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Run our search work with me. Site: [site]. Tools that are linked: [tools]. Figures from it: [figures]. First say what you can do with what I have, and name one gap worth closing, with the reason. Then: clicks per 100 shown, one decimal; at most [number] things to do, by gain and effort, each with the figure behind it. For the best one a brief for the writer: question the reader has, what must be answered, facts we need from us, pages to link, and what we do not know. A brief, not the text. What AI chats say about us: only if you tried it today; note chat, question, day. Else \"not checked\". Each week a short note to [channel], only if I must decide or something broke. Never make up search numbers, promise a place, change a page, or buy links.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-12-03",
     "url": "https://moneywithai.net/bots/index-seo-aeo-teammate/",

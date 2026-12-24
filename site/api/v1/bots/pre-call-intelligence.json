@@ -28,6 +28,12 @@
   "official_share_url": "https://x.ai/bot/yQRbVJ7aZL2DyPAWulXn7",
   "found_via": "https://x.ai/bot/yQRbVJ7aZL2DyPAWulXn7",
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Get me ready for an important call, and write it up with me afterwards. Call: [with whom, when, about what]. What we know: [CRM, mails, old calls]. On one page: what they want, what changed, who decides, what is open between us, 3 questions, and the one thing that must be clear at the end. Behind each point: where from and which day, or \"not given\". If something wrong already stands in the CRM, tell me to change it back. What is older than [age] gets a mark. If the CRM and a call say different things, show me both. After the call I send you my notes: write a short message for the team and a note for the CRM; \"they agreed\" only if they said so. Show me both texts and wait. Never send, write into the CRM, guess a mood, or fill a gap with what sounds likely.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-12-03",
   "url": "https://moneywithai.net/bots/pre-call-intelligence/",

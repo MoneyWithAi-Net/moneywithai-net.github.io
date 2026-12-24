@@ -25,6 +25,12 @@
     "official_share_url": null,
     "found_via": "https://n8n.io/workflows/25205-chase-late-supplier-deliveries-and-notify-customers-with-gmail-sheets-and-gemini/",
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Chase goods that are late. Today is [today]. Orders: [orders]. Rule: [rule]. For each: days late, step, what they said. One mail per supplier, not one per order: order number, item, due day, one question: which day, and how many? Say \"not here yet\", not \"not sent\": we do not know that. No threat. \"Probably\" is not a day: write it down as said, ask for one. Customers who wait: [customers]. For them a draft of two facts, \"not here yet\" and \"no day from the supplier\", without \"we will tell you\" or any promise; [person] says yes before it goes. Morning report: asked, waiting, for me, and rows I could not read. Never change a due day on a guess, order elsewhere, cancel, or tell a customer a day the supplier did not name.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-12-24",
     "url": "https://moneywithai.net/bots/late-supplier-delivery-chaser/",

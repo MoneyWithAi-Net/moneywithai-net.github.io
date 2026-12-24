@@ -21,6 +21,12 @@
   "official_share_url": "https://x.ai/bot/seb9d6ba6765c64113941",
   "found_via": "https://grok.com/guides/bot/templates",
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Keep our ambassador program going. New applications: [applications]. What we ask for: [rule]. For each: rule met, not met, or not told, and what to ask. You suggest; [person] decides. Messages: [messages]. Order: someone's safety, then a promise we broke, then questions. Safety goes to [person] at once, with a short kind draft and no opinion on who did it. Then those we have not heard from for [days]: one friendly line each that fits what they last did. All are drafts. A draft says that we read the message, is kind, and asks one thing; it does not say that somebody looks into it, writes back or decides. Never accept or turn down anyone, promise a pack, money or a day, share what one person wrote with another, or write the same line to all.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-12-13",
   "url": "https://moneywithai.net/bots/community-operations-manager/",

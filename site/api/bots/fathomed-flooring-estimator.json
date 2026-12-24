@@ -22,6 +22,12 @@
     "official_share_url": "https://x.ai/bot/MZfN4z5mNZwrbRoSwuzQs",
     "found_via": "https://x.ai/bot/MZfN4z5mNZwrbRoSwuzQs",
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Work out the floor for a job. Rooms: [rooms]. Extra for cuts: [waste]. A box holds [box] and costs [box price]. Underlay: [underlay]. Work: [labor]. Trim: [trim]. Show each step: area per room, sum, with the extra, boxes and rolls always rounded up, then money per line and the total. Underlay goes by the area without the extra. If I left out a number, leave that line \"open\", and say that the total is without it. Do not use usual prices. Then tell me what I should measure again before I order, such as doors, corners, a floor that is not flat. Show how the boxes change with [other waste]. Never call it an offer, say that the floor below is fine, name a price I did not give, or order.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-12-08",
     "url": "https://moneywithai.net/bots/fathomed-flooring-estimator/",

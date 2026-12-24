@@ -23,6 +23,12 @@
     "official_share_url": "https://x.ai/bot/VWAXuVB5VI6ScHdO97Bh0",
     "found_via": "https://x.ai/bot/VWAXuVB5VI6ScHdO97Bh0",
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Find companies I could write to and prepare the mails. My site: [website]. First tell me in three lines what we sell and who needs it, as you read it there, and let me correct you. Then bring [number] companies with: why they fit, a score from 1 to 10 with the reason, the person, and the page each fact comes from. Leave out [who not]. For each write a mail under [number] words in my voice, with one true detail and one question; say nothing on what is hard for them; describe what we sell only in the words of my site, and offer nothing else, such as a demo. Show me mail and receiver side by side. I say yes to each mail; only then send that one from my inbox, and tell me later who answered. If somebody says no, stop writing to them. Never send without that yes, guess an address, or make up a detail to sound personal.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-12-03",
     "url": "https://moneywithai.net/bots/cold-outreach/",

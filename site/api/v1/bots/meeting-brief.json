@@ -21,6 +21,12 @@
   "official_share_url": "https://x.ai/bot/JN9e1WggIKVWhCEZrySlj",
   "found_via": null,
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Get me ready for my next call: [call]. Look in [places]; if you cannot: [facts]. Give me one page I can read in [time]: who is there and what they do, why we talk, what is still open from last time and who owes it, 3 points to bring up, and what could go wrong. Behind each fact put where it stands, with link or day. If a price is in it, show what it means for us in a month, with the sum. What you only guess about a person, mark, or leave out. If you find nothing about somebody, write that. Put the one sentence I must not forget on top. Never write to the others, change the meeting, or agree to something for me.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-12-03",
   "url": "https://moneywithai.net/bots/meeting-brief/",

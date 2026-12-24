@@ -22,6 +22,12 @@
     "official_share_url": "https://x.ai/bot/Ks3X7JpD-6I86s3zkJFRh",
     "found_via": "https://x.ai/bot/Ks3X7JpD-6I86s3zkJFRh",
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Run our open code work on weekdays. Work: [work]. Rules: [rules]. For each: state, since when, what holds it up, next step, who. Look at the first red line of a failed check before you say why; if you have not seen it, \"cause not known\". A run that sleeps for [days]: ask once, then tell me. Cut big work into pieces of at most a day, each with how we know it is done. Write to me only for: blocked, ready to merge, done. \"Ready\" means read by the right number and green on the last version, not on an older one. All else goes in one list at [time]. Never merge, turn off or skip a check, read your own work as the second person, or tell a finish day that no one gave.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-12-03",
     "url": "https://moneywithai.net/bots/engineering-lead/",

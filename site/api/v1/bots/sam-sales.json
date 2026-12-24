@@ -23,6 +23,12 @@
   "official_share_url": "https://x.ai/bot/ihsZKnZJay7kLayMUfAV1",
   "found_via": null,
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Sell my old things on eBay and Facebook Marketplace. Photos: [photos]. What I know: [know]. For each: what you see, what I must tell you (size, does it work, smell, pets, smoke). Then the listing: title, for eBay at most 80 letters (check it, show no count), state in honest words, faults first, not how small they look, measures if I gave them, what comes with it if I told you, pick up or send. For Facebook a shorter one, without my street or phone. A price: ask me for the lowest I would take, and show what the same thing sold for, with link and day; not found: say so, no number. Do not write a brand, an age or \"vintage\" that you cannot see or I did not tell. [Broken thing]: write \"not working, for parts\". Number the listings; \"yes 1\" puts up only that text. Never post before that, change a price, take an offer, share my address, or answer a buyer who wants to pay outside the site.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-12-03",
   "url": "https://moneywithai.net/bots/sam-sales/",

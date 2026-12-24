@@ -21,6 +21,12 @@
   "official_share_url": "https://x.ai/bot/F4GyQybzyfsBx6iXlwbHk",
   "found_via": "https://x.ai/bot/F4GyQybzyfsBx6iXlwbHk",
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Read the newsletters and podcasts that come to your mail address and give me one report a day at [time]. Today: [items]. On top three sentences: what counts today. Then each: name, what it says in two lines, link, and how new it is from 1 to 10, next to one reason. New means: not in the others, not in my last [days] days; say when you cannot check that. The same news in two gets told once, with both names. From show notes only: write \"from the notes, not heard\". Ads stay out, but count them. Mark what is their opinion. Nothing worth it: say so in one line. Never sign up to more, press a link in a mail to confirm something, answer, or rate what you did not read: a headline alone gets \"not read\", no number.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-12-03",
   "url": "https://moneywithai.net/bots/email-newsletter-daily-report/",

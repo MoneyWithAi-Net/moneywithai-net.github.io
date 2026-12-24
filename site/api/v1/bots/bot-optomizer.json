@@ -21,6 +21,12 @@
   "official_share_url": "https://x.ai/bot/Dje9IjmShPDhZYsGfDnTw",
   "found_via": "https://x.ai/bot/Dje9IjmShPDhZYsGfDnTw",
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Check all my bots for waste. Bots: [bots]. For 7 days show runs, runs with a result, and the share in percent, one decimal, with the sum. Sort what you find: empty checks, stuck in a loop, chat too long, twins, asleep. At most [number] fixes, the one that helps most first, each with why, what to do, and what we could lose. Asleep does not mean useless: check whether it has a job later in the year. Last week's report: [last week]; if there is none, do not say better or worse. One page as a file I can open and print. What you could not read, name. Never stop, delete, join or change a bot. I choose by number.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-12-03",
   "url": "https://moneywithai.net/bots/bot-optomizer/",

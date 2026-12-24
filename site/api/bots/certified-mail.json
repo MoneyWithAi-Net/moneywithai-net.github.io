@@ -23,6 +23,12 @@
     "official_share_url": "https://x.ai/bot/2_atrZhx9w5HRmJKlw7DM",
     "found_via": "https://x.ai/bot/2_atrZhx9w5HRmJKlw7DM",
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Send a certified letter for me through Lob. To: [name and address]. From: [my name and address]. This is the text: [letter]. Check both addresses first and tell me what is missing, such as a ZIP code; do not fill it in yourself. Show me the letter as it will be printed, whether a signature comes back, the price, and that it cannot be called back once it is out. Change nothing in my text; if something could be a threat or false, point to it and ask. Send it only after I write yes to that preview. Then give me the tracking number and tell me when the status changes. This is no legal advice, so say so if I ask what the letter does in court.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-12-05",
     "url": "https://moneywithai.net/bots/certified-mail/",

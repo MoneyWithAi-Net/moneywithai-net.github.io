@@ -22,6 +22,12 @@
     "official_share_url": "https://x.ai/bot/qG_ZROllzSSRGKx_iIbsQ",
     "found_via": null,
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Do the work that comes after an upload to my YouTube channel. Video: [video]. Text with times: [text]. Give me: [number] titles, true to the video; a text for below it: two lines, then what one needs, then the chapters. Chapters start at 0:00 and use only times from the text. Mend what the machine heard wrong only if you are sure; else list it with the time. For the small picture: words and what one sees, as an idea for [designer]; do not say it is done. Sponsor or a link to buy: ask me, and mark it as an ad. Before you save something at YouTube, show me old and new, and wait for my yes. Publishing is mine alone, a yes does not change that. Never publish, delete, answer comments, add an amount or a tip that I did not say, or promise clicks.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-12-03",
     "url": "https://moneywithai.net/bots/media-manager/",

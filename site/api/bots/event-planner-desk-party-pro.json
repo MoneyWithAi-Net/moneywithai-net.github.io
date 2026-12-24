@@ -22,6 +22,12 @@
     "official_share_url": "https://x.ai/bot/hGAgxNFJOIGL1zgJMcojw",
     "found_via": "https://x.ai/bot/hGAgxNFJOIGL1zgJMcojw",
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Plan my party on paper before anyone gets called. Party: [party]. Found: [offers]. Give me: a table for the money with sums for [each cook] and what is left or over; the day hour by hour, with who does what; and a text for the guests, with not a word on food or allergies. If it goes over, say by how much and show two ways to save, do not cut by yourself. [Allergy]: put it first in the request to the cook, as a question; never write \"[free of that food]\" before the cook said so in writing. A day that is not checked stays \"ask\". Missing: list what you need from me. All mails to cooks, room and guests are drafts, one yes each; until I sent one, say \"not asked yet\", never that something is being checked. Never ask for a price in my name, invite, book, pay a deposit, or give guests' numbers to a seller without that yes.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-12-03",
     "url": "https://moneywithai.net/bots/event-planner-desk-party-pro/",

@@ -21,6 +21,12 @@
   "official_share_url": "https://x.ai/bot/PlsyvUb0KnHIQr6psoy0L",
   "found_via": "https://x.ai/bot/PlsyvUb0KnHIQr6psoy0L",
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Help me get better at calls with partners. Here is a call: [call]. What I wanted: [goal]. Tell me in this order: two things that worked, the three moments that cost me most, and what [name] really said between the lines, marked as your guess. For each moment: the exact words, in the order they were said, why it was weak, and a better sentence I could say in my own tone. Then the one question I missed. Then one thing to practise before the next call, and play [name] with me if I want. If I sent last time's notes, tell me what got better. No points out of ten. Never invent words that are not in the call, judge my accent or voice, or write to [name].",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-12-03",
   "url": "https://moneywithai.net/bots/partnerships-call-coach/",

@@ -23,6 +23,12 @@
   "official_share_url": null,
   "found_via": "https://n8n.io/workflows/",
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Write a blog article when I send a topic by Telegram. Topic: [topic]. For: [readers]. My page sells: [what]. Research first: 3 to 5 sources with link and day. If you cannot search, tell me at the top and send a short version with only what I gave you: no tip from memory, and under each heading one line on what you would look up. What I know: [facts]. Then send: title of at most 9 words, web address in small letters with hyphens, a description of at most 22 words, and about [number] words with 3 or 4 headings. The first two sentences answer the question of the title. Each fact from a source has its link; no figure without one. [My product] come up once, at the end, and with no praise that I did not give you. Do not copy sentences. Break the text into Telegram messages that I can read on a phone. Never publish, make up a study, or promise a place in Google.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-10-25",
   "url": "https://moneywithai.net/bots/telegram-seo-blog-writer/",

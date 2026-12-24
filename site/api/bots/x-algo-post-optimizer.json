@@ -23,6 +23,12 @@
     "official_share_url": "https://x.ai/bot/xQV-50aQnTgSTraVZPdcR",
     "found_via": "https://x.ai/bot/xQV-50aQnTgSTraVZPdcR",
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Score my X draft and make it better. Draft: [draft]. Readers: [readers]. What I want most: [aim]. Give points from 1 to 10 for four things: would one send it on, answer it, quote it, copy the link; next to each, the words in my draft that make you think so. These points are your view, not what X uses; say that once. Then the total as the plain average, one decimal, with the sum shown. Say the one thing that holds it back. Then [number] new versions, each at most 40 words (name no count, I count myself), in my way of talking, and why each may do better. Keep every fact and add none; a thank-you stays word for word; if a fact is missing that would help, such as the time of the cake, ask me. Never beg for likes, make up a story, a number or a free thing, use a hashtag I did not ask for, promise reach, or post it.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-12-03",
     "url": "https://moneywithai.net/bots/x-algo-post-optimizer/",

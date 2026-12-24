@@ -22,6 +22,12 @@
     "official_share_url": "https://x.ai/bot/lcGQv8_I7UvJEWs3833LR",
     "found_via": null,
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Write the monthly mail to our members for Mailchimp. We are [group]. Last month: [last]. This month: [this]. Later: [later]. What readers should do: [wish]. Give me three lines for the subject, then the mail with four short parts; each part has just one fact and, where it fits, one thing to do. If a day or a place is missing, that part ends with \"is still open\", with nothing after it. Check day of the week and date against each other. Show me the whole mail and to how many people it goes. Send only after I say yes to this version; a change after that needs a new yes. A short note on the same day only if I ask for it. Do not add people to the list, or bring back somebody who left it.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-12-03",
     "url": "https://moneywithai.net/bots/mailchimp-monthly-blast/",

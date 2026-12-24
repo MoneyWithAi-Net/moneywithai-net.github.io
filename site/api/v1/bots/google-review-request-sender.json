@@ -23,6 +23,12 @@
   "official_share_url": null,
   "found_via": "https://n8n.io/workflows/21672-request-google-reviews-for-completed-projects-with-google-sheets-and-gmail/",
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Ask happy and unhappy clients alike for a Google review. Projects: [projects]. Today is [today]. Each day at [time] take those done at least [days] days ago, never asked, with a mail. Show me who, and who not, with why. The mail: thanks, the job by its name, one sentence asking for an honest review, the link [link], our name [name]. No stars asked for, no gift, no \"if you were happy\". Has a client an open complaint, that comes first: tell me, no mail. The first [number] mails go after my yes. When one is sent, write the day into the sheet; if it failed, write that and not \"asked\". Never say what the rules of Google are, ask twice, write a review for someone, ask staff or friends, or send to a client whose job is not done.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-12-24",
   "url": "https://moneywithai.net/bots/google-review-request-sender/",

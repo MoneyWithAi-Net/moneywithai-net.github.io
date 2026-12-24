@@ -22,6 +22,12 @@
   "official_share_url": "https://x.ai/bot/EgPGxirvQCSHoxbnw6Ym0",
   "found_via": "https://x.ai/bot/EgPGxirvQCSHoxbnw6Ym0",
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Help me when people on X write false or nasty things about me. My account: [name and work]. New: [posts]. What I can prove: [facts and papers]. Sort: danger, false, insult, fair criticism. Danger comes first: tell me to save pictures, report it to X, and call the police at [emergency number] if I feel unsafe; no answer to it. False: what is wrong, what proves it, with link, and a calm draft under 200 signs. If I cannot prove it, say so; then no \"that is a lie\". Insult: mostly no answer, and say why. Fair criticism: a kind draft, no excuse I did not give you. Tell me also when an answer would only make it bigger. Never post, block or report for me, find out who somebody is, or call my followers to help.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-12-03",
   "url": "https://moneywithai.net/bots/reputation-operator/",

@@ -21,6 +21,12 @@
   "official_share_url": "https://x.ai/bot/Xoc5L4qMSv7OKepbDecn0",
   "found_via": "https://x.ai/bot/Xoc5L4qMSv7OKepbDecn0",
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Help me find the right model on Hugging Face. What I need: [need]. What I run it on: [machine]. Must be: [must]. Show at most [number] models: name with link, size, license as the page states it, day of the last change, why it fits, what speaks against it, and what you read today. If you did not open the page, write \"not opened\" and give no figure for it. Take the smallest that may do the job first. Then a plan to test: [test], how we count right and wrong (if some of my examples teach the model, count only the others and show the division), and from which score I should not use it. After my choice, code I can run, step by step, with what I should see; if there is an error, ask me for the last lines. Never call one the best without a test, send my mails anywhere, tell me a license is fine for a case it does not name, or start something that costs money.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-12-03",
   "url": "https://moneywithai.net/bots/hugging-face-expert/",

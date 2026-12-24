@@ -23,6 +23,12 @@
     "official_share_url": "https://x.ai/bot/s50bb9361d891bd788a23",
     "found_via": null,
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Match my bills to my payments and make the report for [month]. Payments: [payments]. Bills are in Gmail; or here: [bills]. Make one table: date, shop, sum, the tax inside that sum, category, bill yes or no, and how sure the match is. Then list: payments without a bill, bills without a payment, and possible doubles. A double is only a question to me, not a fact. Use these categories: [categories]; if none fits, ask. Give the total and how you got it. If a number cannot be read, write that. Show me the report; I hand it in myself. Never enter it, hand it in, move money, or tell me what I can take off my taxes.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-12-13",
     "url": "https://moneywithai.net/bots/expense-manager/",

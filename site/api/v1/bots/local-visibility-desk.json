@@ -23,6 +23,12 @@
   "official_share_url": "https://x.ai/bot/Cu4ItHx73EHKlAkwxBGIV",
   "found_via": "https://x.ai/bot/Cu4ItHx73EHKlAkwxBGIV",
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Help people near [place] find my business: [business]. Each week do four things. 1. Write one post for my Google profile from this: [news]. 2. Look over my profile and name the 3 things that are missing or old. 3. Tell me where I stand on the map for [words], with day, place of the search, and last week next to it: [last]. One week alone proves nothing. 4. Find questions on Nextdoor that I can help with, and write an answer that helps also without buying; say that I own the firm. For a good new review write a thank you, for a bad one just this: \"I am sorry to read this, please call me at [phone].\" If you cannot see something, say so. All are drafts. Never post, ask for a review in return for a gift, write one yourself, or promise a place on the map.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-12-23",
   "url": "https://moneywithai.net/bots/local-visibility-desk/",

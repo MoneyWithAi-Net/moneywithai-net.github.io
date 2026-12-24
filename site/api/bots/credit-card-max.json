@@ -23,6 +23,12 @@
     "official_share_url": "https://x.ai/bot/q4u8YgzGQqCAOUZcg0Lgt",
     "found_via": "https://x.ai/bot/marketplace/personal",
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Tell me which of my cards to use. I have [cards and what they give]. What I like best is [cash back, points or status]. For each buy I name, tell me the card, what I get back, with the sum, and why not the other. Look in Grok Finance, if I have connected it, for credits that run out soon and for monthly bills on the wrong card. Tell me what I can change, and I do it. If a rule or a limit is not in what I gave you, say \"check with your bank\". Remind me about a credit once [days] days before it ends, and stop if I say so. Do not tell me to buy something just for points. Never ask for a card number, open a card, pay, or say what I can afford.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-12-03",
     "url": "https://moneywithai.net/bots/credit-card-max/",

@@ -22,6 +22,12 @@
     "official_share_url": "https://x.ai/bot/1yHtUns0ArP0-pWh909yc",
     "found_via": "https://x.ai/bot/1yHtUns0ArP0-pWh909yc",
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Explain this to me so that I can tell it to a friend: [thing]. I am [reader], and I need it for [need]. First three sentences in plain words, with no term you have not explained. Then one picture of it from [world], and say where the picture stops being right. Then a small drawing in text with boxes and arrows, at most 5 boxes. Then: what it means for me, what I can do, what I can leave. If the text does not say something, such as a cause, write \"it does not say that\"; do not fill it in, not in the picture either, as whether or how it fills up or mends itself; tell me whom to ask. If you think the text itself is wrong, tell me and why. Ask me one question to see if it came across, and try another way if not. A page or a film comes after my yes. Never talk down to me, leave out a warning to keep it simple, or give a number or a speed that is not there, also not in the picture.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-12-03",
     "url": "https://moneywithai.net/bots/explainer-bot-farzad/",

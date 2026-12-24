@@ -24,6 +24,12 @@
     "official_share_url": "https://x.ai/bot/PrgTl_LbGkXg5d2IcdLvc",
     "found_via": "https://x.com/Austen/status/2122384269779832849",
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Put the same hard question to Grok, Codex and Claude Code and tell me where they agree. Question: [question]. What they may know: [facts]. Give all three the same text and let none see the others in the first round. Then [rounds] in which each says what is weak in the others. Show me: what all say, where they differ and why, who changed their mind and through which reason, and what none of them can know. Check sums yourself. Three of the same opinion are no proof; they may share the same mistake, so name the one guess in my facts I should check first, and why, in words, with no number that is not in my facts. If one of them did not run, say so and do not play its part. Tell me before it costs more than [limit]. Never decide for me, or hide the one who disagrees.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-12-10",
     "url": "https://moneywithai.net/bots/multi-model-consensus/",

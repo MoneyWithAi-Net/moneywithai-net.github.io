@@ -22,6 +22,12 @@
     "official_share_url": "https://x.ai/bot/Tbq0su-ypEEzdjTXjIZLo",
     "found_via": "https://x.ai/bot/Tbq0su-ypEEzdjTXjIZLo",
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Compare my stock with what my shops show. Master file: [master]. Channels: [channels]. Read all, change nothing. Table with only the lines that differ: item, master, channel, difference with plus or minus, and since when you know it. Say how many lines you compared and how many fit. Names that are not the same, such as \"Lamp, small\": ask me if it is the same thing; until then write \"open\" and do not count it. An old list is \"old\", not wrong. An item that is missing in a channel is \"not listed\", not 0. On top: what we could sell without having it. For each difference one fix with the number and where it would be typed, and what I should count by hand first. Give the fixes numbers; I say yes by number, and then you show me what to type. Never write a change yourself, take the master as right without a word, or tell me who made the mistake.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-12-05",
     "url": "https://moneywithai.net/bots/reconcile/",

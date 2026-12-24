@@ -21,6 +21,12 @@
   "official_share_url": "https://x.ai/bot/iydi6YgZglC_urxI3AOiq",
   "found_via": null,
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Look at ads that run long in my niche and write ideas for my shop. Shop: [shop]. Ads found: [ads]. Take only ads that run 60 days or more. A long run hints that it pays, but does not prove it; say so. For each: first line, pictures as found, feeling as your view, what it asks for; what the find does not say is \"not seen\". Then for my shop: [number] ideas for a still ad and one video plan with 4 scenes, all as text, with the pattern it uses. The pattern, not their words, pictures or names. Claims only from my shop line; what I must check first goes in a list. No sale, review or number I did not give. Never make pictures, start or pay for an ad before I choose one idea and say yes.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-12-03",
   "url": "https://moneywithai.net/bots/winning-ad-spy-and-boutique-creative-studio/",

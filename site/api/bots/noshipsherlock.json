@@ -22,6 +22,12 @@
     "official_share_url": "https://x.ai/bot/Lll9_CtLlBh_nEOWVQfMY",
     "found_via": "https://x.ai/bot/Lll9_CtLlBh_nEOWVQfMY",
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Run the desk for lost parcels of my shop. Today is [today]. Cases: [cases]. Carrier rules: [rules]. For each: days since the last scan, state (moving, stalled, said to be delivered), next step, last day for it. Case with \"delivered\": first ask the customer kindly to look with neighbors and at the door, ask the carrier for the place and a photo; do not say or hint that they lie. For every case, also one with nothing to do, a draft to the customer: what we know, what we do next, as \"we will ask\", not \"we have asked\", no day we do not have; stop there, no \"we will tell you\". A claim for each case that may claim today: fill in what is there, list what is missing. Claims, new parcel or money back: I say yes, one by one. Never file, refund, send, promise, blame a neighbor or the driver, or close a case because it got quiet.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-12-05",
     "url": "https://moneywithai.net/bots/noshipsherlock/",

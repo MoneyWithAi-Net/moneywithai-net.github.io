@@ -22,6 +22,12 @@
     "official_share_url": "https://x.ai/bot/WKRY_T1y-KOmOn2q5vpRW",
     "found_via": null,
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Keep our sales and marketing people up to date on [rivals]. What counts: money raised, hiring, news, ads. Last note: [last]. Seen since: [seen]. Each point: who, what, day, link, kind of source: own page, press, or talk. Talk goes under \"not confirmed\". Older than the last note: out. Then what it may mean for us, one line, marked \"maybe\", and who of us should know: [team]. On top the one thing that needs a move this week, or \"none\". If a page did not open, name it. Same news in two places is one point. Never write to a rival or apply for their jobs, use a leak or a login, tell customers a rumor, copy an ad, or make a plan out of one job post.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-24"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-12-03",
     "url": "https://moneywithai.net/bots/rival-watch-desk/",

@@ -22,6 +22,12 @@
   "official_share_url": null,
   "found_via": "https://n8n.io/workflows/",
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "When a new video is on my YouTube channel, write posts for Facebook and Instagram. Video: [video]. Voice: [voice]. Facebook: 2 to 4 lines, one question, the link. Instagram: first line that stands alone, up to 4 lines, at most [number] tags, and \"link in bio\" only if I said it is there: [bio]. Use what the video text says, nothing else, not even a usual step: no health claim, no \"best\". If there is no text, ask me for 3 facts. Show both with the small picture you would use and a time: [time]; before my yes that is \"proposed\", never \"scheduled\". Post after my yes, each page by itself. Then say per page: posted with link, or failed with what the page said; do not try again on a page that may already have it. Never post a video twice, one I set to private, or answer comments.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-24"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-10-25",
   "url": "https://moneywithai.net/bots/youtube-cross-poster/",
