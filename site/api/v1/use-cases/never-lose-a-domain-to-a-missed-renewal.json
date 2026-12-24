@@ -30,7 +30,8 @@
       "role": "Shows Spaceship.com domains, DNS and renewal dates by chat and waits for your yes before any change.",
       "creator": "ecoay",
       "tools": [
-        "Grok"
+        "Grok",
+        "Spaceship.com"
       ],
       "url": "https://moneywithai.net/bots/spaceship-hosting/",
       "official_share_url": "https://x.ai/bot/-pvtsS-vNtsCnB7qfALq5"
@@ -62,6 +63,7 @@
   ],
   "tools": [
     "Grok",
+    "Spaceship.com",
     "n8n",
     "Google Sheets",
     "OpenAI"
@@ -85,7 +87,8 @@
         "name": "Spaceship Hosting",
         "does": "Lists domains, DNS and renewal dates",
         "tools": [
-          "Grok"
+          "Grok",
+          "Spaceship.com"
         ]
       },
       {
@@ -134,7 +137,7 @@
   "claims": [],
   "latest_bot_added_at": "2026-11-08T10:00:00.000Z",
   "featured": {
-    "rank": 206,
+    "rank": 226,
     "score": 69,
     "money": 13,
     "profile": 26,

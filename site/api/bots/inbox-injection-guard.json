@@ -7,7 +7,8 @@
     "sub_use_case": "Inbox triage",
     "summary": "Screens your email for hidden instructions aimed at AI assistants, such as white text or invisible characters, before your bots read it.",
     "tools": [
-      "Grok"
+      "Grok",
+      "Email"
     ],
     "creator": {
       "handle": "Thuong P. Nguyen",

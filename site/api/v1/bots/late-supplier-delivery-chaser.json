@@ -1,0 +1,44 @@
+{
+  "type": "bot",
+  "slug": "late-supplier-delivery-chaser",
+  "name": "Late Supplier Delivery Chaser",
+  "category": "Research and Ops",
+  "sub_use_case": "Planning and projects",
+  "summary": "An n8n workflow that emails suppliers about late order lines, reads their replies and prepares customer delay notices for your approval.",
+  "tools": [
+    "n8n",
+    "Google Sheets",
+    "Gmail",
+    "Gemini"
+  ],
+  "creator": {
+    "handle": "YANG",
+    "url": "https://n8n.io/creators/xuxu/"
+  },
+  "scouted_by": null,
+  "source": {
+    "kind": "web",
+    "url": "https://n8n.io/workflows/25205-chase-late-supplier-deliveries-and-notify-customers-with-gmail-sheets-and-gemini/"
+  },
+  "official_share_url": null,
+  "found_via": "https://n8n.io/workflows/25205-chase-late-supplier-deliveries-and-notify-customers-with-gmail-sheets-and-gemini/",
+  "prompt_included": false,
+  "proof_level": "source_verified",
+  "last_checked": "2026-12-24",
+  "url": "https://moneywithai.net/bots/late-supplier-delivery-chaser/",
+  "json_url": "https://moneywithai.net/api/v1/bots/late-supplier-delivery-chaser.json",
+  "use_cases": [
+    "https://moneywithai.net/use-cases/chase-late-supplier-orders-and-warn-customers/"
+  ],
+  "added_at": "2026-12-24T10:00:00.000Z",
+  "featured": {
+    "rank": 289,
+    "score": 79,
+    "money": 27,
+    "profile": 26,
+    "visuals": 20,
+    "difficulty": 6,
+    "override": null,
+    "rules": "https://moneywithai.net/llms.txt"
+  }
+}

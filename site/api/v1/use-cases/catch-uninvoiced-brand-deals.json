@@ -30,7 +30,9 @@
       "role": "Triages inbound deals, drafts pitches, and helps catch unfinished or un-invoiced threads.",
       "creator": "LisaMAUSA",
       "tools": [
-        "Grok"
+        "Grok",
+        "X",
+        "Email"
       ],
       "url": "https://moneywithai.net/bots/creator-partnerships-and-brand-deal-hq/",
       "official_share_url": "https://x.ai/bot/Aas1Yulx8NCIs8Yu3QU6N"
@@ -60,6 +62,8 @@
   ],
   "tools": [
     "Grok",
+    "X",
+    "Email",
     "Gmail"
   ],
   "diagram": {
@@ -81,7 +85,9 @@
         "name": "Creator Partnerships & Brand Deal HQ",
         "does": "Triages threads and flags unfinished deals",
         "tools": [
-          "Grok"
+          "Grok",
+          "X",
+          "Email"
         ]
       },
       {
@@ -128,7 +134,7 @@
   "claims": [],
   "latest_bot_added_at": "2026-11-07T10:00:00.000Z",
   "featured": {
-    "rank": 37,
+    "rank": 42,
     "score": 83,
     "money": 27,
     "profile": 26,

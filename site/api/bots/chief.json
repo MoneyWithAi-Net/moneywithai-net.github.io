@@ -7,7 +7,8 @@
     "sub_use_case": "Inbox triage",
     "summary": "Scans email and calendar every weekday morning, archives junk, drafts replies it never sends and hands you a short brief.",
     "tools": [
-      "Grok"
+      "Grok",
+      "Email"
     ],
     "creator": {
       "handle": "SmoresBoy Jack",

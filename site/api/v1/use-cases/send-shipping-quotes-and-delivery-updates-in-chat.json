@@ -1,0 +1,156 @@
+{
+  "type": "use-case",
+  "slug": "send-shipping-quotes-and-delivery-updates-in-chat",
+  "title": "Send Shipping Quotes and Delivery Updates in Chat",
+  "category": "Client Services",
+  "category_slug": "client-services",
+  "money_model": "Grow sales",
+  "difficulty": "Advanced",
+  "summary": "Quote a shipment on WhatsApp with rates from several carriers, then let customers check the delivery status in chat after they book.",
+  "money_potential": {
+    "tier": 2,
+    "symbol": "$$",
+    "label": "Medium",
+    "basis": "Assumes a shipping agent that compares carrier rates by hand and answers status questions in chat.",
+    "claim_label": "E",
+    "note": "Value tiers are our rough estimates (labeled Estimate) of relative value to the business, each with its assumption. They are not promises, income claims or advice. Results depend on your market, offer and effort."
+  },
+  "how_it_makes_money": [
+    "Less time spent comparing carrier rates for each request.",
+    "Fewer status questions that a person has to answer."
+  ],
+  "who_its_for": [
+    "Small shipping agents who quote on WhatsApp.",
+    "Parcel shops that work with several carriers."
+  ],
+  "stack": [
+    {
+      "bot": "whatsapp-shipping-quotes",
+      "name": "WhatsApp Shipping Quotes",
+      "role": "Collects the shipment details, checks carrier rates and prepares the cheapest and fastest options.",
+      "creator": "iamvaar",
+      "tools": [
+        "n8n",
+        "WhatsApp",
+        "GoHighLevel",
+        "Gemini",
+        "Redis",
+        "ShipEngine",
+        "Google Sheets"
+      ],
+      "url": "https://moneywithai.net/bots/whatsapp-shipping-quotes/",
+      "official_share_url": null
+    },
+    {
+      "bot": "package-tracking-template",
+      "name": "Package Tracking Template",
+      "role": "Lets customers check the status of their delivery in chat.",
+      "creator": "ChatBot.com",
+      "tools": [
+        "ChatBot.com",
+        "Facebook"
+      ],
+      "url": "https://moneywithai.net/bots/package-tracking-template/",
+      "official_share_url": null
+    }
+  ],
+  "tools": [
+    "n8n",
+    "WhatsApp",
+    "GoHighLevel",
+    "Gemini",
+    "Redis",
+    "ShipEngine",
+    "Google Sheets",
+    "ChatBot.com",
+    "Facebook"
+  ],
+  "diagram": {
+    "engine": "Grok Bot",
+    "inputs": [
+      {
+        "label": "The customer message on WhatsApp",
+        "tool": null
+      },
+      {
+        "label": "Your carriers and markup",
+        "tool": null
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "by": "whatsapp-shipping-quotes",
+        "name": "WhatsApp Shipping Quotes",
+        "does": "Checks carrier rates and prepares two options",
+        "tools": [
+          "n8n",
+          "WhatsApp",
+          "GoHighLevel",
+          "Gemini",
+          "Redis",
+          "ShipEngine",
+          "Google Sheets"
+        ]
+      },
+      {
+        "order": 2,
+        "by": "you",
+        "name": "You",
+        "does": "Approves the price and books the shipment",
+        "tools": []
+      },
+      {
+        "order": 3,
+        "by": "package-tracking-template",
+        "name": "Package Tracking Template",
+        "does": "Shows the delivery status in chat",
+        "tools": [
+          "ChatBot.com",
+          "Facebook"
+        ]
+      }
+    ],
+    "outputs": [
+      "An approved quote with two options",
+      "A chat that answers status questions"
+    ]
+  },
+  "steps": [
+    "Set your carriers and your markup.",
+    "Add an approval step in n8n before the message is sent (our suggestion).",
+    "Approve the quote and book the shipment yourself.",
+    "Send customers to the tracking chat for status questions."
+  ],
+  "guardrails": [
+    "As shared, the workflow sends quotes without a check. Add an approval step so a person sees each price first.",
+    "A person books every shipment and handles late or lost parcels."
+  ],
+  "claims": [
+    {
+      "text": "The page says the workflow gets rates from ShipEngine, applies a commission markup and picks the cheapest and fastest options.",
+      "label": "V",
+      "source": "https://n8n.io/workflows/16710-send-multi-carrier-shipping-quotes-via-whatsapp-with-gemini-and-shipengine/",
+      "checked": "2026-12-24"
+    },
+    {
+      "text": "The template page says customers can check the status of their delivery whenever they wish.",
+      "label": "V",
+      "source": "https://www.chatbot.com/chatbot-templates/package-tracking-template/",
+      "checked": "2026-12-24"
+    }
+  ],
+  "latest_bot_added_at": "2026-12-24T05:00:00.000Z",
+  "featured": {
+    "rank": 111,
+    "score": 80,
+    "money": 27,
+    "profile": 30,
+    "visuals": 20,
+    "difficulty": 3,
+    "override": null,
+    "rules": "https://moneywithai.net/llms.txt"
+  },
+  "url": "https://moneywithai.net/use-cases/send-shipping-quotes-and-delivery-updates-in-chat/",
+  "json_url": "https://moneywithai.net/api/v1/use-cases/send-shipping-quotes-and-delivery-updates-in-chat.json"
+}

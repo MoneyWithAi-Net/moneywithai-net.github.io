@@ -6,7 +6,8 @@
   "sub_use_case": "SaaS spend",
   "summary": "Recommends the best card to swipe for any purchase based on your priorities (points, cash back, airline/hotel status); tracks perks, statement credits, and wrong-card recurring charges.",
   "tools": [
-    "Grok"
+    "Grok",
+    "Grok Finance"
   ],
   "creator": {
     "handle": "Trevin Chow",
@@ -29,7 +30,7 @@
   ],
   "added_at": "2026-11-12T00:00:00.000Z",
   "featured": {
-    "rank": 214,
+    "rank": 221,
     "score": 83,
     "money": 27,
     "profile": 30,

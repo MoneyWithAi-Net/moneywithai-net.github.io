@@ -6,7 +6,8 @@
   "sub_use_case": "LinkedIn funnels",
   "summary": "Finds LinkedIn leads in posts and comments from your keywords, with include and exclude filters. Spanish-language.",
   "tools": [
-    "Grok"
+    "Grok",
+    "LinkedIn"
   ],
   "creator": {
     "handle": "angelesp",
@@ -27,7 +28,7 @@
   "use_cases": [],
   "added_at": "2026-10-25T06:00:00.000Z",
   "featured": {
-    "rank": 573,
+    "rank": 598,
     "score": 40,
     "money": 0,
     "profile": 30,

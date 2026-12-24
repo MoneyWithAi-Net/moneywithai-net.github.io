@@ -29,7 +29,8 @@
       "role": "Answers warehouse questions in English and shows the query behind each figure.",
       "creator": "cu30rry_",
       "tools": [
-        "Grok"
+        "Grok",
+        "Snowflake"
       ],
       "url": "https://moneywithai.net/bots/snowflake-analyst/",
       "official_share_url": "https://x.ai/bot/LI4x0WdC_saRljwVwno4X"
@@ -47,7 +48,8 @@
     }
   ],
   "tools": [
-    "Grok"
+    "Grok",
+    "Snowflake"
   ],
   "diagram": {
     "engine": "Grok Bot",
@@ -64,7 +66,8 @@
         "name": "Snowflake Analyst",
         "does": "Answers the question with its SQL",
         "tools": [
-          "Grok"
+          "Grok",
+          "Snowflake"
         ]
       },
       {
@@ -101,7 +104,7 @@
   "claims": [],
   "latest_bot_added_at": "2026-11-26T10:00:00.000Z",
   "featured": {
-    "rank": 98,
+    "rank": 114,
     "score": 79,
     "money": 27,
     "profile": 26,

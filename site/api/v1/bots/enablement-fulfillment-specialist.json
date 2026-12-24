@@ -6,7 +6,9 @@
   "sub_use_case": "Client delivery",
   "summary": "Answers requests for recordings: finds Zoom assets, builds one-pagers, uploads them to Drive and drafts the reply with links. It may act on your behalf.",
   "tools": [
-    "Grok"
+    "Grok",
+    "Zoom",
+    "Google Drive"
   ],
   "creator": {
     "handle": "Third-party user",
@@ -27,7 +29,7 @@
   "use_cases": [],
   "added_at": "2026-12-07T09:00:00.000Z",
   "featured": {
-    "rank": 506,
+    "rank": 531,
     "score": 40,
     "money": 0,
     "profile": 30,

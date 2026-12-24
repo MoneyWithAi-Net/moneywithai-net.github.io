@@ -7,7 +7,16 @@
     "sub_use_case": "Inbound qualification",
     "summary": "Spots accounts in your CRM and product data that just showed buying intent, ranks them and drafts a first message, explaining every signal.",
     "tools": [
-      "Grok"
+      "Grok",
+      "Salesforce",
+      "HubSpot",
+      "Attio",
+      "Mixpanel",
+      "X",
+      "Hunter",
+      "Clay",
+      "Gmail",
+      "Slack"
     ],
     "creator": {
       "handle": "Krista Letz",

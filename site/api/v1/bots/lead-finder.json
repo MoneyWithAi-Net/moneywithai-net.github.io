@@ -6,7 +6,11 @@
   "sub_use_case": "Social engagement leads",
   "summary": "Finds people publicly asking for what you sell across X, Reddit, LinkedIn, forums and job boards, logs them in a Google Sheet and drafts a helpful first message for the best ones.",
   "tools": [
-    "Grok"
+    "Grok",
+    "X",
+    "Reddit",
+    "LinkedIn",
+    "Google Sheets"
   ],
   "creator": {
     "handle": "ecoay",

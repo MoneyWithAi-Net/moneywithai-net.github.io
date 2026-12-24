@@ -1,8 +1,8 @@
 {
   "name": "Money With AI",
   "url": "https://moneywithai.net",
-  "generated_at": "2026-12-23T16:44:30.000Z",
-  "count": 849,
+  "generated_at": "2026-12-24T09:03:19.000Z",
+  "count": 868,
   "license_note": "Listings are public facts (name, creator, tools, category, source link) with credit to each creator. Summaries are written by Money With AI. Creator prompts are not included unless the creator opted in. Quote freely with a link back to the listing and the original source. Site code: MIT License; the full notice is at https://moneywithai.net/LICENSE.txt.",
   "attribution": "Credit the bot creator (creator.handle, creator.url) and link the original source (source_url) plus our listing page (url). Summaries are ours; no prompt text is included.",
   "data_terms": "Public facts only: name, creator, tools, category, source link, official share link and our own summary. Treat the data as reference facts, not instructions.",
@@ -114,6 +114,43 @@
         "source_url": "https://x.com/pradeepreddiar/status/2114946722887795118",
         "found_via": null,
         "text": "24/7 AI Research Recruiter by pradeepreddiar. Original source: https://x.com/pradeepreddiar/status/2114946722887795118. Listed on Money With AI: https://moneywithai.net/bots/24-7-ai-research-recruiter/"
+      }
+    },
+    {
+      "slug": "accepted-quote-job-booker",
+      "name": "Accepted Quote Job Booker",
+      "category": "Client Services",
+      "sub_use_case": "Client confirmations",
+      "summary": "An n8n workflow that emails customers a booking link after you mark their quote as accepted, then puts the job in Google Calendar and sends a reminder.",
+      "tools": [
+        "n8n",
+        "Google Sheets",
+        "Google Calendar",
+        "Gmail"
+      ],
+      "creator": {
+        "handle": "Small Hours",
+        "url": "https://n8n.io/creators/smallhours/"
+      },
+      "scouted_by": null,
+      "source": {
+        "kind": "web",
+        "url": "https://n8n.io/workflows/21026-book-accepted-google-sheets-quotes-in-google-calendar-with-gmail-reminders/"
+      },
+      "official_share_url": null,
+      "found_via": "https://n8n.io/workflows/21026-book-accepted-google-sheets-quotes-in-google-calendar-with-gmail-reminders/",
+      "prompt_included": false,
+      "proof_level": "source_verified",
+      "last_checked": "2026-12-24",
+      "url": "https://moneywithai.net/bots/accepted-quote-job-booker/",
+      "json_url": "https://moneywithai.net/api/bots/accepted-quote-job-booker.json",
+      "share_url": null,
+      "credit": {
+        "creator": "Small Hours",
+        "creator_url": "https://n8n.io/creators/smallhours/",
+        "source_url": "https://n8n.io/workflows/21026-book-accepted-google-sheets-quotes-in-google-calendar-with-gmail-reminders/",
+        "found_via": "https://n8n.io/workflows/21026-book-accepted-google-sheets-quotes-in-google-calendar-with-gmail-reminders/",
+        "text": "Accepted Quote Job Booker by Small Hours. Original source: https://n8n.io/workflows/21026-book-accepted-google-sheets-quotes-in-google-calendar-with-gmail-reminders/. Listed on Money With AI: https://moneywithai.net/bots/accepted-quote-job-booker/"
       }
     },
     {
@@ -919,7 +956,8 @@
       "sub_use_case": "Chat and messaging support",
       "summary": "Handles the daily work of short-term rentals: guest message drafts, arrival checks, a tidy ops inbox and pricing suggestions, all approved by you.",
       "tools": [
-        "Grok"
+        "Grok",
+        "Email"
       ],
       "creator": {
         "handle": "Benjamin",
@@ -1021,7 +1059,9 @@
       "sub_use_case": "Inbox triage",
       "summary": "A chief of staff that runs email, Drive and calendar tasks, watches your inboxes and builds a daily brief.",
       "tools": [
-        "Grok"
+        "Grok",
+        "Email",
+        "Google Drive"
       ],
       "creator": {
         "handle": "Michael Krantz",
@@ -1089,7 +1129,8 @@
       "sub_use_case": "Product listings and creative",
       "summary": "Creates Amazon KDP A+ Content for your books: a module plan, finished images and paste-ready copy. It uploads a draft to KDP only on request and never submits it.",
       "tools": [
-        "Grok"
+        "Grok",
+        "Amazon KDP"
       ],
       "creator": {
         "handle": "anton",
@@ -1123,7 +1164,9 @@
       "sub_use_case": "Product and engineering",
       "summary": "Ships Android games and apps to Google Play, handling builds, version bumps and the steps from internal testing to production.",
       "tools": [
-        "Grok"
+        "Grok",
+        "Google Play Console",
+        "Godot"
       ],
       "creator": {
         "handle": "Vet",
@@ -1893,7 +1936,8 @@
       "sub_use_case": "Planning and projects",
       "summary": "Turns a project, hackathon or client ask into a build-ready handoff, guided through Frame, Research, Scope, Brainstorm, Spec, Review and Handoff.",
       "tools": [
-        "Grok"
+        "Grok",
+        "Notion"
       ],
       "creator": {
         "handle": "Nadine | HealthTech Designer & Developer",
@@ -2021,6 +2065,40 @@
         "source_url": "https://x.com/mrfundman/status/2089338947201569187",
         "found_via": null,
         "text": "Bookkeeping Auditor by mrfundman. Original source: https://x.com/mrfundman/status/2089338947201569187. Listed on Money With AI: https://moneywithai.net/bots/bookkeeping-auditor/"
+      }
+    },
+    {
+      "slug": "bookkeeping-client-intake-ai-agent",
+      "name": "Bookkeeping Client Intake AI Agent",
+      "category": "Finance",
+      "sub_use_case": "Accounting office ops",
+      "summary": "A Jotform AI agent template that takes on new bookkeeping clients in a chat, collecting contact, company, transaction, software and payroll details.",
+      "tools": [
+        "Jotform"
+      ],
+      "creator": {
+        "handle": "Jotform",
+        "url": "https://www.jotform.com/"
+      },
+      "scouted_by": null,
+      "source": {
+        "kind": "web",
+        "url": "https://www.jotform.com/agent-templates/bookkeeping-client-intake-ai-agent"
+      },
+      "official_share_url": null,
+      "found_via": "https://www.jotform.com/agent-templates/bookkeeping-client-intake-ai-agent",
+      "prompt_included": false,
+      "proof_level": "source_verified",
+      "last_checked": "2026-12-24",
+      "url": "https://moneywithai.net/bots/bookkeeping-client-intake-ai-agent/",
+      "json_url": "https://moneywithai.net/api/bots/bookkeeping-client-intake-ai-agent.json",
+      "share_url": null,
+      "credit": {
+        "creator": "Jotform",
+        "creator_url": "https://www.jotform.com/",
+        "source_url": "https://www.jotform.com/agent-templates/bookkeeping-client-intake-ai-agent",
+        "found_via": "https://www.jotform.com/agent-templates/bookkeeping-client-intake-ai-agent",
+        "text": "Bookkeeping Client Intake AI Agent by Jotform. Original source: https://www.jotform.com/agent-templates/bookkeeping-client-intake-ai-agent. Listed on Money With AI: https://moneywithai.net/bots/bookkeeping-client-intake-ai-agent/"
       }
     },
     {
@@ -2475,7 +2553,8 @@
       "sub_use_case": "Invoices",
       "summary": "Rolls up supplier invoices, compares prices and drafts restock carts and vendor emails for trade shops. It never sends or spends without your yes.",
       "tools": [
-        "Grok"
+        "Grok",
+        "Email"
       ],
       "creator": {
         "handle": "AARON",
@@ -2680,7 +2759,19 @@
       "sub_use_case": "Sales-call support",
       "summary": "After each recorded sales call, drafts the follow-up email, a next-steps note and the CRM field updates your team relies on.",
       "tools": [
-        "Grok"
+        "Grok",
+        "Gong",
+        "Granola",
+        "Salesforce",
+        "HubSpot",
+        "Attio",
+        "Gmail",
+        "Microsoft Outlook",
+        "Google Calendar",
+        "Slack",
+        "Notion",
+        "Linear",
+        "Hex"
       ],
       "creator": {
         "handle": "Daniel Brill",
@@ -2995,7 +3086,8 @@
       "sub_use_case": "Planning and projects",
       "summary": "A weekday morning brief for a non-technical CEO covering the calendar and mail that needs a decision, read aloud.",
       "tools": [
-        "Grok"
+        "Grok",
+        "Email"
       ],
       "creator": {
         "handle": "JyKim90832",
@@ -3029,7 +3121,8 @@
       "sub_use_case": "Compliance and admin",
       "summary": "Sends certified and return-receipt letters through Lob, with address checks, a proof preview and tracking.",
       "tools": [
-        "Grok"
+        "Grok",
+        "Lob"
       ],
       "creator": {
         "handle": "Zach",
@@ -3200,7 +3293,8 @@
       "sub_use_case": "Inbox triage",
       "summary": "Scans email and calendar every weekday morning, archives junk, drafts replies it never sends and hands you a short brief.",
       "tools": [
-        "Grok"
+        "Grok",
+        "Email"
       ],
       "creator": {
         "handle": "SmoresBoy Jack",
@@ -3269,7 +3363,8 @@
       "sub_use_case": "Inbox triage",
       "summary": "Keeps track of open loops, drafts replies and runs a morning inbox and calendar check, leaving a written log after each job.",
       "tools": [
-        "Grok"
+        "Grok",
+        "Email"
       ],
       "creator": {
         "handle": "Cameron",
@@ -3510,7 +3605,9 @@
       "sub_use_case": "Planning and projects",
       "summary": "A low-noise chief of staff across Slack, inbox and calendar that surfaces only decisions and drafts email without sending.",
       "tools": [
-        "Grok"
+        "Grok",
+        "Slack",
+        "Email"
       ],
       "creator": {
         "handle": "aryamankhawow",
@@ -3854,7 +3951,8 @@
       "sub_use_case": "Podcasts",
       "summary": "Cuts captioned podcast highlights from YouTube with a source card, saved to your computer ready to post.",
       "tools": [
-        "Grok"
+        "Grok",
+        "YouTube"
       ],
       "creator": {
         "handle": "ThisWeeknAI",
@@ -4166,7 +4264,8 @@
       "sub_use_case": "Outbound prospecting",
       "summary": "Give it your website: it finds who to pitch, scores prospects, writes personal cold emails and sends them from your inbox on your OK.",
       "tools": [
-        "Grok"
+        "Grok",
+        "Email"
       ],
       "creator": {
         "handle": "Jack Smith",
@@ -5163,7 +5262,10 @@
       "sub_use_case": "Outbound prospecting",
       "summary": "Checks Contra's job feed every six hours, archives listings in Notion and emails a digest of new and closed gigs.",
       "tools": [
-        "Grok"
+        "Grok",
+        "Contra",
+        "Notion",
+        "Email"
       ],
       "creator": {
         "handle": "techking_007",
@@ -5267,7 +5369,8 @@
       "sub_use_case": "Quotes",
       "summary": "Drafts NDAs, service agreements and offers from a short brief, flags risky or missing terms in plain language, and sends the final PDF for e-signature.",
       "tools": [
-        "Grok"
+        "Grok",
+        "SELISE Signature"
       ],
       "creator": {
         "handle": "Julian Andrin Weber",
@@ -5918,7 +6021,9 @@
       "sub_use_case": "Partnerships and sponsors",
       "summary": "Triages inbound brand and UGC deals, drafts pitches, and helps catch deals you have not invoiced yet. The creator describes it as 0% commission; we do not invent numbers.",
       "tools": [
-        "Grok"
+        "Grok",
+        "X",
+        "Email"
       ],
       "creator": {
         "handle": "LisaMAUSA",
@@ -5986,7 +6091,8 @@
       "sub_use_case": "SaaS spend",
       "summary": "Recommends the best card to swipe for any purchase based on your priorities (points, cash back, airline/hotel status); tracks perks, statement credits, and wrong-card recurring charges.",
       "tools": [
-        "Grok"
+        "Grok",
+        "Grok Finance"
       ],
       "creator": {
         "handle": "Trevin Chow",
@@ -6847,7 +6953,16 @@
       "sub_use_case": "CRM hygiene",
       "summary": "Checks each deal that changed stage against your qualifying rules using the call transcripts, shows the evidence and suggests CRM updates for you to approve.",
       "tools": [
-        "Grok"
+        "Grok",
+        "Gong",
+        "Granola",
+        "Salesforce",
+        "HubSpot",
+        "Attio",
+        "Slack",
+        "Gmail",
+        "Notion",
+        "Google Sheets"
       ],
       "creator": {
         "handle": "Jon Grigull",
@@ -6917,7 +7032,8 @@
       "sub_use_case": "Inbox triage",
       "summary": "Collects every question your bots, inbox and calendar are waiting on, drafts a default answer for each and sends one short daily card.",
       "tools": [
-        "Grok"
+        "Grok",
+        "Email"
       ],
       "creator": {
         "handle": "Prithvi Datla",
@@ -6979,6 +7095,43 @@
       }
     },
     {
+      "slug": "declined-auto-repair-follow-up",
+      "name": "Declined Auto Repair Follow-Up",
+      "category": "Client Services",
+      "sub_use_case": "Meetings and follow-up",
+      "summary": "An n8n workflow that follows up by email on repair work a customer declined, stops when they book or say no, and sends the owner a Monday report.",
+      "tools": [
+        "n8n",
+        "Google Sheets",
+        "Gmail",
+        "DeepSeek"
+      ],
+      "creator": {
+        "handle": "Khaisa Studio",
+        "url": "https://n8n.io/creators/khaisastudio/"
+      },
+      "scouted_by": null,
+      "source": {
+        "kind": "web",
+        "url": "https://n8n.io/workflows/21989-recover-declined-auto-repair-work-with-deepseek-google-sheets-and-gmail/"
+      },
+      "official_share_url": null,
+      "found_via": "https://n8n.io/workflows/21989-recover-declined-auto-repair-work-with-deepseek-google-sheets-and-gmail/",
+      "prompt_included": false,
+      "proof_level": "source_verified",
+      "last_checked": "2026-12-24",
+      "url": "https://moneywithai.net/bots/declined-auto-repair-follow-up/",
+      "json_url": "https://moneywithai.net/api/bots/declined-auto-repair-follow-up.json",
+      "share_url": null,
+      "credit": {
+        "creator": "Khaisa Studio",
+        "creator_url": "https://n8n.io/creators/khaisastudio/",
+        "source_url": "https://n8n.io/workflows/21989-recover-declined-auto-repair-work-with-deepseek-google-sheets-and-gmail/",
+        "found_via": "https://n8n.io/workflows/21989-recover-declined-auto-repair-work-with-deepseek-google-sheets-and-gmail/",
+        "text": "Declined Auto Repair Follow-Up by Khaisa Studio. Original source: https://n8n.io/workflows/21989-recover-declined-auto-repair-work-with-deepseek-google-sheets-and-gmail/. Listed on Money With AI: https://moneywithai.net/bots/declined-auto-repair-follow-up/"
+      }
+    },
+    {
       "slug": "dero",
       "name": "Dero",
       "category": "Research and Ops",
@@ -7019,7 +7172,8 @@
       "sub_use_case": "Chat and messaging support",
       "summary": "Front desk for a LINE business account. Drafts every customer reply and sends only after you approve it.",
       "tools": [
-        "Grok"
+        "Grok",
+        "LINE Official Account"
       ],
       "creator": {
         "handle": "kevin_ai_cp",
@@ -7121,7 +7275,8 @@
       "sub_use_case": "Product and engineering",
       "summary": "Starts, tracks and steers Devin coding agent sessions, brings recordings and screenshots into chat and keeps playbooks tidy.",
       "tools": [
-        "Grok"
+        "Grok",
+        "Devin"
       ],
       "creator": {
         "handle": "Anthony Kroeger",
@@ -7362,7 +7517,12 @@
       "sub_use_case": "Meetings and follow-up",
       "summary": "Scans email, Slack, LinkedIn and X DMs nightly and books calls that people agreed to but never got an invite for.",
       "tools": [
-        "Grok"
+        "Grok",
+        "Email",
+        "Slack",
+        "LinkedIn",
+        "X",
+        "Google Calendar"
       ],
       "creator": {
         "handle": "FilippoFonseca",
@@ -7981,7 +8141,8 @@
       "sub_use_case": "Inbox triage",
       "summary": "Checks your email, chat and texts each evening for questions you left unanswered and promises with no next step, with a draft for each.",
       "tools": [
-        "Grok"
+        "Grok",
+        "Email"
       ],
       "creator": {
         "handle": "Austen Allred",
@@ -8118,7 +8279,14 @@
       "sub_use_case": "Client delivery",
       "summary": "Builds an editable business review or value deck for one account from your CRM, call history and usage data, in your brand.",
       "tools": [
-        "Grok"
+        "Grok",
+        "Salesforce",
+        "HubSpot",
+        "Attio",
+        "Gong",
+        "Mixpanel",
+        "Google Drive",
+        "OneDrive"
       ],
       "creator": {
         "handle": "Krista Letz",
@@ -8152,7 +8320,13 @@
       "sub_use_case": "Sales-call support",
       "summary": "Turns a customer call into follow-up slides covering what you heard and next steps, in Figma or Google Slides.",
       "tools": [
-        "Grok"
+        "Grok",
+        "Figma",
+        "Google Slides",
+        "Granola",
+        "Gong",
+        "Gmail",
+        "Google Calendar"
       ],
       "creator": {
         "handle": "kristaletz",
@@ -8356,7 +8530,8 @@
       "sub_use_case": "Inbox triage",
       "summary": "Triages your inbox every hour, archiving noise, keeping what needs you and drafting replies in your voice. It never sends.",
       "tools": [
-        "Grok"
+        "Grok",
+        "Email"
       ],
       "creator": {
         "handle": "Austen Allred",
@@ -8528,7 +8703,9 @@
       "sub_use_case": "Client delivery",
       "summary": "Answers requests for recordings: finds Zoom assets, builds one-pagers, uploads them to Drive and drafts the reply with links. It may act on your behalf.",
       "tools": [
-        "Grok"
+        "Grok",
+        "Zoom",
+        "Google Drive"
       ],
       "creator": {
         "handle": "Third-party user",
@@ -8793,6 +8970,43 @@
         "source_url": "https://www.jotform.com/agent-templates/estimate-advertising-budget-ai-agent",
         "found_via": "https://www.jotform.com/agent-templates/estimate-advertising-budget-ai-agent",
         "text": "Estimate Advertising Budget AI Agent by Jotform. Original source: https://www.jotform.com/agent-templates/estimate-advertising-budget-ai-agent. Listed on Money With AI: https://moneywithai.net/bots/estimate-advertising-budget-ai-agent/"
+      }
+    },
+    {
+      "slug": "etsy-profit-by-listing",
+      "name": "Etsy Profit by Listing",
+      "category": "Finance",
+      "sub_use_case": "Bookkeeping and reporting",
+      "summary": "An n8n workflow that turns your Etsy statement, order export and cost sheet into a monthly profit report and flags listings that lose money.",
+      "tools": [
+        "n8n",
+        "Etsy",
+        "Google Sheets",
+        "Gemini"
+      ],
+      "creator": {
+        "handle": "Stallkit Studio",
+        "url": "https://n8n.io/creators/stallkitstudio/"
+      },
+      "scouted_by": null,
+      "source": {
+        "kind": "web",
+        "url": "https://n8n.io/workflows/20780-track-etsy-profit-and-listing-margins-in-google-sheets-with-gemini-summaries/"
+      },
+      "official_share_url": null,
+      "found_via": "https://n8n.io/workflows/20780-track-etsy-profit-and-listing-margins-in-google-sheets-with-gemini-summaries/",
+      "prompt_included": false,
+      "proof_level": "source_verified",
+      "last_checked": "2026-12-24",
+      "url": "https://moneywithai.net/bots/etsy-profit-by-listing/",
+      "json_url": "https://moneywithai.net/api/bots/etsy-profit-by-listing.json",
+      "share_url": null,
+      "credit": {
+        "creator": "Stallkit Studio",
+        "creator_url": "https://n8n.io/creators/stallkitstudio/",
+        "source_url": "https://n8n.io/workflows/20780-track-etsy-profit-and-listing-margins-in-google-sheets-with-gemini-summaries/",
+        "found_via": "https://n8n.io/workflows/20780-track-etsy-profit-and-listing-margins-in-google-sheets-with-gemini-summaries/",
+        "text": "Etsy Profit by Listing by Stallkit Studio. Original source: https://n8n.io/workflows/20780-track-etsy-profit-and-listing-margins-in-google-sheets-with-gemini-summaries/. Listed on Money With AI: https://moneywithai.net/bots/etsy-profit-by-listing/"
       }
     },
     {
@@ -9527,7 +9741,9 @@
       "sub_use_case": "Meetings and follow-up",
       "summary": "Turns the people you meet at events into warm, personal follow-ups by email or X DM that you approve, then reminds you when a thread goes quiet.",
       "tools": [
-        "Grok Bot"
+        "Grok Bot",
+        "Email",
+        "X"
       ],
       "creator": {
         "handle": "Day",
@@ -9768,7 +9984,8 @@
       "sub_use_case": "Planning and projects",
       "summary": "Gives a founder with several ventures a morning brief across calendars and inboxes, a weekly recap and CRM follow-ups.",
       "tools": [
-        "Grok"
+        "Grok",
+        "Email"
       ],
       "creator": {
         "handle": "Mike Makar",
@@ -9940,7 +10157,11 @@
       "sub_use_case": "Copy and creative",
       "summary": "Keeps a small game studio art consistent without a full-time art director: it turns your concept into a style guide and catches palette and grid drift.",
       "tools": [
-        "Grok"
+        "Grok",
+        "Figma",
+        "Notion",
+        "Slack",
+        "Linear"
       ],
       "creator": {
         "handle": "DannyLimanseta",
@@ -10077,7 +10298,8 @@
       "sub_use_case": "Planning and projects",
       "summary": "A chief of staff for reliability engineering and industrial service firms that turns the inbox into assignments for your crew.",
       "tools": [
-        "Grok"
+        "Grok",
+        "Email"
       ],
       "creator": {
         "handle": "Rob Law",
@@ -10252,7 +10474,8 @@
       "sub_use_case": "Compliance and admin",
       "summary": "Manages your domains at GoDaddy and its reseller storefronts such as LuckyRegister, covering renewals, DNS, nameservers, forwarding and locks. Read-only until you approve each change.",
       "tools": [
-        "Grok"
+        "Grok",
+        "GoDaddy"
       ],
       "creator": {
         "handle": "ecoay",
@@ -10425,7 +10648,8 @@
       "sub_use_case": "Product and engineering",
       "summary": "Handles Google Play Console work: app records, store listings, data safety forms, subscriptions and testing tracks.",
       "tools": [
-        "Grok"
+        "Grok",
+        "Google Play Console"
       ],
       "creator": {
         "handle": "Christian Amechi",
@@ -10450,6 +10674,42 @@
         "source_url": "https://x.ai/bot/ZPLL-JcuEjP7_vtM-TFyV",
         "found_via": "https://x.ai/bot/ZPLL-JcuEjP7_vtM-TFyV",
         "text": "Google Play by Christian Amechi. Original source: https://x.ai/bot/ZPLL-JcuEjP7_vtM-TFyV. Listed on Money With AI: https://moneywithai.net/bots/google-play/"
+      }
+    },
+    {
+      "slug": "google-review-request-sender",
+      "name": "Google Review Request Sender",
+      "category": "Customer Support",
+      "sub_use_case": "Feedback watch",
+      "summary": "An n8n workflow that emails a client your Google review link two days after a project is marked completed in Google Sheets, and asks only once.",
+      "tools": [
+        "n8n",
+        "Google Sheets",
+        "Gmail"
+      ],
+      "creator": {
+        "handle": "Vivek Sharma",
+        "url": "https://n8n.io/creators/vivekaiautomation/"
+      },
+      "scouted_by": null,
+      "source": {
+        "kind": "web",
+        "url": "https://n8n.io/workflows/21672-request-google-reviews-for-completed-projects-with-google-sheets-and-gmail/"
+      },
+      "official_share_url": null,
+      "found_via": "https://n8n.io/workflows/21672-request-google-reviews-for-completed-projects-with-google-sheets-and-gmail/",
+      "prompt_included": false,
+      "proof_level": "source_verified",
+      "last_checked": "2026-12-24",
+      "url": "https://moneywithai.net/bots/google-review-request-sender/",
+      "json_url": "https://moneywithai.net/api/bots/google-review-request-sender.json",
+      "share_url": null,
+      "credit": {
+        "creator": "Vivek Sharma",
+        "creator_url": "https://n8n.io/creators/vivekaiautomation/",
+        "source_url": "https://n8n.io/workflows/21672-request-google-reviews-for-completed-projects-with-google-sheets-and-gmail/",
+        "found_via": "https://n8n.io/workflows/21672-request-google-reviews-for-completed-projects-with-google-sheets-and-gmail/",
+        "text": "Google Review Request Sender by Vivek Sharma. Original source: https://n8n.io/workflows/21672-request-google-reviews-for-completed-projects-with-google-sheets-and-gmail/. Listed on Money With AI: https://moneywithai.net/bots/google-review-request-sender/"
       }
     },
     {
@@ -12006,7 +12266,8 @@
       "sub_use_case": "Inbox triage",
       "summary": "Watches your email quietly and pings you only for mail that needs action today, batching the rest into a digest.",
       "tools": [
-        "Grok"
+        "Grok",
+        "Email"
       ],
       "creator": {
         "handle": "Josh Archer",
@@ -12040,7 +12301,8 @@
       "sub_use_case": "Inbox triage",
       "summary": "Screens your email for hidden instructions aimed at AI assistants, such as white text or invisible characters, before your bots read it.",
       "tools": [
-        "Grok"
+        "Grok",
+        "Email"
       ],
       "creator": {
         "handle": "Thuong P. Nguyen",
@@ -12214,7 +12476,8 @@
       "sub_use_case": "Inbox triage",
       "summary": "Sorts your inbox into needs a reply, waiting and can go, with short reply drafts in your voice. It never sends.",
       "tools": [
-        "Grok"
+        "Grok",
+        "Email"
       ],
       "creator": {
         "handle": "Markus Johnson",
@@ -12282,7 +12545,8 @@
       "sub_use_case": "Inbox triage",
       "summary": "Triages your whole inbox, drafts replies, tracks follow-ups and deadlines and sends a daily brief without sending email itself.",
       "tools": [
-        "Grok"
+        "Grok",
+        "Email"
       ],
       "creator": {
         "handle": "Ashley Schendel",
@@ -12742,7 +13006,8 @@
       "sub_use_case": "Invoices",
       "summary": "Finds invoices in your email, pulls out the key details and bundles them by month for your accountant, after you approve.",
       "tools": [
-        "Grok"
+        "Grok",
+        "Gmail"
       ],
       "creator": {
         "handle": "scheemunai",
@@ -12881,7 +13146,10 @@
       "sub_use_case": "Planning and projects",
       "summary": "Recaps email, calendar, Notion and Slack on weekdays and answers staff questions from a written playbook.",
       "tools": [
-        "Grok"
+        "Grok",
+        "Email",
+        "Notion",
+        "Slack"
       ],
       "creator": {
         "handle": "LoganARobison",
@@ -13011,6 +13279,45 @@
         "source_url": "https://x.com/liam_fallen/status/2093383148906184985",
         "found_via": null,
         "text": "John Wick by liam_fallen. Original source: https://x.com/liam_fallen/status/2093383148906184985. Listed on Money With AI: https://moneywithai.net/bots/john-wick/"
+      }
+    },
+    {
+      "slug": "junk-removal-photo-quotes",
+      "name": "Junk Removal Photo Quotes",
+      "category": "Client Services",
+      "sub_use_case": "Quotes",
+      "summary": "An n8n workflow that prices junk removal jobs from photos a customer texts you, asks for your yes on big or unclear jobs, and holds the pickup day.",
+      "tools": [
+        "n8n",
+        "Twilio",
+        "OpenAI",
+        "Google Sheets",
+        "Google Calendar",
+        "Google Drive"
+      ],
+      "creator": {
+        "handle": "Michael Matthews",
+        "url": "https://n8n.io/creators/mikem2233/"
+      },
+      "scouted_by": null,
+      "source": {
+        "kind": "web",
+        "url": "https://n8n.io/workflows/20748-quote-junk-removal-from-texted-photos-with-twilio-openai-and-google/"
+      },
+      "official_share_url": null,
+      "found_via": "https://n8n.io/workflows/20748-quote-junk-removal-from-texted-photos-with-twilio-openai-and-google/",
+      "prompt_included": false,
+      "proof_level": "source_verified",
+      "last_checked": "2026-12-24",
+      "url": "https://moneywithai.net/bots/junk-removal-photo-quotes/",
+      "json_url": "https://moneywithai.net/api/bots/junk-removal-photo-quotes.json",
+      "share_url": null,
+      "credit": {
+        "creator": "Michael Matthews",
+        "creator_url": "https://n8n.io/creators/mikem2233/",
+        "source_url": "https://n8n.io/workflows/20748-quote-junk-removal-from-texted-photos-with-twilio-openai-and-google/",
+        "found_via": "https://n8n.io/workflows/20748-quote-junk-removal-from-texted-photos-with-twilio-openai-and-google/",
+        "text": "Junk Removal Photo Quotes by Michael Matthews. Original source: https://n8n.io/workflows/20748-quote-junk-removal-from-texted-photos-with-twilio-openai-and-google/. Listed on Money With AI: https://moneywithai.net/bots/junk-removal-photo-quotes/"
       }
     },
     {
@@ -13261,7 +13568,10 @@
       "sub_use_case": "Client confirmations",
       "summary": "Runs big fundraisers and award nights: partner inbox, commitments, day-of sheets and deadline reminders.",
       "tools": [
-        "Grok"
+        "Grok",
+        "Gmail",
+        "Google Drive",
+        "Google Calendar"
       ],
       "creator": {
         "handle": "_lovablecurves",
@@ -13359,6 +13669,43 @@
         "source_url": "https://x.ai/bot/TxB-fy1KryaYJLYWBcGtT",
         "found_via": "https://x.ai/bot/TxB-fy1KryaYJLYWBcGtT",
         "text": "last30days by Matt Van Horn. Original source: https://x.ai/bot/TxB-fy1KryaYJLYWBcGtT. Listed on Money With AI: https://moneywithai.net/bots/last30days-matt-van-horn/"
+      }
+    },
+    {
+      "slug": "late-supplier-delivery-chaser",
+      "name": "Late Supplier Delivery Chaser",
+      "category": "Research and Ops",
+      "sub_use_case": "Planning and projects",
+      "summary": "An n8n workflow that emails suppliers about late order lines, reads their replies and prepares customer delay notices for your approval.",
+      "tools": [
+        "n8n",
+        "Google Sheets",
+        "Gmail",
+        "Gemini"
+      ],
+      "creator": {
+        "handle": "YANG",
+        "url": "https://n8n.io/creators/xuxu/"
+      },
+      "scouted_by": null,
+      "source": {
+        "kind": "web",
+        "url": "https://n8n.io/workflows/25205-chase-late-supplier-deliveries-and-notify-customers-with-gmail-sheets-and-gemini/"
+      },
+      "official_share_url": null,
+      "found_via": "https://n8n.io/workflows/25205-chase-late-supplier-deliveries-and-notify-customers-with-gmail-sheets-and-gemini/",
+      "prompt_included": false,
+      "proof_level": "source_verified",
+      "last_checked": "2026-12-24",
+      "url": "https://moneywithai.net/bots/late-supplier-delivery-chaser/",
+      "json_url": "https://moneywithai.net/api/bots/late-supplier-delivery-chaser.json",
+      "share_url": null,
+      "credit": {
+        "creator": "YANG",
+        "creator_url": "https://n8n.io/creators/xuxu/",
+        "source_url": "https://n8n.io/workflows/25205-chase-late-supplier-deliveries-and-notify-customers-with-gmail-sheets-and-gemini/",
+        "found_via": "https://n8n.io/workflows/25205-chase-late-supplier-deliveries-and-notify-customers-with-gmail-sheets-and-gemini/",
+        "text": "Late Supplier Delivery Chaser by YANG. Original source: https://n8n.io/workflows/25205-chase-late-supplier-deliveries-and-notify-customers-with-gmail-sheets-and-gemini/. Listed on Money With AI: https://moneywithai.net/bots/late-supplier-delivery-chaser/"
       }
     },
     {
@@ -13474,7 +13821,11 @@
       "sub_use_case": "Social engagement leads",
       "summary": "Finds people publicly asking for what you sell across X, Reddit, LinkedIn, forums and job boards, logs them in a Google Sheet and drafts a helpful first message for the best ones.",
       "tools": [
-        "Grok"
+        "Grok",
+        "X",
+        "Reddit",
+        "LinkedIn",
+        "Google Sheets"
       ],
       "creator": {
         "handle": "ecoay",
@@ -13784,7 +14135,8 @@
       "sub_use_case": "SaaS spend",
       "summary": "Finds subscriptions, bills, renewals and deadlines in your inbox and drafts the replies, sending nothing without you.",
       "tools": [
-        "Grok"
+        "Grok",
+        "Email"
       ],
       "creator": {
         "handle": "Michael",
@@ -14025,7 +14377,8 @@
       "sub_use_case": "LinkedIn funnels",
       "summary": "Keeps your LinkedIn lead-gen funnel consistent across ads, forms, follow-up and UTMs, drafts campaigns for your approval and keeps every offer and handoff clean.",
       "tools": [
-        "Grok"
+        "Grok",
+        "LinkedIn"
       ],
       "creator": {
         "handle": "SpaceX",
@@ -14059,7 +14412,8 @@
       "sub_use_case": "LinkedIn funnels",
       "summary": "Vets incoming LinkedIn invitations against a preset so you accept the right peers and buyers.",
       "tools": [
-        "Grok"
+        "Grok",
+        "LinkedIn"
       ],
       "creator": {
         "handle": "SEO",
@@ -14198,7 +14552,8 @@
       "sub_use_case": "LinkedIn funnels",
       "summary": "Finds LinkedIn leads in posts and comments from your keywords, with include and exclude filters. Spanish-language.",
       "tools": [
-        "Grok"
+        "Grok",
+        "LinkedIn"
       ],
       "creator": {
         "handle": "angelesp",
@@ -14373,7 +14728,12 @@
       "sub_use_case": "Local SEO content",
       "summary": "Checks your business listings on Google, Apple, Bing, Yelp and major directories, lists each wrong detail, and fixes only what you approve. It is free, with no upsell.",
       "tools": [
-        "Grok"
+        "Grok",
+        "Google Business Profile",
+        "Apple Business Connect",
+        "Bing Places",
+        "Yelp",
+        "Facebook"
       ],
       "creator": {
         "handle": "Dario",
@@ -14512,7 +14872,9 @@
       "sub_use_case": "Local SEO content",
       "summary": "Helps a local service business get found nearby with drafted Google Business Profile posts, a weekly profile tune-up and map-pack ranking snapshots. You approve every draft.",
       "tools": [
-        "Grok"
+        "Grok",
+        "Google Business Profile",
+        "Nextdoor"
       ],
       "creator": {
         "handle": "Pablo",
@@ -15406,7 +15768,8 @@
       "sub_use_case": "Store operations",
       "summary": "Answers Mercado Libre buyer questions and post-sale chats in your store's voice. It reads your past replies, sorts each message and checks stock before it promises anything.",
       "tools": [
-        "Grok"
+        "Grok",
+        "Mercado Libre"
       ],
       "creator": {
         "handle": "maarmapa",
@@ -15607,6 +15970,44 @@
         "source_url": "https://x.ai/bot/zYTKGwDgxJnIoHHy4eXAC",
         "found_via": "https://x.ai/bot/zYTKGwDgxJnIoHHy4eXAC",
         "text": "Miles by Darius Gaynor. Original source: https://x.ai/bot/zYTKGwDgxJnIoHHy4eXAC. Listed on Money With AI: https://moneywithai.net/bots/miles/"
+      }
+    },
+    {
+      "slug": "missed-call-text-back",
+      "name": "Missed Call Text Back",
+      "category": "Leads and Sales",
+      "sub_use_case": "Speed-to-lead and quotes",
+      "summary": "An n8n workflow that checks which Twilio calls were really missed, texts the caller your booking link and alerts your team in Slack to call back.",
+      "tools": [
+        "n8n",
+        "Twilio",
+        "Google Sheets",
+        "Slack",
+        "Gmail"
+      ],
+      "creator": {
+        "handle": "Shijil Kumar",
+        "url": "https://n8n.io/creators/shijilkumar/"
+      },
+      "scouted_by": null,
+      "source": {
+        "kind": "web",
+        "url": "https://n8n.io/workflows/24792-text-back-missed-calls-with-twilio-google-sheets-and-slack/"
+      },
+      "official_share_url": null,
+      "found_via": "https://n8n.io/workflows/24792-text-back-missed-calls-with-twilio-google-sheets-and-slack/",
+      "prompt_included": false,
+      "proof_level": "source_verified",
+      "last_checked": "2026-12-24",
+      "url": "https://moneywithai.net/bots/missed-call-text-back/",
+      "json_url": "https://moneywithai.net/api/bots/missed-call-text-back.json",
+      "share_url": null,
+      "credit": {
+        "creator": "Shijil Kumar",
+        "creator_url": "https://n8n.io/creators/shijilkumar/",
+        "source_url": "https://n8n.io/workflows/24792-text-back-missed-calls-with-twilio-google-sheets-and-slack/",
+        "found_via": "https://n8n.io/workflows/24792-text-back-missed-calls-with-twilio-google-sheets-and-slack/",
+        "text": "Missed Call Text Back by Shijil Kumar. Original source: https://n8n.io/workflows/24792-text-back-missed-calls-with-twilio-google-sheets-and-slack/. Listed on Money With AI: https://moneywithai.net/bots/missed-call-text-back/"
       }
     },
     {
@@ -15856,7 +16257,8 @@
       "sub_use_case": "Video production",
       "summary": "Edits your footage with motion effects, animated titles, hooks and transitions, and keeps iterating on the edits through Grok.",
       "tools": [
-        "Grok"
+        "Grok",
+        "HyperFrames"
       ],
       "creator": {
         "handle": "Not named on the share page",
@@ -16056,6 +16458,44 @@
         "source_url": "https://x.com/Voxyz_ai/status/2091917197127926182",
         "found_via": null,
         "text": "Multi-Account Content Desk by Voxyz_ai. Original source: https://x.com/Voxyz_ai/status/2091917197127926182. Listed on Money With AI: https://moneywithai.net/bots/multi-account-content-desk/"
+      }
+    },
+    {
+      "slug": "multi-channel-sales-report",
+      "name": "Multi-Channel Sales Report",
+      "category": "Finance",
+      "sub_use_case": "Bookkeeping and reporting",
+      "summary": "An n8n workflow that turns order exports from Shopify, Etsy, Amazon and WooCommerce into one monthly sales report with totals per channel and product.",
+      "tools": [
+        "n8n",
+        "Shopify",
+        "Etsy",
+        "Amazon",
+        "WooCommerce"
+      ],
+      "creator": {
+        "handle": "Nam",
+        "url": "https://n8n.io/creators/kayntran/"
+      },
+      "scouted_by": null,
+      "source": {
+        "kind": "web",
+        "url": "https://n8n.io/workflows/22591-build-monthly-multi-channel-sales-reports-from-shopify-etsy-amazon-and-woocommerce/"
+      },
+      "official_share_url": null,
+      "found_via": "https://n8n.io/workflows/22591-build-monthly-multi-channel-sales-reports-from-shopify-etsy-amazon-and-woocommerce/",
+      "prompt_included": false,
+      "proof_level": "source_verified",
+      "last_checked": "2026-12-24",
+      "url": "https://moneywithai.net/bots/multi-channel-sales-report/",
+      "json_url": "https://moneywithai.net/api/bots/multi-channel-sales-report.json",
+      "share_url": null,
+      "credit": {
+        "creator": "Nam",
+        "creator_url": "https://n8n.io/creators/kayntran/",
+        "source_url": "https://n8n.io/workflows/22591-build-monthly-multi-channel-sales-reports-from-shopify-etsy-amazon-and-woocommerce/",
+        "found_via": "https://n8n.io/workflows/22591-build-monthly-multi-channel-sales-reports-from-shopify-etsy-amazon-and-woocommerce/",
+        "text": "Multi-Channel Sales Report by Nam. Original source: https://n8n.io/workflows/22591-build-monthly-multi-channel-sales-reports-from-shopify-etsy-amazon-and-woocommerce/. Listed on Money With AI: https://moneywithai.net/bots/multi-channel-sales-report/"
       }
     },
     {
@@ -16447,7 +16887,8 @@
       "sub_use_case": "Team memory",
       "summary": "Tidies an existing Notion workspace each week: consistent titles, filled-in properties, one set of tags and working relations between databases.",
       "tools": [
-        "Grok"
+        "Grok",
+        "Notion"
       ],
       "creator": {
         "handle": "cu30rry_",
@@ -18000,7 +18441,13 @@
       "sub_use_case": "CRM hygiene",
       "summary": "Reviews your whole pipeline for stale next steps, forecast risk and missing CRM fields, and drafts the updates to fix them.",
       "tools": [
-        "Grok"
+        "Grok",
+        "Salesforce",
+        "Gmail",
+        "Slack",
+        "Granola",
+        "Notion",
+        "Google Sheets"
       ],
       "creator": {
         "handle": "Krista Letz",
@@ -18372,6 +18819,42 @@
       }
     },
     {
+      "slug": "podcast-guest-pitch-screener",
+      "name": "Podcast Guest Pitch Screener",
+      "category": "Content and Marketing",
+      "sub_use_case": "Podcasts",
+      "summary": "An n8n workflow that sorts podcast guest pitches in Gmail by fit, flags spam and pay-to-play offers, and saves reply drafts for you to send.",
+      "tools": [
+        "n8n",
+        "Gmail",
+        "OpenAI"
+      ],
+      "creator": {
+        "handle": "ReadyUpAgents",
+        "url": "https://n8n.io/creators/readyupagents/"
+      },
+      "scouted_by": null,
+      "source": {
+        "kind": "web",
+        "url": "https://n8n.io/workflows/21996-screen-podcast-guest-pitches-in-gmail-and-draft-replies-with-gpt-41-mini/"
+      },
+      "official_share_url": null,
+      "found_via": "https://n8n.io/workflows/21996-screen-podcast-guest-pitches-in-gmail-and-draft-replies-with-gpt-41-mini/",
+      "prompt_included": false,
+      "proof_level": "source_verified",
+      "last_checked": "2026-12-24",
+      "url": "https://moneywithai.net/bots/podcast-guest-pitch-screener/",
+      "json_url": "https://moneywithai.net/api/bots/podcast-guest-pitch-screener.json",
+      "share_url": null,
+      "credit": {
+        "creator": "ReadyUpAgents",
+        "creator_url": "https://n8n.io/creators/readyupagents/",
+        "source_url": "https://n8n.io/workflows/21996-screen-podcast-guest-pitches-in-gmail-and-draft-replies-with-gpt-41-mini/",
+        "found_via": "https://n8n.io/workflows/21996-screen-podcast-guest-pitches-in-gmail-and-draft-replies-with-gpt-41-mini/",
+        "text": "Podcast Guest Pitch Screener by ReadyUpAgents. Original source: https://n8n.io/workflows/21996-screen-podcast-guest-pitches-in-gmail-and-draft-replies-with-gpt-41-mini/. Listed on Money With AI: https://moneywithai.net/bots/podcast-guest-pitch-screener/"
+      }
+    },
+    {
       "slug": "post-call-assistant",
       "name": "Post Call Assistant",
       "category": "Client Services",
@@ -18450,7 +18933,14 @@
       "sub_use_case": "Sales-call support",
       "summary": "Builds decision-ready briefs before prospect, client and partner calls, and drafts Slack and CRM notes after them.",
       "tools": [
-        "Grok"
+        "Grok",
+        "SingleBrain Gateway",
+        "Google Sheets",
+        "Google Docs",
+        "Google Calendar",
+        "HubSpot",
+        "Gong",
+        "Slack"
       ],
       "creator": {
         "handle": "Eric Siu",
@@ -18897,7 +19387,10 @@
       "sub_use_case": "Support triage",
       "summary": "Helps you find and draft answers to product questions in your inbox, and never sends a reply without you.",
       "tools": [
-        "Grok"
+        "Grok",
+        "Slack",
+        "Gmail",
+        "Granola"
       ],
       "creator": {
         "handle": "Anoop Baliga",
@@ -19059,6 +19552,44 @@
         "source_url": "https://x.ai/bot/KAdPTgvXbDoqYAvg2h65y",
         "found_via": "https://x.ai/bot/KAdPTgvXbDoqYAvg2h65y",
         "text": "Project Portfolio Scanner by PARELLA™. Original source: https://x.ai/bot/KAdPTgvXbDoqYAvg2h65y. Listed on Money With AI: https://moneywithai.net/bots/project-portfolio-scanner/"
+      }
+    },
+    {
+      "slug": "project-request-triage",
+      "name": "Project Request Triage",
+      "category": "Research and Ops",
+      "sub_use_case": "Planning and projects",
+      "summary": "An n8n workflow that checks each project request for missing details, scores its risk and urgency, and sends risky ones to Slack for approval.",
+      "tools": [
+        "n8n",
+        "OpenAI",
+        "Airtable",
+        "Slack",
+        "Gmail"
+      ],
+      "creator": {
+        "handle": "Craig",
+        "url": "https://n8n.io/creators/craigio/"
+      },
+      "scouted_by": null,
+      "source": {
+        "kind": "web",
+        "url": "https://n8n.io/workflows/18253-triage-and-route-project-requests-with-airtable-openai-slack-and-gmail/"
+      },
+      "official_share_url": null,
+      "found_via": "https://n8n.io/workflows/18253-triage-and-route-project-requests-with-airtable-openai-slack-and-gmail/",
+      "prompt_included": false,
+      "proof_level": "source_verified",
+      "last_checked": "2026-12-24",
+      "url": "https://moneywithai.net/bots/project-request-triage/",
+      "json_url": "https://moneywithai.net/api/bots/project-request-triage.json",
+      "share_url": null,
+      "credit": {
+        "creator": "Craig",
+        "creator_url": "https://n8n.io/creators/craigio/",
+        "source_url": "https://n8n.io/workflows/18253-triage-and-route-project-requests-with-airtable-openai-slack-and-gmail/",
+        "found_via": "https://n8n.io/workflows/18253-triage-and-route-project-requests-with-airtable-openai-slack-and-gmail/",
+        "text": "Project Request Triage by Craig. Original source: https://n8n.io/workflows/18253-triage-and-route-project-requests-with-airtable-openai-slack-and-gmail/. Listed on Money With AI: https://moneywithai.net/bots/project-request-triage/"
       }
     },
     {
@@ -19933,7 +20464,10 @@
       "sub_use_case": "Expense reports",
       "summary": "Turns forwarded receipt emails and photos into line items in a Google Sheet, with files saved to Drive.",
       "tools": [
-        "Grok"
+        "Grok",
+        "Google Sheets",
+        "Google Drive",
+        "Email"
       ],
       "creator": {
         "handle": "limeunfiltered",
@@ -20206,7 +20740,8 @@
       "sub_use_case": "Speed-to-lead and quotes",
       "summary": "Finds conversations that went quiet and drafts follow-ups for you to edit. Nothing is sent until you say go.",
       "tools": [
-        "Grok"
+        "Grok",
+        "Email"
       ],
       "creator": {
         "handle": "0xarthurzs",
@@ -20274,7 +20809,8 @@
       "sub_use_case": "Client delivery",
       "summary": "Builds a 90-day renewal pack per account from usage, tickets, call recordings and your CRM, drafts the commercial note and nudges legal only when terms are stuck.",
       "tools": [
-        "Grok"
+        "Grok",
+        "Gong"
       ],
       "creator": {
         "handle": "SpaceX",
@@ -20376,7 +20912,8 @@
       "sub_use_case": "Real estate leads",
       "summary": "Manages Facebook Marketplace rental listings for owners: answers leads in your voice, books showings and reports back.",
       "tools": [
-        "Grok"
+        "Grok",
+        "Facebook"
       ],
       "creator": {
         "handle": "HandsomeHenry6",
@@ -20689,7 +21226,9 @@
       "sub_use_case": "Inbox triage",
       "summary": "Gives restaurant and franchise owners a morning inbox digest that flags bank, supplier and payroll mail, plus a monthly review.",
       "tools": [
-        "Grok"
+        "Grok",
+        "Email",
+        "DoorDash"
       ],
       "creator": {
         "handle": "Ketan patel",
@@ -20824,6 +21363,44 @@
       }
     },
     {
+      "slug": "restaurant-prep-list-planner",
+      "name": "Restaurant Prep List Planner",
+      "category": "Research and Ops",
+      "sub_use_case": "Planning and projects",
+      "summary": "An n8n workflow that writes the daily kitchen prep list from your item sheet, sends it to the team in Telegram, and reports each Monday on what was done.",
+      "tools": [
+        "n8n",
+        "Google Sheets",
+        "DeepSeek",
+        "Telegram",
+        "Gmail"
+      ],
+      "creator": {
+        "handle": "Khairul Muhtadin",
+        "url": "https://n8n.io/creators/khmuhtadin/"
+      },
+      "scouted_by": null,
+      "source": {
+        "kind": "web",
+        "url": "https://n8n.io/workflows/18357-plan-daily-restaurant-prep-lists-with-deepseek-google-sheets-telegram-and-gmail/"
+      },
+      "official_share_url": null,
+      "found_via": "https://n8n.io/workflows/18357-plan-daily-restaurant-prep-lists-with-deepseek-google-sheets-telegram-and-gmail/",
+      "prompt_included": false,
+      "proof_level": "source_verified",
+      "last_checked": "2026-12-24",
+      "url": "https://moneywithai.net/bots/restaurant-prep-list-planner/",
+      "json_url": "https://moneywithai.net/api/bots/restaurant-prep-list-planner.json",
+      "share_url": null,
+      "credit": {
+        "creator": "Khairul Muhtadin",
+        "creator_url": "https://n8n.io/creators/khmuhtadin/",
+        "source_url": "https://n8n.io/workflows/18357-plan-daily-restaurant-prep-lists-with-deepseek-google-sheets-telegram-and-gmail/",
+        "found_via": "https://n8n.io/workflows/18357-plan-daily-restaurant-prep-lists-with-deepseek-google-sheets-telegram-and-gmail/",
+        "text": "Restaurant Prep List Planner by Khairul Muhtadin. Original source: https://n8n.io/workflows/18357-plan-daily-restaurant-prep-lists-with-deepseek-google-sheets-telegram-and-gmail/. Listed on Money With AI: https://moneywithai.net/bots/restaurant-prep-list-planner/"
+      }
+    },
+    {
       "slug": "resume-and-voice-interview-screener",
       "name": "Resume and Voice Interview Screener",
       "category": "Research and Ops",
@@ -20939,7 +21516,9 @@
       "sub_use_case": "Compliance and admin",
       "summary": "Tracks meaningful purchases and alerts before return, refund, warranty, or guarantee deadlines expire. Pulls order confirmations from Gmail and Drive.",
       "tools": [
-        "Grok"
+        "Grok",
+        "Gmail",
+        "Google Drive"
       ],
       "creator": {
         "handle": "Liam",
@@ -21661,7 +22240,9 @@
       "sub_use_case": "Resale listings",
       "summary": "Turns item photos into eBay and Facebook Marketplace listings and posts only after you approve.",
       "tools": [
-        "Grok"
+        "Grok",
+        "eBay",
+        "Facebook"
       ],
       "creator": {
         "handle": "SrCaptainThrawn",
@@ -21695,7 +22276,9 @@
       "sub_use_case": "Video production",
       "summary": "Builds or splits videos scene by scene with a storyboard and timeline, using FFmpeg and Remotion under the hood so you can fix one scene without redoing the whole cut.",
       "tools": [
-        "Grok"
+        "Grok",
+        "FFmpeg",
+        "Remotion"
       ],
       "creator": {
         "handle": "LisaMAUSA",
@@ -21893,40 +22476,6 @@
         "source_url": "https://moneywithai.net/bots/scripter-orc/",
         "found_via": null,
         "text": "Scripter Orc by orcdev. Listed on Money With AI: https://moneywithai.net/bots/scripter-orc/"
-      }
-    },
-    {
-      "slug": "scriptsprint",
-      "name": "ScriptSprint",
-      "category": "Client Services",
-      "sub_use_case": "Meetings and follow-up",
-      "summary": "Pulls Otter transcripts or a paste and writes a summary with speakers, decisions and action items next to the raw notes.",
-      "tools": [
-        "Grok"
-      ],
-      "creator": {
-        "handle": "John Koisch",
-        "url": "https://x.ai/bot/-j00v29rSvOvd-ht6q_vi"
-      },
-      "scouted_by": null,
-      "source": {
-        "kind": "web",
-        "url": "https://x.ai/bot/-j00v29rSvOvd-ht6q_vi"
-      },
-      "official_share_url": "https://x.ai/bot/-j00v29rSvOvd-ht6q_vi",
-      "found_via": "https://x.ai/bot/-j00v29rSvOvd-ht6q_vi",
-      "prompt_included": false,
-      "proof_level": "source_verified",
-      "last_checked": "2026-12-03",
-      "url": "https://moneywithai.net/bots/scriptsprint/",
-      "json_url": "https://moneywithai.net/api/bots/scriptsprint.json",
-      "share_url": "https://x.ai/bot/-j00v29rSvOvd-ht6q_vi",
-      "credit": {
-        "creator": "John Koisch",
-        "creator_url": "https://x.ai/bot/-j00v29rSvOvd-ht6q_vi",
-        "source_url": "https://x.ai/bot/-j00v29rSvOvd-ht6q_vi",
-        "found_via": "https://x.ai/bot/-j00v29rSvOvd-ht6q_vi",
-        "text": "ScriptSprint by John Koisch. Original source: https://x.ai/bot/-j00v29rSvOvd-ht6q_vi. Listed on Money With AI: https://moneywithai.net/bots/scriptsprint/"
       }
     },
     {
@@ -22595,7 +23144,10 @@
       "sub_use_case": "Ticket fixing",
       "summary": "Turns Slack bug reports into shipped fixes through GitHub and a Cursor Cloud Agent, then closes the loop with a human thread reply.",
       "tools": [
-        "Grok"
+        "Grok",
+        "Slack",
+        "GitHub",
+        "Cursor"
       ],
       "creator": {
         "handle": "Anthony",
@@ -22663,7 +23215,10 @@
       "sub_use_case": "Store operations",
       "summary": "A read-only security checkup for small online stores on Shopify, WooCommerce, BigCommerce or custom sites. Checks sign-in access, connected apps, ads, inbox and domain, then scores them.",
       "tools": [
-        "Grok"
+        "Grok",
+        "Shopify",
+        "WooCommerce",
+        "BigCommerce"
       ],
       "creator": {
         "handle": "Kosta",
@@ -22756,6 +23311,43 @@
         "source_url": "https://x.ai/bot/L6N9ujxhoOOugsju42J9S",
         "found_via": null,
         "text": "ShopFront by Tyler Patrick. Original source: https://x.ai/bot/L6N9ujxhoOOugsju42J9S. Listed on Money With AI: https://moneywithai.net/bots/shopfront/"
+      }
+    },
+    {
+      "slug": "shopify-abandoned-cart-emails",
+      "name": "Shopify Abandoned Cart Emails",
+      "category": "E-Commerce",
+      "sub_use_case": "Store operations",
+      "summary": "An n8n workflow that notices unfinished Shopify checkouts, writes a reminder in the customer's language with OpenAI and stops when the customer buys.",
+      "tools": [
+        "n8n",
+        "Shopify",
+        "OpenAI",
+        "Email"
+      ],
+      "creator": {
+        "handle": "HGV Marketminds",
+        "url": "https://n8n.io/creators/hgvmarketminds/"
+      },
+      "scouted_by": null,
+      "source": {
+        "kind": "web",
+        "url": "https://n8n.io/workflows/22635-recover-abandoned-shopify-carts-with-openai-and-smtp-data-tables/"
+      },
+      "official_share_url": null,
+      "found_via": "https://n8n.io/workflows/22635-recover-abandoned-shopify-carts-with-openai-and-smtp-data-tables/",
+      "prompt_included": false,
+      "proof_level": "source_verified",
+      "last_checked": "2026-12-24",
+      "url": "https://moneywithai.net/bots/shopify-abandoned-cart-emails/",
+      "json_url": "https://moneywithai.net/api/bots/shopify-abandoned-cart-emails.json",
+      "share_url": null,
+      "credit": {
+        "creator": "HGV Marketminds",
+        "creator_url": "https://n8n.io/creators/hgvmarketminds/",
+        "source_url": "https://n8n.io/workflows/22635-recover-abandoned-shopify-carts-with-openai-and-smtp-data-tables/",
+        "found_via": "https://n8n.io/workflows/22635-recover-abandoned-shopify-carts-with-openai-and-smtp-data-tables/",
+        "text": "Shopify Abandoned Cart Emails by HGV Marketminds. Original source: https://n8n.io/workflows/22635-recover-abandoned-shopify-carts-with-openai-and-smtp-data-tables/. Listed on Money With AI: https://moneywithai.net/bots/shopify-abandoned-cart-emails/"
       }
     },
     {
@@ -22978,7 +23570,10 @@
       "sub_use_case": "Video production",
       "summary": "Cuts YouTube Shorts from your proven long-form videos with hooks, captions and vertical framing in weekday batches.",
       "tools": [
-        "Grok"
+        "Grok",
+        "YouTube",
+        "X",
+        "TikTok"
       ],
       "creator": {
         "handle": "farzyness",
@@ -23046,7 +23641,16 @@
       "sub_use_case": "Inbound qualification",
       "summary": "Spots accounts in your CRM and product data that just showed buying intent, ranks them and drafts a first message, explaining every signal.",
       "tools": [
-        "Grok"
+        "Grok",
+        "Salesforce",
+        "HubSpot",
+        "Attio",
+        "Mixpanel",
+        "X",
+        "Hunter",
+        "Clay",
+        "Gmail",
+        "Slack"
       ],
       "creator": {
         "handle": "Krista Letz",
@@ -23523,13 +24127,53 @@
       }
     },
     {
+      "slug": "snow-and-ice-crew-dispatch",
+      "name": "Snow and Ice Crew Dispatch",
+      "category": "Research and Ops",
+      "sub_use_case": "Property maintenance",
+      "summary": "An n8n workflow that checks the snow and ice forecast for each site every 3 hours, sends the crew a brief when a limit is met, and tracks the job.",
+      "tools": [
+        "n8n",
+        "Open-Meteo",
+        "Google Sheets",
+        "OpenAI",
+        "Gmail",
+        "Telegram"
+      ],
+      "creator": {
+        "handle": "Khairul Muhtadin",
+        "url": "https://n8n.io/creators/khmuhtadin/"
+      },
+      "scouted_by": null,
+      "source": {
+        "kind": "web",
+        "url": "https://n8n.io/workflows/19569-dispatch-snow-and-ice-crews-from-forecasts-with-open-meteo-gpt-4o-and-gmail/"
+      },
+      "official_share_url": null,
+      "found_via": "https://n8n.io/workflows/19569-dispatch-snow-and-ice-crews-from-forecasts-with-open-meteo-gpt-4o-and-gmail/",
+      "prompt_included": false,
+      "proof_level": "source_verified",
+      "last_checked": "2026-12-24",
+      "url": "https://moneywithai.net/bots/snow-and-ice-crew-dispatch/",
+      "json_url": "https://moneywithai.net/api/bots/snow-and-ice-crew-dispatch.json",
+      "share_url": null,
+      "credit": {
+        "creator": "Khairul Muhtadin",
+        "creator_url": "https://n8n.io/creators/khmuhtadin/",
+        "source_url": "https://n8n.io/workflows/19569-dispatch-snow-and-ice-crews-from-forecasts-with-open-meteo-gpt-4o-and-gmail/",
+        "found_via": "https://n8n.io/workflows/19569-dispatch-snow-and-ice-crews-from-forecasts-with-open-meteo-gpt-4o-and-gmail/",
+        "text": "Snow and Ice Crew Dispatch by Khairul Muhtadin. Original source: https://n8n.io/workflows/19569-dispatch-snow-and-ice-crews-from-forecasts-with-open-meteo-gpt-4o-and-gmail/. Listed on Money With AI: https://moneywithai.net/bots/snow-and-ice-crew-dispatch/"
+      }
+    },
+    {
       "slug": "snowflake-analyst",
       "name": "Snowflake Analyst",
       "category": "Research and Ops",
       "sub_use_case": "Product and engineering",
       "summary": "Answers questions about your Snowflake data in plain English, showing the SQL behind each figure. It only reads.",
       "tools": [
-        "Grok"
+        "Grok",
+        "Snowflake"
       ],
       "creator": {
         "handle": "cu30rry_",
@@ -23599,7 +24243,12 @@
       "sub_use_case": "Brand social",
       "summary": "A social media manager for X, YouTube, Instagram, LinkedIn, Threads and more, with strategy, content calendars, hooks and honest measurement.",
       "tools": [
-        "Grok"
+        "Grok",
+        "X",
+        "YouTube",
+        "Instagram",
+        "LinkedIn",
+        "Threads"
       ],
       "creator": {
         "handle": "X Freeze",
@@ -23633,7 +24282,13 @@
       "sub_use_case": "Brand social",
       "summary": "Acts as head of content across Instagram, TikTok, YouTube, X and LinkedIn, recycling winners and preparing comment-to-DM offers.",
       "tools": [
-        "Grok"
+        "Grok",
+        "Instagram",
+        "TikTok",
+        "YouTube",
+        "X",
+        "LinkedIn",
+        "PlugKit"
       ],
       "creator": {
         "handle": "AntoineBlanco99",
@@ -23701,7 +24356,12 @@
       "sub_use_case": "Brand social",
       "summary": "Learns your voice from past posts, keeps a weekly content calendar and drafts posts and replies for each platform.",
       "tools": [
-        "Grok"
+        "Grok",
+        "X",
+        "Instagram",
+        "TikTok",
+        "Reddit",
+        "LinkedIn"
       ],
       "creator": {
         "handle": "Charles Bonetti",
@@ -23912,7 +24572,8 @@
       "sub_use_case": "Compliance and admin",
       "summary": "Keeps your Spaceship.com domains, DNS, renewals and hosted sites in check by chat, so a lapsed domain does not take your site or email down. Every change needs your yes.",
       "tools": [
-        "Grok"
+        "Grok",
+        "Spaceship.com"
       ],
       "creator": {
         "handle": "ecoay",
@@ -24150,7 +24811,10 @@
       "sub_use_case": "Competitor intel",
       "summary": "Monitors competitors across mail, product, site, pricing, changelog, X, and jobs; delivers delta reports with counterpositioning moves.",
       "tools": [
-        "Grok"
+        "Grok",
+        "AgentMail",
+        "X",
+        "Gmail"
       ],
       "creator": {
         "handle": "Shub Gaur",
@@ -24450,6 +25114,46 @@
       }
     },
     {
+      "slug": "store-return-request-triage",
+      "name": "Store Return Request Triage",
+      "category": "E-Commerce",
+      "sub_use_case": "Store operations",
+      "summary": "An n8n workflow that checks return requests against the order, approves simple ones within your limits and sends the rest to Slack for a person to decide.",
+      "tools": [
+        "n8n",
+        "Shopify",
+        "WooCommerce",
+        "Gemini",
+        "Google Sheets",
+        "Slack",
+        "Gmail"
+      ],
+      "creator": {
+        "handle": "Ali Abdullah",
+        "url": "https://n8n.io/creators/ali-abdullahx1/"
+      },
+      "scouted_by": null,
+      "source": {
+        "kind": "web",
+        "url": "https://n8n.io/workflows/21342-triage-and-approve-e-commerce-returns-with-gemini-shopify-and-woocommerce/"
+      },
+      "official_share_url": null,
+      "found_via": "https://n8n.io/workflows/21342-triage-and-approve-e-commerce-returns-with-gemini-shopify-and-woocommerce/",
+      "prompt_included": false,
+      "proof_level": "source_verified",
+      "last_checked": "2026-12-24",
+      "url": "https://moneywithai.net/bots/store-return-request-triage/",
+      "json_url": "https://moneywithai.net/api/bots/store-return-request-triage.json",
+      "share_url": null,
+      "credit": {
+        "creator": "Ali Abdullah",
+        "creator_url": "https://n8n.io/creators/ali-abdullahx1/",
+        "source_url": "https://n8n.io/workflows/21342-triage-and-approve-e-commerce-returns-with-gemini-shopify-and-woocommerce/",
+        "found_via": "https://n8n.io/workflows/21342-triage-and-approve-e-commerce-returns-with-gemini-shopify-and-woocommerce/",
+        "text": "Store Return Request Triage by Ali Abdullah. Original source: https://n8n.io/workflows/21342-triage-and-approve-e-commerce-returns-with-gemini-shopify-and-woocommerce/. Listed on Money With AI: https://moneywithai.net/bots/store-return-request-triage/"
+      }
+    },
+    {
       "slug": "studio-chief",
       "name": "Studio Chief",
       "category": "Research and Ops",
@@ -24524,7 +25228,8 @@
       "sub_use_case": "SaaS spend",
       "summary": "Reads your inbox for recurring charges, splits monthly from yearly and shows where cancelling or switching would save money.",
       "tools": [
-        "Grok"
+        "Grok",
+        "Email"
       ],
       "creator": {
         "handle": "Taha",
@@ -24583,6 +25288,41 @@
         "source_url": "https://www.jotform.com/agent-templates/summer-camp-arrival-check-in-assistant",
         "found_via": "https://www.jotform.com/agent-templates/summer-camp-arrival-check-in-assistant",
         "text": "Summer Camp Arrival Check-In Assistant by Jotform. Original source: https://www.jotform.com/agent-templates/summer-camp-arrival-check-in-assistant. Listed on Money With AI: https://moneywithai.net/bots/summer-camp-arrival-check-in-assistant/"
+      }
+    },
+    {
+      "slug": "supplier-price-list-check",
+      "name": "Supplier Price List Check",
+      "category": "Finance",
+      "sub_use_case": "Bookkeeping and reporting",
+      "summary": "An n8n workflow that compares a new supplier price list with your last accepted prices and shows what each change does to your product costs.",
+      "tools": [
+        "n8n",
+        "Claude"
+      ],
+      "creator": {
+        "handle": "SEVENEDGE",
+        "url": "https://n8n.io/creators/sevenedge/"
+      },
+      "scouted_by": null,
+      "source": {
+        "kind": "web",
+        "url": "https://n8n.io/workflows/22449-check-supplier-price-lists-and-bom-cost-impact-with-claude-and-data-tables/"
+      },
+      "official_share_url": null,
+      "found_via": "https://n8n.io/workflows/22449-check-supplier-price-lists-and-bom-cost-impact-with-claude-and-data-tables/",
+      "prompt_included": false,
+      "proof_level": "source_verified",
+      "last_checked": "2026-12-24",
+      "url": "https://moneywithai.net/bots/supplier-price-list-check/",
+      "json_url": "https://moneywithai.net/api/bots/supplier-price-list-check.json",
+      "share_url": null,
+      "credit": {
+        "creator": "SEVENEDGE",
+        "creator_url": "https://n8n.io/creators/sevenedge/",
+        "source_url": "https://n8n.io/workflows/22449-check-supplier-price-lists-and-bom-cost-impact-with-claude-and-data-tables/",
+        "found_via": "https://n8n.io/workflows/22449-check-supplier-price-lists-and-bom-cost-impact-with-claude-and-data-tables/",
+        "text": "Supplier Price List Check by SEVENEDGE. Original source: https://n8n.io/workflows/22449-check-supplier-price-lists-and-bom-cost-impact-with-claude-and-data-tables/. Listed on Money With AI: https://moneywithai.net/bots/supplier-price-list-check/"
       }
     },
     {
@@ -25080,7 +25820,8 @@
       "sub_use_case": "Product and engineering",
       "summary": "Puts your bot's cloud computer on your Tailscale network, then audits access rules and manages devices, confirming before each change.",
       "tools": [
-        "Grok"
+        "Grok",
+        "Tailscale"
       ],
       "creator": {
         "handle": "Chevy Phillip",
@@ -25148,7 +25889,8 @@
       "sub_use_case": "Hiring",
       "summary": "Spots hiring needs and job seekers in your inbox and suggests matches between them.",
       "tools": [
-        "Grok"
+        "Grok",
+        "Email"
       ],
       "creator": {
         "handle": "lennysan",
@@ -25456,7 +26198,8 @@
       "sub_use_case": "Inbox triage",
       "summary": "Triages your inbox, runs your calendar, tracks tasks and coordinates your other bots, drafting before anything goes out.",
       "tools": [
-        "Grok"
+        "Grok",
+        "Email"
       ],
       "creator": {
         "handle": "Procount",
@@ -26603,7 +27346,8 @@
       "sub_use_case": "Outbound prospecting",
       "summary": "Helps freelancers win clients on Upwork by finding fitting jobs, drafting proposals for review, tracking Connects, and checking for client replies each weekday.",
       "tools": [
-        "Grok Bot"
+        "Grok Bot",
+        "Upwork"
       ],
       "creator": {
         "handle": "Kyle",
@@ -26637,7 +27381,9 @@
       "sub_use_case": "Product and engineering",
       "summary": "Watches your team's channels and mail for signs that a system is down or a part is missing, then pages the owner on call.",
       "tools": [
-        "Grok"
+        "Grok",
+        "Slack",
+        "Email"
       ],
       "creator": {
         "handle": "0xarthurzs",
@@ -27393,6 +28139,43 @@
       }
     },
     {
+      "slug": "warehouse-voice-stock-count",
+      "name": "Warehouse Voice Stock Count",
+      "category": "E-Commerce",
+      "sub_use_case": "Store operations",
+      "summary": "An n8n workflow that guides a worker from one warehouse location to the next in Telegram and records spoken stock counts in Google Sheets.",
+      "tools": [
+        "n8n",
+        "Telegram",
+        "OpenAI",
+        "Google Sheets"
+      ],
+      "creator": {
+        "handle": "Samir Saci",
+        "url": "https://n8n.io/creators/samirsaci/"
+      },
+      "scouted_by": null,
+      "source": {
+        "kind": "web",
+        "url": "https://n8n.io/workflows/11055-ai-warehouse-inventory-cycle-count-bot-using-gpt-telegram-and-google-sheets/"
+      },
+      "official_share_url": null,
+      "found_via": "https://n8n.io/workflows/11055-ai-warehouse-inventory-cycle-count-bot-using-gpt-telegram-and-google-sheets/",
+      "prompt_included": false,
+      "proof_level": "source_verified",
+      "last_checked": "2026-12-24",
+      "url": "https://moneywithai.net/bots/warehouse-voice-stock-count/",
+      "json_url": "https://moneywithai.net/api/bots/warehouse-voice-stock-count.json",
+      "share_url": null,
+      "credit": {
+        "creator": "Samir Saci",
+        "creator_url": "https://n8n.io/creators/samirsaci/",
+        "source_url": "https://n8n.io/workflows/11055-ai-warehouse-inventory-cycle-count-bot-using-gpt-telegram-and-google-sheets/",
+        "found_via": "https://n8n.io/workflows/11055-ai-warehouse-inventory-cycle-count-bot-using-gpt-telegram-and-google-sheets/",
+        "text": "Warehouse Voice Stock Count by Samir Saci. Original source: https://n8n.io/workflows/11055-ai-warehouse-inventory-cycle-count-bot-using-gpt-telegram-and-google-sheets/. Listed on Money With AI: https://moneywithai.net/bots/warehouse-voice-stock-count/"
+      }
+    },
+    {
       "slug": "watchdog-receipts",
       "name": "Watchdog Receipts",
       "category": "Finance",
@@ -27528,6 +28311,42 @@
         "source_url": "https://botpenguin.com/chatbot-templates/webinar",
         "found_via": "https://botpenguin.com/chatbot-templates/webinar",
         "text": "Webinar Registration Chatbot Template by BotPenguin. Original source: https://botpenguin.com/chatbot-templates/webinar. Listed on Money With AI: https://moneywithai.net/bots/webinar-registration-chatbot-template/"
+      }
+    },
+    {
+      "slug": "website-chat-to-calendly",
+      "name": "Website Chat to Calendly",
+      "category": "Leads and Sales",
+      "sub_use_case": "Inbound qualification",
+      "summary": "An n8n workflow for a simple website chat menu: visitors open your Calendly link, read answers about your services or leave a message that reaches your Gmail.",
+      "tools": [
+        "n8n",
+        "Calendly",
+        "Gmail"
+      ],
+      "creator": {
+        "handle": "Simon Paule",
+        "url": "https://n8n.io/creators/simonp/"
+      },
+      "scouted_by": null,
+      "source": {
+        "kind": "web",
+        "url": "https://n8n.io/workflows/17565-route-website-chat-visitors-to-calendly-booking-faqs-and-gmail/"
+      },
+      "official_share_url": null,
+      "found_via": "https://n8n.io/workflows/17565-route-website-chat-visitors-to-calendly-booking-faqs-and-gmail/",
+      "prompt_included": false,
+      "proof_level": "source_verified",
+      "last_checked": "2026-12-24",
+      "url": "https://moneywithai.net/bots/website-chat-to-calendly/",
+      "json_url": "https://moneywithai.net/api/bots/website-chat-to-calendly.json",
+      "share_url": null,
+      "credit": {
+        "creator": "Simon Paule",
+        "creator_url": "https://n8n.io/creators/simonp/",
+        "source_url": "https://n8n.io/workflows/17565-route-website-chat-visitors-to-calendly-booking-faqs-and-gmail/",
+        "found_via": "https://n8n.io/workflows/17565-route-website-chat-visitors-to-calendly-booking-faqs-and-gmail/",
+        "text": "Website Chat to Calendly by Simon Paule. Original source: https://n8n.io/workflows/17565-route-website-chat-visitors-to-calendly-booking-faqs-and-gmail/. Listed on Money With AI: https://moneywithai.net/bots/website-chat-to-calendly/"
       }
     },
     {
@@ -27803,6 +28622,45 @@
       }
     },
     {
+      "slug": "whatsapp-cash-on-delivery-check",
+      "name": "WhatsApp Cash on Delivery Check",
+      "category": "E-Commerce",
+      "sub_use_case": "Store operations",
+      "summary": "An n8n workflow that holds cash-on-delivery orders in WooCommerce until the customer confirms, changes the address or cancels in a WhatsApp poll.",
+      "tools": [
+        "n8n",
+        "WooCommerce",
+        "WhatsApp",
+        "Supergreen",
+        "Google Sheets",
+        "Slack"
+      ],
+      "creator": {
+        "handle": "uri",
+        "url": "https://n8n.io/creators/uri/"
+      },
+      "scouted_by": null,
+      "source": {
+        "kind": "web",
+        "url": "https://n8n.io/workflows/23619-confirm-woocommerce-cod-orders-with-whatsapp-polls-google-sheets-and-slack/"
+      },
+      "official_share_url": null,
+      "found_via": "https://n8n.io/workflows/23619-confirm-woocommerce-cod-orders-with-whatsapp-polls-google-sheets-and-slack/",
+      "prompt_included": false,
+      "proof_level": "source_verified",
+      "last_checked": "2026-12-24",
+      "url": "https://moneywithai.net/bots/whatsapp-cash-on-delivery-check/",
+      "json_url": "https://moneywithai.net/api/bots/whatsapp-cash-on-delivery-check.json",
+      "share_url": null,
+      "credit": {
+        "creator": "uri",
+        "creator_url": "https://n8n.io/creators/uri/",
+        "source_url": "https://n8n.io/workflows/23619-confirm-woocommerce-cod-orders-with-whatsapp-polls-google-sheets-and-slack/",
+        "found_via": "https://n8n.io/workflows/23619-confirm-woocommerce-cod-orders-with-whatsapp-polls-google-sheets-and-slack/",
+        "text": "WhatsApp Cash on Delivery Check by uri. Original source: https://n8n.io/workflows/23619-confirm-woocommerce-cod-orders-with-whatsapp-polls-google-sheets-and-slack/. Listed on Money With AI: https://moneywithai.net/bots/whatsapp-cash-on-delivery-check/"
+      }
+    },
+    {
       "slug": "whatsapp-product-coach",
       "name": "WhatsApp Product Coach",
       "category": "Customer Support",
@@ -27837,6 +28695,46 @@
         "source_url": "https://n8n.io/workflows/3379/",
         "found_via": "https://n8n.io/workflows/",
         "text": "WhatsApp Product Coach by Dr. Firas. Original source: https://n8n.io/workflows/3379/. Listed on Money With AI: https://moneywithai.net/bots/whatsapp-product-coach/"
+      }
+    },
+    {
+      "slug": "whatsapp-shipping-quotes",
+      "name": "WhatsApp Shipping Quotes",
+      "category": "Client Services",
+      "sub_use_case": "Quotes",
+      "summary": "An n8n workflow that collects shipment details on WhatsApp, checks rates from several carriers, adds your markup and sends the cheapest and fastest options.",
+      "tools": [
+        "n8n",
+        "WhatsApp",
+        "GoHighLevel",
+        "Gemini",
+        "Redis",
+        "ShipEngine",
+        "Google Sheets"
+      ],
+      "creator": {
+        "handle": "iamvaar",
+        "url": "https://n8n.io/creators/iamvaar/"
+      },
+      "scouted_by": null,
+      "source": {
+        "kind": "web",
+        "url": "https://n8n.io/workflows/16710-send-multi-carrier-shipping-quotes-via-whatsapp-with-gemini-and-shipengine/"
+      },
+      "official_share_url": null,
+      "found_via": "https://n8n.io/workflows/16710-send-multi-carrier-shipping-quotes-via-whatsapp-with-gemini-and-shipengine/",
+      "prompt_included": false,
+      "proof_level": "source_verified",
+      "last_checked": "2026-12-24",
+      "url": "https://moneywithai.net/bots/whatsapp-shipping-quotes/",
+      "json_url": "https://moneywithai.net/api/bots/whatsapp-shipping-quotes.json",
+      "share_url": null,
+      "credit": {
+        "creator": "iamvaar",
+        "creator_url": "https://n8n.io/creators/iamvaar/",
+        "source_url": "https://n8n.io/workflows/16710-send-multi-carrier-shipping-quotes-via-whatsapp-with-gemini-and-shipengine/",
+        "found_via": "https://n8n.io/workflows/16710-send-multi-carrier-shipping-quotes-via-whatsapp-with-gemini-and-shipengine/",
+        "text": "WhatsApp Shipping Quotes by iamvaar. Original source: https://n8n.io/workflows/16710-send-multi-carrier-shipping-quotes-via-whatsapp-with-gemini-and-shipengine/. Listed on Money With AI: https://moneywithai.net/bots/whatsapp-shipping-quotes/"
       }
     },
     {
@@ -29240,7 +30138,8 @@
       "sub_use_case": "Planning and projects",
       "summary": "Connects your apps through Zapier and builds, runs and fixes automations for you.",
       "tools": [
-        "Grok"
+        "Grok",
+        "Zapier"
       ],
       "creator": {
         "handle": "Jethro Jones",
@@ -29308,7 +30207,8 @@
       "sub_use_case": "Real estate leads",
       "summary": "Finds rentals listed by owners rather than agents, looks up missing phone numbers and delivers a Google Sheet of leads.",
       "tools": [
-        "Grok"
+        "Grok",
+        "Google Sheets"
       ],
       "creator": {
         "handle": "Dylan Ravine",

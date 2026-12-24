@@ -7,7 +7,13 @@
     "sub_use_case": "CRM hygiene",
     "summary": "Reviews your whole pipeline for stale next steps, forecast risk and missing CRM fields, and drafts the updates to fix them.",
     "tools": [
-      "Grok"
+      "Grok",
+      "Salesforce",
+      "Gmail",
+      "Slack",
+      "Granola",
+      "Notion",
+      "Google Sheets"
     ],
     "creator": {
       "handle": "Krista Letz",

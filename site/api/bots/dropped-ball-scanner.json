@@ -7,7 +7,8 @@
     "sub_use_case": "Inbox triage",
     "summary": "Checks your email, chat and texts each evening for questions you left unanswered and promises with no next step, with a draft for each.",
     "tools": [
-      "Grok"
+      "Grok",
+      "Email"
     ],
     "creator": {
       "handle": "Austen Allred",

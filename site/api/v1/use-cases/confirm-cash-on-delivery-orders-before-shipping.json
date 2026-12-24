@@ -1,0 +1,150 @@
+{
+  "type": "use-case",
+  "slug": "confirm-cash-on-delivery-orders-before-shipping",
+  "title": "Confirm Cash-on-Delivery Orders Before Shipping",
+  "category": "E-Commerce",
+  "category_slug": "e-commerce",
+  "money_model": "Save time",
+  "difficulty": "Advanced",
+  "summary": "Customers confirm, correct or cancel a cash-on-delivery order in WhatsApp, and your team packs only what is confirmed.",
+  "money_potential": {
+    "tier": 2,
+    "symbol": "$$",
+    "label": "Medium",
+    "basis": "Assumes a WooCommerce store that accepts cash on delivery.",
+    "claim_label": "E",
+    "note": "Value tiers are our rough estimates (labeled Estimate) of relative value to the business, each with its assumption. They are not promises, income claims or advice. Results depend on your market, offer and effort."
+  },
+  "how_it_makes_money": [
+    "Fewer parcels sent to people who changed their mind.",
+    "Fewer phone calls to check an address."
+  ],
+  "who_its_for": [
+    "WooCommerce stores in markets where cash on delivery is common.",
+    "Small warehouse teams that confirm orders by phone."
+  ],
+  "stack": [
+    {
+      "bot": "whatsapp-cash-on-delivery-check",
+      "name": "WhatsApp Cash on Delivery Check",
+      "role": "Holds the order and asks the customer in a WhatsApp poll.",
+      "creator": "uri",
+      "tools": [
+        "n8n",
+        "WooCommerce",
+        "WhatsApp",
+        "Supergreen",
+        "Google Sheets",
+        "Slack"
+      ],
+      "url": "https://moneywithai.net/bots/whatsapp-cash-on-delivery-check/",
+      "official_share_url": null
+    },
+    {
+      "bot": "order-desk",
+      "name": "Order Desk",
+      "role": "Turns paid orders into a pick list and follows deliveries.",
+      "creator": "ColinMcDermott",
+      "tools": [
+        "Grok"
+      ],
+      "url": "https://moneywithai.net/bots/order-desk/",
+      "official_share_url": "https://x.ai/bot/w6Hlfs7lkauhmLzHSRmX0"
+    }
+  ],
+  "tools": [
+    "n8n",
+    "WooCommerce",
+    "WhatsApp",
+    "Supergreen",
+    "Google Sheets",
+    "Slack",
+    "Grok"
+  ],
+  "diagram": {
+    "engine": "Grok Bot",
+    "inputs": [
+      {
+        "label": "New cash-on-delivery orders",
+        "tool": null
+      },
+      {
+        "label": "Paid orders",
+        "tool": null
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "by": "whatsapp-cash-on-delivery-check",
+        "name": "WhatsApp Cash on Delivery Check",
+        "does": "Holds the order and asks the customer in a WhatsApp poll",
+        "tools": [
+          "n8n",
+          "WooCommerce",
+          "WhatsApp",
+          "Supergreen",
+          "Google Sheets",
+          "Slack"
+        ]
+      },
+      {
+        "order": 2,
+        "by": "order-desk",
+        "name": "Order Desk",
+        "does": "Turns paid orders into a pick list and follows deliveries",
+        "tools": [
+          "Grok"
+        ]
+      },
+      {
+        "order": 3,
+        "by": "you",
+        "name": "You",
+        "does": "Corrects the address, calls the customer and releases the parcel",
+        "tools": []
+      }
+    ],
+    "outputs": [
+      "Confirmed, changed or cancelled orders",
+      "A pick list and delivery follow-up"
+    ]
+  },
+  "steps": [
+    "Add WhatsApp consent to your checkout.",
+    "Write the poll and the messages in your customers' language.",
+    "Handle each address change that appears in Slack.",
+    "Call customers who do not answer the reminder."
+  ],
+  "guardrails": [
+    "Messages go out by themselves, so a person approves the texts before launch.",
+    "A person confirms each new address before the parcel leaves."
+  ],
+  "claims": [
+    {
+      "text": "The page says cash-on-delivery orders are put on hold and get a poll with three options.",
+      "label": "V",
+      "source": "https://n8n.io/workflows/23619-confirm-woocommerce-cod-orders-with-whatsapp-polls-google-sheets-and-slack/",
+      "checked": "2026-12-24"
+    },
+    {
+      "text": "The page says address changes trigger an alert to the team in Slack.",
+      "label": "V",
+      "source": "https://n8n.io/workflows/23619-confirm-woocommerce-cod-orders-with-whatsapp-polls-google-sheets-and-slack/",
+      "checked": "2026-12-24"
+    }
+  ],
+  "latest_bot_added_at": "2026-12-24T10:00:00.000Z",
+  "featured": {
+    "rank": 110,
+    "score": 80,
+    "money": 27,
+    "profile": 30,
+    "visuals": 20,
+    "difficulty": 3,
+    "override": null,
+    "rules": "https://moneywithai.net/llms.txt"
+  },
+  "url": "https://moneywithai.net/use-cases/confirm-cash-on-delivery-orders-before-shipping/",
+  "json_url": "https://moneywithai.net/api/v1/use-cases/confirm-cash-on-delivery-orders-before-shipping.json"
+}

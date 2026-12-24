@@ -1,0 +1,126 @@
+{
+  "type": "use-case",
+  "slug": "plan-the-daily-kitchen-prep-list",
+  "title": "Plan the Daily Kitchen Prep List",
+  "category": "Research and Ops",
+  "category_slug": "research-and-ops",
+  "money_model": "Save costs",
+  "difficulty": "Intermediate",
+  "summary": "Get a draft prep list for each station every morning, have the head chef check it, and see on Monday what was done or skipped.",
+  "money_potential": {
+    "tier": 2,
+    "symbol": "$$",
+    "label": "Medium",
+    "basis": "Assumes a kitchen with several stations and a prep list written by hand each day.",
+    "claim_label": "E",
+    "note": "Value tiers are our rough estimates (labeled Estimate) of relative value to the business, each with its assumption. They are not promises, income claims or advice. Results depend on your market, offer and effort."
+  },
+  "how_it_makes_money": [
+    "Less time spent writing the prep list every morning.",
+    "Fewer missed items that slow down service."
+  ],
+  "who_its_for": [
+    "Restaurants and cafes with several prep stations.",
+    "Head chefs who plan by memory."
+  ],
+  "stack": [
+    {
+      "bot": "restaurant-prep-list-planner",
+      "name": "Restaurant Prep List Planner",
+      "role": "Plans the quantities from your item sheet, sends the list and tracks what is done.",
+      "creator": "Khairul Muhtadin",
+      "tools": [
+        "n8n",
+        "Google Sheets",
+        "DeepSeek",
+        "Telegram",
+        "Gmail"
+      ],
+      "url": "https://moneywithai.net/bots/restaurant-prep-list-planner/",
+      "official_share_url": null
+    }
+  ],
+  "tools": [
+    "n8n",
+    "Google Sheets",
+    "DeepSeek",
+    "Telegram",
+    "Gmail"
+  ],
+  "diagram": {
+    "engine": "Grok Bot",
+    "inputs": [
+      {
+        "label": "Your prep items and target quantities",
+        "tool": null
+      },
+      {
+        "label": "The day of the week",
+        "tool": null
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "by": "restaurant-prep-list-planner",
+        "name": "Restaurant Prep List Planner",
+        "does": "Plans quantities for each station",
+        "tools": [
+          "n8n",
+          "Google Sheets",
+          "DeepSeek",
+          "Telegram",
+          "Gmail"
+        ]
+      },
+      {
+        "order": 2,
+        "by": "you",
+        "name": "You",
+        "does": "Corrects it for bookings and stock",
+        "tools": []
+      }
+    ],
+    "outputs": [
+      "A checked prep list",
+      "A weekly completion report"
+    ]
+  },
+  "steps": [
+    "Enter each prep item with its station, target quantity and unit.",
+    "Set the send time to your own time zone, before the first shift.",
+    "Have the head chef check and correct the list for the day.",
+    "Mark items as done or skipped and read the Monday report."
+  ],
+  "guardrails": [
+    "The head chef approves the quantities before prep starts.",
+    "Food safety and storage times stay with your kitchen staff."
+  ],
+  "claims": [
+    {
+      "text": "The page says the workflow reads item, station, target quantity and unit from a Google Sheets master list.",
+      "label": "V",
+      "source": "https://n8n.io/workflows/18357-plan-daily-restaurant-prep-lists-with-deepseek-google-sheets-telegram-and-gmail/",
+      "checked": "2026-12-24"
+    },
+    {
+      "text": "The page says a completion report runs every Monday at 09:00.",
+      "label": "V",
+      "source": "https://n8n.io/workflows/18357-plan-daily-restaurant-prep-lists-with-deepseek-google-sheets-telegram-and-gmail/",
+      "checked": "2026-12-24"
+    }
+  ],
+  "latest_bot_added_at": "2026-12-24T05:00:00.000Z",
+  "featured": {
+    "rank": 184,
+    "score": 77,
+    "money": 27,
+    "profile": 24,
+    "visuals": 20,
+    "difficulty": 6,
+    "override": null,
+    "rules": "https://moneywithai.net/llms.txt"
+  },
+  "url": "https://moneywithai.net/use-cases/plan-the-daily-kitchen-prep-list/",
+  "json_url": "https://moneywithai.net/api/v1/use-cases/plan-the-daily-kitchen-prep-list.json"
+}

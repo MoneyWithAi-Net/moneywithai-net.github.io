@@ -7,7 +7,10 @@
     "sub_use_case": "Outbound prospecting",
     "summary": "Checks Contra's job feed every six hours, archives listings in Notion and emails a digest of new and closed gigs.",
     "tools": [
-      "Grok"
+      "Grok",
+      "Contra",
+      "Notion",
+      "Email"
     ],
     "creator": {
       "handle": "techking_007",

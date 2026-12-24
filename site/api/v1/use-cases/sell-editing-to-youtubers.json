@@ -52,7 +52,10 @@
       "role": "Cuts sample Shorts from those videos.",
       "creator": "farzyness",
       "tools": [
-        "Grok"
+        "Grok",
+        "YouTube",
+        "X",
+        "TikTok"
       ],
       "url": "https://moneywithai.net/bots/shorty/",
       "official_share_url": "https://x.ai/bot/32fHIBw9Yz-s_o35KycGX"
@@ -73,7 +76,9 @@
     "n8n",
     "Gmail",
     "YouTube",
-    "Grok"
+    "Grok",
+    "X",
+    "TikTok"
   ],
   "diagram": {
     "engine": "Grok Bot",
@@ -113,7 +118,10 @@
         "name": "Shorty",
         "does": "Cuts sample Shorts",
         "tools": [
-          "Grok"
+          "Grok",
+          "YouTube",
+          "X",
+          "TikTok"
         ]
       },
       {

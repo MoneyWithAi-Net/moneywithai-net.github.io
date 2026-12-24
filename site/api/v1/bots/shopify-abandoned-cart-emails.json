@@ -1,0 +1,44 @@
+{
+  "type": "bot",
+  "slug": "shopify-abandoned-cart-emails",
+  "name": "Shopify Abandoned Cart Emails",
+  "category": "E-Commerce",
+  "sub_use_case": "Store operations",
+  "summary": "An n8n workflow that notices unfinished Shopify checkouts, writes a reminder in the customer's language with OpenAI and stops when the customer buys.",
+  "tools": [
+    "n8n",
+    "Shopify",
+    "OpenAI",
+    "Email"
+  ],
+  "creator": {
+    "handle": "HGV Marketminds",
+    "url": "https://n8n.io/creators/hgvmarketminds/"
+  },
+  "scouted_by": null,
+  "source": {
+    "kind": "web",
+    "url": "https://n8n.io/workflows/22635-recover-abandoned-shopify-carts-with-openai-and-smtp-data-tables/"
+  },
+  "official_share_url": null,
+  "found_via": "https://n8n.io/workflows/22635-recover-abandoned-shopify-carts-with-openai-and-smtp-data-tables/",
+  "prompt_included": false,
+  "proof_level": "source_verified",
+  "last_checked": "2026-12-24",
+  "url": "https://moneywithai.net/bots/shopify-abandoned-cart-emails/",
+  "json_url": "https://moneywithai.net/api/v1/bots/shopify-abandoned-cart-emails.json",
+  "use_cases": [
+    "https://moneywithai.net/use-cases/remind-shoppers-about-unfinished-shopify-orders/"
+  ],
+  "added_at": "2026-12-24T10:00:00.000Z",
+  "featured": {
+    "rank": 309,
+    "score": 79,
+    "money": 27,
+    "profile": 26,
+    "visuals": 20,
+    "difficulty": 6,
+    "override": null,
+    "rules": "https://moneywithai.net/llms.txt"
+  }
+}

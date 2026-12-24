@@ -1,0 +1,150 @@
+{
+  "type": "use-case",
+  "slug": "plan-snow-and-ice-crews-from-the-forecast",
+  "title": "Plan Snow and Ice Crews from the Forecast",
+  "category": "Research and Ops",
+  "category_slug": "research-and-ops",
+  "money_model": "Sell a service",
+  "difficulty": "Intermediate",
+  "summary": "Collect who can work each week, watch the forecast for every site, and send crews out with a clear brief once you agree.",
+  "money_potential": {
+    "tier": 2,
+    "symbol": "$$",
+    "label": "Medium",
+    "basis": "Assumes a contractor with several winter sites and a crew with changing hours.",
+    "claim_label": "E",
+    "note": "Value tiers are our rough estimates (labeled Estimate) of relative value to the business, each with its assumption. They are not promises, income claims or advice. Results depend on your market, offer and effort."
+  },
+  "how_it_makes_money": [
+    "Crews go out when a site needs it, not on a guess.",
+    "A record of each visit supports your invoice."
+  ],
+  "who_its_for": [
+    "Snow removal contractors with several sites.",
+    "Property maintenance firms with winter contracts."
+  ],
+  "stack": [
+    {
+      "bot": "employee-availability-ai-agent",
+      "name": "Employee Availability AI Agent",
+      "role": "Collects the days and hours each worker can cover.",
+      "creator": "Jotform",
+      "tools": [
+        "Jotform"
+      ],
+      "url": "https://moneywithai.net/bots/employee-availability-ai-agent/",
+      "official_share_url": null
+    },
+    {
+      "bot": "snow-and-ice-crew-dispatch",
+      "name": "Snow and Ice Crew Dispatch",
+      "role": "Checks the forecast for each site, writes the crew brief and tracks the job.",
+      "creator": "Khairul Muhtadin",
+      "tools": [
+        "n8n",
+        "Open-Meteo",
+        "Google Sheets",
+        "OpenAI",
+        "Gmail",
+        "Telegram"
+      ],
+      "url": "https://moneywithai.net/bots/snow-and-ice-crew-dispatch/",
+      "official_share_url": null
+    }
+  ],
+  "tools": [
+    "Jotform",
+    "n8n",
+    "Open-Meteo",
+    "Google Sheets",
+    "OpenAI",
+    "Gmail",
+    "Telegram"
+  ],
+  "diagram": {
+    "engine": "Grok Bot",
+    "inputs": [
+      {
+        "label": "Crew availability",
+        "tool": null
+      },
+      {
+        "label": "Sites with coordinates and snow limits",
+        "tool": null
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "by": "employee-availability-ai-agent",
+        "name": "Employee Availability AI Agent",
+        "does": "Collects days and hours",
+        "tools": [
+          "Jotform"
+        ]
+      },
+      {
+        "order": 2,
+        "by": "snow-and-ice-crew-dispatch",
+        "name": "Snow and Ice Crew Dispatch",
+        "does": "Finds sites that meet their limit and writes the brief",
+        "tools": [
+          "n8n",
+          "Open-Meteo",
+          "Google Sheets",
+          "OpenAI",
+          "Gmail",
+          "Telegram"
+        ]
+      },
+      {
+        "order": 3,
+        "by": "you",
+        "name": "You",
+        "does": "Picks the crew and forwards the messages",
+        "tools": []
+      }
+    ],
+    "outputs": [
+      "A crew brief per site",
+      "A log of each dispatch"
+    ]
+  },
+  "steps": [
+    "Collect availability from the crew each week.",
+    "Set a snow limit for every site from your contract.",
+    "Use your own address as crew and client email, so each brief reaches you first (our suggestion).",
+    "Check the forecast, forward the brief and confirm when the job is done."
+  ],
+  "guardrails": [
+    "As shared, the workflow emails crews and clients directly. Route the messages to yourself first.",
+    "A person watches the weather during a storm and decides when it is safe to work."
+  ],
+  "claims": [
+    {
+      "text": "The page says the workflow checks the forecast every 3 hours and compares the next 12 hours with the trigger for each site.",
+      "label": "V",
+      "source": "https://n8n.io/workflows/19569-dispatch-snow-and-ice-crews-from-forecasts-with-open-meteo-gpt-4o-and-gmail/",
+      "checked": "2026-12-24"
+    },
+    {
+      "text": "The template page says the agent collects weekly availability from employees.",
+      "label": "V",
+      "source": "https://www.jotform.com/agent-templates/employee-availability-ai-agent",
+      "checked": "2026-12-24"
+    }
+  ],
+  "latest_bot_added_at": "2026-12-24T05:00:00.000Z",
+  "featured": {
+    "rank": 98,
+    "score": 83,
+    "money": 27,
+    "profile": 30,
+    "visuals": 20,
+    "difficulty": 6,
+    "override": null,
+    "rules": "https://moneywithai.net/llms.txt"
+  },
+  "url": "https://moneywithai.net/use-cases/plan-snow-and-ice-crews-from-the-forecast/",
+  "json_url": "https://moneywithai.net/api/v1/use-cases/plan-snow-and-ice-crews-from-the-forecast.json"
+}

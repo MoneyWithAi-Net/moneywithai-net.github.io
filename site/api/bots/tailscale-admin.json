@@ -7,7 +7,8 @@
     "sub_use_case": "Product and engineering",
     "summary": "Puts your bot's cloud computer on your Tailscale network, then audits access rules and manages devices, confirming before each change.",
     "tools": [
-      "Grok"
+      "Grok",
+      "Tailscale"
     ],
     "creator": {
       "handle": "Chevy Phillip",

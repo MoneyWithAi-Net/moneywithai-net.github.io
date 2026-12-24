@@ -7,7 +7,8 @@
     "sub_use_case": "Product and engineering",
     "summary": "Handles Google Play Console work: app records, store listings, data safety forms, subscriptions and testing tracks.",
     "tools": [
-      "Grok"
+      "Grok",
+      "Google Play Console"
     ],
     "creator": {
       "handle": "Christian Amechi",

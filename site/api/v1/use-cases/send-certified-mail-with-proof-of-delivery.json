@@ -30,14 +30,16 @@
       "role": "Sends certified and return-receipt letters through Lob, with address checks, a proof preview and tracking.",
       "creator": "Zach",
       "tools": [
-        "Grok"
+        "Grok",
+        "Lob"
       ],
       "url": "https://moneywithai.net/bots/certified-mail/",
       "official_share_url": "https://x.ai/bot/2_atrZhx9w5HRmJKlw7DM"
     }
   ],
   "tools": [
-    "Grok"
+    "Grok",
+    "Lob"
   ],
   "diagram": {
     "engine": "Grok Bot",
@@ -62,7 +64,8 @@
         "name": "Certified Mail",
         "does": "Checks the address, builds a proof preview and sends the letter with tracking",
         "tools": [
-          "Grok"
+          "Grok",
+          "Lob"
         ]
       },
       {
@@ -110,7 +113,7 @@
   ],
   "latest_bot_added_at": "2026-12-05T08:55:00.000Z",
   "featured": {
-    "rank": 250,
+    "rank": 270,
     "score": 67,
     "money": 13,
     "profile": 24,

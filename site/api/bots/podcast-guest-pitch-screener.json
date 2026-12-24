@@ -1,0 +1,31 @@
+{
+  "license_note": "Listings are public facts (name, creator, tools, category, source link) with credit to each creator. Summaries are written by Money With AI. Creator prompts are not included unless the creator opted in. Quote freely with a link back to the listing and the original source. Site code: MIT License; the full notice is at https://moneywithai.net/LICENSE.txt.",
+  "bot": {
+    "slug": "podcast-guest-pitch-screener",
+    "name": "Podcast Guest Pitch Screener",
+    "category": "Content and Marketing",
+    "sub_use_case": "Podcasts",
+    "summary": "An n8n workflow that sorts podcast guest pitches in Gmail by fit, flags spam and pay-to-play offers, and saves reply drafts for you to send.",
+    "tools": [
+      "n8n",
+      "Gmail",
+      "OpenAI"
+    ],
+    "creator": {
+      "handle": "ReadyUpAgents",
+      "url": "https://n8n.io/creators/readyupagents/"
+    },
+    "scouted_by": null,
+    "source": {
+      "kind": "web",
+      "url": "https://n8n.io/workflows/21996-screen-podcast-guest-pitches-in-gmail-and-draft-replies-with-gpt-41-mini/"
+    },
+    "official_share_url": null,
+    "found_via": "https://n8n.io/workflows/21996-screen-podcast-guest-pitches-in-gmail-and-draft-replies-with-gpt-41-mini/",
+    "prompt_included": false,
+    "proof_level": "source_verified",
+    "last_checked": "2026-12-24",
+    "url": "https://moneywithai.net/bots/podcast-guest-pitch-screener/",
+    "json_url": "https://moneywithai.net/api/bots/podcast-guest-pitch-screener.json"
+  }
+}

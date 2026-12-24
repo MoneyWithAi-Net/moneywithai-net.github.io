@@ -6,7 +6,8 @@
   "sub_use_case": "Product and engineering",
   "summary": "Starts, tracks and steers Devin coding agent sessions, brings recordings and screenshots into chat and keeps playbooks tidy.",
   "tools": [
-    "Grok"
+    "Grok",
+    "Devin"
   ],
   "creator": {
     "handle": "Anthony Kroeger",
@@ -27,7 +28,7 @@
   "use_cases": [],
   "added_at": "2026-10-31T17:00:00.000Z",
   "featured": {
-    "rank": 489,
+    "rank": 514,
     "score": 40,
     "money": 0,
     "profile": 30,

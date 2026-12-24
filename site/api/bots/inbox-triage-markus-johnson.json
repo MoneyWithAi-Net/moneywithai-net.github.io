@@ -7,7 +7,8 @@
     "sub_use_case": "Inbox triage",
     "summary": "Sorts your inbox into needs a reply, waiting and can go, with short reply drafts in your voice. It never sends.",
     "tools": [
-      "Grok"
+      "Grok",
+      "Email"
     ],
     "creator": {
       "handle": "Markus Johnson",

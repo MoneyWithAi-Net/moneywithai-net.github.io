@@ -6,7 +6,8 @@
   "sub_use_case": "Invoices",
   "summary": "Rolls up supplier invoices, compares prices and drafts restock carts and vendor emails for trade shops. It never sends or spends without your yes.",
   "tools": [
-    "Grok"
+    "Grok",
+    "Email"
   ],
   "creator": {
     "handle": "AARON",
@@ -27,7 +28,7 @@
   "use_cases": [],
   "added_at": "2026-12-05T08:55:00.000Z",
   "featured": {
-    "rank": 439,
+    "rank": 464,
     "score": 40,
     "money": 0,
     "profile": 30,

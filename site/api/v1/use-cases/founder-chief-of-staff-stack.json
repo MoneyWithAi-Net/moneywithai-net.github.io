@@ -29,7 +29,9 @@
       "role": "Surfaces only decisions.",
       "creator": "aryamankhawow",
       "tools": [
-        "Grok"
+        "Grok",
+        "Slack",
+        "Email"
       ],
       "url": "https://moneywithai.net/bots/chief-of-staff-aryaman/",
       "official_share_url": "https://x.ai/bot/XjQ-AZTMrGLmQOTeMu3LF"
@@ -81,6 +83,8 @@
   ],
   "tools": [
     "Grok",
+    "Slack",
+    "Email",
     "Notion",
     "Gmail",
     "Google Calendar"
@@ -108,7 +112,9 @@
         "name": "Chief of Staff (Aryaman)",
         "does": "Surfaces decisions",
         "tools": [
-          "Grok"
+          "Grok",
+          "Slack",
+          "Email"
         ]
       },
       {
@@ -174,7 +180,7 @@
   "claims": [],
   "latest_bot_added_at": "2026-10-25T06:00:00.000Z",
   "featured": {
-    "rank": 114,
+    "rank": 130,
     "score": 79,
     "money": 27,
     "profile": 26,

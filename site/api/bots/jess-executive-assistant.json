@@ -7,7 +7,10 @@
     "sub_use_case": "Planning and projects",
     "summary": "Recaps email, calendar, Notion and Slack on weekdays and answers staff questions from a written playbook.",
     "tools": [
-      "Grok"
+      "Grok",
+      "Email",
+      "Notion",
+      "Slack"
     ],
     "creator": {
       "handle": "LoganARobison",

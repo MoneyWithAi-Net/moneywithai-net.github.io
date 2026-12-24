@@ -77,7 +77,8 @@
       "role": "Chases monthly invoices.",
       "creator": "scheemunai",
       "tools": [
-        "Grok"
+        "Grok",
+        "Gmail"
       ],
       "url": "https://moneywithai.net/bots/invoice-hunter/",
       "official_share_url": "https://x.ai/bot/-kO6HrXokJZANVwUOMZO9"
@@ -88,7 +89,8 @@
     "Grok",
     "Claude",
     "Notion",
-    "Whop"
+    "Whop",
+    "Gmail"
   ],
   "diagram": {
     "engine": "Grok Bot",
@@ -149,7 +151,8 @@
         "name": "Invoice Hunter",
         "does": "Chases invoices",
         "tools": [
-          "Grok"
+          "Grok",
+          "Gmail"
         ]
       },
       {

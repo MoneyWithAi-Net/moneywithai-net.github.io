@@ -7,7 +7,8 @@
     "sub_use_case": "Hiring",
     "summary": "Spots hiring needs and job seekers in your inbox and suggests matches between them.",
     "tools": [
-      "Grok"
+      "Grok",
+      "Email"
     ],
     "creator": {
       "handle": "lennysan",

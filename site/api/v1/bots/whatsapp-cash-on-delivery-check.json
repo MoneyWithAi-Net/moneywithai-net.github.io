@@ -1,0 +1,46 @@
+{
+  "type": "bot",
+  "slug": "whatsapp-cash-on-delivery-check",
+  "name": "WhatsApp Cash on Delivery Check",
+  "category": "E-Commerce",
+  "sub_use_case": "Store operations",
+  "summary": "An n8n workflow that holds cash-on-delivery orders in WooCommerce until the customer confirms, changes the address or cancels in a WhatsApp poll.",
+  "tools": [
+    "n8n",
+    "WooCommerce",
+    "WhatsApp",
+    "Supergreen",
+    "Google Sheets",
+    "Slack"
+  ],
+  "creator": {
+    "handle": "uri",
+    "url": "https://n8n.io/creators/uri/"
+  },
+  "scouted_by": null,
+  "source": {
+    "kind": "web",
+    "url": "https://n8n.io/workflows/23619-confirm-woocommerce-cod-orders-with-whatsapp-polls-google-sheets-and-slack/"
+  },
+  "official_share_url": null,
+  "found_via": "https://n8n.io/workflows/23619-confirm-woocommerce-cod-orders-with-whatsapp-polls-google-sheets-and-slack/",
+  "prompt_included": false,
+  "proof_level": "source_verified",
+  "last_checked": "2026-12-24",
+  "url": "https://moneywithai.net/bots/whatsapp-cash-on-delivery-check/",
+  "json_url": "https://moneywithai.net/api/v1/bots/whatsapp-cash-on-delivery-check.json",
+  "use_cases": [
+    "https://moneywithai.net/use-cases/confirm-cash-on-delivery-orders-before-shipping/"
+  ],
+  "added_at": "2026-12-24T10:00:00.000Z",
+  "featured": {
+    "rank": 341,
+    "score": 76,
+    "money": 27,
+    "profile": 26,
+    "visuals": 20,
+    "difficulty": 3,
+    "override": null,
+    "rules": "https://moneywithai.net/llms.txt"
+  }
+}

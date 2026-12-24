@@ -7,7 +7,8 @@
     "sub_use_case": "Team memory",
     "summary": "Tidies an existing Notion workspace each week: consistent titles, filled-in properties, one set of tags and working relations between databases.",
     "tools": [
-      "Grok"
+      "Grok",
+      "Notion"
     ],
     "creator": {
       "handle": "cu30rry_",

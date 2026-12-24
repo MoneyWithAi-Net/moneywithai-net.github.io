@@ -7,7 +7,14 @@
     "sub_use_case": "Client delivery",
     "summary": "Builds an editable business review or value deck for one account from your CRM, call history and usage data, in your brand.",
     "tools": [
-      "Grok"
+      "Grok",
+      "Salesforce",
+      "HubSpot",
+      "Attio",
+      "Gong",
+      "Mixpanel",
+      "Google Drive",
+      "OneDrive"
     ],
     "creator": {
       "handle": "Krista Letz",

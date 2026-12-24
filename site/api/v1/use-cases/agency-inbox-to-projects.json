@@ -63,7 +63,12 @@
       "role": "Books agreed calls.",
       "creator": "FilippoFonseca",
       "tools": [
-        "Grok"
+        "Grok",
+        "Email",
+        "Slack",
+        "LinkedIn",
+        "X",
+        "Google Calendar"
       ],
       "url": "https://moneywithai.net/bots/dispatch/",
       "official_share_url": "https://x.ai/bot/YkmZEZYBk-BqylyQbM3kq"
@@ -73,7 +78,12 @@
     "Gmail",
     "Asana",
     "Notion",
-    "Grok"
+    "Grok",
+    "Email",
+    "Slack",
+    "LinkedIn",
+    "X",
+    "Google Calendar"
   ],
   "diagram": {
     "engine": "Grok Bot",
@@ -122,7 +132,12 @@
         "name": "Dispatch",
         "does": "Books calls",
         "tools": [
-          "Grok"
+          "Grok",
+          "Email",
+          "Slack",
+          "LinkedIn",
+          "X",
+          "Google Calendar"
         ]
       },
       {
@@ -152,7 +167,7 @@
   "claims": [],
   "latest_bot_added_at": "2026-10-25T06:00:00.000Z",
   "featured": {
-    "rank": 234,
+    "rank": 254,
     "score": 69,
     "money": 13,
     "profile": 26,

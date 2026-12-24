@@ -43,7 +43,8 @@
       "role": "Collects invoices for your accountant.",
       "creator": "scheemunai",
       "tools": [
-        "Grok"
+        "Grok",
+        "Gmail"
       ],
       "url": "https://moneywithai.net/bots/invoice-hunter/",
       "official_share_url": "https://x.ai/bot/-kO6HrXokJZANVwUOMZO9"
@@ -91,7 +92,8 @@
         "name": "Invoice Hunter",
         "does": "Collects invoices for the close",
         "tools": [
-          "Grok"
+          "Grok",
+          "Gmail"
         ]
       }
     ],
@@ -112,7 +114,7 @@
   "claims": [],
   "latest_bot_added_at": "2026-10-24T08:00:00.000Z",
   "featured": {
-    "rank": 262,
+    "rank": 282,
     "score": 65,
     "money": 13,
     "profile": 26,

@@ -30,7 +30,11 @@
       "role": "Finds public posts asking for what you sell and logs each match in a Google Sheet with a draft first message.",
       "creator": "ecoay",
       "tools": [
-        "Grok"
+        "Grok",
+        "X",
+        "Reddit",
+        "LinkedIn",
+        "Google Sheets"
       ],
       "url": "https://moneywithai.net/bots/lead-finder/",
       "official_share_url": "https://x.ai/bot/ptKW9Qlr6VgYe28aQPZ-y"
@@ -48,7 +52,11 @@
     }
   ],
   "tools": [
-    "Grok"
+    "Grok",
+    "X",
+    "Reddit",
+    "LinkedIn",
+    "Google Sheets"
   ],
   "diagram": {
     "engine": "Grok Bot",
@@ -69,7 +77,11 @@
         "name": "Lead Finder",
         "does": "Finds public asks and drafts first messages",
         "tools": [
-          "Grok"
+          "Grok",
+          "X",
+          "Reddit",
+          "LinkedIn",
+          "Google Sheets"
         ]
       },
       {
@@ -107,7 +119,7 @@
   "claims": [],
   "latest_bot_added_at": "2026-11-13T10:00:00.000Z",
   "featured": {
-    "rank": 46,
+    "rank": 51,
     "score": 83,
     "money": 27,
     "profile": 26,

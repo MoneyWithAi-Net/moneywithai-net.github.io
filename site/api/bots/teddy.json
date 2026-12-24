@@ -7,7 +7,8 @@
     "sub_use_case": "Inbox triage",
     "summary": "Triages your inbox, runs your calendar, tracks tasks and coordinates your other bots, drafting before anything goes out.",
     "tools": [
-      "Grok"
+      "Grok",
+      "Email"
     ],
     "creator": {
       "handle": "Procount",

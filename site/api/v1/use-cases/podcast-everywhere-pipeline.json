@@ -54,7 +54,8 @@
       "role": "Cuts captioned highlights.",
       "creator": "ThisWeeknAI",
       "tools": [
-        "Grok"
+        "Grok",
+        "YouTube"
       ],
       "url": "https://moneywithai.net/bots/clip-bot/",
       "official_share_url": "https://x.ai/bot/Vk0cnF2c364QxNv-Xip1M"
@@ -134,7 +135,8 @@
         "name": "Clip Bot",
         "does": "Cuts highlights",
         "tools": [
-          "Grok"
+          "Grok",
+          "YouTube"
         ]
       },
       {
@@ -184,7 +186,7 @@
   "claims": [],
   "latest_bot_added_at": "2026-10-25T06:00:00.000Z",
   "featured": {
-    "rank": 122,
+    "rank": 138,
     "score": 79,
     "money": 27,
     "profile": 26,

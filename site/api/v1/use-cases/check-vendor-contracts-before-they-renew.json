@@ -43,7 +43,8 @@
       "role": "Flags risky or missing terms in a renewal or replacement contract, in plain language.",
       "creator": "Julian Andrin Weber",
       "tools": [
-        "Grok"
+        "Grok",
+        "SELISE Signature"
       ],
       "url": "https://moneywithai.net/bots/contract-signer/",
       "official_share_url": "https://x.ai/bot/emH53moZpEP8rqAECJBAd"
@@ -53,7 +54,8 @@
     "n8n",
     "Google Sheets",
     "OpenAI",
-    "Grok"
+    "Grok",
+    "SELISE Signature"
   ],
   "diagram": {
     "engine": "Grok Bot",
@@ -85,7 +87,8 @@
         "name": "Contract Signer",
         "does": "Flags risky or missing terms",
         "tools": [
-          "Grok"
+          "Grok",
+          "SELISE Signature"
         ]
       },
       {
@@ -114,7 +117,7 @@
   "claims": [],
   "latest_bot_added_at": "2026-11-15T10:00:00.000Z",
   "featured": {
-    "rank": 106,
+    "rank": 122,
     "score": 79,
     "money": 27,
     "profile": 26,

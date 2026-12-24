@@ -1,0 +1,146 @@
+{
+  "type": "use-case",
+  "slug": "chase-late-supplier-orders-and-warn-customers",
+  "title": "Chase Late Supplier Orders and Warn Customers",
+  "category": "Research and Ops",
+  "category_slug": "research-and-ops",
+  "money_model": "Save time",
+  "difficulty": "Intermediate",
+  "summary": "Late order lines are chased by email, supplier dates land in your sheet, and customers hear about a delay after you approve the notice.",
+  "money_potential": {
+    "tier": 2,
+    "symbol": "$$",
+    "label": "Medium",
+    "basis": "Assumes a wholesaler that tracks purchase orders in Google Sheets.",
+    "claim_label": "E",
+    "note": "Value tiers are our rough estimates (labeled Estimate) of relative value to the business, each with its assumption. They are not promises, income claims or advice. Results depend on your market, offer and effort."
+  },
+  "how_it_makes_money": [
+    "Fewer surprises when a delivery slips.",
+    "Less time spent writing the same chasing email."
+  ],
+  "who_its_for": [
+    "Wholesalers and small manufacturers with many open orders.",
+    "Buyers who work from one purchase order sheet."
+  ],
+  "stack": [
+    {
+      "bot": "late-supplier-delivery-chaser",
+      "name": "Late Supplier Delivery Chaser",
+      "role": "Chases suppliers, reads replies and drafts delay notices.",
+      "creator": "YANG",
+      "tools": [
+        "n8n",
+        "Google Sheets",
+        "Gmail",
+        "Gemini"
+      ],
+      "url": "https://moneywithai.net/bots/late-supplier-delivery-chaser/",
+      "official_share_url": null
+    },
+    {
+      "bot": "supplier-price-list-check",
+      "name": "Supplier Price List Check",
+      "role": "Shows what a new price list does to your costs.",
+      "creator": "SEVENEDGE",
+      "tools": [
+        "n8n",
+        "Claude"
+      ],
+      "url": "https://moneywithai.net/bots/supplier-price-list-check/",
+      "official_share_url": null
+    }
+  ],
+  "tools": [
+    "n8n",
+    "Google Sheets",
+    "Gmail",
+    "Gemini",
+    "Claude"
+  ],
+  "diagram": {
+    "engine": "Grok Bot",
+    "inputs": [
+      {
+        "label": "Open purchase order lines and supplier replies",
+        "tool": null
+      },
+      {
+        "label": "A supplier price list",
+        "tool": null
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "by": "late-supplier-delivery-chaser",
+        "name": "Late Supplier Delivery Chaser",
+        "does": "Chases suppliers, reads replies and drafts delay notices",
+        "tools": [
+          "n8n",
+          "Google Sheets",
+          "Gmail",
+          "Gemini"
+        ]
+      },
+      {
+        "order": 2,
+        "by": "supplier-price-list-check",
+        "name": "Supplier Price List Check",
+        "does": "Shows what a new price list does to your costs",
+        "tools": [
+          "n8n",
+          "Claude"
+        ]
+      },
+      {
+        "order": 3,
+        "by": "you",
+        "name": "You",
+        "does": "Approves each notice and calls the difficult suppliers",
+        "tools": []
+      }
+    ],
+    "outputs": [
+      "Confirmed dates and draft notices",
+      "Price changes that need a decision"
+    ]
+  },
+  "steps": [
+    "Keep one row per open order line.",
+    "Leave test mode on and read the first chasing emails.",
+    "Approve or stop each customer notice.",
+    "Call suppliers that do not reply after the last reminder."
+  ],
+  "guardrails": [
+    "No customer hears about a delay before a person approves the notice.",
+    "Unclear dates go to the buyer and are not written to the sheet."
+  ],
+  "claims": [
+    {
+      "text": "The page says customer delay notices need sales approval before sending.",
+      "label": "V",
+      "source": "https://n8n.io/workflows/25205-chase-late-supplier-deliveries-and-notify-customers-with-gmail-sheets-and-gemini/",
+      "checked": "2026-12-24"
+    },
+    {
+      "text": "The page says vague or ambiguous dates go to the buyer.",
+      "label": "V",
+      "source": "https://n8n.io/workflows/25205-chase-late-supplier-deliveries-and-notify-customers-with-gmail-sheets-and-gemini/",
+      "checked": "2026-12-24"
+    }
+  ],
+  "latest_bot_added_at": "2026-12-24T10:00:00.000Z",
+  "featured": {
+    "rank": 93,
+    "score": 83,
+    "money": 27,
+    "profile": 30,
+    "visuals": 20,
+    "difficulty": 6,
+    "override": null,
+    "rules": "https://moneywithai.net/llms.txt"
+  },
+  "url": "https://moneywithai.net/use-cases/chase-late-supplier-orders-and-warn-customers/",
+  "json_url": "https://moneywithai.net/api/v1/use-cases/chase-late-supplier-orders-and-warn-customers.json"
+}

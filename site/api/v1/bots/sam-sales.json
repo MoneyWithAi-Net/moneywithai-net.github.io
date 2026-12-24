@@ -6,7 +6,9 @@
   "sub_use_case": "Resale listings",
   "summary": "Turns item photos into eBay and Facebook Marketplace listings and posts only after you approve.",
   "tools": [
-    "Grok"
+    "Grok",
+    "eBay",
+    "Facebook"
   ],
   "creator": {
     "handle": "SrCaptainThrawn",
@@ -29,7 +31,7 @@
   ],
   "added_at": "2026-10-25T06:00:00.000Z",
   "featured": {
-    "rank": 365,
+    "rank": 390,
     "score": 73,
     "money": 13,
     "profile": 30,

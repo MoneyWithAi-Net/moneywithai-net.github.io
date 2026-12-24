@@ -6,7 +6,12 @@
   "sub_use_case": "Brand social",
   "summary": "A social media manager for X, YouTube, Instagram, LinkedIn, Threads and more, with strategy, content calendars, hooks and honest measurement.",
   "tools": [
-    "Grok"
+    "Grok",
+    "X",
+    "YouTube",
+    "Instagram",
+    "LinkedIn",
+    "Threads"
   ],
   "creator": {
     "handle": "X Freeze",
@@ -29,7 +34,7 @@
   ],
   "added_at": "2026-12-02T14:30:00.000Z",
   "featured": {
-    "rank": 146,
+    "rank": 147,
     "score": 87,
     "money": 27,
     "profile": 30,

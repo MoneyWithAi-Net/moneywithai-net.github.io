@@ -7,7 +7,10 @@
     "sub_use_case": "Store operations",
     "summary": "A read-only security checkup for small online stores on Shopify, WooCommerce, BigCommerce or custom sites. Checks sign-in access, connected apps, ads, inbox and domain, then scores them.",
     "tools": [
-      "Grok"
+      "Grok",
+      "Shopify",
+      "WooCommerce",
+      "BigCommerce"
     ],
     "creator": {
       "handle": "Kosta",

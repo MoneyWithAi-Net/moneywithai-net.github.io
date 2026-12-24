@@ -1,0 +1,43 @@
+{
+  "type": "bot",
+  "slug": "podcast-guest-pitch-screener",
+  "name": "Podcast Guest Pitch Screener",
+  "category": "Content and Marketing",
+  "sub_use_case": "Podcasts",
+  "summary": "An n8n workflow that sorts podcast guest pitches in Gmail by fit, flags spam and pay-to-play offers, and saves reply drafts for you to send.",
+  "tools": [
+    "n8n",
+    "Gmail",
+    "OpenAI"
+  ],
+  "creator": {
+    "handle": "ReadyUpAgents",
+    "url": "https://n8n.io/creators/readyupagents/"
+  },
+  "scouted_by": null,
+  "source": {
+    "kind": "web",
+    "url": "https://n8n.io/workflows/21996-screen-podcast-guest-pitches-in-gmail-and-draft-replies-with-gpt-41-mini/"
+  },
+  "official_share_url": null,
+  "found_via": "https://n8n.io/workflows/21996-screen-podcast-guest-pitches-in-gmail-and-draft-replies-with-gpt-41-mini/",
+  "prompt_included": false,
+  "proof_level": "source_verified",
+  "last_checked": "2026-12-24",
+  "url": "https://moneywithai.net/bots/podcast-guest-pitch-screener/",
+  "json_url": "https://moneywithai.net/api/v1/bots/podcast-guest-pitch-screener.json",
+  "use_cases": [
+    "https://moneywithai.net/use-cases/screen-podcast-pitches-and-prepare-the-guest-brief/"
+  ],
+  "added_at": "2026-12-24T10:00:00.000Z",
+  "featured": {
+    "rank": 185,
+    "score": 83,
+    "money": 27,
+    "profile": 26,
+    "visuals": 20,
+    "difficulty": 10,
+    "override": null,
+    "rules": "https://moneywithai.net/llms.txt"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "license_note": "Listings are public facts (name, creator, tools, category, source link) with credit to each creator. Summaries are written by Money With AI. Creator prompts are not included unless the creator opted in. Quote freely with a link back to the listing and the original source. Site code: MIT License; the full notice is at https://moneywithai.net/LICENSE.txt.",
+  "bot": {
+    "slug": "shopify-abandoned-cart-emails",
+    "name": "Shopify Abandoned Cart Emails",
+    "category": "E-Commerce",
+    "sub_use_case": "Store operations",
+    "summary": "An n8n workflow that notices unfinished Shopify checkouts, writes a reminder in the customer's language with OpenAI and stops when the customer buys.",
+    "tools": [
+      "n8n",
+      "Shopify",
+      "OpenAI",
+      "Email"
+    ],
+    "creator": {
+      "handle": "HGV Marketminds",
+      "url": "https://n8n.io/creators/hgvmarketminds/"
+    },
+    "scouted_by": null,
+    "source": {
+      "kind": "web",
+      "url": "https://n8n.io/workflows/22635-recover-abandoned-shopify-carts-with-openai-and-smtp-data-tables/"
+    },
+    "official_share_url": null,
+    "found_via": "https://n8n.io/workflows/22635-recover-abandoned-shopify-carts-with-openai-and-smtp-data-tables/",
+    "prompt_included": false,
+    "proof_level": "source_verified",
+    "last_checked": "2026-12-24",
+    "url": "https://moneywithai.net/bots/shopify-abandoned-cart-emails/",
+    "json_url": "https://moneywithai.net/api/bots/shopify-abandoned-cart-emails.json"
+  }
+}

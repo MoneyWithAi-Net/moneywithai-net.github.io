@@ -6,7 +6,8 @@
   "sub_use_case": "Compliance and admin",
   "summary": "Manages your domains at GoDaddy and its reseller storefronts such as LuckyRegister, covering renewals, DNS, nameservers, forwarding and locks. Read-only until you approve each change.",
   "tools": [
-    "Grok"
+    "Grok",
+    "GoDaddy"
   ],
   "creator": {
     "handle": "ecoay",
@@ -29,7 +30,7 @@
   ],
   "added_at": "2026-11-13T10:00:00.000Z",
   "featured": {
-    "rank": 342,
+    "rank": 368,
     "score": 73,
     "money": 13,
     "profile": 30,

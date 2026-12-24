@@ -83,7 +83,8 @@
       "role": "Matches candidates and roles.",
       "creator": "lennysan",
       "tools": [
-        "Grok"
+        "Grok",
+        "Email"
       ],
       "url": "https://moneywithai.net/bots/talent-matchmaker/",
       "official_share_url": "https://x.ai/bot/l8p6rXw-lalL-UNiHySnJ"
@@ -98,7 +99,8 @@
     "Google Drive",
     "Gemini",
     "Google Sheets",
-    "Notion"
+    "Notion",
+    "Email"
   ],
   "diagram": {
     "engine": "Grok Bot",
@@ -165,7 +167,8 @@
         "name": "Talent Matchmaker",
         "does": "Matches candidates",
         "tools": [
-          "Grok"
+          "Grok",
+          "Email"
         ]
       },
       {

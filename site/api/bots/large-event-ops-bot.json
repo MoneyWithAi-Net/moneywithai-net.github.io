@@ -7,7 +7,10 @@
     "sub_use_case": "Client confirmations",
     "summary": "Runs big fundraisers and award nights: partner inbox, commitments, day-of sheets and deadline reminders.",
     "tools": [
-      "Grok"
+      "Grok",
+      "Gmail",
+      "Google Drive",
+      "Google Calendar"
     ],
     "creator": {
       "handle": "_lovablecurves",

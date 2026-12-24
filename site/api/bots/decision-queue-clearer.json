@@ -7,7 +7,8 @@
     "sub_use_case": "Inbox triage",
     "summary": "Collects every question your bots, inbox and calendar are waiting on, drafts a default answer for each and sends one short daily card.",
     "tools": [
-      "Grok"
+      "Grok",
+      "Email"
     ],
     "creator": {
       "handle": "Prithvi Datla",

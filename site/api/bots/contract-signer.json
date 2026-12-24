@@ -7,7 +7,8 @@
     "sub_use_case": "Quotes",
     "summary": "Drafts NDAs, service agreements and offers from a short brief, flags risky or missing terms in plain language, and sends the final PDF for e-signature.",
     "tools": [
-      "Grok"
+      "Grok",
+      "SELISE Signature"
     ],
     "creator": {
       "handle": "Julian Andrin Weber",

@@ -1,0 +1,147 @@
+{
+  "type": "use-case",
+  "slug": "text-back-missed-callers-and-return-the-call",
+  "title": "Text Back Missed Callers and Return the Call",
+  "category": "Leads and Sales",
+  "category_slug": "leads-and-sales",
+  "money_model": "Grow sales",
+  "difficulty": "Intermediate",
+  "summary": "When nobody answers the phone, the caller gets a text with your booking link and your team gets a Slack alert to call back.",
+  "money_potential": {
+    "tier": 2,
+    "symbol": "$$",
+    "label": "Medium",
+    "basis": "Assumes a local service business with a Twilio number and a booking page.",
+    "claim_label": "E",
+    "note": "Value tiers are our rough estimates (labeled Estimate) of relative value to the business, each with its assumption. They are not promises, income claims or advice. Results depend on your market, offer and effort."
+  },
+  "how_it_makes_money": [
+    "Callers hear from you before they try the next company.",
+    "No missed call disappears in a phone log."
+  ],
+  "who_its_for": [
+    "Plumbers, movers and repair shops that work with their hands full.",
+    "Small offices with one phone line."
+  ],
+  "stack": [
+    {
+      "bot": "missed-call-text-back",
+      "name": "Missed Call Text Back",
+      "role": "Confirms the missed call, texts the booking link and posts a Slack alert.",
+      "creator": "Shijil Kumar",
+      "tools": [
+        "n8n",
+        "Twilio",
+        "Google Sheets",
+        "Slack",
+        "Gmail"
+      ],
+      "url": "https://moneywithai.net/bots/missed-call-text-back/",
+      "official_share_url": null
+    },
+    {
+      "bot": "contractor-front-desk",
+      "name": "Contractor Front Desk",
+      "role": "Sorts voicemails and web leads and drafts the reply.",
+      "creator": "Thuong P. Nguyen",
+      "tools": [
+        "Grok"
+      ],
+      "url": "https://moneywithai.net/bots/contractor-front-desk/",
+      "official_share_url": "https://x.ai/bot/A1t0gfd8P4hbldi8swcem"
+    }
+  ],
+  "tools": [
+    "n8n",
+    "Twilio",
+    "Google Sheets",
+    "Slack",
+    "Gmail",
+    "Grok"
+  ],
+  "diagram": {
+    "engine": "Grok Bot",
+    "inputs": [
+      {
+        "label": "Calls that nobody answered",
+        "tool": null
+      },
+      {
+        "label": "Voicemails and web-form leads",
+        "tool": null
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "by": "missed-call-text-back",
+        "name": "Missed Call Text Back",
+        "does": "Confirms the missed call, texts the booking link and posts a Slack alert",
+        "tools": [
+          "n8n",
+          "Twilio",
+          "Google Sheets",
+          "Slack",
+          "Gmail"
+        ]
+      },
+      {
+        "order": 2,
+        "by": "contractor-front-desk",
+        "name": "Contractor Front Desk",
+        "does": "Sorts voicemails and web leads and drafts the reply",
+        "tools": [
+          "Grok"
+        ]
+      },
+      {
+        "order": 3,
+        "by": "you",
+        "name": "You",
+        "does": "Calls the person back and sends the replies",
+        "tools": []
+      }
+    ],
+    "outputs": [
+      "A text to the caller and an alert for your team",
+      "A sorted list with reply drafts"
+    ]
+  },
+  "steps": [
+    "Write the text message and approve its wording once.",
+    "Set quiet hours and test with your own number.",
+    "Name one person per shift who returns the calls in Slack.",
+    "Mark each call as handled in the sheet."
+  ],
+  "guardrails": [
+    "The text goes out by itself, so a person approves the wording before launch.",
+    "A person makes every call back and sends every other reply."
+  ],
+  "claims": [
+    {
+      "text": "The page says it sends one text per caller per day and respects STOP replies.",
+      "label": "V",
+      "source": "https://n8n.io/workflows/24792-text-back-missed-calls-with-twilio-google-sheets-and-slack/",
+      "checked": "2026-12-24"
+    },
+    {
+      "text": "The page says it always posts a callback alert to Slack.",
+      "label": "V",
+      "source": "https://n8n.io/workflows/24792-text-back-missed-calls-with-twilio-google-sheets-and-slack/",
+      "checked": "2026-12-24"
+    }
+  ],
+  "latest_bot_added_at": "2026-12-24T10:00:00.000Z",
+  "featured": {
+    "rank": 102,
+    "score": 83,
+    "money": 27,
+    "profile": 30,
+    "visuals": 20,
+    "difficulty": 6,
+    "override": null,
+    "rules": "https://moneywithai.net/llms.txt"
+  },
+  "url": "https://moneywithai.net/use-cases/text-back-missed-callers-and-return-the-call/",
+  "json_url": "https://moneywithai.net/api/v1/use-cases/text-back-missed-callers-and-return-the-call.json"
+}

@@ -30,7 +30,8 @@
       "role": "Lists your GoDaddy and reseller domains with renewal dates, DNS and nameservers, and changes nothing until you approve.",
       "creator": "ecoay",
       "tools": [
-        "Grok"
+        "Grok",
+        "GoDaddy"
       ],
       "url": "https://moneywithai.net/bots/godaddy-domain-manager/",
       "official_share_url": "https://x.ai/bot/4VahnRcDJ0RahVUSs-MWt"
@@ -48,7 +49,8 @@
     }
   ],
   "tools": [
-    "Grok"
+    "Grok",
+    "GoDaddy"
   ],
   "diagram": {
     "engine": "Grok Bot",
@@ -69,7 +71,8 @@
         "name": "GoDaddy Domain Manager",
         "does": "Lists domains, renewal dates and DNS",
         "tools": [
-          "Grok"
+          "Grok",
+          "GoDaddy"
         ]
       },
       {
@@ -107,7 +110,7 @@
   "claims": [],
   "latest_bot_added_at": "2026-11-13T10:00:00.000Z",
   "featured": {
-    "rank": 228,
+    "rank": 248,
     "score": 69,
     "money": 13,
     "profile": 26,

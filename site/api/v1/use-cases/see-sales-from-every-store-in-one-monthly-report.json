@@ -1,0 +1,154 @@
+{
+  "type": "use-case",
+  "slug": "see-sales-from-every-store-in-one-monthly-report",
+  "title": "See Sales from Every Store in One Monthly Report",
+  "category": "Finance",
+  "category_slug": "finance",
+  "money_model": "Save time",
+  "difficulty": "Intermediate",
+  "summary": "Export the orders from each store, upload them once a month and get one report per channel and product, with a closer look at Etsy costs.",
+  "money_potential": {
+    "tier": 2,
+    "symbol": "$$",
+    "label": "Medium",
+    "basis": "Assumes a seller with two or more stores that offer order exports.",
+    "claim_label": "E",
+    "note": "Value tiers are our rough estimates (labeled Estimate) of relative value to the business, each with its assumption. They are not promises, income claims or advice. Results depend on your market, offer and effort."
+  },
+  "how_it_makes_money": [
+    "You see which channel and product sell, in one place.",
+    "Less copying between spreadsheets at month end."
+  ],
+  "who_its_for": [
+    "Sellers with a Shopify store and marketplace shops.",
+    "Bookkeepers who prepare monthly sales numbers."
+  ],
+  "stack": [
+    {
+      "bot": "multi-channel-sales-report",
+      "name": "Multi-Channel Sales Report",
+      "role": "Combines the order files and builds the report.",
+      "creator": "Nam",
+      "tools": [
+        "n8n",
+        "Shopify",
+        "Etsy",
+        "Amazon",
+        "WooCommerce"
+      ],
+      "url": "https://moneywithai.net/bots/multi-channel-sales-report/",
+      "official_share_url": null
+    },
+    {
+      "bot": "etsy-profit-by-listing",
+      "name": "Etsy Profit by Listing",
+      "role": "Checks which Etsy listings lose money.",
+      "creator": "Stallkit Studio",
+      "tools": [
+        "n8n",
+        "Etsy",
+        "Google Sheets",
+        "Gemini"
+      ],
+      "url": "https://moneywithai.net/bots/etsy-profit-by-listing/",
+      "official_share_url": null
+    }
+  ],
+  "tools": [
+    "n8n",
+    "Shopify",
+    "Etsy",
+    "Amazon",
+    "WooCommerce",
+    "Google Sheets",
+    "Gemini"
+  ],
+  "diagram": {
+    "engine": "Grok Bot",
+    "inputs": [
+      {
+        "label": "Order exports from each store",
+        "tool": null
+      },
+      {
+        "label": "Etsy statement and cost sheet",
+        "tool": null
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "by": "multi-channel-sales-report",
+        "name": "Multi-Channel Sales Report",
+        "does": "Combines the order files and builds the report",
+        "tools": [
+          "n8n",
+          "Shopify",
+          "Etsy",
+          "Amazon",
+          "WooCommerce"
+        ]
+      },
+      {
+        "order": 2,
+        "by": "etsy-profit-by-listing",
+        "name": "Etsy Profit by Listing",
+        "does": "Checks which Etsy listings lose money",
+        "tools": [
+          "n8n",
+          "Etsy",
+          "Google Sheets",
+          "Gemini"
+        ]
+      },
+      {
+        "order": 3,
+        "by": "you",
+        "name": "You",
+        "does": "Compares the totals and decides what to change",
+        "tools": []
+      }
+    ],
+    "outputs": [
+      "Sales per channel and product",
+      "Profit per listing"
+    ]
+  },
+  "steps": [
+    "Export last month's orders from every store.",
+    "Update the exchange rates and upload the files.",
+    "Compare each channel total with the store's own report.",
+    "Pick one product or channel to change this month."
+  ],
+  "guardrails": [
+    "A person checks the totals before they go into the books.",
+    "This is a management report, not a tax return."
+  ],
+  "claims": [
+    {
+      "text": "The page says it removes duplicate order lines across overlapping exports.",
+      "label": "V",
+      "source": "https://n8n.io/workflows/22591-build-monthly-multi-channel-sales-reports-from-shopify-etsy-amazon-and-woocommerce/",
+      "checked": "2026-12-24"
+    },
+    {
+      "text": "The page says it creates a channel summary with a comparison to last month.",
+      "label": "V",
+      "source": "https://n8n.io/workflows/22591-build-monthly-multi-channel-sales-reports-from-shopify-etsy-amazon-and-woocommerce/",
+      "checked": "2026-12-24"
+    }
+  ],
+  "latest_bot_added_at": "2026-12-24T10:00:00.000Z",
+  "featured": {
+    "rank": 101,
+    "score": 83,
+    "money": 27,
+    "profile": 30,
+    "visuals": 20,
+    "difficulty": 6,
+    "override": null,
+    "rules": "https://moneywithai.net/llms.txt"
+  },
+  "url": "https://moneywithai.net/use-cases/see-sales-from-every-store-in-one-monthly-report/",
+  "json_url": "https://moneywithai.net/api/v1/use-cases/see-sales-from-every-store-in-one-monthly-report.json"
+}

@@ -1,0 +1,147 @@
+{
+  "type": "use-case",
+  "slug": "turn-accepted-quotes-into-scheduled-jobs",
+  "title": "Turn Accepted Quotes into Scheduled Jobs",
+  "category": "Client Services",
+  "category_slug": "client-services",
+  "money_model": "Save time",
+  "difficulty": "Beginner",
+  "summary": "Follow up on open quotes, mark the accepted ones, and let each customer pick a free job date from your calendar.",
+  "money_potential": {
+    "tier": 2,
+    "symbol": "$$",
+    "label": "Medium",
+    "basis": "Assumes a service business that keeps its quotes in Google Sheets.",
+    "claim_label": "E",
+    "note": "Value tiers are our rough estimates (labeled Estimate) of relative value to the business, each with its assumption. They are not promises, income claims or advice. Results depend on your market, offer and effort."
+  },
+  "how_it_makes_money": [
+    "Less back and forth to agree on a date.",
+    "Accepted work gets a date before the customer cools off."
+  ],
+  "who_its_for": [
+    "Painters, cleaners and installers who quote first and schedule later.",
+    "Owners who plan the calendar themselves."
+  ],
+  "stack": [
+    {
+      "bot": "quote-follow-up-sequence",
+      "name": "Quote Follow Up Sequence",
+      "role": "Follows up on open quotes until the customer replies.",
+      "creator": "43 Sunsets",
+      "tools": [
+        "n8n",
+        "Gmail",
+        "Google Sheets"
+      ],
+      "url": "https://moneywithai.net/bots/quote-follow-up-sequence/",
+      "official_share_url": null
+    },
+    {
+      "bot": "accepted-quote-job-booker",
+      "name": "Accepted Quote Job Booker",
+      "role": "Sends the booking link, checks the calendar and books the job.",
+      "creator": "Small Hours",
+      "tools": [
+        "n8n",
+        "Google Sheets",
+        "Google Calendar",
+        "Gmail"
+      ],
+      "url": "https://moneywithai.net/bots/accepted-quote-job-booker/",
+      "official_share_url": null
+    }
+  ],
+  "tools": [
+    "n8n",
+    "Gmail",
+    "Google Sheets",
+    "Google Calendar"
+  ],
+  "diagram": {
+    "engine": "Grok Bot",
+    "inputs": [
+      {
+        "label": "Open quotes in Google Sheets",
+        "tool": null
+      },
+      {
+        "label": "Quotes you marked as accepted",
+        "tool": null
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "by": "quote-follow-up-sequence",
+        "name": "Quote Follow Up Sequence",
+        "does": "Follows up on open quotes until the customer replies",
+        "tools": [
+          "n8n",
+          "Gmail",
+          "Google Sheets"
+        ]
+      },
+      {
+        "order": 2,
+        "by": "accepted-quote-job-booker",
+        "name": "Accepted Quote Job Booker",
+        "does": "Sends the booking link, checks the calendar and books the job",
+        "tools": [
+          "n8n",
+          "Google Sheets",
+          "Google Calendar",
+          "Gmail"
+        ]
+      },
+      {
+        "order": 3,
+        "by": "you",
+        "name": "You",
+        "does": "Marks the quote as accepted and checks the day plan",
+        "tools": []
+      }
+    ],
+    "outputs": [
+      "Customer replies",
+      "A calendar job and a reminder"
+    ]
+  },
+  "steps": [
+    "Keep all quotes in one sheet with a clear status.",
+    "Mark a quote as accepted only after the customer says yes.",
+    "Let the customer choose a free time.",
+    "Check the next day in your calendar and confirm the crew."
+  ],
+  "guardrails": [
+    "Nothing is booked until a person marks the quote as accepted.",
+    "Follow-up and reminder emails go out by themselves, so approve their wording before launch."
+  ],
+  "claims": [
+    {
+      "text": "The page says the workflow checks Google Calendar again before it creates the job.",
+      "label": "V",
+      "source": "https://n8n.io/workflows/21026-book-accepted-google-sheets-quotes-in-google-calendar-with-gmail-reminders/",
+      "checked": "2026-12-24"
+    },
+    {
+      "text": "The page says reminder emails go out every morning at 8:00 for jobs on the next day.",
+      "label": "V",
+      "source": "https://n8n.io/workflows/21026-book-accepted-google-sheets-quotes-in-google-calendar-with-gmail-reminders/",
+      "checked": "2026-12-24"
+    }
+  ],
+  "latest_bot_added_at": "2026-12-24T10:00:00.000Z",
+  "featured": {
+    "rank": 32,
+    "score": 87,
+    "money": 27,
+    "profile": 30,
+    "visuals": 20,
+    "difficulty": 10,
+    "override": null,
+    "rules": "https://moneywithai.net/llms.txt"
+  },
+  "url": "https://moneywithai.net/use-cases/turn-accepted-quotes-into-scheduled-jobs/",
+  "json_url": "https://moneywithai.net/api/v1/use-cases/turn-accepted-quotes-into-scheduled-jobs.json"
+}

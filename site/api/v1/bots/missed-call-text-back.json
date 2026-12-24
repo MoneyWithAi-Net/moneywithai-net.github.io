@@ -1,0 +1,45 @@
+{
+  "type": "bot",
+  "slug": "missed-call-text-back",
+  "name": "Missed Call Text Back",
+  "category": "Leads and Sales",
+  "sub_use_case": "Speed-to-lead and quotes",
+  "summary": "An n8n workflow that checks which Twilio calls were really missed, texts the caller your booking link and alerts your team in Slack to call back.",
+  "tools": [
+    "n8n",
+    "Twilio",
+    "Google Sheets",
+    "Slack",
+    "Gmail"
+  ],
+  "creator": {
+    "handle": "Shijil Kumar",
+    "url": "https://n8n.io/creators/shijilkumar/"
+  },
+  "scouted_by": null,
+  "source": {
+    "kind": "web",
+    "url": "https://n8n.io/workflows/24792-text-back-missed-calls-with-twilio-google-sheets-and-slack/"
+  },
+  "official_share_url": null,
+  "found_via": "https://n8n.io/workflows/24792-text-back-missed-calls-with-twilio-google-sheets-and-slack/",
+  "prompt_included": false,
+  "proof_level": "source_verified",
+  "last_checked": "2026-12-24",
+  "url": "https://moneywithai.net/bots/missed-call-text-back/",
+  "json_url": "https://moneywithai.net/api/v1/bots/missed-call-text-back.json",
+  "use_cases": [
+    "https://moneywithai.net/use-cases/text-back-missed-callers-and-return-the-call/"
+  ],
+  "added_at": "2026-12-24T10:00:00.000Z",
+  "featured": {
+    "rank": 294,
+    "score": 79,
+    "money": 27,
+    "profile": 26,
+    "visuals": 20,
+    "difficulty": 6,
+    "override": null,
+    "rules": "https://moneywithai.net/llms.txt"
+  }
+}

@@ -7,7 +7,10 @@
     "sub_use_case": "Competitor intel",
     "summary": "Monitors competitors across mail, product, site, pricing, changelog, X, and jobs; delivers delta reports with counterpositioning moves.",
     "tools": [
-      "Grok"
+      "Grok",
+      "AgentMail",
+      "X",
+      "Gmail"
     ],
     "creator": {
       "handle": "Shub Gaur",

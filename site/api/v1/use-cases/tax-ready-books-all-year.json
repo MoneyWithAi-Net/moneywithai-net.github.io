@@ -41,7 +41,10 @@
       "role": "Turns forwarded receipt emails and photos into line items with the files saved.",
       "creator": "limeunfiltered",
       "tools": [
-        "Grok"
+        "Grok",
+        "Google Sheets",
+        "Google Drive",
+        "Email"
       ],
       "url": "https://moneywithai.net/bots/receipt-scanner-expense-tracking/",
       "official_share_url": "https://x.ai/bot/qod4CrNQBlDIMm5wFYVQp"
@@ -59,7 +62,10 @@
     }
   ],
   "tools": [
-    "Grok"
+    "Grok",
+    "Google Sheets",
+    "Google Drive",
+    "Email"
   ],
   "diagram": {
     "engine": "Grok Bot",
@@ -89,7 +95,10 @@
         "name": "Receipt Scanner / Expense Tracking",
         "does": "Turns receipts into line items",
         "tools": [
-          "Grok"
+          "Grok",
+          "Google Sheets",
+          "Google Drive",
+          "Email"
         ]
       },
       {
@@ -127,7 +136,7 @@
   "claims": [],
   "latest_bot_added_at": "2026-10-29T10:00:00.000Z",
   "featured": {
-    "rank": 102,
+    "rank": 118,
     "score": 79,
     "money": 27,
     "profile": 26,

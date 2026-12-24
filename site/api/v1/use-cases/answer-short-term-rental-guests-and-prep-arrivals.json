@@ -30,14 +30,16 @@
       "role": "Watches guest messages and inquiries, drafts replies in your voice, checks arrivals and tidies the ops inbox.",
       "creator": "Benjamin",
       "tools": [
-        "Grok"
+        "Grok",
+        "Email"
       ],
       "url": "https://moneywithai.net/bots/airbnb-and-short-term-rental-manager/",
       "official_share_url": "https://x.ai/bot/A4ku8kkVSTMvIG9eX2oCG"
     }
   ],
   "tools": [
-    "Grok"
+    "Grok",
+    "Email"
   ],
   "diagram": {
     "engine": "Grok Bot",
@@ -58,7 +60,8 @@
         "name": "Airbnb & Short-Term Rental Manager",
         "does": "Drafts replies, checks arrivals and tidies the ops inbox",
         "tools": [
-          "Grok"
+          "Grok",
+          "Email"
         ]
       },
       {
@@ -106,7 +109,7 @@
   ],
   "latest_bot_added_at": "2026-10-31T16:00:00.000Z",
   "featured": {
-    "rank": 240,
+    "rank": 260,
     "score": 67,
     "money": 13,
     "profile": 24,

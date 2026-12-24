@@ -1,0 +1,138 @@
+{
+  "type": "use-case",
+  "slug": "check-new-supplier-price-lists-before-costs-rise",
+  "title": "Check New Supplier Price Lists Before Your Costs Rise",
+  "category": "Finance",
+  "category_slug": "finance",
+  "money_model": "Save costs",
+  "difficulty": "Intermediate",
+  "summary": "Sign up suppliers with the same details each time, then compare every new price list with the last one and see which products cost more.",
+  "money_potential": {
+    "tier": 2,
+    "symbol": "$$",
+    "label": "Medium",
+    "basis": "Assumes a small manufacturer that gets price lists from several suppliers.",
+    "claim_label": "E",
+    "note": "Value tiers are our rough estimates (labeled Estimate) of relative value to the business, each with its assumption. They are not promises, income claims or advice. Results depend on your market, offer and effort."
+  },
+  "how_it_makes_money": [
+    "Price increases are seen before the next order.",
+    "Less time spent comparing long price lists by hand."
+  ],
+  "who_its_for": [
+    "Small manufacturers with a parts list.",
+    "Buyers who deal with several suppliers."
+  ],
+  "stack": [
+    {
+      "bot": "supplier-registration-ai-agent",
+      "name": "Supplier Registration AI Agent",
+      "role": "Collects company details, service offerings and compliance documents from new suppliers.",
+      "creator": "Jotform",
+      "tools": [
+        "Jotform"
+      ],
+      "url": "https://moneywithai.net/bots/supplier-registration-ai-agent/",
+      "official_share_url": null
+    },
+    {
+      "bot": "supplier-price-list-check",
+      "name": "Supplier Price List Check",
+      "role": "Compares each new price list with your accepted prices and shows the cost effect per product.",
+      "creator": "SEVENEDGE",
+      "tools": [
+        "n8n",
+        "Claude"
+      ],
+      "url": "https://moneywithai.net/bots/supplier-price-list-check/",
+      "official_share_url": null
+    }
+  ],
+  "tools": [
+    "Jotform",
+    "n8n",
+    "Claude"
+  ],
+  "diagram": {
+    "engine": "Grok Bot",
+    "inputs": [
+      {
+        "label": "Supplier details",
+        "tool": null
+      },
+      {
+        "label": "A new price list and your parts list",
+        "tool": null
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "by": "supplier-registration-ai-agent",
+        "name": "Supplier Registration AI Agent",
+        "does": "Collects company details and documents",
+        "tools": [
+          "Jotform"
+        ]
+      },
+      {
+        "order": 2,
+        "by": "supplier-price-list-check",
+        "name": "Supplier Price List Check",
+        "does": "Compares prices and works out the cost effect",
+        "tools": [
+          "n8n",
+          "Claude"
+        ]
+      },
+      {
+        "order": 3,
+        "by": "you",
+        "name": "You",
+        "does": "Accepts or rejects changes and talks to the supplier",
+        "tools": []
+      }
+    ],
+    "outputs": [
+      "Accepted prices with a change log",
+      "A draft negotiation brief"
+    ]
+  },
+  "steps": [
+    "Register each supplier under one fixed name.",
+    "Upload one known price list per supplier as the baseline.",
+    "Upload each new list and accept or reject the risky rows.",
+    "Read the cost effect and decide whether to negotiate."
+  ],
+  "guardrails": [
+    "A person accepts or rejects every change marked as risky.",
+    "The negotiation brief is a draft. You edit it and talk to the supplier."
+  ],
+  "claims": [
+    {
+      "text": "The page says risky changes are shown in a second form where you accept or reject them.",
+      "label": "V",
+      "source": "https://n8n.io/workflows/22449-check-supplier-price-lists-and-bom-cost-impact-with-claude-and-data-tables/",
+      "checked": "2026-12-24"
+    },
+    {
+      "text": "The template page says the agent collects company details, service offerings and compliance documentation.",
+      "label": "V",
+      "source": "https://www.jotform.com/agent-templates/supplier-registration-ai-agent",
+      "checked": "2026-12-24"
+    }
+  ],
+  "latest_bot_added_at": "2026-12-24T05:00:00.000Z",
+  "featured": {
+    "rank": 94,
+    "score": 83,
+    "money": 27,
+    "profile": 30,
+    "visuals": 20,
+    "difficulty": 6,
+    "override": null,
+    "rules": "https://moneywithai.net/llms.txt"
+  },
+  "url": "https://moneywithai.net/use-cases/check-new-supplier-price-lists-before-costs-rise/",
+  "json_url": "https://moneywithai.net/api/v1/use-cases/check-new-supplier-price-lists-before-costs-rise.json"
+}

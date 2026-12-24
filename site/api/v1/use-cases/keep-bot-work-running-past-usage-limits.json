@@ -54,7 +54,9 @@
       "role": "Surfaces only the items that need your decision.",
       "creator": "aryamankhawow",
       "tools": [
-        "Grok"
+        "Grok",
+        "Slack",
+        "Email"
       ],
       "url": "https://moneywithai.net/bots/chief-of-staff-aryaman/",
       "official_share_url": "https://x.ai/bot/XjQ-AZTMrGLmQOTeMu3LF"
@@ -63,7 +65,9 @@
   "tools": [
     "Grok",
     "Claude Code",
-    "Codex"
+    "Codex",
+    "Slack",
+    "Email"
   ],
   "diagram": {
     "engine": "Grok Bot",
@@ -104,7 +108,9 @@
         "name": "Chief of Staff (Aryaman)",
         "does": "Surfaces what needs you",
         "tools": [
-          "Grok"
+          "Grok",
+          "Slack",
+          "Email"
         ]
       },
       {
@@ -133,7 +139,7 @@
   "claims": [],
   "latest_bot_added_at": "2026-10-31T10:00:00.000Z",
   "featured": {
-    "rank": 256,
+    "rank": 276,
     "score": 65,
     "money": 13,
     "profile": 26,

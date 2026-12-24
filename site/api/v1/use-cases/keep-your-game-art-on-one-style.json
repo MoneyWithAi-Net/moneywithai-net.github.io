@@ -30,7 +30,11 @@
       "role": "Writes the style guide, palettes and prompt sheets, slices sprite sheets and checks for drift.",
       "creator": "DannyLimanseta",
       "tools": [
-        "Grok"
+        "Grok",
+        "Figma",
+        "Notion",
+        "Slack",
+        "Linear"
       ],
       "url": "https://moneywithai.net/bots/game-art-director/",
       "official_share_url": "https://x.ai/bot/KQnsHIvv4_Xk7HyhmewP3"
@@ -50,6 +54,10 @@
   ],
   "tools": [
     "Grok",
+    "Figma",
+    "Notion",
+    "Slack",
+    "Linear",
     "Canva",
     "Google Drive"
   ],
@@ -68,7 +76,11 @@
         "name": "Game Art Director",
         "does": "Writes the style guide and checks drift",
         "tools": [
-          "Grok"
+          "Grok",
+          "Figma",
+          "Notion",
+          "Slack",
+          "Linear"
         ]
       },
       {
@@ -107,7 +119,7 @@
   "claims": [],
   "latest_bot_added_at": "2026-11-01T10:00:00.000Z",
   "featured": {
-    "rank": 55,
+    "rank": 60,
     "score": 83,
     "money": 27,
     "profile": 26,

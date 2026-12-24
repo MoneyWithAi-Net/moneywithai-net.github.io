@@ -7,7 +7,8 @@
     "sub_use_case": "SaaS spend",
     "summary": "Reads your inbox for recurring charges, splits monthly from yearly and shows where cancelling or switching would save money.",
     "tools": [
-      "Grok"
+      "Grok",
+      "Email"
     ],
     "creator": {
       "handle": "Taha",

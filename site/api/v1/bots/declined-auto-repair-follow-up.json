@@ -1,0 +1,44 @@
+{
+  "type": "bot",
+  "slug": "declined-auto-repair-follow-up",
+  "name": "Declined Auto Repair Follow-Up",
+  "category": "Client Services",
+  "sub_use_case": "Meetings and follow-up",
+  "summary": "An n8n workflow that follows up by email on repair work a customer declined, stops when they book or say no, and sends the owner a Monday report.",
+  "tools": [
+    "n8n",
+    "Google Sheets",
+    "Gmail",
+    "DeepSeek"
+  ],
+  "creator": {
+    "handle": "Khaisa Studio",
+    "url": "https://n8n.io/creators/khaisastudio/"
+  },
+  "scouted_by": null,
+  "source": {
+    "kind": "web",
+    "url": "https://n8n.io/workflows/21989-recover-declined-auto-repair-work-with-deepseek-google-sheets-and-gmail/"
+  },
+  "official_share_url": null,
+  "found_via": "https://n8n.io/workflows/21989-recover-declined-auto-repair-work-with-deepseek-google-sheets-and-gmail/",
+  "prompt_included": false,
+  "proof_level": "source_verified",
+  "last_checked": "2026-12-24",
+  "url": "https://moneywithai.net/bots/declined-auto-repair-follow-up/",
+  "json_url": "https://moneywithai.net/api/v1/bots/declined-auto-repair-follow-up.json",
+  "use_cases": [
+    "https://moneywithai.net/use-cases/win-back-declined-auto-repair-work/"
+  ],
+  "added_at": "2026-12-24T05:00:00.000Z",
+  "featured": {
+    "rank": 282,
+    "score": 79,
+    "money": 27,
+    "profile": 26,
+    "visuals": 20,
+    "difficulty": 6,
+    "override": null,
+    "rules": "https://moneywithai.net/llms.txt"
+  }
+}

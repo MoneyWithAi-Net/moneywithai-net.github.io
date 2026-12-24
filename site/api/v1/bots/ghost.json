@@ -6,7 +6,8 @@
   "sub_use_case": "Planning and projects",
   "summary": "A chief of staff for reliability engineering and industrial service firms that turns the inbox into assignments for your crew.",
   "tools": [
-    "Grok"
+    "Grok",
+    "Email"
   ],
   "creator": {
     "handle": "Rob Law",
@@ -27,7 +28,7 @@
   "use_cases": [],
   "added_at": "2026-10-31T17:00:00.000Z",
   "featured": {
-    "rank": 527,
+    "rank": 552,
     "score": 40,
     "money": 0,
     "profile": 30,

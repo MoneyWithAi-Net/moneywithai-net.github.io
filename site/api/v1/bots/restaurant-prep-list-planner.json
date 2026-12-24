@@ -1,0 +1,45 @@
+{
+  "type": "bot",
+  "slug": "restaurant-prep-list-planner",
+  "name": "Restaurant Prep List Planner",
+  "category": "Research and Ops",
+  "sub_use_case": "Planning and projects",
+  "summary": "An n8n workflow that writes the daily kitchen prep list from your item sheet, sends it to the team in Telegram, and reports each Monday on what was done.",
+  "tools": [
+    "n8n",
+    "Google Sheets",
+    "DeepSeek",
+    "Telegram",
+    "Gmail"
+  ],
+  "creator": {
+    "handle": "Khairul Muhtadin",
+    "url": "https://n8n.io/creators/khmuhtadin/"
+  },
+  "scouted_by": null,
+  "source": {
+    "kind": "web",
+    "url": "https://n8n.io/workflows/18357-plan-daily-restaurant-prep-lists-with-deepseek-google-sheets-telegram-and-gmail/"
+  },
+  "official_share_url": null,
+  "found_via": "https://n8n.io/workflows/18357-plan-daily-restaurant-prep-lists-with-deepseek-google-sheets-telegram-and-gmail/",
+  "prompt_included": false,
+  "proof_level": "source_verified",
+  "last_checked": "2026-12-24",
+  "url": "https://moneywithai.net/bots/restaurant-prep-list-planner/",
+  "json_url": "https://moneywithai.net/api/v1/bots/restaurant-prep-list-planner.json",
+  "use_cases": [
+    "https://moneywithai.net/use-cases/plan-the-daily-kitchen-prep-list/"
+  ],
+  "added_at": "2026-12-24T05:00:00.000Z",
+  "featured": {
+    "rank": 305,
+    "score": 79,
+    "money": 27,
+    "profile": 26,
+    "visuals": 20,
+    "difficulty": 6,
+    "override": null,
+    "rules": "https://moneywithai.net/llms.txt"
+  }
+}

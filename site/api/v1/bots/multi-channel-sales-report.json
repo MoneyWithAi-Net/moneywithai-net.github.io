@@ -1,0 +1,45 @@
+{
+  "type": "bot",
+  "slug": "multi-channel-sales-report",
+  "name": "Multi-Channel Sales Report",
+  "category": "Finance",
+  "sub_use_case": "Bookkeeping and reporting",
+  "summary": "An n8n workflow that turns order exports from Shopify, Etsy, Amazon and WooCommerce into one monthly sales report with totals per channel and product.",
+  "tools": [
+    "n8n",
+    "Shopify",
+    "Etsy",
+    "Amazon",
+    "WooCommerce"
+  ],
+  "creator": {
+    "handle": "Nam",
+    "url": "https://n8n.io/creators/kayntran/"
+  },
+  "scouted_by": null,
+  "source": {
+    "kind": "web",
+    "url": "https://n8n.io/workflows/22591-build-monthly-multi-channel-sales-reports-from-shopify-etsy-amazon-and-woocommerce/"
+  },
+  "official_share_url": null,
+  "found_via": "https://n8n.io/workflows/22591-build-monthly-multi-channel-sales-reports-from-shopify-etsy-amazon-and-woocommerce/",
+  "prompt_included": false,
+  "proof_level": "source_verified",
+  "last_checked": "2026-12-24",
+  "url": "https://moneywithai.net/bots/multi-channel-sales-report/",
+  "json_url": "https://moneywithai.net/api/v1/bots/multi-channel-sales-report.json",
+  "use_cases": [
+    "https://moneywithai.net/use-cases/see-sales-from-every-store-in-one-monthly-report/"
+  ],
+  "added_at": "2026-12-24T10:00:00.000Z",
+  "featured": {
+    "rank": 296,
+    "score": 79,
+    "money": 27,
+    "profile": 26,
+    "visuals": 20,
+    "difficulty": 6,
+    "override": null,
+    "rules": "https://moneywithai.net/llms.txt"
+  }
+}

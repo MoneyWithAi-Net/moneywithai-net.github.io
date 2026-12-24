@@ -1,0 +1,129 @@
+{
+  "type": "use-case",
+  "slug": "quote-junk-removal-jobs-from-customer-photos",
+  "title": "Quote Junk Removal Jobs from Customer Photos",
+  "category": "Client Services",
+  "category_slug": "client-services",
+  "money_model": "Grow sales",
+  "difficulty": "Intermediate",
+  "summary": "A customer texts photos of a pile, gets a price from your own price list and picks a day. You approve the big and unclear jobs by text.",
+  "money_potential": {
+    "tier": 2,
+    "symbol": "$$",
+    "label": "Medium",
+    "basis": "Assumes a hauling business that prices jobs from photos and answers customers by text.",
+    "claim_label": "E",
+    "note": "Value tiers are our rough estimates (labeled Estimate) of relative value to the business, each with its assumption. They are not promises, income claims or advice. Results depend on your market, offer and effort."
+  },
+  "how_it_makes_money": [
+    "Fewer jobs lost while a customer waits for a price.",
+    "Fewer trips to look at a pile that photos can describe."
+  ],
+  "who_its_for": [
+    "Junk removal owners who drive and quote on the same day.",
+    "Small hauling teams without office staff."
+  ],
+  "stack": [
+    {
+      "bot": "junk-removal-photo-quotes",
+      "name": "Junk Removal Photo Quotes",
+      "role": "Reads the photos, prices the load from your price list, asks for your approval and holds the day.",
+      "creator": "Michael Matthews",
+      "tools": [
+        "n8n",
+        "Twilio",
+        "OpenAI",
+        "Google Sheets",
+        "Google Calendar",
+        "Google Drive"
+      ],
+      "url": "https://moneywithai.net/bots/junk-removal-photo-quotes/",
+      "official_share_url": null
+    }
+  ],
+  "tools": [
+    "n8n",
+    "Twilio",
+    "OpenAI",
+    "Google Sheets",
+    "Google Calendar",
+    "Google Drive"
+  ],
+  "diagram": {
+    "engine": "Grok Bot",
+    "inputs": [
+      {
+        "label": "Photos texted by the customer",
+        "tool": null
+      },
+      {
+        "label": "Your price list",
+        "tool": null
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "by": "junk-removal-photo-quotes",
+        "name": "Junk Removal Photo Quotes",
+        "does": "Prices the load and flags high, unclear or heavy jobs",
+        "tools": [
+          "n8n",
+          "Twilio",
+          "OpenAI",
+          "Google Sheets",
+          "Google Calendar",
+          "Google Drive"
+        ]
+      },
+      {
+        "order": 2,
+        "by": "you",
+        "name": "You",
+        "does": "Replies YES, NO or your own price, then confirms the crew",
+        "tools": []
+      }
+    ],
+    "outputs": [
+      "A quote based on your own prices",
+      "A held pickup day to confirm"
+    ]
+  },
+  "steps": [
+    "Put your load sizes and extra charges in the price list tab.",
+    "Set a low approval limit so most quotes reach you first.",
+    "Reply YES, NO or your own price to each approval text.",
+    "Check the calendar hold and confirm the crew before the pickup day."
+  ],
+  "guardrails": [
+    "You approve every quote above your limit, and any job the workflow calls unclear or heavy.",
+    "A calendar hold is not a promise. A person confirms the pickup."
+  ],
+  "claims": [
+    {
+      "text": "The page says big or odd jobs wait for a YES by text.",
+      "label": "V",
+      "source": "https://n8n.io/workflows/20748-quote-junk-removal-from-texted-photos-with-twilio-openai-and-google/",
+      "checked": "2026-12-24"
+    },
+    {
+      "text": "The page says the total is added up in code from your price list in Google Sheets.",
+      "label": "V",
+      "source": "https://n8n.io/workflows/20748-quote-junk-removal-from-texted-photos-with-twilio-openai-and-google/",
+      "checked": "2026-12-24"
+    }
+  ],
+  "latest_bot_added_at": "2026-12-24T05:00:00.000Z",
+  "featured": {
+    "rank": 186,
+    "score": 77,
+    "money": 27,
+    "profile": 24,
+    "visuals": 20,
+    "difficulty": 6,
+    "override": null,
+    "rules": "https://moneywithai.net/llms.txt"
+  },
+  "url": "https://moneywithai.net/use-cases/quote-junk-removal-jobs-from-customer-photos/",
+  "json_url": "https://moneywithai.net/api/v1/use-cases/quote-junk-removal-jobs-from-customer-photos.json"
+}

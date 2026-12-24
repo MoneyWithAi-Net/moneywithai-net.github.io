@@ -7,7 +7,9 @@
     "sub_use_case": "Product and engineering",
     "summary": "Ships Android games and apps to Google Play, handling builds, version bumps and the steps from internal testing to production.",
     "tools": [
-      "Grok"
+      "Grok",
+      "Google Play Console",
+      "Godot"
     ],
     "creator": {
       "handle": "Vet",

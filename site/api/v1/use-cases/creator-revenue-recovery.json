@@ -62,7 +62,8 @@
       "role": "Chases unpaid invoices.",
       "creator": "scheemunai",
       "tools": [
-        "Grok"
+        "Grok",
+        "Gmail"
       ],
       "url": "https://moneywithai.net/bots/invoice-hunter/",
       "official_share_url": "https://x.ai/bot/-kO6HrXokJZANVwUOMZO9"
@@ -123,7 +124,8 @@
         "name": "Invoice Hunter",
         "does": "Chases invoices",
         "tools": [
-          "Grok"
+          "Grok",
+          "Gmail"
         ]
       },
       {
@@ -152,7 +154,7 @@
   "claims": [],
   "latest_bot_added_at": "2026-10-25T06:00:00.000Z",
   "featured": {
-    "rank": 231,
+    "rank": 251,
     "score": 69,
     "money": 13,
     "profile": 26,

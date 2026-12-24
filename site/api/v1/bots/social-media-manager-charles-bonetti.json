@@ -6,7 +6,12 @@
   "sub_use_case": "Brand social",
   "summary": "Learns your voice from past posts, keeps a weekly content calendar and drafts posts and replies for each platform.",
   "tools": [
-    "Grok"
+    "Grok",
+    "X",
+    "Instagram",
+    "TikTok",
+    "Reddit",
+    "LinkedIn"
   ],
   "creator": {
     "handle": "Charles Bonetti",
@@ -27,7 +32,7 @@
   "use_cases": [],
   "added_at": "2026-10-31T16:00:00.000Z",
   "featured": {
-    "rank": 669,
+    "rank": 693,
     "score": 40,
     "money": 0,
     "profile": 30,

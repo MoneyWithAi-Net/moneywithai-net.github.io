@@ -6,7 +6,8 @@
   "sub_use_case": "Speed-to-lead and quotes",
   "summary": "Finds conversations that went quiet and drafts follow-ups for you to edit. Nothing is sent until you say go.",
   "tools": [
-    "Grok"
+    "Grok",
+    "Email"
   ],
   "creator": {
     "handle": "0xarthurzs",
@@ -29,7 +30,7 @@
   ],
   "added_at": "2026-11-25T10:00:00.000Z",
   "featured": {
-    "rank": 135,
+    "rank": 136,
     "score": 87,
     "money": 27,
     "profile": 30,

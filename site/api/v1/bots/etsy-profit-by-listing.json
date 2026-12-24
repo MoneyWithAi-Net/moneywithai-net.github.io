@@ -1,0 +1,45 @@
+{
+  "type": "bot",
+  "slug": "etsy-profit-by-listing",
+  "name": "Etsy Profit by Listing",
+  "category": "Finance",
+  "sub_use_case": "Bookkeeping and reporting",
+  "summary": "An n8n workflow that turns your Etsy statement, order export and cost sheet into a monthly profit report and flags listings that lose money.",
+  "tools": [
+    "n8n",
+    "Etsy",
+    "Google Sheets",
+    "Gemini"
+  ],
+  "creator": {
+    "handle": "Stallkit Studio",
+    "url": "https://n8n.io/creators/stallkitstudio/"
+  },
+  "scouted_by": null,
+  "source": {
+    "kind": "web",
+    "url": "https://n8n.io/workflows/20780-track-etsy-profit-and-listing-margins-in-google-sheets-with-gemini-summaries/"
+  },
+  "official_share_url": null,
+  "found_via": "https://n8n.io/workflows/20780-track-etsy-profit-and-listing-margins-in-google-sheets-with-gemini-summaries/",
+  "prompt_included": false,
+  "proof_level": "source_verified",
+  "last_checked": "2026-12-24",
+  "url": "https://moneywithai.net/bots/etsy-profit-by-listing/",
+  "json_url": "https://moneywithai.net/api/v1/bots/etsy-profit-by-listing.json",
+  "use_cases": [
+    "https://moneywithai.net/use-cases/find-etsy-listings-that-lose-money/",
+    "https://moneywithai.net/use-cases/see-sales-from-every-store-in-one-monthly-report/"
+  ],
+  "added_at": "2026-12-24T05:00:00.000Z",
+  "featured": {
+    "rank": 285,
+    "score": 79,
+    "money": 27,
+    "profile": 26,
+    "visuals": 20,
+    "difficulty": 6,
+    "override": null,
+    "rules": "https://moneywithai.net/llms.txt"
+  }
+}

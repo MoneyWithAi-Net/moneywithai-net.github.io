@@ -1,0 +1,43 @@
+{
+  "type": "bot",
+  "slug": "supplier-price-list-check",
+  "name": "Supplier Price List Check",
+  "category": "Finance",
+  "sub_use_case": "Bookkeeping and reporting",
+  "summary": "An n8n workflow that compares a new supplier price list with your last accepted prices and shows what each change does to your product costs.",
+  "tools": [
+    "n8n",
+    "Claude"
+  ],
+  "creator": {
+    "handle": "SEVENEDGE",
+    "url": "https://n8n.io/creators/sevenedge/"
+  },
+  "scouted_by": null,
+  "source": {
+    "kind": "web",
+    "url": "https://n8n.io/workflows/22449-check-supplier-price-lists-and-bom-cost-impact-with-claude-and-data-tables/"
+  },
+  "official_share_url": null,
+  "found_via": "https://n8n.io/workflows/22449-check-supplier-price-lists-and-bom-cost-impact-with-claude-and-data-tables/",
+  "prompt_included": false,
+  "proof_level": "source_verified",
+  "last_checked": "2026-12-24",
+  "url": "https://moneywithai.net/bots/supplier-price-list-check/",
+  "json_url": "https://moneywithai.net/api/v1/bots/supplier-price-list-check.json",
+  "use_cases": [
+    "https://moneywithai.net/use-cases/check-new-supplier-price-lists-before-costs-rise/",
+    "https://moneywithai.net/use-cases/chase-late-supplier-orders-and-warn-customers/"
+  ],
+  "added_at": "2026-12-24T05:00:00.000Z",
+  "featured": {
+    "rank": 314,
+    "score": 79,
+    "money": 27,
+    "profile": 26,
+    "visuals": 20,
+    "difficulty": 6,
+    "override": null,
+    "rules": "https://moneywithai.net/llms.txt"
+  }
+}

@@ -1,0 +1,126 @@
+{
+  "type": "use-case",
+  "slug": "approve-project-requests-before-work-starts",
+  "title": "Approve Project Requests Before Work Starts",
+  "category": "Research and Ops",
+  "category_slug": "research-and-ops",
+  "money_model": "Save costs",
+  "difficulty": "Intermediate",
+  "summary": "Check each request for missing details, score its risk and urgency, and have a person approve the risky ones before anyone starts.",
+  "money_potential": {
+    "tier": 2,
+    "symbol": "$$",
+    "label": "Medium",
+    "basis": "Assumes a service team that gets project requests by form from many people.",
+    "claim_label": "E",
+    "note": "Value tiers are our rough estimates (labeled Estimate) of relative value to the business, each with its assumption. They are not promises, income claims or advice. Results depend on your market, offer and effort."
+  },
+  "how_it_makes_money": [
+    "Less rework from requests with missing details.",
+    "Fewer risky projects that start without a decision."
+  ],
+  "who_its_for": [
+    "Agencies with requests from many clients.",
+    "Operations leads in small service firms."
+  ],
+  "stack": [
+    {
+      "bot": "project-request-triage",
+      "name": "Project Request Triage",
+      "role": "Checks the brief, writes a summary, scores the request and asks for approval.",
+      "creator": "Craig",
+      "tools": [
+        "n8n",
+        "OpenAI",
+        "Airtable",
+        "Slack",
+        "Gmail"
+      ],
+      "url": "https://moneywithai.net/bots/project-request-triage/",
+      "official_share_url": null
+    }
+  ],
+  "tools": [
+    "n8n",
+    "OpenAI",
+    "Airtable",
+    "Slack",
+    "Gmail"
+  ],
+  "diagram": {
+    "engine": "Grok Bot",
+    "inputs": [
+      {
+        "label": "A project request",
+        "tool": null
+      },
+      {
+        "label": "Your approval score",
+        "tool": null
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "by": "project-request-triage",
+        "name": "Project Request Triage",
+        "does": "Checks details, writes a summary and scores it",
+        "tools": [
+          "n8n",
+          "OpenAI",
+          "Airtable",
+          "Slack",
+          "Gmail"
+        ]
+      },
+      {
+        "order": 2,
+        "by": "you",
+        "name": "You",
+        "does": "Approves or declines it and confirms the scope",
+        "tools": []
+      }
+    ],
+    "outputs": [
+      "A table of complete requests",
+      "A decision for each risky request"
+    ]
+  },
+  "steps": [
+    "Decide which details every request must have.",
+    "Set a low approval score so most requests reach a person.",
+    "Approve or decline each request in Slack.",
+    "Review open requests with the weekly summary."
+  ],
+  "guardrails": [
+    "A person decides on every request above the approval score.",
+    "The owner of the project confirms the scope with the client before work starts."
+  ],
+  "claims": [
+    {
+      "text": "The page says incomplete requests are returned with the missing fields and clarification questions.",
+      "label": "V",
+      "source": "https://n8n.io/workflows/18253-triage-and-route-project-requests-with-airtable-openai-slack-and-gmail/",
+      "checked": "2026-12-24"
+    },
+    {
+      "text": "The page says requests above the approval threshold can go to Slack for a decision.",
+      "label": "V",
+      "source": "https://n8n.io/workflows/18253-triage-and-route-project-requests-with-airtable-openai-slack-and-gmail/",
+      "checked": "2026-12-24"
+    }
+  ],
+  "latest_bot_added_at": "2026-12-24T05:00:00.000Z",
+  "featured": {
+    "rank": 177,
+    "score": 77,
+    "money": 27,
+    "profile": 24,
+    "visuals": 20,
+    "difficulty": 6,
+    "override": null,
+    "rules": "https://moneywithai.net/llms.txt"
+  },
+  "url": "https://moneywithai.net/use-cases/approve-project-requests-before-work-starts/",
+  "json_url": "https://moneywithai.net/api/v1/use-cases/approve-project-requests-before-work-starts.json"
+}

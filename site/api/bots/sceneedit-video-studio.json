@@ -7,7 +7,9 @@
     "sub_use_case": "Video production",
     "summary": "Builds or splits videos scene by scene with a storyboard and timeline, using FFmpeg and Remotion under the hood so you can fix one scene without redoing the whole cut.",
     "tools": [
-      "Grok"
+      "Grok",
+      "FFmpeg",
+      "Remotion"
     ],
     "creator": {
       "handle": "LisaMAUSA",

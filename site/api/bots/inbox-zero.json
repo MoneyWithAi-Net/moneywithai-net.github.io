@@ -7,7 +7,8 @@
     "sub_use_case": "Inbox triage",
     "summary": "Triages your whole inbox, drafts replies, tracks follow-ups and deadlines and sends a daily brief without sending email itself.",
     "tools": [
-      "Grok"
+      "Grok",
+      "Email"
     ],
     "creator": {
       "handle": "Ashley Schendel",

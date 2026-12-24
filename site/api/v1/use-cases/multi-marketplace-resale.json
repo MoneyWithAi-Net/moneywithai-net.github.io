@@ -64,7 +64,9 @@
       "role": "Drafts Marketplace listings.",
       "creator": "SrCaptainThrawn",
       "tools": [
-        "Grok"
+        "Grok",
+        "eBay",
+        "Facebook"
       ],
       "url": "https://moneywithai.net/bots/sam-sales/",
       "official_share_url": "https://x.ai/bot/ihsZKnZJay7kLayMUfAV1"
@@ -76,7 +78,8 @@
     "Google Sheets",
     "Shopify",
     "eBay",
-    "Grok"
+    "Grok",
+    "Facebook"
   ],
   "diagram": {
     "engine": "Grok Bot",
@@ -126,7 +129,9 @@
         "name": "Sam (Sales)",
         "does": "Drafts Marketplace listings",
         "tools": [
-          "Grok"
+          "Grok",
+          "eBay",
+          "Facebook"
         ]
       },
       {
@@ -155,7 +160,7 @@
   "claims": [],
   "latest_bot_added_at": "2026-10-25T06:00:00.000Z",
   "featured": {
-    "rank": 214,
+    "rank": 234,
     "score": 69,
     "money": 13,
     "profile": 26,

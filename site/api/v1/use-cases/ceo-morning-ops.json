@@ -29,7 +29,8 @@
       "role": "Writes and reads the morning brief.",
       "creator": "JyKim90832",
       "tools": [
-        "Grok"
+        "Grok",
+        "Email"
       ],
       "url": "https://moneywithai.net/bots/ceo-morning-secretary/",
       "official_share_url": "https://x.ai/bot/Xs4d8TKbYwAGEY3voOBaX"
@@ -40,7 +41,10 @@
       "role": "Answers staff from a playbook.",
       "creator": "LoganARobison",
       "tools": [
-        "Grok"
+        "Grok",
+        "Email",
+        "Notion",
+        "Slack"
       ],
       "url": "https://moneywithai.net/bots/jess-executive-assistant/",
       "official_share_url": "https://x.ai/bot/Nmv2fCQEcQc3EHzVXJZKN"
@@ -72,6 +76,9 @@
   ],
   "tools": [
     "Grok",
+    "Email",
+    "Notion",
+    "Slack",
     "Gmail",
     "Asana",
     "Google Calendar",
@@ -96,7 +103,8 @@
         "name": "CEO Morning Secretary",
         "does": "Writes morning brief",
         "tools": [
-          "Grok"
+          "Grok",
+          "Email"
         ]
       },
       {
@@ -105,7 +113,10 @@
         "name": "Jess (Executive Assistant)",
         "does": "Answers staff",
         "tools": [
-          "Grok"
+          "Grok",
+          "Email",
+          "Notion",
+          "Slack"
         ]
       },
       {
@@ -155,7 +166,7 @@
   "claims": [],
   "latest_bot_added_at": "2026-10-25T06:00:00.000Z",
   "featured": {
-    "rank": 226,
+    "rank": 246,
     "score": 69,
     "money": 13,
     "profile": 26,

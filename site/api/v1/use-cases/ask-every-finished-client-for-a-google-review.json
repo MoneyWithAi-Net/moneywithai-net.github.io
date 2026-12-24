@@ -1,0 +1,141 @@
+{
+  "type": "use-case",
+  "slug": "ask-every-finished-client-for-a-google-review",
+  "title": "Ask Every Finished Client for a Google Review",
+  "category": "Customer Support",
+  "category_slug": "customer-support",
+  "money_model": "Grow sales",
+  "difficulty": "Beginner",
+  "summary": "Send one polite review request after each finished project, then answer the reviews that arrive with replies you approve.",
+  "money_potential": {
+    "tier": 2,
+    "symbol": "$$",
+    "label": "Medium",
+    "basis": "Assumes a service business that tracks its projects in Google Sheets.",
+    "claim_label": "E",
+    "note": "Value tiers are our rough estimates (labeled Estimate) of relative value to the business, each with its assumption. They are not promises, income claims or advice. Results depend on your market, offer and effort."
+  },
+  "how_it_makes_money": [
+    "Reviews help new local customers decide.",
+    "No time spent on remembering whom to ask."
+  ],
+  "who_its_for": [
+    "Local service firms with a Google Business Profile.",
+    "Studios and agencies that finish projects every week."
+  ],
+  "stack": [
+    {
+      "bot": "google-review-request-sender",
+      "name": "Google Review Request Sender",
+      "role": "Emails the review link two days after the project is completed.",
+      "creator": "Vivek Sharma",
+      "tools": [
+        "n8n",
+        "Google Sheets",
+        "Gmail"
+      ],
+      "url": "https://moneywithai.net/bots/google-review-request-sender/",
+      "official_share_url": null
+    },
+    {
+      "bot": "reply-desk",
+      "name": "Reply Desk",
+      "role": "Drafts answers to new reviews.",
+      "creator": "lonzom10",
+      "tools": [
+        "Email"
+      ],
+      "url": "https://moneywithai.net/bots/reply-desk/",
+      "official_share_url": "https://x.ai/bot/8lLjBC7bXUqbfh-vLG9jf"
+    }
+  ],
+  "tools": [
+    "n8n",
+    "Google Sheets",
+    "Gmail",
+    "Email"
+  ],
+  "diagram": {
+    "engine": "Grok Bot",
+    "inputs": [
+      {
+        "label": "Finished projects in Google Sheets",
+        "tool": null
+      },
+      {
+        "label": "New public reviews",
+        "tool": null
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "by": "google-review-request-sender",
+        "name": "Google Review Request Sender",
+        "does": "Emails the review link two days after the project is completed",
+        "tools": [
+          "n8n",
+          "Google Sheets",
+          "Gmail"
+        ]
+      },
+      {
+        "order": 2,
+        "by": "reply-desk",
+        "name": "Reply Desk",
+        "does": "Drafts answers to new reviews",
+        "tools": [
+          "Email"
+        ]
+      },
+      {
+        "order": 3,
+        "by": "you",
+        "name": "You",
+        "does": "Marks projects as completed, and edits and posts each reply",
+        "tools": []
+      }
+    ],
+    "outputs": [
+      "One review request per client",
+      "Reply drafts"
+    ]
+  },
+  "steps": [
+    "Write the request email in your own voice.",
+    "Mark a project as completed when the work is accepted.",
+    "Check the sheet each week for clients who were asked.",
+    "Read each reply draft, edit it and post it yourself."
+  ],
+  "guardrails": [
+    "Ask all clients the same way. Do not ask only the happy ones and do not offer rewards.",
+    "A person posts every public reply."
+  ],
+  "claims": [
+    {
+      "text": "The page says it emails clients whose project was completed at least two days ago.",
+      "label": "V",
+      "source": "https://n8n.io/workflows/21672-request-google-reviews-for-completed-projects-with-google-sheets-and-gmail/",
+      "checked": "2026-12-24"
+    },
+    {
+      "text": "The page says it marks each project as requested so clients are not contacted twice.",
+      "label": "V",
+      "source": "https://n8n.io/workflows/21672-request-google-reviews-for-completed-projects-with-google-sheets-and-gmail/",
+      "checked": "2026-12-24"
+    }
+  ],
+  "latest_bot_added_at": "2026-12-24T10:00:00.000Z",
+  "featured": {
+    "rank": 28,
+    "score": 87,
+    "money": 27,
+    "profile": 30,
+    "visuals": 20,
+    "difficulty": 10,
+    "override": null,
+    "rules": "https://moneywithai.net/llms.txt"
+  },
+  "url": "https://moneywithai.net/use-cases/ask-every-finished-client-for-a-google-review/",
+  "json_url": "https://moneywithai.net/api/v1/use-cases/ask-every-finished-client-for-a-google-review.json"
+}

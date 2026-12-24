@@ -40,7 +40,8 @@
       "role": "Finds invoices in email and bundles them by month.",
       "creator": "scheemunai",
       "tools": [
-        "Grok"
+        "Grok",
+        "Gmail"
       ],
       "url": "https://moneywithai.net/bots/invoice-hunter/",
       "official_share_url": "https://x.ai/bot/-kO6HrXokJZANVwUOMZO9"
@@ -48,6 +49,7 @@
   ],
   "tools": [
     "Grok",
+    "Gmail",
     "Email"
   ],
   "diagram": {
@@ -78,7 +80,8 @@
         "name": "Invoice Hunter",
         "does": "Bundles invoices by month",
         "tools": [
-          "Grok"
+          "Grok",
+          "Gmail"
         ]
       },
       {
@@ -106,7 +109,7 @@
   "claims": [],
   "latest_bot_added_at": "2026-10-24T09:30:00.000Z",
   "featured": {
-    "rank": 202,
+    "rank": 222,
     "score": 69,
     "money": 13,
     "profile": 26,

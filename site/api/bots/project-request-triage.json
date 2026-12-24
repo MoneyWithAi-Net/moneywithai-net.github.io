@@ -1,0 +1,33 @@
+{
+  "license_note": "Listings are public facts (name, creator, tools, category, source link) with credit to each creator. Summaries are written by Money With AI. Creator prompts are not included unless the creator opted in. Quote freely with a link back to the listing and the original source. Site code: MIT License; the full notice is at https://moneywithai.net/LICENSE.txt.",
+  "bot": {
+    "slug": "project-request-triage",
+    "name": "Project Request Triage",
+    "category": "Research and Ops",
+    "sub_use_case": "Planning and projects",
+    "summary": "An n8n workflow that checks each project request for missing details, scores its risk and urgency, and sends risky ones to Slack for approval.",
+    "tools": [
+      "n8n",
+      "OpenAI",
+      "Airtable",
+      "Slack",
+      "Gmail"
+    ],
+    "creator": {
+      "handle": "Craig",
+      "url": "https://n8n.io/creators/craigio/"
+    },
+    "scouted_by": null,
+    "source": {
+      "kind": "web",
+      "url": "https://n8n.io/workflows/18253-triage-and-route-project-requests-with-airtable-openai-slack-and-gmail/"
+    },
+    "official_share_url": null,
+    "found_via": "https://n8n.io/workflows/18253-triage-and-route-project-requests-with-airtable-openai-slack-and-gmail/",
+    "prompt_included": false,
+    "proof_level": "source_verified",
+    "last_checked": "2026-12-24",
+    "url": "https://moneywithai.net/bots/project-request-triage/",
+    "json_url": "https://moneywithai.net/api/bots/project-request-triage.json"
+  }
+}

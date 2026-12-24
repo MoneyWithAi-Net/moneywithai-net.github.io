@@ -7,7 +7,8 @@
     "sub_use_case": "Real estate leads",
     "summary": "Finds rentals listed by owners rather than agents, looks up missing phone numbers and delivers a Google Sheet of leads.",
     "tools": [
-      "Grok"
+      "Grok",
+      "Google Sheets"
     ],
     "creator": {
       "handle": "Dylan Ravine",

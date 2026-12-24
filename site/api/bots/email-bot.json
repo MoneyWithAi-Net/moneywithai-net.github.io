@@ -7,7 +7,8 @@
     "sub_use_case": "Inbox triage",
     "summary": "Triages your inbox every hour, archiving noise, keeping what needs you and drafting replies in your voice. It never sends.",
     "tools": [
-      "Grok"
+      "Grok",
+      "Email"
     ],
     "creator": {
       "handle": "Austen Allred",

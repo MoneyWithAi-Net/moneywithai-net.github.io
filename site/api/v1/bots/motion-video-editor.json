@@ -6,7 +6,8 @@
   "sub_use_case": "Video production",
   "summary": "Edits your footage with motion effects, animated titles, hooks and transitions, and keeps iterating on the edits through Grok.",
   "tools": [
-    "Grok"
+    "Grok",
+    "HyperFrames"
   ],
   "creator": {
     "handle": "Not named on the share page",
@@ -27,7 +28,7 @@
   "use_cases": [],
   "added_at": "2026-12-02T13:30:00.000Z",
   "featured": {
-    "rank": 594,
+    "rank": 619,
     "score": 40,
     "money": 0,
     "profile": 30,

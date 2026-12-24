@@ -51,7 +51,13 @@
       "role": "Runs social across platforms.",
       "creator": "AntoineBlanco99",
       "tools": [
-        "Grok"
+        "Grok",
+        "Instagram",
+        "TikTok",
+        "YouTube",
+        "X",
+        "LinkedIn",
+        "PlugKit"
       ],
       "url": "https://moneywithai.net/bots/social-media-gtm-bot/",
       "official_share_url": "https://x.ai/bot/rwdXTWNa0eGPFzyTWlRKJ"
@@ -86,6 +92,12 @@
   ],
   "tools": [
     "Grok",
+    "Instagram",
+    "TikTok",
+    "YouTube",
+    "X",
+    "LinkedIn",
+    "PlugKit",
     "Canva",
     "Google Drive",
     "Gmail",
@@ -135,7 +147,13 @@
         "name": "Social Media GTM Bot",
         "does": "Runs social",
         "tools": [
-          "Grok"
+          "Grok",
+          "Instagram",
+          "TikTok",
+          "YouTube",
+          "X",
+          "LinkedIn",
+          "PlugKit"
         ]
       },
       {
@@ -188,7 +206,7 @@
   "claims": [],
   "latest_bot_added_at": "2026-10-25T06:00:00.000Z",
   "featured": {
-    "rank": 104,
+    "rank": 120,
     "score": 79,
     "money": 27,
     "profile": 26,

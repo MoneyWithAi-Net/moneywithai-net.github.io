@@ -30,7 +30,13 @@
       "role": "Scans the full pipeline for stale next steps, forecast risk and CRM gaps, and drafts the updates.",
       "creator": "Krista Letz",
       "tools": [
-        "Grok"
+        "Grok",
+        "Salesforce",
+        "Gmail",
+        "Slack",
+        "Granola",
+        "Notion",
+        "Google Sheets"
       ],
       "url": "https://moneywithai.net/bots/pipeline-pulse/",
       "official_share_url": "https://x.ai/bot/X-hZf_AreWNt-ZQPYs0Ev"
@@ -41,14 +47,32 @@
       "role": "Checks each deal that moved stage against your qualifying rules, using the call transcripts.",
       "creator": "Jon Grigull",
       "tools": [
-        "Grok"
+        "Grok",
+        "Gong",
+        "Granola",
+        "Salesforce",
+        "HubSpot",
+        "Attio",
+        "Slack",
+        "Gmail",
+        "Notion",
+        "Google Sheets"
       ],
       "url": "https://moneywithai.net/bots/deal-inspector/",
       "official_share_url": "https://x.ai/bot/vZfC76-4UC1XU7qC4m726"
     }
   ],
   "tools": [
-    "Grok"
+    "Grok",
+    "Salesforce",
+    "Gmail",
+    "Slack",
+    "Granola",
+    "Notion",
+    "Google Sheets",
+    "Gong",
+    "HubSpot",
+    "Attio"
   ],
   "diagram": {
     "engine": "Grok Bot",
@@ -69,7 +93,13 @@
         "name": "Pipeline Pulse",
         "does": "Finds stale next steps, forecast risk and CRM gaps",
         "tools": [
-          "Grok"
+          "Grok",
+          "Salesforce",
+          "Gmail",
+          "Slack",
+          "Granola",
+          "Notion",
+          "Google Sheets"
         ]
       },
       {
@@ -78,7 +108,16 @@
         "name": "Deal Inspector",
         "does": "Checks stage moves against your rules and quotes the evidence",
         "tools": [
-          "Grok"
+          "Grok",
+          "Gong",
+          "Granola",
+          "Salesforce",
+          "HubSpot",
+          "Attio",
+          "Slack",
+          "Gmail",
+          "Notion",
+          "Google Sheets"
         ]
       },
       {
@@ -132,7 +171,7 @@
   ],
   "latest_bot_added_at": "2026-10-31T17:00:00.000Z",
   "featured": {
-    "rank": 89,
+    "rank": 97,
     "score": 83,
     "money": 27,
     "profile": 30,

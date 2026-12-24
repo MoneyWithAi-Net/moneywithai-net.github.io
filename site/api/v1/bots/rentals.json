@@ -6,7 +6,8 @@
   "sub_use_case": "Real estate leads",
   "summary": "Manages Facebook Marketplace rental listings for owners: answers leads in your voice, books showings and reports back.",
   "tools": [
-    "Grok"
+    "Grok",
+    "Facebook"
   ],
   "creator": {
     "handle": "HandsomeHenry6",
@@ -30,7 +31,7 @@
   ],
   "added_at": "2026-10-25T06:00:00.000Z",
   "featured": {
-    "rank": 243,
+    "rank": 250,
     "score": 83,
     "money": 27,
     "profile": 30,

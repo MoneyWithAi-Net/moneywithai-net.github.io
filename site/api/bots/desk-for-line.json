@@ -7,7 +7,8 @@
     "sub_use_case": "Chat and messaging support",
     "summary": "Front desk for a LINE business account. Drafts every customer reply and sends only after you approve it.",
     "tools": [
-      "Grok"
+      "Grok",
+      "LINE Official Account"
     ],
     "creator": {
       "handle": "kevin_ai_cp",

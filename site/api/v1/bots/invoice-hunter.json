@@ -6,7 +6,8 @@
   "sub_use_case": "Invoices",
   "summary": "Finds invoices in your email, pulls out the key details and bundles them by month for your accountant, after you approve.",
   "tools": [
-    "Grok"
+    "Grok",
+    "Gmail"
   ],
   "creator": {
     "handle": "scheemunai",

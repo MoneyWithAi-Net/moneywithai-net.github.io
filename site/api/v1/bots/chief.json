@@ -6,7 +6,8 @@
   "sub_use_case": "Inbox triage",
   "summary": "Scans email and calendar every weekday morning, archives junk, drafts replies it never sends and hands you a short brief.",
   "tools": [
-    "Grok"
+    "Grok",
+    "Email"
   ],
   "creator": {
     "handle": "SmoresBoy Jack",
@@ -27,7 +28,7 @@
   "use_cases": [],
   "added_at": "2026-10-31T16:00:00.000Z",
   "featured": {
-    "rank": 448,
+    "rank": 473,
     "score": 40,
     "money": 0,
     "profile": 30,

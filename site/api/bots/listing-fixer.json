@@ -7,7 +7,12 @@
     "sub_use_case": "Local SEO content",
     "summary": "Checks your business listings on Google, Apple, Bing, Yelp and major directories, lists each wrong detail, and fixes only what you approve. It is free, with no upsell.",
     "tools": [
-      "Grok"
+      "Grok",
+      "Google Business Profile",
+      "Apple Business Connect",
+      "Bing Places",
+      "Yelp",
+      "Facebook"
     ],
     "creator": {
       "handle": "Dario",

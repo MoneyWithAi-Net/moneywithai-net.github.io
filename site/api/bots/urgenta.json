@@ -7,7 +7,9 @@
     "sub_use_case": "Product and engineering",
     "summary": "Watches your team's channels and mail for signs that a system is down or a part is missing, then pages the owner on call.",
     "tools": [
-      "Grok"
+      "Grok",
+      "Slack",
+      "Email"
     ],
     "creator": {
       "handle": "0xarthurzs",

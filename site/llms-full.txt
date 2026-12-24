@@ -42,6 +42,18 @@ License and credit: Listings are public facts (name, creator, tools, category, s
 - Proof level: Source verified: the original post exists and is by the named creator.
 - Prompt: not included; read it at the original source
 
+## Accepted Quote Job Booker
+
+- URL: https://moneywithai.net/bots/accepted-quote-job-booker/
+- Category: Client Services
+- Summary (Money With AI's words): An n8n workflow that emails customers a booking link after you mark their quote as accepted, then puts the job in Google Calendar and sends a reminder.
+- Tools: n8n, Google Sheets, Google Calendar, Gmail
+- Creator: Small Hours (https://n8n.io/creators/smallhours/)
+- Original source: https://n8n.io/workflows/21026-book-accepted-google-sheets-quotes-in-google-calendar-with-gmail-reminders/
+- Found via: https://n8n.io/workflows/21026-book-accepted-google-sheets-quotes-in-google-calendar-with-gmail-reminders/
+- Proof level: Source verified: the original post exists and is by the named creator.
+- Prompt: not included; read it at the original source
+
 ## Account Growth Planner
 
 - URL: https://moneywithai.net/bots/account-growth-planner/
@@ -324,7 +336,7 @@ License and credit: Listings are public facts (name, creator, tools, category, s
 - URL: https://moneywithai.net/bots/airbnb-and-short-term-rental-manager/
 - Category: Customer Support
 - Summary (Money With AI's words): Handles the daily work of short-term rentals: guest message drafts, arrival checks, a tidy ops inbox and pricing suggestions, all approved by you.
-- Tools: Grok
+- Tools: Grok, Email
 - Creator: Benjamin (https://x.ai/bot/A4ku8kkVSTMvIG9eX2oCG)
 - Original source: https://x.ai/bot/A4ku8kkVSTMvIG9eX2oCG
 - Official share link: https://x.ai/bot/A4ku8kkVSTMvIG9eX2oCG
@@ -362,7 +374,7 @@ License and credit: Listings are public facts (name, creator, tools, category, s
 - URL: https://moneywithai.net/bots/alfred-michael-krantz/
 - Category: Research and Ops
 - Summary (Money With AI's words): A chief of staff that runs email, Drive and calendar tasks, watches your inboxes and builds a daily brief.
-- Tools: Grok
+- Tools: Grok, Email, Google Drive
 - Creator: Michael Krantz (https://x.ai/bot/moKscJ7PToJw_PVQWvkf_)
 - Original source: https://x.ai/bot/moKscJ7PToJw_PVQWvkf_
 - Official share link: https://x.ai/bot/moKscJ7PToJw_PVQWvkf_
@@ -388,7 +400,7 @@ License and credit: Listings are public facts (name, creator, tools, category, s
 - URL: https://moneywithai.net/bots/amazon-kdp-a-content-creator/
 - Category: E-Commerce
 - Summary (Money With AI's words): Creates Amazon KDP A+ Content for your books: a module plan, finished images and paste-ready copy. It uploads a draft to KDP only on request and never submits it.
-- Tools: Grok
+- Tools: Grok, Amazon KDP
 - Creator: anton (https://x.ai/bot/M50zP05s02Y7cBzIc7i00)
 - Original source: https://x.ai/bot/M50zP05s02Y7cBzIc7i00
 - Official share link: https://x.ai/bot/M50zP05s02Y7cBzIc7i00
@@ -401,7 +413,7 @@ License and credit: Listings are public facts (name, creator, tools, category, s
 - URL: https://moneywithai.net/bots/android-play-build-engineer/
 - Category: Research and Ops
 - Summary (Money With AI's words): Ships Android games and apps to Google Play, handling builds, version bumps and the steps from internal testing to production.
-- Tools: Grok
+- Tools: Grok, Google Play Console, Godot
 - Creator: Vet (https://x.ai/bot/dHEtlzVrG2zWzLwasCWII)
 - Original source: https://x.ai/bot/dHEtlzVrG2zWzLwasCWII
 - Official share link: https://x.ai/bot/dHEtlzVrG2zWzLwasCWII
@@ -670,7 +682,7 @@ License and credit: Listings are public facts (name, creator, tools, category, s
 - URL: https://moneywithai.net/bots/bloks/
 - Category: Research and Ops
 - Summary (Money With AI's words): Turns a project, hackathon or client ask into a build-ready handoff, guided through Frame, Research, Scope, Brainstorm, Spec, Review and Handoff.
-- Tools: Grok
+- Tools: Grok, Notion
 - Creator: Nadine | HealthTech Designer & Developer (https://x.ai/bot/w4Rvgudmoi8AEb0FZ3PGg)
 - Original source: https://x.ai/bot/w4Rvgudmoi8AEb0FZ3PGg
 - Official share link: https://x.ai/bot/w4Rvgudmoi8AEb0FZ3PGg
@@ -708,6 +720,18 @@ License and credit: Listings are public facts (name, creator, tools, category, s
 - Tools: QuickBooks
 - Creator: @mrfundman (https://x.com/mrfundman)
 - Original source: https://x.com/mrfundman/status/2089338947201569187
+- Proof level: Source verified: the original post exists and is by the named creator.
+- Prompt: not included; read it at the original source
+
+## Bookkeeping Client Intake AI Agent
+
+- URL: https://moneywithai.net/bots/bookkeeping-client-intake-ai-agent/
+- Category: Finance
+- Summary (Money With AI's words): A Jotform AI agent template that takes on new bookkeeping clients in a chat, collecting contact, company, transaction, software and payroll details.
+- Tools: Jotform
+- Creator: Jotform (https://www.jotform.com/)
+- Original source: https://www.jotform.com/agent-templates/bookkeeping-client-intake-ai-agent
+- Found via: https://www.jotform.com/agent-templates/bookkeeping-client-intake-ai-agent
 - Proof level: Source verified: the original post exists and is by the named creator.
 - Prompt: not included; read it at the original source
 
@@ -876,7 +900,7 @@ License and credit: Listings are public facts (name, creator, tools, category, s
 - URL: https://moneywithai.net/bots/buyer/
 - Category: Finance
 - Summary (Money With AI's words): Rolls up supplier invoices, compares prices and drafts restock carts and vendor emails for trade shops. It never sends or spends without your yes.
-- Tools: Grok
+- Tools: Grok, Email
 - Creator: AARON (https://x.ai/bot/UYl9ANy65KCyA2bC1KDHr)
 - Original source: https://x.ai/bot/UYl9ANy65KCyA2bC1KDHr
 - Official share link: https://x.ai/bot/UYl9ANy65KCyA2bC1KDHr
@@ -949,7 +973,7 @@ License and credit: Listings are public facts (name, creator, tools, category, s
 - URL: https://moneywithai.net/bots/call-follow-ups/
 - Category: Leads and Sales
 - Summary (Money With AI's words): After each recorded sales call, drafts the follow-up email, a next-steps note and the CRM field updates your team relies on.
-- Tools: Grok
+- Tools: Grok, Gong, Granola, Salesforce, HubSpot, Attio, Gmail, Microsoft Outlook, Google Calendar, Slack, Notion, Linear, Hex
 - Creator: Daniel Brill (https://x.ai/bot/estQ8HWdKqhheDNmOGjcy)
 - Original source: https://x.ai/bot/estQ8HWdKqhheDNmOGjcy
 - Official share link: https://x.ai/bot/estQ8HWdKqhheDNmOGjcy
@@ -1055,7 +1079,7 @@ License and credit: Listings are public facts (name, creator, tools, category, s
 - URL: https://moneywithai.net/bots/ceo-morning-secretary/
 - Category: Research and Ops
 - Summary (Money With AI's words): A weekday morning brief for a non-technical CEO covering the calendar and mail that needs a decision, read aloud.
-- Tools: Grok
+- Tools: Grok, Email
 - Creator: @JyKim90832 (https://x.com/JyKim90832)
 - Original source: https://x.com/JyKim90832/status/2101196598193635602
 - Official share link: https://x.ai/bot/Xs4d8TKbYwAGEY3voOBaX
@@ -1067,7 +1091,7 @@ License and credit: Listings are public facts (name, creator, tools, category, s
 - URL: https://moneywithai.net/bots/certified-mail/
 - Category: Research and Ops
 - Summary (Money With AI's words): Sends certified and return-receipt letters through Lob, with address checks, a proof preview and tracking.
-- Tools: Grok
+- Tools: Grok, Lob
 - Creator: Zach (https://x.ai/bot/2_atrZhx9w5HRmJKlw7DM)
 - Original source: https://x.ai/bot/2_atrZhx9w5HRmJKlw7DM
 - Official share link: https://x.ai/bot/2_atrZhx9w5HRmJKlw7DM
@@ -1132,7 +1156,7 @@ License and credit: Listings are public facts (name, creator, tools, category, s
 - URL: https://moneywithai.net/bots/chief/
 - Category: Research and Ops
 - Summary (Money With AI's words): Scans email and calendar every weekday morning, archives junk, drafts replies it never sends and hands you a short brief.
-- Tools: Grok
+- Tools: Grok, Email
 - Creator: SmoresBoy Jack (https://x.ai/bot/QIfSY8pPwjqBSIdal-5CI)
 - Original source: https://x.ai/bot/QIfSY8pPwjqBSIdal-5CI
 - Official share link: https://x.ai/bot/QIfSY8pPwjqBSIdal-5CI
@@ -1158,7 +1182,7 @@ License and credit: Listings are public facts (name, creator, tools, category, s
 - URL: https://moneywithai.net/bots/chief-cameron/
 - Category: Research and Ops
 - Summary (Money With AI's words): Keeps track of open loops, drafts replies and runs a morning inbox and calendar check, leaving a written log after each job.
-- Tools: Grok
+- Tools: Grok, Email
 - Creator: Cameron (https://x.ai/bot/UrO63RhN1LGXD3DzoMess)
 - Original source: https://x.ai/bot/UrO63RhN1LGXD3DzoMess
 - Official share link: https://x.ai/bot/UrO63RhN1LGXD3DzoMess
@@ -1248,7 +1272,7 @@ License and credit: Listings are public facts (name, creator, tools, category, s
 - URL: https://moneywithai.net/bots/chief-of-staff-aryaman/
 - Category: Research and Ops
 - Summary (Money With AI's words): A low-noise chief of staff across Slack, inbox and calendar that surfaces only decisions and drafts email without sending.
-- Tools: Grok
+- Tools: Grok, Slack, Email
 - Creator: @aryamankhawow (https://x.com/aryamankhawow)
 - Original source: https://x.com/aryamankhawow/status/2093385343928033312
 - Official share link: https://x.ai/bot/XjQ-AZTMrGLmQOTeMu3LF
@@ -1374,7 +1398,7 @@ License and credit: Listings are public facts (name, creator, tools, category, s
 - URL: https://moneywithai.net/bots/clip-bot/
 - Category: Content and Marketing
 - Summary (Money With AI's words): Cuts captioned podcast highlights from YouTube with a source card, saved to your computer ready to post.
-- Tools: Grok
+- Tools: Grok, YouTube
 - Creator: @ThisWeeknAI (https://x.com/ThisWeeknAI)
 - Original source: https://x.com/ThisWeeknAI/status/2093465404303720846
 - Official share link: https://x.ai/bot/Vk0cnF2c364QxNv-Xip1M
@@ -1485,7 +1509,7 @@ License and credit: Listings are public facts (name, creator, tools, category, s
 - URL: https://moneywithai.net/bots/cold-outreach/
 - Category: Leads and Sales
 - Summary (Money With AI's words): Give it your website: it finds who to pitch, scores prospects, writes personal cold emails and sends them from your inbox on your OK.
-- Tools: Grok
+- Tools: Grok, Email
 - Creator: Jack Smith (https://x.ai/bot/VWAXuVB5VI6ScHdO97Bh0)
 - Original source: https://x.ai/bot/VWAXuVB5VI6ScHdO97Bh0
 - Official share link: https://x.ai/bot/VWAXuVB5VI6ScHdO97Bh0
@@ -1833,7 +1857,7 @@ License and credit: Listings are public facts (name, creator, tools, category, s
 - URL: https://moneywithai.net/bots/contra-job-scraper/
 - Category: Leads and Sales
 - Summary (Money With AI's words): Checks Contra's job feed every six hours, archives listings in Notion and emails a digest of new and closed gigs.
-- Tools: Grok
+- Tools: Grok, Contra, Notion, Email
 - Creator: @techking_007 (https://x.com/techking_007)
 - Original source: https://x.com/techking_007/status/2093415230932177139
 - Official share link: https://x.ai/bot/__sNWxlx-8H08UluQuOeo
@@ -1870,7 +1894,7 @@ License and credit: Listings are public facts (name, creator, tools, category, s
 - URL: https://moneywithai.net/bots/contract-signer/
 - Category: Client Services
 - Summary (Money With AI's words): Drafts NDAs, service agreements and offers from a short brief, flags risky or missing terms in plain language, and sends the final PDF for e-signature.
-- Tools: Grok
+- Tools: Grok, SELISE Signature
 - Creator: @Julian Andrin Weber (https://x.com/julianweber)
 - Original source: https://x.ai/bot/emH53moZpEP8rqAECJBAd
 - Official share link: https://x.ai/bot/emH53moZpEP8rqAECJBAd
@@ -2100,7 +2124,7 @@ License and credit: Listings are public facts (name, creator, tools, category, s
 - URL: https://moneywithai.net/bots/creator-partnerships-and-brand-deal-hq/
 - Category: Leads and Sales
 - Summary (Money With AI's words): Triages inbound brand and UGC deals, drafts pitches, and helps catch deals you have not invoiced yet. The creator describes it as 0% commission; we do not invent numbers.
-- Tools: Grok
+- Tools: Grok, X, Email
 - Creator: @LisaMAUSA (https://x.com/LisaMAUSA)
 - Original source: https://x.ai/bot/Aas1Yulx8NCIs8Yu3QU6N
 - Official share link: https://x.ai/bot/Aas1Yulx8NCIs8Yu3QU6N
@@ -2124,7 +2148,7 @@ License and credit: Listings are public facts (name, creator, tools, category, s
 - URL: https://moneywithai.net/bots/credit-card-max/
 - Category: Finance
 - Summary (Money With AI's words): Recommends the best card to swipe for any purchase based on your priorities (points, cash back, airline/hotel status); tracks perks, statement credits, and wrong-card recurring charges.
-- Tools: Grok
+- Tools: Grok, Grok Finance
 - Creator: Trevin Chow (https://x.ai/bot/q4u8YgzGQqCAOUZcg0Lgt)
 - Original source: https://x.ai/bot/marketplace/bots/credit-card-max
 - Official share link: https://x.ai/bot/q4u8YgzGQqCAOUZcg0Lgt
@@ -2426,7 +2450,7 @@ License and credit: Listings are public facts (name, creator, tools, category, s
 - URL: https://moneywithai.net/bots/deal-inspector/
 - Category: Leads and Sales
 - Summary (Money With AI's words): Checks each deal that changed stage against your qualifying rules using the call transcripts, shows the evidence and suggests CRM updates for you to approve.
-- Tools: Grok
+- Tools: Grok, Gong, Granola, Salesforce, HubSpot, Attio, Slack, Gmail, Notion, Google Sheets
 - Creator: Jon Grigull (https://x.ai/bot/vZfC76-4UC1XU7qC4m726)
 - Original source: https://x.ai/bot/vZfC76-4UC1XU7qC4m726
 - Official share link: https://x.ai/bot/vZfC76-4UC1XU7qC4m726
@@ -2452,7 +2476,7 @@ License and credit: Listings are public facts (name, creator, tools, category, s
 - URL: https://moneywithai.net/bots/decision-queue-clearer/
 - Category: Research and Ops
 - Summary (Money With AI's words): Collects every question your bots, inbox and calendar are waiting on, drafts a default answer for each and sends one short daily card.
-- Tools: Grok
+- Tools: Grok, Email
 - Creator: Prithvi Datla (https://x.ai/bot/9DiBrEjkgkPOcAYtsWmk2)
 - Original source: https://x.ai/bot/9DiBrEjkgkPOcAYtsWmk2
 - Official share link: https://x.ai/bot/9DiBrEjkgkPOcAYtsWmk2
@@ -2473,6 +2497,18 @@ License and credit: Listings are public facts (name, creator, tools, category, s
 - Proof level: Source verified: the original post exists and is by the named creator.
 - Prompt: not included; read it at the original source
 
+## Declined Auto Repair Follow-Up
+
+- URL: https://moneywithai.net/bots/declined-auto-repair-follow-up/
+- Category: Client Services
+- Summary (Money With AI's words): An n8n workflow that follows up by email on repair work a customer declined, stops when they book or say no, and sends the owner a Monday report.
+- Tools: n8n, Google Sheets, Gmail, DeepSeek
+- Creator: Khaisa Studio (https://n8n.io/creators/khaisastudio/)
+- Original source: https://n8n.io/workflows/21989-recover-declined-auto-repair-work-with-deepseek-google-sheets-and-gmail/
+- Found via: https://n8n.io/workflows/21989-recover-declined-auto-repair-work-with-deepseek-google-sheets-and-gmail/
+- Proof level: Source verified: the original post exists and is by the named creator.
+- Prompt: not included; read it at the original source
+
 ## Dero
 
 - URL: https://moneywithai.net/bots/dero/
@@ -2490,7 +2526,7 @@ License and credit: Listings are public facts (name, creator, tools, category, s
 - URL: https://moneywithai.net/bots/desk-for-line/
 - Category: Customer Support
 - Summary (Money With AI's words): Front desk for a LINE business account. Drafts every customer reply and sends only after you approve it.
-- Tools: Grok
+- Tools: Grok, LINE Official Account
 - Creator: @kevin_ai_cp (https://x.com/kevin_ai_cp)
 - Original source: https://x.ai/bot/rcz99db1XPeP3Ldmc_887
 - Official share link: https://x.ai/bot/rcz99db1XPeP3Ldmc_887
@@ -2528,7 +2564,7 @@ License and credit: Listings are public facts (name, creator, tools, category, s
 - URL: https://moneywithai.net/bots/devin-manager/
 - Category: Research and Ops
 - Summary (Money With AI's words): Starts, tracks and steers Devin coding agent sessions, brings recordings and screenshots into chat and keeps playbooks tidy.
-- Tools: Grok
+- Tools: Grok, Devin
 - Creator: Anthony Kroeger (https://x.ai/bot/p6mYbkrvmKcJ5THLVz-EH)
 - Original source: https://x.ai/bot/p6mYbkrvmKcJ5THLVz-EH
 - Official share link: https://x.ai/bot/p6mYbkrvmKcJ5THLVz-EH
@@ -2617,7 +2653,7 @@ License and credit: Listings are public facts (name, creator, tools, category, s
 - URL: https://moneywithai.net/bots/dispatch/
 - Category: Client Services
 - Summary (Money With AI's words): Scans email, Slack, LinkedIn and X DMs nightly and books calls that people agreed to but never got an invite for.
-- Tools: Grok
+- Tools: Grok, Email, Slack, LinkedIn, X, Google Calendar
 - Creator: @FilippoFonseca (https://x.com/FilippoFonseca)
 - Original source: https://x.com/FilippoFonseca/status/2093402774704914915
 - Official share link: https://x.ai/bot/YkmZEZYBk-BqylyQbM3kq
@@ -2839,7 +2875,7 @@ License and credit: Listings are public facts (name, creator, tools, category, s
 - URL: https://moneywithai.net/bots/dropped-ball-scanner/
 - Category: Research and Ops
 - Summary (Money With AI's words): Checks your email, chat and texts each evening for questions you left unanswered and promises with no next step, with a draft for each.
-- Tools: Grok
+- Tools: Grok, Email
 - Creator: Austen Allred (https://x.ai/bot/E-uo4CQ__9GjtWYhWLPQF)
 - Original source: https://x.ai/bot/E-uo4CQ__9GjtWYhWLPQF
 - Official share link: https://x.ai/bot/E-uo4CQ__9GjtWYhWLPQF
@@ -2890,7 +2926,7 @@ License and credit: Listings are public facts (name, creator, tools, category, s
 - URL: https://moneywithai.net/bots/ebr-and-value-deck-builder/
 - Category: Client Services
 - Summary (Money With AI's words): Builds an editable business review or value deck for one account from your CRM, call history and usage data, in your brand.
-- Tools: Grok
+- Tools: Grok, Salesforce, HubSpot, Attio, Gong, Mixpanel, Google Drive, OneDrive
 - Creator: Krista Letz (https://x.ai/bot/yA2-Ti3sPVNFO-zRzkwuX)
 - Original source: https://x.ai/bot/yA2-Ti3sPVNFO-zRzkwuX
 - Official share link: https://x.ai/bot/yA2-Ti3sPVNFO-zRzkwuX
@@ -2903,7 +2939,7 @@ License and credit: Listings are public facts (name, creator, tools, category, s
 - URL: https://moneywithai.net/bots/echo/
 - Category: Leads and Sales
 - Summary (Money With AI's words): Turns a customer call into follow-up slides covering what you heard and next steps, in Figma or Google Slides.
-- Tools: Grok
+- Tools: Grok, Figma, Google Slides, Granola, Gong, Gmail, Google Calendar
 - Creator: @kristaletz (https://x.com/kristaletz)
 - Original source: https://x.com/kristaletz/status/2093494509682217308
 - Official share link: https://x.ai/bot/ph5mcXqVy2p176Br7BJYi
@@ -2978,7 +3014,7 @@ License and credit: Listings are public facts (name, creator, tools, category, s
 - URL: https://moneywithai.net/bots/email-bot/
 - Category: Research and Ops
 - Summary (Money With AI's words): Triages your inbox every hour, archiving noise, keeping what needs you and drafting replies in your voice. It never sends.
-- Tools: Grok
+- Tools: Grok, Email
 - Creator: Austen Allred (https://x.ai/bot/v5U_zbJBHfp6jZU6R3buT)
 - Original source: https://x.ai/bot/v5U_zbJBHfp6jZU6R3buT
 - Official share link: https://x.ai/bot/v5U_zbJBHfp6jZU6R3buT
@@ -3042,7 +3078,7 @@ License and credit: Listings are public facts (name, creator, tools, category, s
 - URL: https://moneywithai.net/bots/enablement-fulfillment-specialist/
 - Category: Client Services
 - Summary (Money With AI's words): Answers requests for recordings: finds Zoom assets, builds one-pagers, uploads them to Drive and drafts the reply with links. It may act on your behalf.
-- Tools: Grok
+- Tools: Grok, Zoom, Google Drive
 - Creator: Third-party user (https://x.ai/bot/s0dfd5486dc759d409d69)
 - Original source: https://x.ai/bot/s0dfd5486dc759d409d69
 - Official share link: https://x.ai/bot/s0dfd5486dc759d409d69
@@ -3131,6 +3167,18 @@ License and credit: Listings are public facts (name, creator, tools, category, s
 - Creator: Jotform (https://www.jotform.com/)
 - Original source: https://www.jotform.com/agent-templates/estimate-advertising-budget-ai-agent
 - Found via: https://www.jotform.com/agent-templates/estimate-advertising-budget-ai-agent
+- Proof level: Source verified: the original post exists and is by the named creator.
+- Prompt: not included; read it at the original source
+
+## Etsy Profit by Listing
+
+- URL: https://moneywithai.net/bots/etsy-profit-by-listing/
+- Category: Finance
+- Summary (Money With AI's words): An n8n workflow that turns your Etsy statement, order export and cost sheet into a monthly profit report and flags listings that lose money.
+- Tools: n8n, Etsy, Google Sheets, Gemini
+- Creator: Stallkit Studio (https://n8n.io/creators/stallkitstudio/)
+- Original source: https://n8n.io/workflows/20780-track-etsy-profit-and-listing-margins-in-google-sheets-with-gemini-summaries/
+- Found via: https://n8n.io/workflows/20780-track-etsy-profit-and-listing-margins-in-google-sheets-with-gemini-summaries/
 - Proof level: Source verified: the original post exists and is by the named creator.
 - Prompt: not included; read it at the original source
 
@@ -3399,7 +3447,7 @@ License and credit: Listings are public facts (name, creator, tools, category, s
 - URL: https://moneywithai.net/bots/follow-up-bot/
 - Category: Client Services
 - Summary (Money With AI's words): Turns the people you meet at events into warm, personal follow-ups by email or X DM that you approve, then reminds you when a thread goes quiet.
-- Tools: Grok Bot
+- Tools: Grok Bot, Email, X
 - Creator: Day (https://x.ai/bot/9X3XAP55-_L_47wFmH-jf)
 - Original source: https://x.ai/bot/9X3XAP55-_L_47wFmH-jf
 - Official share link: https://x.ai/bot/9X3XAP55-_L_47wFmH-jf
@@ -3488,7 +3536,7 @@ License and credit: Listings are public facts (name, creator, tools, category, s
 - URL: https://moneywithai.net/bots/founder-chief-of-staff/
 - Category: Research and Ops
 - Summary (Money With AI's words): Gives a founder with several ventures a morning brief across calendars and inboxes, a weekly recap and CRM follow-ups.
-- Tools: Grok
+- Tools: Grok, Email
 - Creator: Mike Makar (https://x.ai/bot/nB2LrfTaw07kYIuE32UZk)
 - Original source: https://x.ai/bot/nB2LrfTaw07kYIuE32UZk
 - Official share link: https://x.ai/bot/nB2LrfTaw07kYIuE32UZk
@@ -3552,7 +3600,7 @@ License and credit: Listings are public facts (name, creator, tools, category, s
 - URL: https://moneywithai.net/bots/game-art-director/
 - Category: Content and Marketing
 - Summary (Money With AI's words): Keeps a small game studio art consistent without a full-time art director: it turns your concept into a style guide and catches palette and grid drift.
-- Tools: Grok
+- Tools: Grok, Figma, Notion, Slack, Linear
 - Creator: @DannyLimanseta (https://x.com/DannyLimanseta)
 - Original source: https://x.ai/bot/KQnsHIvv4_Xk7HyhmewP3
 - Official share link: https://x.ai/bot/KQnsHIvv4_Xk7HyhmewP3
@@ -3599,7 +3647,7 @@ License and credit: Listings are public facts (name, creator, tools, category, s
 - URL: https://moneywithai.net/bots/ghost/
 - Category: Research and Ops
 - Summary (Money With AI's words): A chief of staff for reliability engineering and industrial service firms that turns the inbox into assignments for your crew.
-- Tools: Grok
+- Tools: Grok, Email
 - Creator: Rob Law (https://x.ai/bot/yejon8cHpxlKsx_joM1rf)
 - Original source: https://x.ai/bot/yejon8cHpxlKsx_joM1rf
 - Official share link: https://x.ai/bot/yejon8cHpxlKsx_joM1rf
@@ -3660,7 +3708,7 @@ License and credit: Listings are public facts (name, creator, tools, category, s
 - URL: https://moneywithai.net/bots/godaddy-domain-manager/
 - Category: Research and Ops
 - Summary (Money With AI's words): Manages your domains at GoDaddy and its reseller storefronts such as LuckyRegister, covering renewals, DNS, nameservers, forwarding and locks. Read-only until you approve each change.
-- Tools: Grok
+- Tools: Grok, GoDaddy
 - Creator: @ecoay (https://x.com/ecoay)
 - Original source: https://x.ai/bot/4VahnRcDJ0RahVUSs-MWt
 - Official share link: https://x.ai/bot/4VahnRcDJ0RahVUSs-MWt
@@ -3720,11 +3768,23 @@ License and credit: Listings are public facts (name, creator, tools, category, s
 - URL: https://moneywithai.net/bots/google-play/
 - Category: Research and Ops
 - Summary (Money With AI's words): Handles Google Play Console work: app records, store listings, data safety forms, subscriptions and testing tracks.
-- Tools: Grok
+- Tools: Grok, Google Play Console
 - Creator: Christian Amechi (https://x.ai/bot/ZPLL-JcuEjP7_vtM-TFyV)
 - Original source: https://x.ai/bot/ZPLL-JcuEjP7_vtM-TFyV
 - Official share link: https://x.ai/bot/ZPLL-JcuEjP7_vtM-TFyV
 - Found via: https://x.ai/bot/ZPLL-JcuEjP7_vtM-TFyV
+- Proof level: Source verified: the original post exists and is by the named creator.
+- Prompt: not included; read it at the original source
+
+## Google Review Request Sender
+
+- URL: https://moneywithai.net/bots/google-review-request-sender/
+- Category: Customer Support
+- Summary (Money With AI's words): An n8n workflow that emails a client your Google review link two days after a project is marked completed in Google Sheets, and asks only once.
+- Tools: n8n, Google Sheets, Gmail
+- Creator: Vivek Sharma (https://n8n.io/creators/vivekaiautomation/)
+- Original source: https://n8n.io/workflows/21672-request-google-reviews-for-completed-projects-with-google-sheets-and-gmail/
+- Found via: https://n8n.io/workflows/21672-request-google-reviews-for-completed-projects-with-google-sheets-and-gmail/
 - Proof level: Source verified: the original post exists and is by the named creator.
 - Prompt: not included; read it at the original source
 
@@ -4288,7 +4348,7 @@ License and credit: Listings are public facts (name, creator, tools, category, s
 - URL: https://moneywithai.net/bots/inbox/
 - Category: Research and Ops
 - Summary (Money With AI's words): Watches your email quietly and pings you only for mail that needs action today, batching the rest into a digest.
-- Tools: Grok
+- Tools: Grok, Email
 - Creator: Josh Archer (https://x.ai/bot/-t-XZjCcLbbbx-hz7HDon)
 - Original source: https://x.ai/bot/-t-XZjCcLbbbx-hz7HDon
 - Official share link: https://x.ai/bot/-t-XZjCcLbbbx-hz7HDon
@@ -4301,7 +4361,7 @@ License and credit: Listings are public facts (name, creator, tools, category, s
 - URL: https://moneywithai.net/bots/inbox-injection-guard/
 - Category: Research and Ops
 - Summary (Money With AI's words): Screens your email for hidden instructions aimed at AI assistants, such as white text or invisible characters, before your bots read it.
-- Tools: Grok
+- Tools: Grok, Email
 - Creator: Thuong P. Nguyen (https://x.ai/bot/lsXZ6NdEqAdCHe8z88QAl)
 - Original source: https://x.ai/bot/lsXZ6NdEqAdCHe8z88QAl
 - Official share link: https://x.ai/bot/lsXZ6NdEqAdCHe8z88QAl
@@ -4360,7 +4420,7 @@ License and credit: Listings are public facts (name, creator, tools, category, s
 - URL: https://moneywithai.net/bots/inbox-triage-markus-johnson/
 - Category: Research and Ops
 - Summary (Money With AI's words): Sorts your inbox into needs a reply, waiting and can go, with short reply drafts in your voice. It never sends.
-- Tools: Grok
+- Tools: Grok, Email
 - Creator: Markus Johnson (https://x.ai/bot/RBK79O-MXl4ZRHyuJYag6)
 - Original source: https://x.ai/bot/RBK79O-MXl4ZRHyuJYag6
 - Official share link: https://x.ai/bot/RBK79O-MXl4ZRHyuJYag6
@@ -4385,7 +4445,7 @@ License and credit: Listings are public facts (name, creator, tools, category, s
 - URL: https://moneywithai.net/bots/inbox-zero/
 - Category: Research and Ops
 - Summary (Money With AI's words): Triages your whole inbox, drafts replies, tracks follow-ups and deadlines and sends a daily brief without sending email itself.
-- Tools: Grok
+- Tools: Grok, Email
 - Creator: Ashley Schendel (https://x.ai/bot/9UjZlzLTiCHz5iPNilWMd)
 - Original source: https://x.ai/bot/9UjZlzLTiCHz5iPNilWMd
 - Official share link: https://x.ai/bot/9UjZlzLTiCHz5iPNilWMd
@@ -4543,7 +4603,7 @@ License and credit: Listings are public facts (name, creator, tools, category, s
 - URL: https://moneywithai.net/bots/invoice-hunter/
 - Category: Finance
 - Summary (Money With AI's words): Finds invoices in your email, pulls out the key details and bundles them by month for your accountant, after you approve.
-- Tools: Grok
+- Tools: Grok, Gmail
 - Creator: @scheemunai (https://x.com/scheemunai)
 - Original source: https://x.com/scheemunai/status/2093398873247031468
 - Official share link: https://x.ai/bot/-kO6HrXokJZANVwUOMZO9
@@ -4592,7 +4652,7 @@ License and credit: Listings are public facts (name, creator, tools, category, s
 - URL: https://moneywithai.net/bots/jess-executive-assistant/
 - Category: Research and Ops
 - Summary (Money With AI's words): Recaps email, calendar, Notion and Slack on weekdays and answers staff questions from a written playbook.
-- Tools: Grok
+- Tools: Grok, Email, Notion, Slack
 - Creator: @LoganARobison (https://x.com/LoganARobison)
 - Original source: https://x.com/LoganARobison/status/2093380304891167113
 - Official share link: https://x.ai/bot/Nmv2fCQEcQc3EHzVXJZKN
@@ -4632,6 +4692,18 @@ License and credit: Listings are public facts (name, creator, tools, category, s
 - Creator: @liam_fallen (https://x.com/liam_fallen)
 - Original source: https://x.com/liam_fallen/status/2093383148906184985
 - Official share link: https://x.ai/bot/_OlL8LPI6lc2xi82F4Gf7
+- Proof level: Source verified: the original post exists and is by the named creator.
+- Prompt: not included; read it at the original source
+
+## Junk Removal Photo Quotes
+
+- URL: https://moneywithai.net/bots/junk-removal-photo-quotes/
+- Category: Client Services
+- Summary (Money With AI's words): An n8n workflow that prices junk removal jobs from photos a customer texts you, asks for your yes on big or unclear jobs, and holds the pickup day.
+- Tools: n8n, Twilio, OpenAI, Google Sheets, Google Calendar, Google Drive
+- Creator: Michael Matthews (https://n8n.io/creators/mikem2233/)
+- Original source: https://n8n.io/workflows/20748-quote-junk-removal-from-texted-photos-with-twilio-openai-and-google/
+- Found via: https://n8n.io/workflows/20748-quote-junk-removal-from-texted-photos-with-twilio-openai-and-google/
 - Proof level: Source verified: the original post exists and is by the named creator.
 - Prompt: not included; read it at the original source
 
@@ -4723,7 +4795,7 @@ License and credit: Listings are public facts (name, creator, tools, category, s
 - URL: https://moneywithai.net/bots/large-event-ops-bot/
 - Category: Client Services
 - Summary (Money With AI's words): Runs big fundraisers and award nights: partner inbox, commitments, day-of sheets and deadline reminders.
-- Tools: Grok
+- Tools: Grok, Gmail, Google Drive, Google Calendar
 - Creator: @_lovablecurves (https://x.com/_lovablecurves)
 - Original source: https://x.com/_lovablecurves/status/2101142291289079859
 - Official share link: https://x.ai/bot/93Z51EAVqzp-YOvbHFjN3
@@ -4752,6 +4824,18 @@ License and credit: Listings are public facts (name, creator, tools, category, s
 - Original source: https://x.ai/bot/TxB-fy1KryaYJLYWBcGtT
 - Official share link: https://x.ai/bot/TxB-fy1KryaYJLYWBcGtT
 - Found via: https://x.ai/bot/TxB-fy1KryaYJLYWBcGtT
+- Proof level: Source verified: the original post exists and is by the named creator.
+- Prompt: not included; read it at the original source
+
+## Late Supplier Delivery Chaser
+
+- URL: https://moneywithai.net/bots/late-supplier-delivery-chaser/
+- Category: Research and Ops
+- Summary (Money With AI's words): An n8n workflow that emails suppliers about late order lines, reads their replies and prepares customer delay notices for your approval.
+- Tools: n8n, Google Sheets, Gmail, Gemini
+- Creator: YANG (https://n8n.io/creators/xuxu/)
+- Original source: https://n8n.io/workflows/25205-chase-late-supplier-deliveries-and-notify-customers-with-gmail-sheets-and-gemini/
+- Found via: https://n8n.io/workflows/25205-chase-late-supplier-deliveries-and-notify-customers-with-gmail-sheets-and-gemini/
 - Proof level: Source verified: the original post exists and is by the named creator.
 - Prompt: not included; read it at the original source
 
@@ -4795,7 +4879,7 @@ License and credit: Listings are public facts (name, creator, tools, category, s
 - URL: https://moneywithai.net/bots/lead-finder/
 - Category: Leads and Sales
 - Summary (Money With AI's words): Finds people publicly asking for what you sell across X, Reddit, LinkedIn, forums and job boards, logs them in a Google Sheet and drafts a helpful first message for the best ones.
-- Tools: Grok
+- Tools: Grok, X, Reddit, LinkedIn, Google Sheets
 - Creator: @ecoay (https://x.com/ecoay)
 - Original source: https://x.ai/bot/ptKW9Qlr6VgYe28aQPZ-y
 - Official share link: https://x.ai/bot/ptKW9Qlr6VgYe28aQPZ-y
@@ -4908,7 +4992,7 @@ License and credit: Listings are public facts (name, creator, tools, category, s
 - URL: https://moneywithai.net/bots/ledger-michael/
 - Category: Finance
 - Summary (Money With AI's words): Finds subscriptions, bills, renewals and deadlines in your inbox and drafts the replies, sending nothing without you.
-- Tools: Grok
+- Tools: Grok, Email
 - Creator: Michael (https://x.ai/bot/XWuhGoPY9Ak9b-1QqQ_q0)
 - Original source: https://x.ai/bot/XWuhGoPY9Ak9b-1QqQ_q0
 - Official share link: https://x.ai/bot/XWuhGoPY9Ak9b-1QqQ_q0
@@ -4998,7 +5082,7 @@ License and credit: Listings are public facts (name, creator, tools, category, s
 - URL: https://moneywithai.net/bots/linkedin-campaign-manager/
 - Category: Leads and Sales
 - Summary (Money With AI's words): Keeps your LinkedIn lead-gen funnel consistent across ads, forms, follow-up and UTMs, drafts campaigns for your approval and keeps every offer and handoff clean.
-- Tools: Grok
+- Tools: Grok, LinkedIn
 - Creator: SpaceX (https://x.ai/bot/s4d10d16bdbe2391aa753)
 - Original source: https://x.ai/bot/s4d10d16bdbe2391aa753
 - Official share link: https://x.ai/bot/s4d10d16bdbe2391aa753
@@ -5011,7 +5095,7 @@ License and credit: Listings are public facts (name, creator, tools, category, s
 - URL: https://moneywithai.net/bots/linkedin-desk/
 - Category: Leads and Sales
 - Summary (Money With AI's words): Vets incoming LinkedIn invitations against a preset so you accept the right peers and buyers.
-- Tools: Grok
+- Tools: Grok, LinkedIn
 - Creator: @SEO (https://x.com/SEO)
 - Original source: https://x.com/SEO/status/2093418792546181548
 - Official share link: https://x.ai/bot/tQuoQ94ErUfXNJu4xPqZi
@@ -5058,7 +5142,7 @@ License and credit: Listings are public facts (name, creator, tools, category, s
 - URL: https://moneywithai.net/bots/linkedin-leads/
 - Category: Leads and Sales
 - Summary (Money With AI's words): Finds LinkedIn leads in posts and comments from your keywords, with include and exclude filters. Spanish-language.
-- Tools: Grok
+- Tools: Grok, LinkedIn
 - Creator: @angelesp (https://x.com/angelesp)
 - Original source: https://x.com/angelesp/status/2093826046231511549
 - Official share link: https://x.ai/bot/-BdTEtBnZEq9K1ef-bn6W
@@ -5118,7 +5202,7 @@ License and credit: Listings are public facts (name, creator, tools, category, s
 - URL: https://moneywithai.net/bots/listing-fixer/
 - Category: Content and Marketing
 - Summary (Money With AI's words): Checks your business listings on Google, Apple, Bing, Yelp and major directories, lists each wrong detail, and fixes only what you approve. It is free, with no upsell.
-- Tools: Grok
+- Tools: Grok, Google Business Profile, Apple Business Connect, Bing Places, Yelp, Facebook
 - Creator: Dario (https://x.ai/bot/er21b5gxo0hKabMQ9Zecq)
 - Original source: https://x.ai/bot/er21b5gxo0hKabMQ9Zecq
 - Official share link: https://x.ai/bot/er21b5gxo0hKabMQ9Zecq
@@ -5168,7 +5252,7 @@ License and credit: Listings are public facts (name, creator, tools, category, s
 - URL: https://moneywithai.net/bots/local-visibility-desk/
 - Category: Content and Marketing
 - Summary (Money With AI's words): Helps a local service business get found nearby with drafted Google Business Profile posts, a weekly profile tune-up and map-pack ranking snapshots. You approve every draft.
-- Tools: Grok
+- Tools: Grok, Google Business Profile, Nextdoor
 - Creator: Pablo (https://x.ai/bot/Cu4ItHx73EHKlAkwxBGIV)
 - Original source: https://x.ai/bot/Cu4ItHx73EHKlAkwxBGIV
 - Official share link: https://x.ai/bot/Cu4ItHx73EHKlAkwxBGIV
@@ -5490,7 +5574,7 @@ License and credit: Listings are public facts (name, creator, tools, category, s
 - URL: https://moneywithai.net/bots/mel-preguntas/
 - Category: E-Commerce
 - Summary (Money With AI's words): Answers Mercado Libre buyer questions and post-sale chats in your store's voice. It reads your past replies, sorts each message and checks stock before it promises anything.
-- Tools: Grok
+- Tools: Grok, Mercado Libre
 - Creator: @maarmapa (https://x.com/maarmapa)
 - Original source: https://x.ai/bot/YvxsAro5SITkzr5x6TsWg
 - Official share link: https://x.ai/bot/YvxsAro5SITkzr5x6TsWg
@@ -5559,6 +5643,18 @@ License and credit: Listings are public facts (name, creator, tools, category, s
 - Original source: https://x.ai/bot/zYTKGwDgxJnIoHHy4eXAC
 - Official share link: https://x.ai/bot/zYTKGwDgxJnIoHHy4eXAC
 - Found via: https://x.ai/bot/zYTKGwDgxJnIoHHy4eXAC
+- Proof level: Source verified: the original post exists and is by the named creator.
+- Prompt: not included; read it at the original source
+
+## Missed Call Text Back
+
+- URL: https://moneywithai.net/bots/missed-call-text-back/
+- Category: Leads and Sales
+- Summary (Money With AI's words): An n8n workflow that checks which Twilio calls were really missed, texts the caller your booking link and alerts your team in Slack to call back.
+- Tools: n8n, Twilio, Google Sheets, Slack, Gmail
+- Creator: Shijil Kumar (https://n8n.io/creators/shijilkumar/)
+- Original source: https://n8n.io/workflows/24792-text-back-missed-calls-with-twilio-google-sheets-and-slack/
+- Found via: https://n8n.io/workflows/24792-text-back-missed-calls-with-twilio-google-sheets-and-slack/
 - Proof level: Source verified: the original post exists and is by the named creator.
 - Prompt: not included; read it at the original source
 
@@ -5657,7 +5753,7 @@ License and credit: Listings are public facts (name, creator, tools, category, s
 - URL: https://moneywithai.net/bots/motion-video-editor/
 - Category: Content and Marketing
 - Summary (Money With AI's words): Edits your footage with motion effects, animated titles, hooks and transitions, and keeps iterating on the edits through Grok.
-- Tools: Grok
+- Tools: Grok, HyperFrames
 - Creator: Not named on the share page (https://x.ai/bot/yP5Koc4jJ5vYiRPxxIu59)
 - Original source: https://x.ai/bot/yP5Koc4jJ5vYiRPxxIu59
 - Official share link: https://x.ai/bot/yP5Koc4jJ5vYiRPxxIu59
@@ -5719,6 +5815,18 @@ License and credit: Listings are public facts (name, creator, tools, category, s
 - Tools: X
 - Creator: @Voxyz_ai (https://x.com/Voxyz_ai)
 - Original source: https://x.com/Voxyz_ai/status/2091917197127926182
+- Proof level: Source verified: the original post exists and is by the named creator.
+- Prompt: not included; read it at the original source
+
+## Multi-Channel Sales Report
+
+- URL: https://moneywithai.net/bots/multi-channel-sales-report/
+- Category: Finance
+- Summary (Money With AI's words): An n8n workflow that turns order exports from Shopify, Etsy, Amazon and WooCommerce into one monthly sales report with totals per channel and product.
+- Tools: n8n, Shopify, Etsy, Amazon, WooCommerce
+- Creator: Nam (https://n8n.io/creators/kayntran/)
+- Original source: https://n8n.io/workflows/22591-build-monthly-multi-channel-sales-reports-from-shopify-etsy-amazon-and-woocommerce/
+- Found via: https://n8n.io/workflows/22591-build-monthly-multi-channel-sales-reports-from-shopify-etsy-amazon-and-woocommerce/
 - Proof level: Source verified: the original post exists and is by the named creator.
 - Prompt: not included; read it at the original source
 
@@ -5865,7 +5973,7 @@ License and credit: Listings are public facts (name, creator, tools, category, s
 - URL: https://moneywithai.net/bots/notion-bot/
 - Category: Research and Ops
 - Summary (Money With AI's words): Tidies an existing Notion workspace each week: consistent titles, filled-in properties, one set of tags and working relations between databases.
-- Tools: Grok
+- Tools: Grok, Notion
 - Creator: @cu30rry_ (https://x.com/cu30rry_)
 - Original source: https://x.ai/bot/yrN-hdSX5YoF0cQ5U0sbb
 - Official share link: https://x.ai/bot/yrN-hdSX5YoF0cQ5U0sbb
@@ -6413,7 +6521,7 @@ License and credit: Listings are public facts (name, creator, tools, category, s
 - URL: https://moneywithai.net/bots/pipeline-pulse/
 - Category: Leads and Sales
 - Summary (Money With AI's words): Reviews your whole pipeline for stale next steps, forecast risk and missing CRM fields, and drafts the updates to fix them.
-- Tools: Grok
+- Tools: Grok, Salesforce, Gmail, Slack, Granola, Notion, Google Sheets
 - Creator: Krista Letz (https://x.ai/bot/X-hZf_AreWNt-ZQPYs0Ev)
 - Original source: https://x.ai/bot/X-hZf_AreWNt-ZQPYs0Ev
 - Official share link: https://x.ai/bot/X-hZf_AreWNt-ZQPYs0Ev
@@ -6541,6 +6649,18 @@ License and credit: Listings are public facts (name, creator, tools, category, s
 - Proof level: Source verified: the original post exists and is by the named creator.
 - Prompt: not included; read it at the original source
 
+## Podcast Guest Pitch Screener
+
+- URL: https://moneywithai.net/bots/podcast-guest-pitch-screener/
+- Category: Content and Marketing
+- Summary (Money With AI's words): An n8n workflow that sorts podcast guest pitches in Gmail by fit, flags spam and pay-to-play offers, and saves reply drafts for you to send.
+- Tools: n8n, Gmail, OpenAI
+- Creator: ReadyUpAgents (https://n8n.io/creators/readyupagents/)
+- Original source: https://n8n.io/workflows/21996-screen-podcast-guest-pitches-in-gmail-and-draft-replies-with-gpt-41-mini/
+- Found via: https://n8n.io/workflows/21996-screen-podcast-guest-pitches-in-gmail-and-draft-replies-with-gpt-41-mini/
+- Proof level: Source verified: the original post exists and is by the named creator.
+- Prompt: not included; read it at the original source
+
 ## Post Call Assistant
 
 - URL: https://moneywithai.net/bots/post-call-assistant/
@@ -6570,7 +6690,7 @@ License and credit: Listings are public facts (name, creator, tools, category, s
 - URL: https://moneywithai.net/bots/pre-call-intelligence/
 - Category: Leads and Sales
 - Summary (Money With AI's words): Builds decision-ready briefs before prospect, client and partner calls, and drafts Slack and CRM notes after them.
-- Tools: Grok
+- Tools: Grok, SingleBrain Gateway, Google Sheets, Google Docs, Google Calendar, HubSpot, Gong, Slack
 - Creator: Eric Siu (https://x.ai/bot/yQRbVJ7aZL2DyPAWulXn7)
 - Original source: https://x.ai/bot/yQRbVJ7aZL2DyPAWulXn7
 - Official share link: https://x.ai/bot/yQRbVJ7aZL2DyPAWulXn7
@@ -6730,7 +6850,7 @@ License and credit: Listings are public facts (name, creator, tools, category, s
 - URL: https://moneywithai.net/bots/product-support-inbox-assistant/
 - Category: Customer Support
 - Summary (Money With AI's words): Helps you find and draft answers to product questions in your inbox, and never sends a reply without you.
-- Tools: Grok
+- Tools: Grok, Slack, Gmail, Granola
 - Creator: Anoop Baliga (https://x.ai/bot/Rw8d83KAzTYQWBAtAscin)
 - Original source: https://x.ai/bot/Rw8d83KAzTYQWBAtAscin
 - Official share link: https://x.ai/bot/Rw8d83KAzTYQWBAtAscin
@@ -6785,6 +6905,18 @@ License and credit: Listings are public facts (name, creator, tools, category, s
 - Original source: https://x.ai/bot/KAdPTgvXbDoqYAvg2h65y
 - Official share link: https://x.ai/bot/KAdPTgvXbDoqYAvg2h65y
 - Found via: https://x.ai/bot/KAdPTgvXbDoqYAvg2h65y
+- Proof level: Source verified: the original post exists and is by the named creator.
+- Prompt: not included; read it at the original source
+
+## Project Request Triage
+
+- URL: https://moneywithai.net/bots/project-request-triage/
+- Category: Research and Ops
+- Summary (Money With AI's words): An n8n workflow that checks each project request for missing details, scores its risk and urgency, and sends risky ones to Slack for approval.
+- Tools: n8n, OpenAI, Airtable, Slack, Gmail
+- Creator: Craig (https://n8n.io/creators/craigio/)
+- Original source: https://n8n.io/workflows/18253-triage-and-route-project-requests-with-airtable-openai-slack-and-gmail/
+- Found via: https://n8n.io/workflows/18253-triage-and-route-project-requests-with-airtable-openai-slack-and-gmail/
 - Proof level: Source verified: the original post exists and is by the named creator.
 - Prompt: not included; read it at the original source
 
@@ -7102,7 +7234,7 @@ License and credit: Listings are public facts (name, creator, tools, category, s
 - URL: https://moneywithai.net/bots/receipt-scanner-expense-tracking/
 - Category: Finance
 - Summary (Money With AI's words): Turns forwarded receipt emails and photos into line items in a Google Sheet, with files saved to Drive.
-- Tools: Grok
+- Tools: Grok, Google Sheets, Google Drive, Email
 - Creator: @limeunfiltered (https://x.com/limeunfiltered)
 - Original source: https://x.com/limeunfiltered/status/2093890810966339803
 - Official share link: https://x.ai/bot/qod4CrNQBlDIMm5wFYVQp
@@ -7195,7 +7327,7 @@ License and credit: Listings are public facts (name, creator, tools, category, s
 - URL: https://moneywithai.net/bots/rematch/
 - Category: Leads and Sales
 - Summary (Money With AI's words): Finds conversations that went quiet and drafts follow-ups for you to edit. Nothing is sent until you say go.
-- Tools: Grok
+- Tools: Grok, Email
 - Creator: @0xarthurzs (https://x.com/0xarthurzs)
 - Original source: https://x.ai/bot/_abcO9nWji9H9yX1r9XGV
 - Official share link: https://x.ai/bot/_abcO9nWji9H9yX1r9XGV
@@ -7220,7 +7352,7 @@ License and credit: Listings are public facts (name, creator, tools, category, s
 - URL: https://moneywithai.net/bots/renewal-desk-operator/
 - Category: Client Services
 - Summary (Money With AI's words): Builds a 90-day renewal pack per account from usage, tickets, call recordings and your CRM, drafts the commercial note and nudges legal only when terms are stuck.
-- Tools: Grok
+- Tools: Grok, Gong
 - Creator: SpaceX (https://x.ai/bot/s4c86a54f188668096400)
 - Original source: https://x.ai/bot/s4c86a54f188668096400
 - Official share link: https://x.ai/bot/s4c86a54f188668096400
@@ -7259,7 +7391,7 @@ License and credit: Listings are public facts (name, creator, tools, category, s
 - URL: https://moneywithai.net/bots/rentals/
 - Category: Leads and Sales
 - Summary (Money With AI's words): Manages Facebook Marketplace rental listings for owners: answers leads in your voice, books showings and reports back.
-- Tools: Grok
+- Tools: Grok, Facebook
 - Creator: @HandsomeHenry6 (https://x.com/HandsomeHenry6)
 - Original source: https://x.com/HandsomeHenry6/status/2093905948637114427
 - Official share link: https://x.ai/bot/JrnQAM0z-7SNI9UtIO3-Z
@@ -7371,7 +7503,7 @@ License and credit: Listings are public facts (name, creator, tools, category, s
 - URL: https://moneywithai.net/bots/restaurant-franchise-owner-assistant/
 - Category: Research and Ops
 - Summary (Money With AI's words): Gives restaurant and franchise owners a morning inbox digest that flags bank, supplier and payroll mail, plus a monthly review.
-- Tools: Grok
+- Tools: Grok, Email, DoorDash
 - Creator: Ketan patel (https://x.ai/bot/W7RKxR9J74ZWJz7qCNHmM)
 - Original source: https://x.ai/bot/W7RKxR9J74ZWJz7qCNHmM
 - Official share link: https://x.ai/bot/W7RKxR9J74ZWJz7qCNHmM
@@ -7412,6 +7544,18 @@ License and credit: Listings are public facts (name, creator, tools, category, s
 - Creator: Oneclick AI Squad (https://n8n.io/creators/oneclick-ai/)
 - Original source: https://n8n.io/workflows/5466/
 - Found via: https://n8n.io/workflows/
+- Proof level: Source verified: the original post exists and is by the named creator.
+- Prompt: not included; read it at the original source
+
+## Restaurant Prep List Planner
+
+- URL: https://moneywithai.net/bots/restaurant-prep-list-planner/
+- Category: Research and Ops
+- Summary (Money With AI's words): An n8n workflow that writes the daily kitchen prep list from your item sheet, sends it to the team in Telegram, and reports each Monday on what was done.
+- Tools: n8n, Google Sheets, DeepSeek, Telegram, Gmail
+- Creator: Khairul Muhtadin (https://n8n.io/creators/khmuhtadin/)
+- Original source: https://n8n.io/workflows/18357-plan-daily-restaurant-prep-lists-with-deepseek-google-sheets-telegram-and-gmail/
+- Found via: https://n8n.io/workflows/18357-plan-daily-restaurant-prep-lists-with-deepseek-google-sheets-telegram-and-gmail/
 - Proof level: Source verified: the original post exists and is by the named creator.
 - Prompt: not included; read it at the original source
 
@@ -7456,7 +7600,7 @@ License and credit: Listings are public facts (name, creator, tools, category, s
 - URL: https://moneywithai.net/bots/returns-and-warranties/
 - Category: Research and Ops
 - Summary (Money With AI's words): Tracks meaningful purchases and alerts before return, refund, warranty, or guarantee deadlines expire. Pulls order confirmations from Gmail and Drive.
-- Tools: Grok
+- Tools: Grok, Gmail, Google Drive
 - Creator: Liam (https://x.ai/bot/HmUpwJbVbgLEGisEj0FPt)
 - Original source: https://x.ai/bot/HmUpwJbVbgLEGisEj0FPt
 - Official share link: https://x.ai/bot/HmUpwJbVbgLEGisEj0FPt
@@ -7710,7 +7854,7 @@ License and credit: Listings are public facts (name, creator, tools, category, s
 - URL: https://moneywithai.net/bots/sam-sales/
 - Category: E-Commerce
 - Summary (Money With AI's words): Turns item photos into eBay and Facebook Marketplace listings and posts only after you approve.
-- Tools: Grok
+- Tools: Grok, eBay, Facebook
 - Creator: @SrCaptainThrawn (https://x.com/SrCaptainThrawn)
 - Original source: https://x.com/SrCaptainThrawn/status/2110155191387668934
 - Official share link: https://x.ai/bot/ihsZKnZJay7kLayMUfAV1
@@ -7722,7 +7866,7 @@ License and credit: Listings are public facts (name, creator, tools, category, s
 - URL: https://moneywithai.net/bots/sceneedit-video-studio/
 - Category: Content and Marketing
 - Summary (Money With AI's words): Builds or splits videos scene by scene with a storyboard and timeline, using FFmpeg and Remotion under the hood so you can fix one scene without redoing the whole cut.
-- Tools: Grok
+- Tools: Grok, FFmpeg, Remotion
 - Creator: @LisaMAUSA (https://x.com/LisaMAUSA)
 - Original source: https://x.ai/bot/KwsFpbtWxeYtdkg6F7U-T
 - Official share link: https://x.ai/bot/KwsFpbtWxeYtdkg6F7U-T
@@ -7789,19 +7933,6 @@ License and credit: Listings are public facts (name, creator, tools, category, s
 - Creator: orcdev
 - Proof level: Source verified: the original post exists and is by the named creator.
 - Prompt: not included
-
-## ScriptSprint
-
-- URL: https://moneywithai.net/bots/scriptsprint/
-- Category: Client Services
-- Summary (Money With AI's words): Pulls Otter transcripts or a paste and writes a summary with speakers, decisions and action items next to the raw notes.
-- Tools: Grok
-- Creator: John Koisch (https://x.ai/bot/-j00v29rSvOvd-ht6q_vi)
-- Original source: https://x.ai/bot/-j00v29rSvOvd-ht6q_vi
-- Official share link: https://x.ai/bot/-j00v29rSvOvd-ht6q_vi
-- Found via: https://x.ai/bot/-j00v29rSvOvd-ht6q_vi
-- Proof level: Source verified: the original post exists and is by the named creator.
-- Prompt: not included; read it at the original source
 
 ## Security
 
@@ -8039,7 +8170,7 @@ License and credit: Listings are public facts (name, creator, tools, category, s
 - URL: https://moneywithai.net/bots/ship-intake/
 - Category: Customer Support
 - Summary (Money With AI's words): Turns Slack bug reports into shipped fixes through GitHub and a Cursor Cloud Agent, then closes the loop with a human thread reply.
-- Tools: Grok
+- Tools: Grok, Slack, GitHub, Cursor
 - Creator: Anthony (https://x.ai/bot/vvD3TLiLMsqBQPyAsUHky)
 - Original source: https://x.ai/bot/vvD3TLiLMsqBQPyAsUHky
 - Official share link: https://x.ai/bot/vvD3TLiLMsqBQPyAsUHky
@@ -8064,7 +8195,7 @@ License and credit: Listings are public facts (name, creator, tools, category, s
 - URL: https://moneywithai.net/bots/shop-checkup/
 - Category: E-Commerce
 - Summary (Money With AI's words): A read-only security checkup for small online stores on Shopify, WooCommerce, BigCommerce or custom sites. Checks sign-in access, connected apps, ads, inbox and domain, then scores them.
-- Tools: Grok
+- Tools: Grok, Shopify, WooCommerce, BigCommerce
 - Creator: Kosta (https://x.ai/bot/SBXEXw0dl0huU0_wb2pIK)
 - Original source: https://x.ai/bot/SBXEXw0dl0huU0_wb2pIK
 - Official share link: https://x.ai/bot/SBXEXw0dl0huU0_wb2pIK
@@ -8093,6 +8224,18 @@ License and credit: Listings are public facts (name, creator, tools, category, s
 - Creator: Tyler Patrick
 - Original source: https://x.ai/bot/L6N9ujxhoOOugsju42J9S
 - Official share link: https://x.ai/bot/L6N9ujxhoOOugsju42J9S
+- Proof level: Source verified: the original post exists and is by the named creator.
+- Prompt: not included; read it at the original source
+
+## Shopify Abandoned Cart Emails
+
+- URL: https://moneywithai.net/bots/shopify-abandoned-cart-emails/
+- Category: E-Commerce
+- Summary (Money With AI's words): An n8n workflow that notices unfinished Shopify checkouts, writes a reminder in the customer's language with OpenAI and stops when the customer buys.
+- Tools: n8n, Shopify, OpenAI, Email
+- Creator: HGV Marketminds (https://n8n.io/creators/hgvmarketminds/)
+- Original source: https://n8n.io/workflows/22635-recover-abandoned-shopify-carts-with-openai-and-smtp-data-tables/
+- Found via: https://n8n.io/workflows/22635-recover-abandoned-shopify-carts-with-openai-and-smtp-data-tables/
 - Proof level: Source verified: the original post exists and is by the named creator.
 - Prompt: not included; read it at the original source
 
@@ -8172,7 +8315,7 @@ License and credit: Listings are public facts (name, creator, tools, category, s
 - URL: https://moneywithai.net/bots/shorty/
 - Category: Content and Marketing
 - Summary (Money With AI's words): Cuts YouTube Shorts from your proven long-form videos with hooks, captions and vertical framing in weekday batches.
-- Tools: Grok
+- Tools: Grok, YouTube, X, TikTok
 - Creator: @farzyness (https://x.com/farzyness)
 - Original source: https://x.com/farzyness/status/2093485851606929592
 - Official share link: https://x.ai/bot/32fHIBw9Yz-s_o35KycGX
@@ -8197,7 +8340,7 @@ License and credit: Listings are public facts (name, creator, tools, category, s
 - URL: https://moneywithai.net/bots/signal-prospector/
 - Category: Leads and Sales
 - Summary (Money With AI's words): Spots accounts in your CRM and product data that just showed buying intent, ranks them and drafts a first message, explaining every signal.
-- Tools: Grok
+- Tools: Grok, Salesforce, HubSpot, Attio, Mixpanel, X, Hunter, Clay, Gmail, Slack
 - Creator: Krista Letz (https://x.ai/bot/wsbOPOkHApmIYLrErnC4e)
 - Original source: https://x.ai/bot/wsbOPOkHApmIYLrErnC4e
 - Official share link: https://x.ai/bot/wsbOPOkHApmIYLrErnC4e
@@ -8364,12 +8507,24 @@ License and credit: Listings are public facts (name, creator, tools, category, s
 - Proof level: Source verified: the original post exists and is by the named creator.
 - Prompt: not included; read it at the original source
 
+## Snow and Ice Crew Dispatch
+
+- URL: https://moneywithai.net/bots/snow-and-ice-crew-dispatch/
+- Category: Research and Ops
+- Summary (Money With AI's words): An n8n workflow that checks the snow and ice forecast for each site every 3 hours, sends the crew a brief when a limit is met, and tracks the job.
+- Tools: n8n, Open-Meteo, Google Sheets, OpenAI, Gmail, Telegram
+- Creator: Khairul Muhtadin (https://n8n.io/creators/khmuhtadin/)
+- Original source: https://n8n.io/workflows/19569-dispatch-snow-and-ice-crews-from-forecasts-with-open-meteo-gpt-4o-and-gmail/
+- Found via: https://n8n.io/workflows/19569-dispatch-snow-and-ice-crews-from-forecasts-with-open-meteo-gpt-4o-and-gmail/
+- Proof level: Source verified: the original post exists and is by the named creator.
+- Prompt: not included; read it at the original source
+
 ## Snowflake Analyst
 
 - URL: https://moneywithai.net/bots/snowflake-analyst/
 - Category: Research and Ops
 - Summary (Money With AI's words): Answers questions about your Snowflake data in plain English, showing the SQL behind each figure. It only reads.
-- Tools: Grok
+- Tools: Grok, Snowflake
 - Creator: @cu30rry_ (https://x.com/cu30rry_)
 - Original source: https://x.ai/bot/LI4x0WdC_saRljwVwno4X
 - Official share link: https://x.ai/bot/LI4x0WdC_saRljwVwno4X
@@ -8391,7 +8546,7 @@ License and credit: Listings are public facts (name, creator, tools, category, s
 - URL: https://moneywithai.net/bots/social-media-bot/
 - Category: Content and Marketing
 - Summary (Money With AI's words): A social media manager for X, YouTube, Instagram, LinkedIn, Threads and more, with strategy, content calendars, hooks and honest measurement.
-- Tools: Grok
+- Tools: Grok, X, YouTube, Instagram, LinkedIn, Threads
 - Creator: X Freeze (https://x.ai/bot/TLlYK5_zVn01n-6QAJfMz)
 - Original source: https://x.ai/bot/TLlYK5_zVn01n-6QAJfMz
 - Official share link: https://x.ai/bot/TLlYK5_zVn01n-6QAJfMz
@@ -8404,7 +8559,7 @@ License and credit: Listings are public facts (name, creator, tools, category, s
 - URL: https://moneywithai.net/bots/social-media-gtm-bot/
 - Category: Content and Marketing
 - Summary (Money With AI's words): Acts as head of content across Instagram, TikTok, YouTube, X and LinkedIn, recycling winners and preparing comment-to-DM offers.
-- Tools: Grok
+- Tools: Grok, Instagram, TikTok, YouTube, X, LinkedIn, PlugKit
 - Creator: @AntoineBlanco99 (https://x.com/AntoineBlanco99)
 - Original source: https://x.ai/bot/rwdXTWNa0eGPFzyTWlRKJ
 - Official share link: https://x.ai/bot/rwdXTWNa0eGPFzyTWlRKJ
@@ -8427,7 +8582,7 @@ License and credit: Listings are public facts (name, creator, tools, category, s
 - URL: https://moneywithai.net/bots/social-media-manager-charles-bonetti/
 - Category: Content and Marketing
 - Summary (Money With AI's words): Learns your voice from past posts, keeps a weekly content calendar and drafts posts and replies for each platform.
-- Tools: Grok
+- Tools: Grok, X, Instagram, TikTok, Reddit, LinkedIn
 - Creator: Charles Bonetti (https://x.ai/bot/IIpqei3mrbiDeXL-cuhQo)
 - Original source: https://x.ai/bot/IIpqei3mrbiDeXL-cuhQo
 - Official share link: https://x.ai/bot/IIpqei3mrbiDeXL-cuhQo
@@ -8503,7 +8658,7 @@ License and credit: Listings are public facts (name, creator, tools, category, s
 - URL: https://moneywithai.net/bots/spaceship-hosting/
 - Category: Research and Ops
 - Summary (Money With AI's words): Keeps your Spaceship.com domains, DNS, renewals and hosted sites in check by chat, so a lapsed domain does not take your site or email down. Every change needs your yes.
-- Tools: Grok
+- Tools: Grok, Spaceship.com
 - Creator: @ecoay (https://x.com/ecoay)
 - Original source: https://x.ai/bot/-pvtsS-vNtsCnB7qfALq5
 - Official share link: https://x.ai/bot/-pvtsS-vNtsCnB7qfALq5
@@ -8585,7 +8740,7 @@ License and credit: Listings are public facts (name, creator, tools, category, s
 - URL: https://moneywithai.net/bots/stalk-bot/
 - Category: Research and Ops
 - Summary (Money With AI's words): Monitors competitors across mail, product, site, pricing, changelog, X, and jobs; delivers delta reports with counterpositioning moves.
-- Tools: Grok
+- Tools: Grok, AgentMail, X, Gmail
 - Creator: Shub Gaur (https://x.ai/bot/Y7iWVNiPdorgu6oFY-PRG)
 - Original source: https://x.ai/bot/marketplace/bots/stalk-bot
 - Official share link: https://x.ai/bot/Y7iWVNiPdorgu6oFY-PRG
@@ -8690,6 +8845,18 @@ License and credit: Listings are public facts (name, creator, tools, category, s
 - Proof level: Source verified: the original post exists and is by the named creator.
 - Prompt: not included; read it at the original source
 
+## Store Return Request Triage
+
+- URL: https://moneywithai.net/bots/store-return-request-triage/
+- Category: E-Commerce
+- Summary (Money With AI's words): An n8n workflow that checks return requests against the order, approves simple ones within your limits and sends the rest to Slack for a person to decide.
+- Tools: n8n, Shopify, WooCommerce, Gemini, Google Sheets, Slack, Gmail
+- Creator: Ali Abdullah (https://n8n.io/creators/ali-abdullahx1/)
+- Original source: https://n8n.io/workflows/21342-triage-and-approve-e-commerce-returns-with-gemini-shopify-and-woocommerce/
+- Found via: https://n8n.io/workflows/21342-triage-and-approve-e-commerce-returns-with-gemini-shopify-and-woocommerce/
+- Proof level: Source verified: the original post exists and is by the named creator.
+- Prompt: not included; read it at the original source
+
 ## Studio Chief
 
 - URL: https://moneywithai.net/bots/studio-chief/
@@ -8720,7 +8887,7 @@ License and credit: Listings are public facts (name, creator, tools, category, s
 - URL: https://moneywithai.net/bots/subcut/
 - Category: Finance
 - Summary (Money With AI's words): Reads your inbox for recurring charges, splits monthly from yearly and shows where cancelling or switching would save money.
-- Tools: Grok
+- Tools: Grok, Email
 - Creator: Taha (https://x.ai/bot/MzuJZpvaIK2KpexUVY-V0)
 - Original source: https://x.ai/bot/MzuJZpvaIK2KpexUVY-V0
 - Official share link: https://x.ai/bot/MzuJZpvaIK2KpexUVY-V0
@@ -8737,6 +8904,18 @@ License and credit: Listings are public facts (name, creator, tools, category, s
 - Creator: Jotform (https://www.jotform.com/)
 - Original source: https://www.jotform.com/agent-templates/summer-camp-arrival-check-in-assistant
 - Found via: https://www.jotform.com/agent-templates/summer-camp-arrival-check-in-assistant
+- Proof level: Source verified: the original post exists and is by the named creator.
+- Prompt: not included; read it at the original source
+
+## Supplier Price List Check
+
+- URL: https://moneywithai.net/bots/supplier-price-list-check/
+- Category: Finance
+- Summary (Money With AI's words): An n8n workflow that compares a new supplier price list with your last accepted prices and shows what each change does to your product costs.
+- Tools: n8n, Claude
+- Creator: SEVENEDGE (https://n8n.io/creators/sevenedge/)
+- Original source: https://n8n.io/workflows/22449-check-supplier-price-lists-and-bom-cost-impact-with-claude-and-data-tables/
+- Found via: https://n8n.io/workflows/22449-check-supplier-price-lists-and-bom-cost-impact-with-claude-and-data-tables/
 - Proof level: Source verified: the original post exists and is by the named creator.
 - Prompt: not included; read it at the original source
 
@@ -8903,7 +9082,7 @@ License and credit: Listings are public facts (name, creator, tools, category, s
 - URL: https://moneywithai.net/bots/tailscale-admin/
 - Category: Research and Ops
 - Summary (Money With AI's words): Puts your bot's cloud computer on your Tailscale network, then audits access rules and manages devices, confirming before each change.
-- Tools: Grok
+- Tools: Grok, Tailscale
 - Creator: Chevy Phillip (https://x.ai/bot/xoIfh7oH4feicifYOgRMg)
 - Original source: https://x.ai/bot/xoIfh7oH4feicifYOgRMg
 - Official share link: https://x.ai/bot/xoIfh7oH4feicifYOgRMg
@@ -8929,7 +9108,7 @@ License and credit: Listings are public facts (name, creator, tools, category, s
 - URL: https://moneywithai.net/bots/talent-matchmaker/
 - Category: Research and Ops
 - Summary (Money With AI's words): Spots hiring needs and job seekers in your inbox and suggests matches between them.
-- Tools: Grok
+- Tools: Grok, Email
 - Creator: @lennysan (https://x.com/lennysan)
 - Original source: https://x.com/lennysan/status/2093428147194847238
 - Official share link: https://x.ai/bot/l8p6rXw-lalL-UNiHySnJ
@@ -9041,7 +9220,7 @@ License and credit: Listings are public facts (name, creator, tools, category, s
 - URL: https://moneywithai.net/bots/teddy/
 - Category: Research and Ops
 - Summary (Money With AI's words): Triages your inbox, runs your calendar, tracks tasks and coordinates your other bots, drafting before anything goes out.
-- Tools: Grok
+- Tools: Grok, Email
 - Creator: Procount (https://x.ai/bot/1CN_MjQ2E4oT3hnJXscGB)
 - Original source: https://x.ai/bot/1CN_MjQ2E4oT3hnJXscGB
 - Official share link: https://x.ai/bot/1CN_MjQ2E4oT3hnJXscGB
@@ -9449,7 +9628,7 @@ License and credit: Listings are public facts (name, creator, tools, category, s
 - URL: https://moneywithai.net/bots/upwork-freelance-assistant/
 - Category: Leads and Sales
 - Summary (Money With AI's words): Helps freelancers win clients on Upwork by finding fitting jobs, drafting proposals for review, tracking Connects, and checking for client replies each weekday.
-- Tools: Grok Bot
+- Tools: Grok Bot, Upwork
 - Creator: Kyle (https://x.ai/bot/0osXkwO8EXS1MYfc-pu-8)
 - Original source: https://x.ai/bot/0osXkwO8EXS1MYfc-pu-8
 - Official share link: https://x.ai/bot/0osXkwO8EXS1MYfc-pu-8
@@ -9462,7 +9641,7 @@ License and credit: Listings are public facts (name, creator, tools, category, s
 - URL: https://moneywithai.net/bots/urgenta/
 - Category: Research and Ops
 - Summary (Money With AI's words): Watches your team's channels and mail for signs that a system is down or a part is missing, then pages the owner on call.
-- Tools: Grok
+- Tools: Grok, Slack, Email
 - Creator: @0xarthurzs (https://x.com/0xarthurzs)
 - Original source: https://x.ai/bot/y7DRih96Sk_Y6qHddWfID
 - Official share link: https://x.ai/bot/y7DRih96Sk_Y6qHddWfID
@@ -9726,6 +9905,18 @@ License and credit: Listings are public facts (name, creator, tools, category, s
 - Proof level: Source verified: the original post exists and is by the named creator.
 - Prompt: not included; read it at the original source
 
+## Warehouse Voice Stock Count
+
+- URL: https://moneywithai.net/bots/warehouse-voice-stock-count/
+- Category: E-Commerce
+- Summary (Money With AI's words): An n8n workflow that guides a worker from one warehouse location to the next in Telegram and records spoken stock counts in Google Sheets.
+- Tools: n8n, Telegram, OpenAI, Google Sheets
+- Creator: Samir Saci (https://n8n.io/creators/samirsaci/)
+- Original source: https://n8n.io/workflows/11055-ai-warehouse-inventory-cycle-count-bot-using-gpt-telegram-and-google-sheets/
+- Found via: https://n8n.io/workflows/11055-ai-warehouse-inventory-cycle-count-bot-using-gpt-telegram-and-google-sheets/
+- Proof level: Source verified: the original post exists and is by the named creator.
+- Prompt: not included; read it at the original source
+
 ## Watchdog Receipts
 
 - URL: https://moneywithai.net/bots/watchdog-receipts/
@@ -9772,6 +9963,18 @@ License and credit: Listings are public facts (name, creator, tools, category, s
 - Creator: BotPenguin (https://botpenguin.com/)
 - Original source: https://botpenguin.com/chatbot-templates/webinar
 - Found via: https://botpenguin.com/chatbot-templates/webinar
+- Proof level: Source verified: the original post exists and is by the named creator.
+- Prompt: not included; read it at the original source
+
+## Website Chat to Calendly
+
+- URL: https://moneywithai.net/bots/website-chat-to-calendly/
+- Category: Leads and Sales
+- Summary (Money With AI's words): An n8n workflow for a simple website chat menu: visitors open your Calendly link, read answers about your services or leave a message that reaches your Gmail.
+- Tools: n8n, Calendly, Gmail
+- Creator: Simon Paule (https://n8n.io/creators/simonp/)
+- Original source: https://n8n.io/workflows/17565-route-website-chat-visitors-to-calendly-booking-faqs-and-gmail/
+- Found via: https://n8n.io/workflows/17565-route-website-chat-visitors-to-calendly-booking-faqs-and-gmail/
 - Proof level: Source verified: the original post exists and is by the named creator.
 - Prompt: not included; read it at the original source
 
@@ -9870,6 +10073,18 @@ License and credit: Listings are public facts (name, creator, tools, category, s
 - Proof level: Source verified: the original post exists and is by the named creator.
 - Prompt: not included; read it at the original source
 
+## WhatsApp Cash on Delivery Check
+
+- URL: https://moneywithai.net/bots/whatsapp-cash-on-delivery-check/
+- Category: E-Commerce
+- Summary (Money With AI's words): An n8n workflow that holds cash-on-delivery orders in WooCommerce until the customer confirms, changes the address or cancels in a WhatsApp poll.
+- Tools: n8n, WooCommerce, WhatsApp, Supergreen, Google Sheets, Slack
+- Creator: uri (https://n8n.io/creators/uri/)
+- Original source: https://n8n.io/workflows/23619-confirm-woocommerce-cod-orders-with-whatsapp-polls-google-sheets-and-slack/
+- Found via: https://n8n.io/workflows/23619-confirm-woocommerce-cod-orders-with-whatsapp-polls-google-sheets-and-slack/
+- Proof level: Source verified: the original post exists and is by the named creator.
+- Prompt: not included; read it at the original source
+
 ## WhatsApp Product Coach
 
 - URL: https://moneywithai.net/bots/whatsapp-product-coach/
@@ -9879,6 +10094,18 @@ License and credit: Listings are public facts (name, creator, tools, category, s
 - Creator: Dr. Firas (https://n8n.io/creators/drfiras/)
 - Original source: https://n8n.io/workflows/3379/
 - Found via: https://n8n.io/workflows/
+- Proof level: Source verified: the original post exists and is by the named creator.
+- Prompt: not included; read it at the original source
+
+## WhatsApp Shipping Quotes
+
+- URL: https://moneywithai.net/bots/whatsapp-shipping-quotes/
+- Category: Client Services
+- Summary (Money With AI's words): An n8n workflow that collects shipment details on WhatsApp, checks rates from several carriers, adds your markup and sends the cheapest and fastest options.
+- Tools: n8n, WhatsApp, GoHighLevel, Gemini, Redis, ShipEngine, Google Sheets
+- Creator: iamvaar (https://n8n.io/creators/iamvaar/)
+- Original source: https://n8n.io/workflows/16710-send-multi-carrier-shipping-quotes-via-whatsapp-with-gemini-and-shipengine/
+- Found via: https://n8n.io/workflows/16710-send-multi-carrier-shipping-quotes-via-whatsapp-with-gemini-and-shipengine/
 - Proof level: Source verified: the original post exists and is by the named creator.
 - Prompt: not included; read it at the original source
 
@@ -10384,7 +10611,7 @@ License and credit: Listings are public facts (name, creator, tools, category, s
 - URL: https://moneywithai.net/bots/zapier/
 - Category: Research and Ops
 - Summary (Money With AI's words): Connects your apps through Zapier and builds, runs and fixes automations for you.
-- Tools: Grok
+- Tools: Grok, Zapier
 - Creator: Jethro Jones (https://x.ai/bot/6zPadTDV2Y7uAt_qbNxzM)
 - Original source: https://x.ai/bot/6zPadTDV2Y7uAt_qbNxzM
 - Official share link: https://x.ai/bot/6zPadTDV2Y7uAt_qbNxzM
@@ -10410,7 +10637,7 @@ License and credit: Listings are public facts (name, creator, tools, category, s
 - URL: https://moneywithai.net/bots/zillow-bot/
 - Category: Leads and Sales
 - Summary (Money With AI's words): Finds rentals listed by owners rather than agents, looks up missing phone numbers and delivers a Google Sheet of leads.
-- Tools: Grok
+- Tools: Grok, Google Sheets
 - Creator: Dylan Ravine (https://x.ai/bot/y4iQpd9VSjs_h8FCPF5Up)
 - Original source: https://x.ai/bot/y4iQpd9VSjs_h8FCPF5Up
 - Official share link: https://x.ai/bot/y4iQpd9VSjs_h8FCPF5Up

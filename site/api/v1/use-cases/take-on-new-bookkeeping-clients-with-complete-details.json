@@ -1,0 +1,135 @@
+{
+  "type": "use-case",
+  "slug": "take-on-new-bookkeeping-clients-with-complete-details",
+  "title": "Take on New Bookkeeping Clients with Complete Details",
+  "category": "Finance",
+  "category_slug": "finance",
+  "money_model": "Sell a service",
+  "difficulty": "Beginner",
+  "summary": "Collect the same details from every new bookkeeping client, then keep an eye on their missing documents and due dates.",
+  "money_potential": {
+    "tier": 2,
+    "symbol": "$$",
+    "label": "Medium",
+    "basis": "Assumes a bookkeeper who collects new client details by email or phone.",
+    "claim_label": "E",
+    "note": "Value tiers are our rough estimates (labeled Estimate) of relative value to the business, each with its assumption. They are not promises, income claims or advice. Results depend on your market, offer and effort."
+  },
+  "how_it_makes_money": [
+    "Less unpaid time spent asking for basic details.",
+    "Quotes based on real transaction and payroll details."
+  ],
+  "who_its_for": [
+    "Independent bookkeepers.",
+    "Small accounting offices without an assistant."
+  ],
+  "stack": [
+    {
+      "bot": "bookkeeping-client-intake-ai-agent",
+      "name": "Bookkeeping Client Intake AI Agent",
+      "role": "Asks each new client for contact, company and bookkeeping details in a chat.",
+      "creator": "Jotform",
+      "tools": [
+        "Jotform"
+      ],
+      "url": "https://moneywithai.net/bots/bookkeeping-client-intake-ai-agent/",
+      "official_share_url": null
+    },
+    {
+      "bot": "tax-firm-os",
+      "name": "Tax Firm OS",
+      "role": "Reads office email, suggests replies and watches for missing documents and due dates.",
+      "creator": "Amervim",
+      "tools": [
+        "Grok"
+      ],
+      "url": "https://moneywithai.net/bots/tax-firm-os/",
+      "official_share_url": "https://x.ai/bot/vJqjJphtZRkdBTYBxmWur"
+    }
+  ],
+  "tools": [
+    "Jotform",
+    "Grok"
+  ],
+  "diagram": {
+    "engine": "Grok Bot",
+    "inputs": [
+      {
+        "label": "Your list of services",
+        "tool": null
+      },
+      {
+        "label": "Answers from the new client",
+        "tool": null
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "by": "bookkeeping-client-intake-ai-agent",
+        "name": "Bookkeeping Client Intake AI Agent",
+        "does": "Collects contact, company and bookkeeping details",
+        "tools": [
+          "Jotform"
+        ]
+      },
+      {
+        "order": 2,
+        "by": "you",
+        "name": "You",
+        "does": "Checks the details, sets the price and signs the client",
+        "tools": []
+      },
+      {
+        "order": 3,
+        "by": "tax-firm-os",
+        "name": "Tax Firm OS",
+        "does": "Suggests replies and watches for missing documents",
+        "tools": [
+          "Grok"
+        ]
+      }
+    ],
+    "outputs": [
+      "A complete record for each new client",
+      "Suggested replies and due date notices"
+    ]
+  },
+  "steps": [
+    "Decide which details you need before you quote.",
+    "Share the intake agent with new clients.",
+    "Check the answers, call the client and send your quote.",
+    "Add the client to Tax Firm OS and read each suggested reply before you send it."
+  ],
+  "guardrails": [
+    "You check every answer and set every price yourself.",
+    "You stay in charge of sending, signing and filing."
+  ],
+  "claims": [
+    {
+      "text": "The template page says the agent collects contact details, number of transactions, accounting software and payroll details.",
+      "label": "V",
+      "source": "https://www.jotform.com/agent-templates/bookkeeping-client-intake-ai-agent",
+      "checked": "2026-12-24"
+    },
+    {
+      "text": "The share page says Tax Firm OS reads email and suggests replies but never sends.",
+      "label": "V",
+      "source": "https://x.ai/bot/vJqjJphtZRkdBTYBxmWur",
+      "checked": "2026-12-24"
+    }
+  ],
+  "latest_bot_added_at": "2026-12-24T05:00:00.000Z",
+  "featured": {
+    "rank": 31,
+    "score": 87,
+    "money": 27,
+    "profile": 30,
+    "visuals": 20,
+    "difficulty": 10,
+    "override": null,
+    "rules": "https://moneywithai.net/llms.txt"
+  },
+  "url": "https://moneywithai.net/use-cases/take-on-new-bookkeeping-clients-with-complete-details/",
+  "json_url": "https://moneywithai.net/api/v1/use-cases/take-on-new-bookkeeping-clients-with-complete-details.json"
+}

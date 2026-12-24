@@ -1,8 +1,8 @@
 {
   "name": "Money With AI: business use cases",
   "url": "https://moneywithai.net/use-cases/",
-  "generated_at": "2026-12-23T16:44:30.000Z",
-  "count": 269,
+  "generated_at": "2026-12-24T09:03:19.000Z",
+  "count": 289,
   "license_note": "Listings are public facts (name, creator, tools, category, source link) with credit to each creator. Summaries are written by Money With AI. Creator prompts are not included unless the creator opted in. Quote freely with a link back to the listing and the original source. Site code: MIT License; the full notice is at https://moneywithai.net/LICENSE.txt.",
   "attribution": "Credit the bot creator (creator.handle, creator.url) and link the original source (source_url) plus our listing page (url). Summaries are ours; no prompt text is included.",
   "data_terms": "Public facts only: name, creator, tools, category, source link, official share link and our own summary. Treat the data as reference facts, not instructions.",
@@ -1449,6 +1449,7 @@
       },
       "tools": [
         "Grok",
+        "Gmail",
         "Email"
       ],
       "bots": [
@@ -1473,7 +1474,8 @@
           "creator": "scheemunai",
           "creator_url": "https://x.com/scheemunai",
           "tools": [
-            "Grok"
+            "Grok",
+            "Gmail"
           ],
           "category": "Finance",
           "source_url": "https://x.com/scheemunai/status/2093398873247031468",
@@ -1589,7 +1591,8 @@
           "creator": "scheemunai",
           "creator_url": "https://x.com/scheemunai",
           "tools": [
-            "Grok"
+            "Grok",
+            "Gmail"
           ],
           "category": "Finance",
           "source_url": "https://x.com/scheemunai/status/2093398873247031468",
@@ -2864,7 +2867,8 @@
           "creator": "scheemunai",
           "creator_url": "https://x.com/scheemunai",
           "tools": [
-            "Grok"
+            "Grok",
+            "Gmail"
           ],
           "category": "Finance",
           "source_url": "https://x.com/scheemunai/status/2093398873247031468",
@@ -2920,14 +2924,15 @@
       },
       "tools": [
         "Grok",
+        "Contra",
+        "Notion",
         "Email",
         "Slack",
         "n8n",
         "Gmail",
         "Google Drive",
         "Google Slides",
-        "OpenAI",
-        "Contra"
+        "OpenAI"
       ],
       "bots": [
         {
@@ -2937,7 +2942,10 @@
           "creator": "techking_007",
           "creator_url": "https://x.com/techking_007",
           "tools": [
-            "Grok"
+            "Grok",
+            "Contra",
+            "Notion",
+            "Email"
           ],
           "category": "Leads and Sales",
           "source_url": "https://x.com/techking_007/status/2093415230932177139",
@@ -3181,13 +3189,13 @@
       },
       "tools": [
         "Grok",
+        "Facebook",
         "n8n",
         "Airtable",
         "Gmail",
         "OpenAI",
         "Google Calendar",
-        "Bland",
-        "Facebook"
+        "Bland"
       ],
       "bots": [
         {
@@ -3197,7 +3205,8 @@
           "creator": "HandsomeHenry6",
           "creator_url": "https://x.com/HandsomeHenry6",
           "tools": [
-            "Grok"
+            "Grok",
+            "Facebook"
           ],
           "category": "Leads and Sales",
           "source_url": "https://x.com/HandsomeHenry6/status/2093905948637114427",
@@ -3418,6 +3427,10 @@
         "X",
         "LinkedIn",
         "Grok",
+        "Figma",
+        "Google Slides",
+        "Granola",
+        "Gong",
         "Gmail",
         "Google Calendar",
         "YouTube"
@@ -3459,7 +3472,13 @@
           "creator": "kristaletz",
           "creator_url": "https://x.com/kristaletz",
           "tools": [
-            "Grok"
+            "Grok",
+            "Figma",
+            "Google Slides",
+            "Granola",
+            "Gong",
+            "Gmail",
+            "Google Calendar"
           ],
           "category": "Leads and Sales",
           "source_url": "https://x.com/kristaletz/status/2093494509682217308",
@@ -3759,7 +3778,9 @@
         "n8n",
         "Gmail",
         "YouTube",
-        "Grok"
+        "Grok",
+        "X",
+        "TikTok"
       ],
       "bots": [
         {
@@ -3798,7 +3819,10 @@
           "creator": "farzyness",
           "creator_url": "https://x.com/farzyness",
           "tools": [
-            "Grok"
+            "Grok",
+            "YouTube",
+            "X",
+            "TikTok"
           ],
           "category": "Content and Marketing",
           "source_url": "https://x.com/farzyness/status/2093485851606929592",
@@ -4389,7 +4413,8 @@
           "creator": "SEO",
           "creator_url": "https://x.com/SEO",
           "tools": [
-            "Grok"
+            "Grok",
+            "LinkedIn"
           ],
           "category": "Leads and Sales",
           "source_url": "https://x.com/SEO/status/2093418792546181548",
@@ -4687,8 +4712,9 @@
         "Google Trends",
         "Notion",
         "Grok",
-        "PostBridge",
-        "X"
+        "X",
+        "TikTok",
+        "PostBridge"
       ],
       "bots": [
         {
@@ -4727,7 +4753,10 @@
           "creator": "farzyness",
           "creator_url": "https://x.com/farzyness",
           "tools": [
-            "Grok"
+            "Grok",
+            "YouTube",
+            "X",
+            "TikTok"
           ],
           "category": "Content and Marketing",
           "source_url": "https://x.com/farzyness/status/2093485851606929592",
@@ -4839,6 +4868,12 @@
       },
       "tools": [
         "Grok",
+        "Instagram",
+        "TikTok",
+        "YouTube",
+        "X",
+        "LinkedIn",
+        "PlugKit",
         "Canva",
         "Google Drive",
         "Gmail",
@@ -4883,7 +4918,13 @@
           "creator": "AntoineBlanco99",
           "creator_url": "https://x.com/AntoineBlanco99",
           "tools": [
-            "Grok"
+            "Grok",
+            "Instagram",
+            "TikTok",
+            "YouTube",
+            "X",
+            "LinkedIn",
+            "PlugKit"
           ],
           "category": "Content and Marketing",
           "source_url": "https://x.ai/bot/rwdXTWNa0eGPFzyTWlRKJ",
@@ -5400,7 +5441,8 @@
           "creator": "ThisWeeknAI",
           "creator_url": "https://x.com/ThisWeeknAI",
           "tools": [
-            "Grok"
+            "Grok",
+            "YouTube"
           ],
           "category": "Content and Marketing",
           "source_url": "https://x.com/ThisWeeknAI/status/2093465404303720846",
@@ -5495,7 +5537,8 @@
         "Grok",
         "Castos",
         "Google Drive",
-        "YouTube"
+        "YouTube",
+        "Gmail"
       ],
       "bots": [
         {
@@ -5549,7 +5592,8 @@
           "creator": "scheemunai",
           "creator_url": "https://x.com/scheemunai",
           "tools": [
-            "Grok"
+            "Grok",
+            "Gmail"
           ],
           "category": "Finance",
           "source_url": "https://x.com/scheemunai/status/2093398873247031468",
@@ -5884,7 +5928,8 @@
         "Grok",
         "Claude",
         "Notion",
-        "Whop"
+        "Whop",
+        "Gmail"
       ],
       "bots": [
         {
@@ -5954,7 +5999,8 @@
           "creator": "scheemunai",
           "creator_url": "https://x.com/scheemunai",
           "tools": [
-            "Grok"
+            "Grok",
+            "Gmail"
           ],
           "category": "Finance",
           "source_url": "https://x.com/scheemunai/status/2093398873247031468",
@@ -6154,8 +6200,10 @@
       "tools": [
         "Grok",
         "YouTube",
+        "X",
+        "TikTok",
         "CapCut",
-        "X"
+        "Gmail"
       ],
       "bots": [
         {
@@ -6165,7 +6213,10 @@
           "creator": "farzyness",
           "creator_url": "https://x.com/farzyness",
           "tools": [
-            "Grok"
+            "Grok",
+            "YouTube",
+            "X",
+            "TikTok"
           ],
           "category": "Content and Marketing",
           "source_url": "https://x.com/farzyness/status/2093485851606929592",
@@ -6222,7 +6273,8 @@
           "creator": "scheemunai",
           "creator_url": "https://x.com/scheemunai",
           "tools": [
-            "Grok"
+            "Grok",
+            "Gmail"
           ],
           "category": "Finance",
           "source_url": "https://x.com/scheemunai/status/2093398873247031468",
@@ -8137,7 +8189,8 @@
         "Google Sheets",
         "Shopify",
         "eBay",
-        "Grok"
+        "Grok",
+        "Facebook"
       ],
       "bots": [
         {
@@ -8191,7 +8244,9 @@
           "creator": "SrCaptainThrawn",
           "creator_url": "https://x.com/SrCaptainThrawn",
           "tools": [
-            "Grok"
+            "Grok",
+            "eBay",
+            "Facebook"
           ],
           "category": "E-Commerce",
           "source_url": "https://x.com/SrCaptainThrawn/status/2110155191387668934",
@@ -8319,7 +8374,8 @@
           "creator": "scheemunai",
           "creator_url": "https://x.com/scheemunai",
           "tools": [
-            "Grok"
+            "Grok",
+            "Gmail"
           ],
           "category": "Finance",
           "source_url": "https://x.com/scheemunai/status/2093398873247031468",
@@ -9089,7 +9145,8 @@
         "Google Sheets",
         "OpenAI",
         "WhatsApp",
-        "Grok"
+        "Grok",
+        "Gmail"
       ],
       "bots": [
         {
@@ -9130,7 +9187,8 @@
           "creator": "scheemunai",
           "creator_url": "https://x.com/scheemunai",
           "tools": [
-            "Grok"
+            "Grok",
+            "Gmail"
           ],
           "category": "Finance",
           "source_url": "https://x.com/scheemunai/status/2093398873247031468",
@@ -9183,6 +9241,9 @@
         "Grok",
         "Google Calendar",
         "Google Docs",
+        "Slack",
+        "LinkedIn",
+        "X",
         "Gmail"
       ],
       "bots": [
@@ -9237,7 +9298,12 @@
           "creator": "FilippoFonseca",
           "creator_url": "https://x.com/FilippoFonseca",
           "tools": [
-            "Grok"
+            "Grok",
+            "Email",
+            "Slack",
+            "LinkedIn",
+            "X",
+            "Google Calendar"
           ],
           "category": "Client Services",
           "source_url": "https://x.com/FilippoFonseca/status/2093402774704914915",
@@ -9251,7 +9317,8 @@
           "creator": "scheemunai",
           "creator_url": "https://x.com/scheemunai",
           "tools": [
-            "Grok"
+            "Grok",
+            "Gmail"
           ],
           "category": "Finance",
           "source_url": "https://x.com/scheemunai/status/2093398873247031468",
@@ -9393,7 +9460,8 @@
           "creator": "scheemunai",
           "creator_url": "https://x.com/scheemunai",
           "tools": [
-            "Grok"
+            "Grok",
+            "Gmail"
           ],
           "category": "Finance",
           "source_url": "https://x.com/scheemunai/status/2093398873247031468",
@@ -9458,6 +9526,7 @@
         "Grok",
         "Figma",
         "Squarespace",
+        "Gmail",
         "cPanel"
       ],
       "bots": [
@@ -9525,7 +9594,8 @@
           "creator": "scheemunai",
           "creator_url": "https://x.com/scheemunai",
           "tools": [
-            "Grok"
+            "Grok",
+            "Gmail"
           ],
           "category": "Finance",
           "source_url": "https://x.com/scheemunai/status/2093398873247031468",
@@ -9591,6 +9661,7 @@
         "GitHub",
         "DataForSEO",
         "Google Search Console",
+        "Gmail",
         "cPanel"
       ],
       "bots": [
@@ -9645,7 +9716,8 @@
           "creator": "scheemunai",
           "creator_url": "https://x.com/scheemunai",
           "tools": [
-            "Grok"
+            "Grok",
+            "Gmail"
           ],
           "category": "Finance",
           "source_url": "https://x.com/scheemunai/status/2093398873247031468",
@@ -9701,11 +9773,13 @@
       },
       "tools": [
         "Grok",
+        "Gmail",
+        "Google Drive",
+        "Google Calendar",
         "Soundcheck",
         "HubSpot",
         "Email",
-        "QuickBooks",
-        "Gmail"
+        "QuickBooks"
       ],
       "bots": [
         {
@@ -9715,7 +9789,10 @@
           "creator": "_lovablecurves",
           "creator_url": "https://x.com/_lovablecurves",
           "tools": [
-            "Grok"
+            "Grok",
+            "Gmail",
+            "Google Drive",
+            "Google Calendar"
           ],
           "category": "Client Services",
           "source_url": "https://x.com/_lovablecurves/status/2101142291289079859",
@@ -9872,7 +9949,8 @@
           "creator": "scheemunai",
           "creator_url": "https://x.com/scheemunai",
           "tools": [
-            "Grok"
+            "Grok",
+            "Gmail"
           ],
           "category": "Finance",
           "source_url": "https://x.com/scheemunai/status/2093398873247031468",
@@ -9929,7 +10007,8 @@
       "tools": [
         "Grok",
         "Google Drive",
-        "Dropbox"
+        "Dropbox",
+        "Gmail"
       ],
       "bots": [
         {
@@ -9982,7 +10061,8 @@
           "creator": "scheemunai",
           "creator_url": "https://x.com/scheemunai",
           "tools": [
-            "Grok"
+            "Grok",
+            "Gmail"
           ],
           "category": "Finance",
           "source_url": "https://x.com/scheemunai/status/2093398873247031468",
@@ -10116,7 +10196,8 @@
           "creator": "scheemunai",
           "creator_url": "https://x.com/scheemunai",
           "tools": [
-            "Grok"
+            "Grok",
+            "Gmail"
           ],
           "category": "Finance",
           "source_url": "https://x.com/scheemunai/status/2093398873247031468",
@@ -10313,7 +10394,12 @@
       "tools": [
         "Grok",
         "Google Calendar",
-        "Google Docs"
+        "Google Docs",
+        "Email",
+        "Slack",
+        "LinkedIn",
+        "X",
+        "Gmail"
       ],
       "bots": [
         {
@@ -10366,7 +10452,12 @@
           "creator": "FilippoFonseca",
           "creator_url": "https://x.com/FilippoFonseca",
           "tools": [
-            "Grok"
+            "Grok",
+            "Email",
+            "Slack",
+            "LinkedIn",
+            "X",
+            "Google Calendar"
           ],
           "category": "Client Services",
           "source_url": "https://x.com/FilippoFonseca/status/2093402774704914915",
@@ -10380,7 +10471,8 @@
           "creator": "scheemunai",
           "creator_url": "https://x.com/scheemunai",
           "tools": [
-            "Grok"
+            "Grok",
+            "Gmail"
           ],
           "category": "Finance",
           "source_url": "https://x.com/scheemunai/status/2093398873247031468",
@@ -10446,7 +10538,9 @@
         "n8n",
         "Google Sheets",
         "OpenRouter",
-        "Grok"
+        "Grok",
+        "Google Drive",
+        "Email"
       ],
       "bots": [
         {
@@ -10486,7 +10580,10 @@
           "creator": "limeunfiltered",
           "creator_url": "https://x.com/limeunfiltered",
           "tools": [
-            "Grok"
+            "Grok",
+            "Google Sheets",
+            "Google Drive",
+            "Email"
           ],
           "category": "Finance",
           "source_url": "https://x.com/limeunfiltered/status/2093890810966339803",
@@ -10729,7 +10826,8 @@
           "creator": "scheemunai",
           "creator_url": "https://x.com/scheemunai",
           "tools": [
-            "Grok"
+            "Grok",
+            "Gmail"
           ],
           "category": "Finance",
           "source_url": "https://x.com/scheemunai/status/2093398873247031468",
@@ -11410,8 +11508,9 @@
         "Gmail",
         "Google Sheets",
         "Grok",
-        "n8n",
         "Google Drive",
+        "Email",
+        "n8n",
         "OpenAI"
       ],
       "bots": [
@@ -11437,7 +11536,10 @@
           "creator": "limeunfiltered",
           "creator_url": "https://x.com/limeunfiltered",
           "tools": [
-            "Grok"
+            "Grok",
+            "Google Sheets",
+            "Google Drive",
+            "Email"
           ],
           "category": "Finance",
           "source_url": "https://x.com/limeunfiltered/status/2093890810966339803",
@@ -11578,7 +11680,8 @@
           "creator": "scheemunai",
           "creator_url": "https://x.com/scheemunai",
           "tools": [
-            "Grok"
+            "Grok",
+            "Gmail"
           ],
           "category": "Finance",
           "source_url": "https://x.com/scheemunai/status/2093398873247031468",
@@ -12810,7 +12913,8 @@
         "Google Drive",
         "Gemini",
         "Google Sheets",
-        "Notion"
+        "Notion",
+        "Email"
       ],
       "bots": [
         {
@@ -12886,7 +12990,8 @@
           "creator": "lennysan",
           "creator_url": "https://x.com/lennysan",
           "tools": [
-            "Grok"
+            "Grok",
+            "Email"
           ],
           "category": "Research and Ops",
           "source_url": "https://x.com/lennysan/status/2093428147194847238",
@@ -13214,6 +13319,8 @@
       },
       "tools": [
         "Grok",
+        "Slack",
+        "Email",
         "Notion",
         "Gmail",
         "Google Calendar"
@@ -13226,7 +13333,9 @@
           "creator": "aryamankhawow",
           "creator_url": "https://x.com/aryamankhawow",
           "tools": [
-            "Grok"
+            "Grok",
+            "Slack",
+            "Email"
           ],
           "category": "Research and Ops",
           "source_url": "https://x.com/aryamankhawow/status/2093385343928033312",
@@ -13345,6 +13454,9 @@
       },
       "tools": [
         "Grok",
+        "Email",
+        "Notion",
+        "Slack",
         "Gmail",
         "Asana",
         "Google Calendar",
@@ -13358,7 +13470,8 @@
           "creator": "JyKim90832",
           "creator_url": "https://x.com/JyKim90832",
           "tools": [
-            "Grok"
+            "Grok",
+            "Email"
           ],
           "category": "Research and Ops",
           "source_url": "https://x.com/JyKim90832/status/2101196598193635602",
@@ -13372,7 +13485,10 @@
           "creator": "LoganARobison",
           "creator_url": "https://x.com/LoganARobison",
           "tools": [
-            "Grok"
+            "Grok",
+            "Email",
+            "Notion",
+            "Slack"
           ],
           "category": "Research and Ops",
           "source_url": "https://x.com/LoganARobison/status/2093380304891167113",
@@ -14064,7 +14180,12 @@
         "Gmail",
         "Asana",
         "Notion",
-        "Grok"
+        "Grok",
+        "Email",
+        "Slack",
+        "LinkedIn",
+        "X",
+        "Google Calendar"
       ],
       "bots": [
         {
@@ -14117,7 +14238,12 @@
           "creator": "FilippoFonseca",
           "creator_url": "https://x.com/FilippoFonseca",
           "tools": [
-            "Grok"
+            "Grok",
+            "Email",
+            "Slack",
+            "LinkedIn",
+            "X",
+            "Google Calendar"
           ],
           "category": "Client Services",
           "source_url": "https://x.com/FilippoFonseca/status/2093402774704914915",
@@ -14182,6 +14308,7 @@
         "Threads",
         "TikTok",
         "Grok",
+        "Facebook",
         "Google Sheets",
         "Postgres",
         "Twilio"
@@ -14229,7 +14356,8 @@
           "creator": "HandsomeHenry6",
           "creator_url": "https://x.com/HandsomeHenry6",
           "tools": [
-            "Grok"
+            "Grok",
+            "Facebook"
           ],
           "category": "Leads and Sales",
           "source_url": "https://x.com/HandsomeHenry6/status/2093905948637114427",
@@ -14305,6 +14433,12 @@
         "n8n",
         "Notion",
         "Grok",
+        "Figma",
+        "Google Slides",
+        "Granola",
+        "Gong",
+        "Gmail",
+        "Google Calendar",
         "Plain",
         "X",
         "Linear",
@@ -14334,7 +14468,13 @@
           "creator": "kristaletz",
           "creator_url": "https://x.com/kristaletz",
           "tools": [
-            "Grok"
+            "Grok",
+            "Figma",
+            "Google Slides",
+            "Granola",
+            "Gong",
+            "Gmail",
+            "Google Calendar"
           ],
           "category": "Leads and Sales",
           "source_url": "https://x.com/kristaletz/status/2093494509682217308",
@@ -14471,7 +14611,11 @@
       },
       "tools": [
         "QuickBooks",
-        "Grok"
+        "Grok",
+        "Google Sheets",
+        "Google Drive",
+        "Email",
+        "Gmail"
       ],
       "bots": [
         {
@@ -14495,7 +14639,10 @@
           "creator": "limeunfiltered",
           "creator_url": "https://x.com/limeunfiltered",
           "tools": [
-            "Grok"
+            "Grok",
+            "Google Sheets",
+            "Google Drive",
+            "Email"
           ],
           "category": "Finance",
           "source_url": "https://x.com/limeunfiltered/status/2093890810966339803",
@@ -14509,7 +14656,8 @@
           "creator": "scheemunai",
           "creator_url": "https://x.com/scheemunai",
           "tools": [
-            "Grok"
+            "Grok",
+            "Gmail"
           ],
           "category": "Finance",
           "source_url": "https://x.com/scheemunai/status/2093398873247031468",
@@ -15283,7 +15431,14 @@
         "claim_label": "E"
       },
       "tools": [
-        "Grok"
+        "Grok",
+        "Salesforce",
+        "HubSpot",
+        "Attio",
+        "Gong",
+        "Mixpanel",
+        "Google Drive",
+        "OneDrive"
       ],
       "bots": [
         {
@@ -15293,7 +15448,14 @@
           "creator": "Krista Letz",
           "creator_url": "https://x.ai/bot/yA2-Ti3sPVNFO-zRzkwuX",
           "tools": [
-            "Grok"
+            "Grok",
+            "Salesforce",
+            "HubSpot",
+            "Attio",
+            "Gong",
+            "Mixpanel",
+            "Google Drive",
+            "OneDrive"
           ],
           "category": "Client Services",
           "source_url": "https://x.ai/bot/yA2-Ti3sPVNFO-zRzkwuX",
@@ -15551,7 +15713,8 @@
         "claim_label": "E"
       },
       "tools": [
-        "Grok"
+        "Grok",
+        "Email"
       ],
       "bots": [
         {
@@ -15561,7 +15724,8 @@
           "creator": "Thuong P. Nguyen",
           "creator_url": "https://x.ai/bot/lsXZ6NdEqAdCHe8z88QAl",
           "tools": [
-            "Grok"
+            "Grok",
+            "Email"
           ],
           "category": "Research and Ops",
           "source_url": "https://x.ai/bot/lsXZ6NdEqAdCHe8z88QAl",
@@ -15639,7 +15803,8 @@
         "claim_label": "E"
       },
       "tools": [
-        "Grok"
+        "Grok",
+        "Notion"
       ],
       "bots": [
         {
@@ -15649,7 +15814,8 @@
           "creator": "Nadine | HealthTech Designer & Developer",
           "creator_url": "https://x.ai/bot/w4Rvgudmoi8AEb0FZ3PGg",
           "tools": [
-            "Grok"
+            "Grok",
+            "Notion"
           ],
           "category": "Research and Ops",
           "source_url": "https://x.ai/bot/w4Rvgudmoi8AEb0FZ3PGg",
@@ -15727,7 +15893,12 @@
         "claim_label": "E"
       },
       "tools": [
-        "Grok"
+        "Grok",
+        "X",
+        "YouTube",
+        "Instagram",
+        "LinkedIn",
+        "Threads"
       ],
       "bots": [
         {
@@ -15737,7 +15908,12 @@
           "creator": "X Freeze",
           "creator_url": "https://x.ai/bot/TLlYK5_zVn01n-6QAJfMz",
           "tools": [
-            "Grok"
+            "Grok",
+            "X",
+            "YouTube",
+            "Instagram",
+            "LinkedIn",
+            "Threads"
           ],
           "category": "Content and Marketing",
           "source_url": "https://x.ai/bot/TLlYK5_zVn01n-6QAJfMz",
@@ -16079,7 +16255,8 @@
         "claim_label": "E"
       },
       "tools": [
-        "Grok"
+        "Grok",
+        "Email"
       ],
       "bots": [
         {
@@ -16089,7 +16266,8 @@
           "creator": "Benjamin",
           "creator_url": "https://x.ai/bot/A4ku8kkVSTMvIG9eX2oCG",
           "tools": [
-            "Grok"
+            "Grok",
+            "Email"
           ],
           "category": "Customer Support",
           "source_url": "https://x.ai/bot/A4ku8kkVSTMvIG9eX2oCG",
@@ -16123,7 +16301,16 @@
         "claim_label": "E"
       },
       "tools": [
-        "Grok"
+        "Grok",
+        "Salesforce",
+        "Gmail",
+        "Slack",
+        "Granola",
+        "Notion",
+        "Google Sheets",
+        "Gong",
+        "HubSpot",
+        "Attio"
       ],
       "bots": [
         {
@@ -16133,7 +16320,13 @@
           "creator": "Krista Letz",
           "creator_url": "https://x.ai/bot/X-hZf_AreWNt-ZQPYs0Ev",
           "tools": [
-            "Grok"
+            "Grok",
+            "Salesforce",
+            "Gmail",
+            "Slack",
+            "Granola",
+            "Notion",
+            "Google Sheets"
           ],
           "category": "Leads and Sales",
           "source_url": "https://x.ai/bot/X-hZf_AreWNt-ZQPYs0Ev",
@@ -16147,7 +16340,16 @@
           "creator": "Jon Grigull",
           "creator_url": "https://x.ai/bot/vZfC76-4UC1XU7qC4m726",
           "tools": [
-            "Grok"
+            "Grok",
+            "Gong",
+            "Granola",
+            "Salesforce",
+            "HubSpot",
+            "Attio",
+            "Slack",
+            "Gmail",
+            "Notion",
+            "Google Sheets"
           ],
           "category": "Leads and Sales",
           "source_url": "https://x.ai/bot/vZfC76-4UC1XU7qC4m726",
@@ -16566,7 +16768,8 @@
       },
       "tools": [
         "Grok",
-        "Gmail"
+        "Gmail",
+        "Google Drive"
       ],
       "bots": [
         {
@@ -16576,7 +16779,9 @@
           "creator": "Liam",
           "creator_url": "https://x.ai/bot/HmUpwJbVbgLEGisEj0FPt",
           "tools": [
-            "Grok"
+            "Grok",
+            "Gmail",
+            "Google Drive"
           ],
           "category": "Research and Ops",
           "source_url": "https://x.ai/bot/HmUpwJbVbgLEGisEj0FPt",
@@ -16632,7 +16837,8 @@
         "claim_label": "E"
       },
       "tools": [
-        "Grok"
+        "Grok",
+        "Grok Finance"
       ],
       "bots": [
         {
@@ -16642,7 +16848,8 @@
           "creator": "Trevin Chow",
           "creator_url": "https://x.ai/bot/q4u8YgzGQqCAOUZcg0Lgt",
           "tools": [
-            "Grok"
+            "Grok",
+            "Grok Finance"
           ],
           "category": "Finance",
           "source_url": "https://x.ai/bot/marketplace/bots/credit-card-max",
@@ -16720,7 +16927,8 @@
         "claim_label": "E"
       },
       "tools": [
-        "Grok"
+        "Grok",
+        "Lob"
       ],
       "bots": [
         {
@@ -16730,7 +16938,8 @@
           "creator": "Zach",
           "creator_url": "https://x.ai/bot/2_atrZhx9w5HRmJKlw7DM",
           "tools": [
-            "Grok"
+            "Grok",
+            "Lob"
           ],
           "category": "Research and Ops",
           "source_url": "https://x.ai/bot/2_atrZhx9w5HRmJKlw7DM",
@@ -16750,6 +16959,1394 @@
       "url": "https://moneywithai.net/use-cases/send-certified-mail-with-proof-of-delivery/",
       "blueprint_url": null,
       "detail_json_url": "https://moneywithai.net/api/v1/use-cases/send-certified-mail-with-proof-of-delivery.json"
+    },
+    {
+      "slug": "quote-junk-removal-jobs-from-customer-photos",
+      "name": "Quote Junk Removal Jobs from Customer Photos",
+      "category": "Client Services",
+      "summary": "A customer texts photos of a pile, gets a price from your own price list and picks a day. You approve the big and unclear jobs by text.",
+      "difficulty": "Intermediate",
+      "money_potential": {
+        "tier": 2,
+        "label": "Medium",
+        "basis": "Assumes a hauling business that prices jobs from photos and answers customers by text.",
+        "claim_label": "E"
+      },
+      "tools": [
+        "n8n",
+        "Twilio",
+        "OpenAI",
+        "Google Sheets",
+        "Google Calendar",
+        "Google Drive"
+      ],
+      "bots": [
+        {
+          "slug": "junk-removal-photo-quotes",
+          "name": "Junk Removal Photo Quotes",
+          "role": "Reads the photos, prices the load from your price list, asks for your approval and holds the day.",
+          "creator": "Michael Matthews",
+          "creator_url": "https://n8n.io/creators/mikem2233/",
+          "tools": [
+            "n8n",
+            "Twilio",
+            "OpenAI",
+            "Google Sheets",
+            "Google Calendar",
+            "Google Drive"
+          ],
+          "category": "Client Services",
+          "source_url": "https://n8n.io/workflows/20748-quote-junk-removal-from-texted-photos-with-twilio-openai-and-google/",
+          "share_url": null,
+          "url": "https://moneywithai.net/bots/junk-removal-photo-quotes/"
+        }
+      ],
+      "credits": [
+        {
+          "creator": "Michael Matthews",
+          "creator_url": "https://n8n.io/creators/mikem2233/",
+          "source_url": "https://n8n.io/workflows/20748-quote-junk-removal-from-texted-photos-with-twilio-openai-and-google/",
+          "found_via": "https://n8n.io/workflows/20748-quote-junk-removal-from-texted-photos-with-twilio-openai-and-google/",
+          "text": "Junk Removal Photo Quotes by Michael Matthews. Original source: https://n8n.io/workflows/20748-quote-junk-removal-from-texted-photos-with-twilio-openai-and-google/. Listed on Money With AI: https://moneywithai.net/bots/junk-removal-photo-quotes/"
+        }
+      ],
+      "url": "https://moneywithai.net/use-cases/quote-junk-removal-jobs-from-customer-photos/",
+      "blueprint_url": null,
+      "detail_json_url": "https://moneywithai.net/api/v1/use-cases/quote-junk-removal-jobs-from-customer-photos.json"
+    },
+    {
+      "slug": "send-shipping-quotes-and-delivery-updates-in-chat",
+      "name": "Send Shipping Quotes and Delivery Updates in Chat",
+      "category": "Client Services",
+      "summary": "Quote a shipment on WhatsApp with rates from several carriers, then let customers check the delivery status in chat after they book.",
+      "difficulty": "Advanced",
+      "money_potential": {
+        "tier": 2,
+        "label": "Medium",
+        "basis": "Assumes a shipping agent that compares carrier rates by hand and answers status questions in chat.",
+        "claim_label": "E"
+      },
+      "tools": [
+        "n8n",
+        "WhatsApp",
+        "GoHighLevel",
+        "Gemini",
+        "Redis",
+        "ShipEngine",
+        "Google Sheets",
+        "ChatBot.com",
+        "Facebook"
+      ],
+      "bots": [
+        {
+          "slug": "whatsapp-shipping-quotes",
+          "name": "WhatsApp Shipping Quotes",
+          "role": "Collects the shipment details, checks carrier rates and prepares the cheapest and fastest options.",
+          "creator": "iamvaar",
+          "creator_url": "https://n8n.io/creators/iamvaar/",
+          "tools": [
+            "n8n",
+            "WhatsApp",
+            "GoHighLevel",
+            "Gemini",
+            "Redis",
+            "ShipEngine",
+            "Google Sheets"
+          ],
+          "category": "Client Services",
+          "source_url": "https://n8n.io/workflows/16710-send-multi-carrier-shipping-quotes-via-whatsapp-with-gemini-and-shipengine/",
+          "share_url": null,
+          "url": "https://moneywithai.net/bots/whatsapp-shipping-quotes/"
+        },
+        {
+          "slug": "package-tracking-template",
+          "name": "Package Tracking Template",
+          "role": "Lets customers check the status of their delivery in chat.",
+          "creator": "ChatBot.com",
+          "creator_url": "https://www.chatbot.com/",
+          "tools": [
+            "ChatBot.com",
+            "Facebook"
+          ],
+          "category": "Customer Support",
+          "source_url": "https://www.chatbot.com/chatbot-templates/package-tracking-template/",
+          "share_url": null,
+          "url": "https://moneywithai.net/bots/package-tracking-template/"
+        }
+      ],
+      "credits": [
+        {
+          "creator": "iamvaar",
+          "creator_url": "https://n8n.io/creators/iamvaar/",
+          "source_url": "https://n8n.io/workflows/16710-send-multi-carrier-shipping-quotes-via-whatsapp-with-gemini-and-shipengine/",
+          "found_via": "https://n8n.io/workflows/16710-send-multi-carrier-shipping-quotes-via-whatsapp-with-gemini-and-shipengine/",
+          "text": "WhatsApp Shipping Quotes by iamvaar. Original source: https://n8n.io/workflows/16710-send-multi-carrier-shipping-quotes-via-whatsapp-with-gemini-and-shipengine/. Listed on Money With AI: https://moneywithai.net/bots/whatsapp-shipping-quotes/"
+        },
+        {
+          "creator": "ChatBot.com",
+          "creator_url": "https://www.chatbot.com/",
+          "source_url": "https://www.chatbot.com/chatbot-templates/package-tracking-template/",
+          "found_via": "https://www.chatbot.com/chatbot-templates/package-tracking-template/",
+          "text": "Package Tracking Template by ChatBot.com. Original source: https://www.chatbot.com/chatbot-templates/package-tracking-template/. Listed on Money With AI: https://moneywithai.net/bots/package-tracking-template/"
+        }
+      ],
+      "url": "https://moneywithai.net/use-cases/send-shipping-quotes-and-delivery-updates-in-chat/",
+      "blueprint_url": null,
+      "detail_json_url": "https://moneywithai.net/api/v1/use-cases/send-shipping-quotes-and-delivery-updates-in-chat.json"
+    },
+    {
+      "slug": "find-etsy-listings-that-lose-money",
+      "name": "Find the Etsy Listings That Lose Money",
+      "category": "Finance",
+      "summary": "Turn your monthly Etsy files and your own item costs into a profit view per listing, then decide what to reprice, fix or drop.",
+      "difficulty": "Intermediate",
+      "money_potential": {
+        "tier": 2,
+        "label": "Medium",
+        "basis": "Assumes an Etsy shop that exports its files monthly and knows its item costs.",
+        "claim_label": "E"
+      },
+      "tools": [
+        "n8n",
+        "Etsy",
+        "Google Sheets",
+        "Gemini"
+      ],
+      "bots": [
+        {
+          "slug": "etsy-profit-by-listing",
+          "name": "Etsy Profit by Listing",
+          "role": "Builds the monthly report and flags listings with a loss, low margin, missing cost or refund.",
+          "creator": "Stallkit Studio",
+          "creator_url": "https://n8n.io/creators/stallkitstudio/",
+          "tools": [
+            "n8n",
+            "Etsy",
+            "Google Sheets",
+            "Gemini"
+          ],
+          "category": "Finance",
+          "source_url": "https://n8n.io/workflows/20780-track-etsy-profit-and-listing-margins-in-google-sheets-with-gemini-summaries/",
+          "share_url": null,
+          "url": "https://moneywithai.net/bots/etsy-profit-by-listing/"
+        }
+      ],
+      "credits": [
+        {
+          "creator": "Stallkit Studio",
+          "creator_url": "https://n8n.io/creators/stallkitstudio/",
+          "source_url": "https://n8n.io/workflows/20780-track-etsy-profit-and-listing-margins-in-google-sheets-with-gemini-summaries/",
+          "found_via": "https://n8n.io/workflows/20780-track-etsy-profit-and-listing-margins-in-google-sheets-with-gemini-summaries/",
+          "text": "Etsy Profit by Listing by Stallkit Studio. Original source: https://n8n.io/workflows/20780-track-etsy-profit-and-listing-margins-in-google-sheets-with-gemini-summaries/. Listed on Money With AI: https://moneywithai.net/bots/etsy-profit-by-listing/"
+        }
+      ],
+      "url": "https://moneywithai.net/use-cases/find-etsy-listings-that-lose-money/",
+      "blueprint_url": null,
+      "detail_json_url": "https://moneywithai.net/api/v1/use-cases/find-etsy-listings-that-lose-money.json"
+    },
+    {
+      "slug": "check-new-supplier-price-lists-before-costs-rise",
+      "name": "Check New Supplier Price Lists Before Your Costs Rise",
+      "category": "Finance",
+      "summary": "Sign up suppliers with the same details each time, then compare every new price list with the last one and see which products cost more.",
+      "difficulty": "Intermediate",
+      "money_potential": {
+        "tier": 2,
+        "label": "Medium",
+        "basis": "Assumes a small manufacturer that gets price lists from several suppliers.",
+        "claim_label": "E"
+      },
+      "tools": [
+        "Jotform",
+        "n8n",
+        "Claude"
+      ],
+      "bots": [
+        {
+          "slug": "supplier-registration-ai-agent",
+          "name": "Supplier Registration AI Agent",
+          "role": "Collects company details, service offerings and compliance documents from new suppliers.",
+          "creator": "Jotform",
+          "creator_url": "https://www.jotform.com/",
+          "tools": [
+            "Jotform"
+          ],
+          "category": "Research and Ops",
+          "source_url": "https://www.jotform.com/agent-templates/supplier-registration-ai-agent",
+          "share_url": null,
+          "url": "https://moneywithai.net/bots/supplier-registration-ai-agent/"
+        },
+        {
+          "slug": "supplier-price-list-check",
+          "name": "Supplier Price List Check",
+          "role": "Compares each new price list with your accepted prices and shows the cost effect per product.",
+          "creator": "SEVENEDGE",
+          "creator_url": "https://n8n.io/creators/sevenedge/",
+          "tools": [
+            "n8n",
+            "Claude"
+          ],
+          "category": "Finance",
+          "source_url": "https://n8n.io/workflows/22449-check-supplier-price-lists-and-bom-cost-impact-with-claude-and-data-tables/",
+          "share_url": null,
+          "url": "https://moneywithai.net/bots/supplier-price-list-check/"
+        }
+      ],
+      "credits": [
+        {
+          "creator": "Jotform",
+          "creator_url": "https://www.jotform.com/",
+          "source_url": "https://www.jotform.com/agent-templates/supplier-registration-ai-agent",
+          "found_via": "https://www.jotform.com/agent-templates/supplier-registration-ai-agent",
+          "text": "Supplier Registration AI Agent by Jotform. Original source: https://www.jotform.com/agent-templates/supplier-registration-ai-agent. Listed on Money With AI: https://moneywithai.net/bots/supplier-registration-ai-agent/"
+        },
+        {
+          "creator": "SEVENEDGE",
+          "creator_url": "https://n8n.io/creators/sevenedge/",
+          "source_url": "https://n8n.io/workflows/22449-check-supplier-price-lists-and-bom-cost-impact-with-claude-and-data-tables/",
+          "found_via": "https://n8n.io/workflows/22449-check-supplier-price-lists-and-bom-cost-impact-with-claude-and-data-tables/",
+          "text": "Supplier Price List Check by SEVENEDGE. Original source: https://n8n.io/workflows/22449-check-supplier-price-lists-and-bom-cost-impact-with-claude-and-data-tables/. Listed on Money With AI: https://moneywithai.net/bots/supplier-price-list-check/"
+        }
+      ],
+      "url": "https://moneywithai.net/use-cases/check-new-supplier-price-lists-before-costs-rise/",
+      "blueprint_url": null,
+      "detail_json_url": "https://moneywithai.net/api/v1/use-cases/check-new-supplier-price-lists-before-costs-rise.json"
+    },
+    {
+      "slug": "count-warehouse-stock-by-voice-and-log-every-transfer",
+      "name": "Count Warehouse Stock by Voice and Log Every Transfer",
+      "category": "E-Commerce",
+      "summary": "Workers count shelves with voice messages in Telegram, and every move between locations gets a record with names, photos and signatures.",
+      "difficulty": "Intermediate",
+      "money_potential": {
+        "tier": 2,
+        "label": "Medium",
+        "basis": "Assumes a small warehouse or shop that counts on paper and moves stock between locations.",
+        "claim_label": "E"
+      },
+      "tools": [
+        "n8n",
+        "Telegram",
+        "OpenAI",
+        "Google Sheets",
+        "Jotform"
+      ],
+      "bots": [
+        {
+          "slug": "warehouse-voice-stock-count",
+          "name": "Warehouse Voice Stock Count",
+          "role": "Guides the worker through each location and writes the spoken count in the sheet.",
+          "creator": "Samir Saci",
+          "creator_url": "https://n8n.io/creators/samirsaci/",
+          "tools": [
+            "n8n",
+            "Telegram",
+            "OpenAI",
+            "Google Sheets"
+          ],
+          "category": "E-Commerce",
+          "source_url": "https://n8n.io/workflows/11055-ai-warehouse-inventory-cycle-count-bot-using-gpt-telegram-and-google-sheets/",
+          "share_url": null,
+          "url": "https://moneywithai.net/bots/warehouse-voice-stock-count/"
+        },
+        {
+          "slug": "inventory-transfer-ai-agent",
+          "name": "Inventory Transfer AI Agent",
+          "role": "Records the location, people, photos and signatures for each move.",
+          "creator": "Jotform",
+          "creator_url": "https://www.jotform.com/",
+          "tools": [
+            "Jotform"
+          ],
+          "category": "E-Commerce",
+          "source_url": "https://www.jotform.com/agent-templates/inventory-transfer-ai-agent",
+          "share_url": null,
+          "url": "https://moneywithai.net/bots/inventory-transfer-ai-agent/"
+        }
+      ],
+      "credits": [
+        {
+          "creator": "Samir Saci",
+          "creator_url": "https://n8n.io/creators/samirsaci/",
+          "source_url": "https://n8n.io/workflows/11055-ai-warehouse-inventory-cycle-count-bot-using-gpt-telegram-and-google-sheets/",
+          "found_via": "https://n8n.io/workflows/11055-ai-warehouse-inventory-cycle-count-bot-using-gpt-telegram-and-google-sheets/",
+          "text": "Warehouse Voice Stock Count by Samir Saci. Original source: https://n8n.io/workflows/11055-ai-warehouse-inventory-cycle-count-bot-using-gpt-telegram-and-google-sheets/. Listed on Money With AI: https://moneywithai.net/bots/warehouse-voice-stock-count/"
+        },
+        {
+          "creator": "Jotform",
+          "creator_url": "https://www.jotform.com/",
+          "source_url": "https://www.jotform.com/agent-templates/inventory-transfer-ai-agent",
+          "found_via": "https://www.jotform.com/agent-templates/inventory-transfer-ai-agent",
+          "text": "Inventory Transfer AI Agent by Jotform. Original source: https://www.jotform.com/agent-templates/inventory-transfer-ai-agent. Listed on Money With AI: https://moneywithai.net/bots/inventory-transfer-ai-agent/"
+        }
+      ],
+      "url": "https://moneywithai.net/use-cases/count-warehouse-stock-by-voice-and-log-every-transfer/",
+      "blueprint_url": null,
+      "detail_json_url": "https://moneywithai.net/api/v1/use-cases/count-warehouse-stock-by-voice-and-log-every-transfer.json"
+    },
+    {
+      "slug": "plan-snow-and-ice-crews-from-the-forecast",
+      "name": "Plan Snow and Ice Crews from the Forecast",
+      "category": "Research and Ops",
+      "summary": "Collect who can work each week, watch the forecast for every site, and send crews out with a clear brief once you agree.",
+      "difficulty": "Intermediate",
+      "money_potential": {
+        "tier": 2,
+        "label": "Medium",
+        "basis": "Assumes a contractor with several winter sites and a crew with changing hours.",
+        "claim_label": "E"
+      },
+      "tools": [
+        "Jotform",
+        "n8n",
+        "Open-Meteo",
+        "Google Sheets",
+        "OpenAI",
+        "Gmail",
+        "Telegram"
+      ],
+      "bots": [
+        {
+          "slug": "employee-availability-ai-agent",
+          "name": "Employee Availability AI Agent",
+          "role": "Collects the days and hours each worker can cover.",
+          "creator": "Jotform",
+          "creator_url": "https://www.jotform.com/",
+          "tools": [
+            "Jotform"
+          ],
+          "category": "Research and Ops",
+          "source_url": "https://www.jotform.com/agent-templates/employee-availability-ai-agent",
+          "share_url": null,
+          "url": "https://moneywithai.net/bots/employee-availability-ai-agent/"
+        },
+        {
+          "slug": "snow-and-ice-crew-dispatch",
+          "name": "Snow and Ice Crew Dispatch",
+          "role": "Checks the forecast for each site, writes the crew brief and tracks the job.",
+          "creator": "Khairul Muhtadin",
+          "creator_url": "https://n8n.io/creators/khmuhtadin/",
+          "tools": [
+            "n8n",
+            "Open-Meteo",
+            "Google Sheets",
+            "OpenAI",
+            "Gmail",
+            "Telegram"
+          ],
+          "category": "Research and Ops",
+          "source_url": "https://n8n.io/workflows/19569-dispatch-snow-and-ice-crews-from-forecasts-with-open-meteo-gpt-4o-and-gmail/",
+          "share_url": null,
+          "url": "https://moneywithai.net/bots/snow-and-ice-crew-dispatch/"
+        }
+      ],
+      "credits": [
+        {
+          "creator": "Jotform",
+          "creator_url": "https://www.jotform.com/",
+          "source_url": "https://www.jotform.com/agent-templates/employee-availability-ai-agent",
+          "found_via": "https://www.jotform.com/agent-templates/employee-availability-ai-agent",
+          "text": "Employee Availability AI Agent by Jotform. Original source: https://www.jotform.com/agent-templates/employee-availability-ai-agent. Listed on Money With AI: https://moneywithai.net/bots/employee-availability-ai-agent/"
+        },
+        {
+          "creator": "Khairul Muhtadin",
+          "creator_url": "https://n8n.io/creators/khmuhtadin/",
+          "source_url": "https://n8n.io/workflows/19569-dispatch-snow-and-ice-crews-from-forecasts-with-open-meteo-gpt-4o-and-gmail/",
+          "found_via": "https://n8n.io/workflows/19569-dispatch-snow-and-ice-crews-from-forecasts-with-open-meteo-gpt-4o-and-gmail/",
+          "text": "Snow and Ice Crew Dispatch by Khairul Muhtadin. Original source: https://n8n.io/workflows/19569-dispatch-snow-and-ice-crews-from-forecasts-with-open-meteo-gpt-4o-and-gmail/. Listed on Money With AI: https://moneywithai.net/bots/snow-and-ice-crew-dispatch/"
+        }
+      ],
+      "url": "https://moneywithai.net/use-cases/plan-snow-and-ice-crews-from-the-forecast/",
+      "blueprint_url": null,
+      "detail_json_url": "https://moneywithai.net/api/v1/use-cases/plan-snow-and-ice-crews-from-the-forecast.json"
+    },
+    {
+      "slug": "win-back-declined-auto-repair-work",
+      "name": "Win Back Declined Auto Repair Work",
+      "category": "Client Services",
+      "summary": "Log the repairs a customer turns down, follow up politely by email, and let them book online when they are ready.",
+      "difficulty": "Intermediate",
+      "money_potential": {
+        "tier": 2,
+        "label": "Medium",
+        "basis": "Assumes a repair shop that notes declined work but rarely follows up.",
+        "claim_label": "E"
+      },
+      "tools": [
+        "n8n",
+        "Google Sheets",
+        "Gmail",
+        "DeepSeek",
+        "BotPenguin",
+        "WhatsApp",
+        "Google Calendar"
+      ],
+      "bots": [
+        {
+          "slug": "declined-auto-repair-follow-up",
+          "name": "Declined Auto Repair Follow-Up",
+          "role": "Keeps the list of declined work and writes each follow-up email.",
+          "creator": "Khaisa Studio",
+          "creator_url": "https://n8n.io/creators/khaisastudio/",
+          "tools": [
+            "n8n",
+            "Google Sheets",
+            "Gmail",
+            "DeepSeek"
+          ],
+          "category": "Client Services",
+          "source_url": "https://n8n.io/workflows/21989-recover-declined-auto-repair-work-with-deepseek-google-sheets-and-gmail/",
+          "share_url": null,
+          "url": "https://moneywithai.net/bots/declined-auto-repair-follow-up/"
+        },
+        {
+          "slug": "auto-service-chatbot-template",
+          "name": "Auto Service Chatbot Template",
+          "role": "Lets customers book a service on WhatsApp or your website.",
+          "creator": "BotPenguin",
+          "creator_url": "https://botpenguin.com/",
+          "tools": [
+            "BotPenguin",
+            "WhatsApp",
+            "Google Calendar"
+          ],
+          "category": "Customer Support",
+          "source_url": "https://botpenguin.com/chatbot-templates/auto-repair",
+          "share_url": null,
+          "url": "https://moneywithai.net/bots/auto-service-chatbot-template/"
+        }
+      ],
+      "credits": [
+        {
+          "creator": "Khaisa Studio",
+          "creator_url": "https://n8n.io/creators/khaisastudio/",
+          "source_url": "https://n8n.io/workflows/21989-recover-declined-auto-repair-work-with-deepseek-google-sheets-and-gmail/",
+          "found_via": "https://n8n.io/workflows/21989-recover-declined-auto-repair-work-with-deepseek-google-sheets-and-gmail/",
+          "text": "Declined Auto Repair Follow-Up by Khaisa Studio. Original source: https://n8n.io/workflows/21989-recover-declined-auto-repair-work-with-deepseek-google-sheets-and-gmail/. Listed on Money With AI: https://moneywithai.net/bots/declined-auto-repair-follow-up/"
+        },
+        {
+          "creator": "BotPenguin",
+          "creator_url": "https://botpenguin.com/",
+          "source_url": "https://botpenguin.com/chatbot-templates/auto-repair",
+          "found_via": "https://botpenguin.com/chatbot-templates/auto-repair",
+          "text": "Auto Service Chatbot Template by BotPenguin. Original source: https://botpenguin.com/chatbot-templates/auto-repair. Listed on Money With AI: https://moneywithai.net/bots/auto-service-chatbot-template/"
+        }
+      ],
+      "url": "https://moneywithai.net/use-cases/win-back-declined-auto-repair-work/",
+      "blueprint_url": null,
+      "detail_json_url": "https://moneywithai.net/api/v1/use-cases/win-back-declined-auto-repair-work.json"
+    },
+    {
+      "slug": "plan-the-daily-kitchen-prep-list",
+      "name": "Plan the Daily Kitchen Prep List",
+      "category": "Research and Ops",
+      "summary": "Get a draft prep list for each station every morning, have the head chef check it, and see on Monday what was done or skipped.",
+      "difficulty": "Intermediate",
+      "money_potential": {
+        "tier": 2,
+        "label": "Medium",
+        "basis": "Assumes a kitchen with several stations and a prep list written by hand each day.",
+        "claim_label": "E"
+      },
+      "tools": [
+        "n8n",
+        "Google Sheets",
+        "DeepSeek",
+        "Telegram",
+        "Gmail"
+      ],
+      "bots": [
+        {
+          "slug": "restaurant-prep-list-planner",
+          "name": "Restaurant Prep List Planner",
+          "role": "Plans the quantities from your item sheet, sends the list and tracks what is done.",
+          "creator": "Khairul Muhtadin",
+          "creator_url": "https://n8n.io/creators/khmuhtadin/",
+          "tools": [
+            "n8n",
+            "Google Sheets",
+            "DeepSeek",
+            "Telegram",
+            "Gmail"
+          ],
+          "category": "Research and Ops",
+          "source_url": "https://n8n.io/workflows/18357-plan-daily-restaurant-prep-lists-with-deepseek-google-sheets-telegram-and-gmail/",
+          "share_url": null,
+          "url": "https://moneywithai.net/bots/restaurant-prep-list-planner/"
+        }
+      ],
+      "credits": [
+        {
+          "creator": "Khairul Muhtadin",
+          "creator_url": "https://n8n.io/creators/khmuhtadin/",
+          "source_url": "https://n8n.io/workflows/18357-plan-daily-restaurant-prep-lists-with-deepseek-google-sheets-telegram-and-gmail/",
+          "found_via": "https://n8n.io/workflows/18357-plan-daily-restaurant-prep-lists-with-deepseek-google-sheets-telegram-and-gmail/",
+          "text": "Restaurant Prep List Planner by Khairul Muhtadin. Original source: https://n8n.io/workflows/18357-plan-daily-restaurant-prep-lists-with-deepseek-google-sheets-telegram-and-gmail/. Listed on Money With AI: https://moneywithai.net/bots/restaurant-prep-list-planner/"
+        }
+      ],
+      "url": "https://moneywithai.net/use-cases/plan-the-daily-kitchen-prep-list/",
+      "blueprint_url": null,
+      "detail_json_url": "https://moneywithai.net/api/v1/use-cases/plan-the-daily-kitchen-prep-list.json"
+    },
+    {
+      "slug": "take-on-new-bookkeeping-clients-with-complete-details",
+      "name": "Take on New Bookkeeping Clients with Complete Details",
+      "category": "Finance",
+      "summary": "Collect the same details from every new bookkeeping client, then keep an eye on their missing documents and due dates.",
+      "difficulty": "Beginner",
+      "money_potential": {
+        "tier": 2,
+        "label": "Medium",
+        "basis": "Assumes a bookkeeper who collects new client details by email or phone.",
+        "claim_label": "E"
+      },
+      "tools": [
+        "Jotform",
+        "Grok"
+      ],
+      "bots": [
+        {
+          "slug": "bookkeeping-client-intake-ai-agent",
+          "name": "Bookkeeping Client Intake AI Agent",
+          "role": "Asks each new client for contact, company and bookkeeping details in a chat.",
+          "creator": "Jotform",
+          "creator_url": "https://www.jotform.com/",
+          "tools": [
+            "Jotform"
+          ],
+          "category": "Finance",
+          "source_url": "https://www.jotform.com/agent-templates/bookkeeping-client-intake-ai-agent",
+          "share_url": null,
+          "url": "https://moneywithai.net/bots/bookkeeping-client-intake-ai-agent/"
+        },
+        {
+          "slug": "tax-firm-os",
+          "name": "Tax Firm OS",
+          "role": "Reads office email, suggests replies and watches for missing documents and due dates.",
+          "creator": "Amervim",
+          "creator_url": "https://x.com/Amervim",
+          "tools": [
+            "Grok"
+          ],
+          "category": "Finance",
+          "source_url": "https://x.com/Amervim/status/2105949306025128186",
+          "share_url": "https://x.ai/bot/vJqjJphtZRkdBTYBxmWur",
+          "url": "https://moneywithai.net/bots/tax-firm-os/"
+        }
+      ],
+      "credits": [
+        {
+          "creator": "Jotform",
+          "creator_url": "https://www.jotform.com/",
+          "source_url": "https://www.jotform.com/agent-templates/bookkeeping-client-intake-ai-agent",
+          "found_via": "https://www.jotform.com/agent-templates/bookkeeping-client-intake-ai-agent",
+          "text": "Bookkeeping Client Intake AI Agent by Jotform. Original source: https://www.jotform.com/agent-templates/bookkeeping-client-intake-ai-agent. Listed on Money With AI: https://moneywithai.net/bots/bookkeeping-client-intake-ai-agent/"
+        },
+        {
+          "creator": "Amervim",
+          "creator_url": "https://x.com/Amervim",
+          "source_url": "https://x.com/Amervim/status/2105949306025128186",
+          "found_via": null,
+          "text": "Tax Firm OS by Amervim. Original source: https://x.com/Amervim/status/2105949306025128186. Listed on Money With AI: https://moneywithai.net/bots/tax-firm-os/"
+        }
+      ],
+      "url": "https://moneywithai.net/use-cases/take-on-new-bookkeeping-clients-with-complete-details/",
+      "blueprint_url": null,
+      "detail_json_url": "https://moneywithai.net/api/v1/use-cases/take-on-new-bookkeeping-clients-with-complete-details.json"
+    },
+    {
+      "slug": "approve-project-requests-before-work-starts",
+      "name": "Approve Project Requests Before Work Starts",
+      "category": "Research and Ops",
+      "summary": "Check each request for missing details, score its risk and urgency, and have a person approve the risky ones before anyone starts.",
+      "difficulty": "Intermediate",
+      "money_potential": {
+        "tier": 2,
+        "label": "Medium",
+        "basis": "Assumes a service team that gets project requests by form from many people.",
+        "claim_label": "E"
+      },
+      "tools": [
+        "n8n",
+        "OpenAI",
+        "Airtable",
+        "Slack",
+        "Gmail"
+      ],
+      "bots": [
+        {
+          "slug": "project-request-triage",
+          "name": "Project Request Triage",
+          "role": "Checks the brief, writes a summary, scores the request and asks for approval.",
+          "creator": "Craig",
+          "creator_url": "https://n8n.io/creators/craigio/",
+          "tools": [
+            "n8n",
+            "OpenAI",
+            "Airtable",
+            "Slack",
+            "Gmail"
+          ],
+          "category": "Research and Ops",
+          "source_url": "https://n8n.io/workflows/18253-triage-and-route-project-requests-with-airtable-openai-slack-and-gmail/",
+          "share_url": null,
+          "url": "https://moneywithai.net/bots/project-request-triage/"
+        }
+      ],
+      "credits": [
+        {
+          "creator": "Craig",
+          "creator_url": "https://n8n.io/creators/craigio/",
+          "source_url": "https://n8n.io/workflows/18253-triage-and-route-project-requests-with-airtable-openai-slack-and-gmail/",
+          "found_via": "https://n8n.io/workflows/18253-triage-and-route-project-requests-with-airtable-openai-slack-and-gmail/",
+          "text": "Project Request Triage by Craig. Original source: https://n8n.io/workflows/18253-triage-and-route-project-requests-with-airtable-openai-slack-and-gmail/. Listed on Money With AI: https://moneywithai.net/bots/project-request-triage/"
+        }
+      ],
+      "url": "https://moneywithai.net/use-cases/approve-project-requests-before-work-starts/",
+      "blueprint_url": null,
+      "detail_json_url": "https://moneywithai.net/api/v1/use-cases/approve-project-requests-before-work-starts.json"
+    },
+    {
+      "slug": "text-back-missed-callers-and-return-the-call",
+      "name": "Text Back Missed Callers and Return the Call",
+      "category": "Leads and Sales",
+      "summary": "When nobody answers the phone, the caller gets a text with your booking link and your team gets a Slack alert to call back.",
+      "difficulty": "Intermediate",
+      "money_potential": {
+        "tier": 2,
+        "label": "Medium",
+        "basis": "Assumes a local service business with a Twilio number and a booking page.",
+        "claim_label": "E"
+      },
+      "tools": [
+        "n8n",
+        "Twilio",
+        "Google Sheets",
+        "Slack",
+        "Gmail",
+        "Grok"
+      ],
+      "bots": [
+        {
+          "slug": "missed-call-text-back",
+          "name": "Missed Call Text Back",
+          "role": "Confirms the missed call, texts the booking link and posts a Slack alert.",
+          "creator": "Shijil Kumar",
+          "creator_url": "https://n8n.io/creators/shijilkumar/",
+          "tools": [
+            "n8n",
+            "Twilio",
+            "Google Sheets",
+            "Slack",
+            "Gmail"
+          ],
+          "category": "Leads and Sales",
+          "source_url": "https://n8n.io/workflows/24792-text-back-missed-calls-with-twilio-google-sheets-and-slack/",
+          "share_url": null,
+          "url": "https://moneywithai.net/bots/missed-call-text-back/"
+        },
+        {
+          "slug": "contractor-front-desk",
+          "name": "Contractor Front Desk",
+          "role": "Sorts voicemails and web leads and drafts the reply.",
+          "creator": "Thuong P. Nguyen",
+          "creator_url": "https://x.ai/bot/A1t0gfd8P4hbldi8swcem",
+          "tools": [
+            "Grok"
+          ],
+          "category": "Leads and Sales",
+          "source_url": "https://x.ai/bot/A1t0gfd8P4hbldi8swcem",
+          "share_url": "https://x.ai/bot/A1t0gfd8P4hbldi8swcem",
+          "url": "https://moneywithai.net/bots/contractor-front-desk/"
+        }
+      ],
+      "credits": [
+        {
+          "creator": "Shijil Kumar",
+          "creator_url": "https://n8n.io/creators/shijilkumar/",
+          "source_url": "https://n8n.io/workflows/24792-text-back-missed-calls-with-twilio-google-sheets-and-slack/",
+          "found_via": "https://n8n.io/workflows/24792-text-back-missed-calls-with-twilio-google-sheets-and-slack/",
+          "text": "Missed Call Text Back by Shijil Kumar. Original source: https://n8n.io/workflows/24792-text-back-missed-calls-with-twilio-google-sheets-and-slack/. Listed on Money With AI: https://moneywithai.net/bots/missed-call-text-back/"
+        },
+        {
+          "creator": "Thuong P. Nguyen",
+          "creator_url": "https://x.ai/bot/A1t0gfd8P4hbldi8swcem",
+          "source_url": "https://x.ai/bot/A1t0gfd8P4hbldi8swcem",
+          "found_via": "https://x.ai/bot/A1t0gfd8P4hbldi8swcem",
+          "text": "Contractor Front Desk by Thuong P. Nguyen. Original source: https://x.ai/bot/A1t0gfd8P4hbldi8swcem. Listed on Money With AI: https://moneywithai.net/bots/contractor-front-desk/"
+        }
+      ],
+      "url": "https://moneywithai.net/use-cases/text-back-missed-callers-and-return-the-call/",
+      "blueprint_url": null,
+      "detail_json_url": "https://moneywithai.net/api/v1/use-cases/text-back-missed-callers-and-return-the-call.json"
+    },
+    {
+      "slug": "turn-accepted-quotes-into-scheduled-jobs",
+      "name": "Turn Accepted Quotes into Scheduled Jobs",
+      "category": "Client Services",
+      "summary": "Follow up on open quotes, mark the accepted ones, and let each customer pick a free job date from your calendar.",
+      "difficulty": "Beginner",
+      "money_potential": {
+        "tier": 2,
+        "label": "Medium",
+        "basis": "Assumes a service business that keeps its quotes in Google Sheets.",
+        "claim_label": "E"
+      },
+      "tools": [
+        "n8n",
+        "Gmail",
+        "Google Sheets",
+        "Google Calendar"
+      ],
+      "bots": [
+        {
+          "slug": "quote-follow-up-sequence",
+          "name": "Quote Follow Up Sequence",
+          "role": "Follows up on open quotes until the customer replies.",
+          "creator": "43 Sunsets",
+          "creator_url": "https://n8n.io/creators/the43sunsets/",
+          "tools": [
+            "n8n",
+            "Gmail",
+            "Google Sheets"
+          ],
+          "category": "Leads and Sales",
+          "source_url": "https://n8n.io/workflows/16975/",
+          "share_url": null,
+          "url": "https://moneywithai.net/bots/quote-follow-up-sequence/"
+        },
+        {
+          "slug": "accepted-quote-job-booker",
+          "name": "Accepted Quote Job Booker",
+          "role": "Sends the booking link, checks the calendar and books the job.",
+          "creator": "Small Hours",
+          "creator_url": "https://n8n.io/creators/smallhours/",
+          "tools": [
+            "n8n",
+            "Google Sheets",
+            "Google Calendar",
+            "Gmail"
+          ],
+          "category": "Client Services",
+          "source_url": "https://n8n.io/workflows/21026-book-accepted-google-sheets-quotes-in-google-calendar-with-gmail-reminders/",
+          "share_url": null,
+          "url": "https://moneywithai.net/bots/accepted-quote-job-booker/"
+        }
+      ],
+      "credits": [
+        {
+          "creator": "43 Sunsets",
+          "creator_url": "https://n8n.io/creators/the43sunsets/",
+          "source_url": "https://n8n.io/workflows/16975/",
+          "found_via": "https://n8n.io/workflows/",
+          "text": "Quote Follow Up Sequence by 43 Sunsets. Original source: https://n8n.io/workflows/16975/. Listed on Money With AI: https://moneywithai.net/bots/quote-follow-up-sequence/"
+        },
+        {
+          "creator": "Small Hours",
+          "creator_url": "https://n8n.io/creators/smallhours/",
+          "source_url": "https://n8n.io/workflows/21026-book-accepted-google-sheets-quotes-in-google-calendar-with-gmail-reminders/",
+          "found_via": "https://n8n.io/workflows/21026-book-accepted-google-sheets-quotes-in-google-calendar-with-gmail-reminders/",
+          "text": "Accepted Quote Job Booker by Small Hours. Original source: https://n8n.io/workflows/21026-book-accepted-google-sheets-quotes-in-google-calendar-with-gmail-reminders/. Listed on Money With AI: https://moneywithai.net/bots/accepted-quote-job-booker/"
+        }
+      ],
+      "url": "https://moneywithai.net/use-cases/turn-accepted-quotes-into-scheduled-jobs/",
+      "blueprint_url": null,
+      "detail_json_url": "https://moneywithai.net/api/v1/use-cases/turn-accepted-quotes-into-scheduled-jobs.json"
+    },
+    {
+      "slug": "ask-every-finished-client-for-a-google-review",
+      "name": "Ask Every Finished Client for a Google Review",
+      "category": "Customer Support",
+      "summary": "Send one polite review request after each finished project, then answer the reviews that arrive with replies you approve.",
+      "difficulty": "Beginner",
+      "money_potential": {
+        "tier": 2,
+        "label": "Medium",
+        "basis": "Assumes a service business that tracks its projects in Google Sheets.",
+        "claim_label": "E"
+      },
+      "tools": [
+        "n8n",
+        "Google Sheets",
+        "Gmail",
+        "Email"
+      ],
+      "bots": [
+        {
+          "slug": "google-review-request-sender",
+          "name": "Google Review Request Sender",
+          "role": "Emails the review link two days after the project is completed.",
+          "creator": "Vivek Sharma",
+          "creator_url": "https://n8n.io/creators/vivekaiautomation/",
+          "tools": [
+            "n8n",
+            "Google Sheets",
+            "Gmail"
+          ],
+          "category": "Customer Support",
+          "source_url": "https://n8n.io/workflows/21672-request-google-reviews-for-completed-projects-with-google-sheets-and-gmail/",
+          "share_url": null,
+          "url": "https://moneywithai.net/bots/google-review-request-sender/"
+        },
+        {
+          "slug": "reply-desk",
+          "name": "Reply Desk",
+          "role": "Drafts answers to new reviews.",
+          "creator": "lonzom10",
+          "creator_url": "https://x.com/lonzom10",
+          "tools": [
+            "Email"
+          ],
+          "category": "Customer Support",
+          "source_url": "https://x.com/lonzom10/status/2103749418457681951",
+          "share_url": "https://x.ai/bot/8lLjBC7bXUqbfh-vLG9jf",
+          "url": "https://moneywithai.net/bots/reply-desk/"
+        }
+      ],
+      "credits": [
+        {
+          "creator": "Vivek Sharma",
+          "creator_url": "https://n8n.io/creators/vivekaiautomation/",
+          "source_url": "https://n8n.io/workflows/21672-request-google-reviews-for-completed-projects-with-google-sheets-and-gmail/",
+          "found_via": "https://n8n.io/workflows/21672-request-google-reviews-for-completed-projects-with-google-sheets-and-gmail/",
+          "text": "Google Review Request Sender by Vivek Sharma. Original source: https://n8n.io/workflows/21672-request-google-reviews-for-completed-projects-with-google-sheets-and-gmail/. Listed on Money With AI: https://moneywithai.net/bots/google-review-request-sender/"
+        },
+        {
+          "creator": "lonzom10",
+          "creator_url": "https://x.com/lonzom10",
+          "source_url": "https://x.com/lonzom10/status/2103749418457681951",
+          "found_via": null,
+          "text": "Reply Desk by lonzom10. Original source: https://x.com/lonzom10/status/2103749418457681951. Listed on Money With AI: https://moneywithai.net/bots/reply-desk/"
+        }
+      ],
+      "url": "https://moneywithai.net/use-cases/ask-every-finished-client-for-a-google-review/",
+      "blueprint_url": null,
+      "detail_json_url": "https://moneywithai.net/api/v1/use-cases/ask-every-finished-client-for-a-google-review.json"
+    },
+    {
+      "slug": "remind-shoppers-about-unfinished-shopify-orders",
+      "name": "Remind Shoppers About Unfinished Shopify Orders",
+      "category": "E-Commerce",
+      "summary": "Shoppers who leave a checkout open get a short reminder in their own language, with your timing, your limits and your consent rule.",
+      "difficulty": "Intermediate",
+      "money_potential": {
+        "tier": 2,
+        "label": "Medium",
+        "basis": "Assumes a Shopify store with its own mailbox and no other cart reminder tool.",
+        "claim_label": "E"
+      },
+      "tools": [
+        "n8n",
+        "Shopify",
+        "OpenAI",
+        "Email",
+        "OpenRouter",
+        "WhatsApp"
+      ],
+      "bots": [
+        {
+          "slug": "shopify-abandoned-cart-emails",
+          "name": "Shopify Abandoned Cart Emails",
+          "role": "Finds open checkouts and sends the reminder emails.",
+          "creator": "HGV Marketminds",
+          "creator_url": "https://n8n.io/creators/hgvmarketminds/",
+          "tools": [
+            "n8n",
+            "Shopify",
+            "OpenAI",
+            "Email"
+          ],
+          "category": "E-Commerce",
+          "source_url": "https://n8n.io/workflows/22635-recover-abandoned-shopify-carts-with-openai-and-smtp-data-tables/",
+          "share_url": null,
+          "url": "https://moneywithai.net/bots/shopify-abandoned-cart-emails/"
+        },
+        {
+          "slug": "shopify-whatsapp-support-agent",
+          "name": "Shopify WhatsApp Support Agent",
+          "role": "Answers order questions that come back on WhatsApp.",
+          "creator": "Ruthwik",
+          "creator_url": "https://n8n.io/creators/ruthwik/",
+          "tools": [
+            "n8n",
+            "OpenAI",
+            "OpenRouter",
+            "WhatsApp"
+          ],
+          "category": "Customer Support",
+          "source_url": "https://n8n.io/workflows/8323/",
+          "share_url": null,
+          "url": "https://moneywithai.net/bots/shopify-whatsapp-support-agent/"
+        }
+      ],
+      "credits": [
+        {
+          "creator": "HGV Marketminds",
+          "creator_url": "https://n8n.io/creators/hgvmarketminds/",
+          "source_url": "https://n8n.io/workflows/22635-recover-abandoned-shopify-carts-with-openai-and-smtp-data-tables/",
+          "found_via": "https://n8n.io/workflows/22635-recover-abandoned-shopify-carts-with-openai-and-smtp-data-tables/",
+          "text": "Shopify Abandoned Cart Emails by HGV Marketminds. Original source: https://n8n.io/workflows/22635-recover-abandoned-shopify-carts-with-openai-and-smtp-data-tables/. Listed on Money With AI: https://moneywithai.net/bots/shopify-abandoned-cart-emails/"
+        },
+        {
+          "creator": "Ruthwik",
+          "creator_url": "https://n8n.io/creators/ruthwik/",
+          "source_url": "https://n8n.io/workflows/8323/",
+          "found_via": "https://n8n.io/workflows/",
+          "text": "Shopify WhatsApp Support Agent by Ruthwik. Original source: https://n8n.io/workflows/8323/. Listed on Money With AI: https://moneywithai.net/bots/shopify-whatsapp-support-agent/"
+        }
+      ],
+      "url": "https://moneywithai.net/use-cases/remind-shoppers-about-unfinished-shopify-orders/",
+      "blueprint_url": null,
+      "detail_json_url": "https://moneywithai.net/api/v1/use-cases/remind-shoppers-about-unfinished-shopify-orders.json"
+    },
+    {
+      "slug": "sort-store-returns-and-approve-the-hard-ones",
+      "name": "Sort Store Returns and Approve the Hard Ones Yourself",
+      "category": "E-Commerce",
+      "summary": "Each return request is checked against the order. Simple cases follow your limits, and a person decides on the rest.",
+      "difficulty": "Advanced",
+      "money_potential": {
+        "tier": 2,
+        "label": "Medium",
+        "basis": "Assumes an online store with a written return policy and a team in Slack.",
+        "claim_label": "E"
+      },
+      "tools": [
+        "n8n",
+        "Shopify",
+        "WooCommerce",
+        "Gemini",
+        "Google Sheets",
+        "Slack",
+        "Gmail",
+        "Grok"
+      ],
+      "bots": [
+        {
+          "slug": "store-return-request-triage",
+          "name": "Store Return Request Triage",
+          "role": "Checks the order, sorts the reason and flags unusual cases.",
+          "creator": "Ali Abdullah",
+          "creator_url": "https://n8n.io/creators/ali-abdullahx1/",
+          "tools": [
+            "n8n",
+            "Shopify",
+            "WooCommerce",
+            "Gemini",
+            "Google Sheets",
+            "Slack",
+            "Gmail"
+          ],
+          "category": "E-Commerce",
+          "source_url": "https://n8n.io/workflows/21342-triage-and-approve-e-commerce-returns-with-gemini-shopify-and-woocommerce/",
+          "share_url": null,
+          "url": "https://moneywithai.net/bots/store-return-request-triage/"
+        },
+        {
+          "slug": "customer-care",
+          "name": "Customer Care",
+          "role": "Drafts the replies to customers from your written policy.",
+          "creator": "ColinMcDermott",
+          "creator_url": "https://x.com/ColinMcDermott",
+          "tools": [
+            "Grok"
+          ],
+          "category": "Customer Support",
+          "source_url": "https://x.ai/bot/NIjIeUSpzESYUiJTmrAvm",
+          "share_url": "https://x.ai/bot/NIjIeUSpzESYUiJTmrAvm",
+          "url": "https://moneywithai.net/bots/customer-care/"
+        }
+      ],
+      "credits": [
+        {
+          "creator": "Ali Abdullah",
+          "creator_url": "https://n8n.io/creators/ali-abdullahx1/",
+          "source_url": "https://n8n.io/workflows/21342-triage-and-approve-e-commerce-returns-with-gemini-shopify-and-woocommerce/",
+          "found_via": "https://n8n.io/workflows/21342-triage-and-approve-e-commerce-returns-with-gemini-shopify-and-woocommerce/",
+          "text": "Store Return Request Triage by Ali Abdullah. Original source: https://n8n.io/workflows/21342-triage-and-approve-e-commerce-returns-with-gemini-shopify-and-woocommerce/. Listed on Money With AI: https://moneywithai.net/bots/store-return-request-triage/"
+        },
+        {
+          "creator": "ColinMcDermott",
+          "creator_url": "https://x.com/ColinMcDermott",
+          "source_url": "https://x.ai/bot/NIjIeUSpzESYUiJTmrAvm",
+          "found_via": null,
+          "text": "Customer Care by ColinMcDermott. Original source: https://x.ai/bot/NIjIeUSpzESYUiJTmrAvm. Listed on Money With AI: https://moneywithai.net/bots/customer-care/"
+        }
+      ],
+      "url": "https://moneywithai.net/use-cases/sort-store-returns-and-approve-the-hard-ones/",
+      "blueprint_url": null,
+      "detail_json_url": "https://moneywithai.net/api/v1/use-cases/sort-store-returns-and-approve-the-hard-ones.json"
+    },
+    {
+      "slug": "chase-late-supplier-orders-and-warn-customers",
+      "name": "Chase Late Supplier Orders and Warn Customers",
+      "category": "Research and Ops",
+      "summary": "Late order lines are chased by email, supplier dates land in your sheet, and customers hear about a delay after you approve the notice.",
+      "difficulty": "Intermediate",
+      "money_potential": {
+        "tier": 2,
+        "label": "Medium",
+        "basis": "Assumes a wholesaler that tracks purchase orders in Google Sheets.",
+        "claim_label": "E"
+      },
+      "tools": [
+        "n8n",
+        "Google Sheets",
+        "Gmail",
+        "Gemini",
+        "Claude"
+      ],
+      "bots": [
+        {
+          "slug": "late-supplier-delivery-chaser",
+          "name": "Late Supplier Delivery Chaser",
+          "role": "Chases suppliers, reads replies and drafts delay notices.",
+          "creator": "YANG",
+          "creator_url": "https://n8n.io/creators/xuxu/",
+          "tools": [
+            "n8n",
+            "Google Sheets",
+            "Gmail",
+            "Gemini"
+          ],
+          "category": "Research and Ops",
+          "source_url": "https://n8n.io/workflows/25205-chase-late-supplier-deliveries-and-notify-customers-with-gmail-sheets-and-gemini/",
+          "share_url": null,
+          "url": "https://moneywithai.net/bots/late-supplier-delivery-chaser/"
+        },
+        {
+          "slug": "supplier-price-list-check",
+          "name": "Supplier Price List Check",
+          "role": "Shows what a new price list does to your costs.",
+          "creator": "SEVENEDGE",
+          "creator_url": "https://n8n.io/creators/sevenedge/",
+          "tools": [
+            "n8n",
+            "Claude"
+          ],
+          "category": "Finance",
+          "source_url": "https://n8n.io/workflows/22449-check-supplier-price-lists-and-bom-cost-impact-with-claude-and-data-tables/",
+          "share_url": null,
+          "url": "https://moneywithai.net/bots/supplier-price-list-check/"
+        }
+      ],
+      "credits": [
+        {
+          "creator": "YANG",
+          "creator_url": "https://n8n.io/creators/xuxu/",
+          "source_url": "https://n8n.io/workflows/25205-chase-late-supplier-deliveries-and-notify-customers-with-gmail-sheets-and-gemini/",
+          "found_via": "https://n8n.io/workflows/25205-chase-late-supplier-deliveries-and-notify-customers-with-gmail-sheets-and-gemini/",
+          "text": "Late Supplier Delivery Chaser by YANG. Original source: https://n8n.io/workflows/25205-chase-late-supplier-deliveries-and-notify-customers-with-gmail-sheets-and-gemini/. Listed on Money With AI: https://moneywithai.net/bots/late-supplier-delivery-chaser/"
+        },
+        {
+          "creator": "SEVENEDGE",
+          "creator_url": "https://n8n.io/creators/sevenedge/",
+          "source_url": "https://n8n.io/workflows/22449-check-supplier-price-lists-and-bom-cost-impact-with-claude-and-data-tables/",
+          "found_via": "https://n8n.io/workflows/22449-check-supplier-price-lists-and-bom-cost-impact-with-claude-and-data-tables/",
+          "text": "Supplier Price List Check by SEVENEDGE. Original source: https://n8n.io/workflows/22449-check-supplier-price-lists-and-bom-cost-impact-with-claude-and-data-tables/. Listed on Money With AI: https://moneywithai.net/bots/supplier-price-list-check/"
+        }
+      ],
+      "url": "https://moneywithai.net/use-cases/chase-late-supplier-orders-and-warn-customers/",
+      "blueprint_url": null,
+      "detail_json_url": "https://moneywithai.net/api/v1/use-cases/chase-late-supplier-orders-and-warn-customers.json"
+    },
+    {
+      "slug": "screen-podcast-pitches-and-prepare-the-guest-brief",
+      "name": "Screen Podcast Pitches and Prepare the Guest Brief",
+      "category": "Content and Marketing",
+      "summary": "Guest pitches are sorted by fit, replies wait as drafts, and each guest you choose gets a research brief before the recording.",
+      "difficulty": "Beginner",
+      "money_potential": {
+        "tier": 2,
+        "label": "Medium",
+        "basis": "Assumes a podcast that receives guest pitches in Gmail.",
+        "claim_label": "E"
+      },
+      "tools": [
+        "n8n",
+        "Gmail",
+        "OpenAI",
+        "Google Docs"
+      ],
+      "bots": [
+        {
+          "slug": "podcast-guest-pitch-screener",
+          "name": "Podcast Guest Pitch Screener",
+          "role": "Labels each pitch and drafts a reply.",
+          "creator": "ReadyUpAgents",
+          "creator_url": "https://n8n.io/creators/readyupagents/",
+          "tools": [
+            "n8n",
+            "Gmail",
+            "OpenAI"
+          ],
+          "category": "Content and Marketing",
+          "source_url": "https://n8n.io/workflows/21996-screen-podcast-guest-pitches-in-gmail-and-draft-replies-with-gpt-41-mini/",
+          "share_url": null,
+          "url": "https://moneywithai.net/bots/podcast-guest-pitch-screener/"
+        },
+        {
+          "slug": "podcast-guest-briefer",
+          "name": "Podcast Guest Briefer",
+          "role": "Researches the guest and writes a brief.",
+          "creator": "lennysan",
+          "creator_url": "https://x.com/lennysan",
+          "tools": [
+            "Gmail",
+            "Google Docs"
+          ],
+          "category": "Content and Marketing",
+          "source_url": "https://x.com/lennysan/status/2087241423792087518",
+          "share_url": null,
+          "url": "https://moneywithai.net/bots/podcast-guest-briefer/"
+        }
+      ],
+      "credits": [
+        {
+          "creator": "ReadyUpAgents",
+          "creator_url": "https://n8n.io/creators/readyupagents/",
+          "source_url": "https://n8n.io/workflows/21996-screen-podcast-guest-pitches-in-gmail-and-draft-replies-with-gpt-41-mini/",
+          "found_via": "https://n8n.io/workflows/21996-screen-podcast-guest-pitches-in-gmail-and-draft-replies-with-gpt-41-mini/",
+          "text": "Podcast Guest Pitch Screener by ReadyUpAgents. Original source: https://n8n.io/workflows/21996-screen-podcast-guest-pitches-in-gmail-and-draft-replies-with-gpt-41-mini/. Listed on Money With AI: https://moneywithai.net/bots/podcast-guest-pitch-screener/"
+        },
+        {
+          "creator": "lennysan",
+          "creator_url": "https://x.com/lennysan",
+          "source_url": "https://x.com/lennysan/status/2087241423792087518",
+          "found_via": null,
+          "text": "Podcast Guest Briefer by lennysan. Original source: https://x.com/lennysan/status/2087241423792087518. Listed on Money With AI: https://moneywithai.net/bots/podcast-guest-briefer/"
+        }
+      ],
+      "url": "https://moneywithai.net/use-cases/screen-podcast-pitches-and-prepare-the-guest-brief/",
+      "blueprint_url": null,
+      "detail_json_url": "https://moneywithai.net/api/v1/use-cases/screen-podcast-pitches-and-prepare-the-guest-brief.json"
+    },
+    {
+      "slug": "see-sales-from-every-store-in-one-monthly-report",
+      "name": "See Sales from Every Store in One Monthly Report",
+      "category": "Finance",
+      "summary": "Export the orders from each store, upload them once a month and get one report per channel and product, with a closer look at Etsy costs.",
+      "difficulty": "Intermediate",
+      "money_potential": {
+        "tier": 2,
+        "label": "Medium",
+        "basis": "Assumes a seller with two or more stores that offer order exports.",
+        "claim_label": "E"
+      },
+      "tools": [
+        "n8n",
+        "Shopify",
+        "Etsy",
+        "Amazon",
+        "WooCommerce",
+        "Google Sheets",
+        "Gemini"
+      ],
+      "bots": [
+        {
+          "slug": "multi-channel-sales-report",
+          "name": "Multi-Channel Sales Report",
+          "role": "Combines the order files and builds the report.",
+          "creator": "Nam",
+          "creator_url": "https://n8n.io/creators/kayntran/",
+          "tools": [
+            "n8n",
+            "Shopify",
+            "Etsy",
+            "Amazon",
+            "WooCommerce"
+          ],
+          "category": "Finance",
+          "source_url": "https://n8n.io/workflows/22591-build-monthly-multi-channel-sales-reports-from-shopify-etsy-amazon-and-woocommerce/",
+          "share_url": null,
+          "url": "https://moneywithai.net/bots/multi-channel-sales-report/"
+        },
+        {
+          "slug": "etsy-profit-by-listing",
+          "name": "Etsy Profit by Listing",
+          "role": "Checks which Etsy listings lose money.",
+          "creator": "Stallkit Studio",
+          "creator_url": "https://n8n.io/creators/stallkitstudio/",
+          "tools": [
+            "n8n",
+            "Etsy",
+            "Google Sheets",
+            "Gemini"
+          ],
+          "category": "Finance",
+          "source_url": "https://n8n.io/workflows/20780-track-etsy-profit-and-listing-margins-in-google-sheets-with-gemini-summaries/",
+          "share_url": null,
+          "url": "https://moneywithai.net/bots/etsy-profit-by-listing/"
+        }
+      ],
+      "credits": [
+        {
+          "creator": "Nam",
+          "creator_url": "https://n8n.io/creators/kayntran/",
+          "source_url": "https://n8n.io/workflows/22591-build-monthly-multi-channel-sales-reports-from-shopify-etsy-amazon-and-woocommerce/",
+          "found_via": "https://n8n.io/workflows/22591-build-monthly-multi-channel-sales-reports-from-shopify-etsy-amazon-and-woocommerce/",
+          "text": "Multi-Channel Sales Report by Nam. Original source: https://n8n.io/workflows/22591-build-monthly-multi-channel-sales-reports-from-shopify-etsy-amazon-and-woocommerce/. Listed on Money With AI: https://moneywithai.net/bots/multi-channel-sales-report/"
+        },
+        {
+          "creator": "Stallkit Studio",
+          "creator_url": "https://n8n.io/creators/stallkitstudio/",
+          "source_url": "https://n8n.io/workflows/20780-track-etsy-profit-and-listing-margins-in-google-sheets-with-gemini-summaries/",
+          "found_via": "https://n8n.io/workflows/20780-track-etsy-profit-and-listing-margins-in-google-sheets-with-gemini-summaries/",
+          "text": "Etsy Profit by Listing by Stallkit Studio. Original source: https://n8n.io/workflows/20780-track-etsy-profit-and-listing-margins-in-google-sheets-with-gemini-summaries/. Listed on Money With AI: https://moneywithai.net/bots/etsy-profit-by-listing/"
+        }
+      ],
+      "url": "https://moneywithai.net/use-cases/see-sales-from-every-store-in-one-monthly-report/",
+      "blueprint_url": null,
+      "detail_json_url": "https://moneywithai.net/api/v1/use-cases/see-sales-from-every-store-in-one-monthly-report.json"
+    },
+    {
+      "slug": "confirm-cash-on-delivery-orders-before-shipping",
+      "name": "Confirm Cash-on-Delivery Orders Before Shipping",
+      "category": "E-Commerce",
+      "summary": "Customers confirm, correct or cancel a cash-on-delivery order in WhatsApp, and your team packs only what is confirmed.",
+      "difficulty": "Advanced",
+      "money_potential": {
+        "tier": 2,
+        "label": "Medium",
+        "basis": "Assumes a WooCommerce store that accepts cash on delivery.",
+        "claim_label": "E"
+      },
+      "tools": [
+        "n8n",
+        "WooCommerce",
+        "WhatsApp",
+        "Supergreen",
+        "Google Sheets",
+        "Slack",
+        "Grok"
+      ],
+      "bots": [
+        {
+          "slug": "whatsapp-cash-on-delivery-check",
+          "name": "WhatsApp Cash on Delivery Check",
+          "role": "Holds the order and asks the customer in a WhatsApp poll.",
+          "creator": "uri",
+          "creator_url": "https://n8n.io/creators/uri/",
+          "tools": [
+            "n8n",
+            "WooCommerce",
+            "WhatsApp",
+            "Supergreen",
+            "Google Sheets",
+            "Slack"
+          ],
+          "category": "E-Commerce",
+          "source_url": "https://n8n.io/workflows/23619-confirm-woocommerce-cod-orders-with-whatsapp-polls-google-sheets-and-slack/",
+          "share_url": null,
+          "url": "https://moneywithai.net/bots/whatsapp-cash-on-delivery-check/"
+        },
+        {
+          "slug": "order-desk",
+          "name": "Order Desk",
+          "role": "Turns paid orders into a pick list and follows deliveries.",
+          "creator": "ColinMcDermott",
+          "creator_url": "https://x.com/ColinMcDermott",
+          "tools": [
+            "Grok"
+          ],
+          "category": "E-Commerce",
+          "source_url": "https://x.ai/bot/w6Hlfs7lkauhmLzHSRmX0",
+          "share_url": "https://x.ai/bot/w6Hlfs7lkauhmLzHSRmX0",
+          "url": "https://moneywithai.net/bots/order-desk/"
+        }
+      ],
+      "credits": [
+        {
+          "creator": "uri",
+          "creator_url": "https://n8n.io/creators/uri/",
+          "source_url": "https://n8n.io/workflows/23619-confirm-woocommerce-cod-orders-with-whatsapp-polls-google-sheets-and-slack/",
+          "found_via": "https://n8n.io/workflows/23619-confirm-woocommerce-cod-orders-with-whatsapp-polls-google-sheets-and-slack/",
+          "text": "WhatsApp Cash on Delivery Check by uri. Original source: https://n8n.io/workflows/23619-confirm-woocommerce-cod-orders-with-whatsapp-polls-google-sheets-and-slack/. Listed on Money With AI: https://moneywithai.net/bots/whatsapp-cash-on-delivery-check/"
+        },
+        {
+          "creator": "ColinMcDermott",
+          "creator_url": "https://x.com/ColinMcDermott",
+          "source_url": "https://x.ai/bot/w6Hlfs7lkauhmLzHSRmX0",
+          "found_via": null,
+          "text": "Order Desk by ColinMcDermott. Original source: https://x.ai/bot/w6Hlfs7lkauhmLzHSRmX0. Listed on Money With AI: https://moneywithai.net/bots/order-desk/"
+        }
+      ],
+      "url": "https://moneywithai.net/use-cases/confirm-cash-on-delivery-orders-before-shipping/",
+      "blueprint_url": null,
+      "detail_json_url": "https://moneywithai.net/api/v1/use-cases/confirm-cash-on-delivery-orders-before-shipping.json"
+    },
+    {
+      "slug": "turn-website-questions-into-booked-calls",
+      "name": "Turn Website Questions into Booked Calls",
+      "category": "Leads and Sales",
+      "summary": "A simple chat menu sends visitors to your booking page or takes a message, and you prepare each call before it starts.",
+      "difficulty": "Beginner",
+      "money_potential": {
+        "tier": 2,
+        "label": "Medium",
+        "basis": "Assumes a service business with a website and a Calendly page.",
+        "claim_label": "E"
+      },
+      "tools": [
+        "n8n",
+        "Calendly",
+        "Gmail",
+        "Grok",
+        "Slack"
+      ],
+      "bots": [
+        {
+          "slug": "website-chat-to-calendly",
+          "name": "Website Chat to Calendly",
+          "role": "Guides visitors to the booking page or takes a message.",
+          "creator": "Simon Paule",
+          "creator_url": "https://n8n.io/creators/simonp/",
+          "tools": [
+            "n8n",
+            "Calendly",
+            "Gmail"
+          ],
+          "category": "Leads and Sales",
+          "source_url": "https://n8n.io/workflows/17565-route-website-chat-visitors-to-calendly-booking-faqs-and-gmail/",
+          "share_url": null,
+          "url": "https://moneywithai.net/bots/website-chat-to-calendly/"
+        },
+        {
+          "slug": "lead-desk",
+          "name": "Lead Desk",
+          "role": "Sorts new leads and drafts the follow-up.",
+          "creator": "Calix",
+          "creator_url": "https://x.com/CaliLumberJack",
+          "tools": [
+            "Grok",
+            "Gmail",
+            "Slack"
+          ],
+          "category": "Leads and Sales",
+          "source_url": "https://x.com/CaliLumberJack/status/2117515872596000998",
+          "share_url": "https://x.ai/bot/zqCY7u_VOCpgNSzOwpfNz",
+          "url": "https://moneywithai.net/bots/lead-desk/"
+        }
+      ],
+      "credits": [
+        {
+          "creator": "Simon Paule",
+          "creator_url": "https://n8n.io/creators/simonp/",
+          "source_url": "https://n8n.io/workflows/17565-route-website-chat-visitors-to-calendly-booking-faqs-and-gmail/",
+          "found_via": "https://n8n.io/workflows/17565-route-website-chat-visitors-to-calendly-booking-faqs-and-gmail/",
+          "text": "Website Chat to Calendly by Simon Paule. Original source: https://n8n.io/workflows/17565-route-website-chat-visitors-to-calendly-booking-faqs-and-gmail/. Listed on Money With AI: https://moneywithai.net/bots/website-chat-to-calendly/"
+        },
+        {
+          "creator": "Calix",
+          "creator_url": "https://x.com/CaliLumberJack",
+          "source_url": "https://x.com/CaliLumberJack/status/2117515872596000998",
+          "found_via": "https://x.com/CaliLumberJack/status/2117515872596000998",
+          "text": "Lead Desk by Calix. Original source: https://x.com/CaliLumberJack/status/2117515872596000998. Listed on Money With AI: https://moneywithai.net/bots/lead-desk/"
+        }
+      ],
+      "url": "https://moneywithai.net/use-cases/turn-website-questions-into-booked-calls/",
+      "blueprint_url": null,
+      "detail_json_url": "https://moneywithai.net/api/v1/use-cases/turn-website-questions-into-booked-calls.json"
     },
     {
       "slug": "send-buyers-a-product-catalog",
@@ -16834,7 +18431,10 @@
         "claim_label": "E"
       },
       "tools": [
-        "Grok"
+        "Grok",
+        "Google Sheets",
+        "Google Drive",
+        "Email"
       ],
       "bots": [
         {
@@ -16858,7 +18458,10 @@
           "creator": "limeunfiltered",
           "creator_url": "https://x.com/limeunfiltered",
           "tools": [
-            "Grok"
+            "Grok",
+            "Google Sheets",
+            "Google Drive",
+            "Email"
           ],
           "category": "Finance",
           "source_url": "https://x.com/limeunfiltered/status/2093890810966339803",
@@ -17388,7 +18991,9 @@
         "claim_label": "E"
       },
       "tools": [
-        "Grok"
+        "Grok",
+        "Slack",
+        "Email"
       ],
       "bots": [
         {
@@ -17412,7 +19017,9 @@
           "creator": "aryamankhawow",
           "creator_url": "https://x.com/aryamankhawow",
           "tools": [
-            "Grok"
+            "Grok",
+            "Slack",
+            "Email"
           ],
           "category": "Research and Ops",
           "source_url": "https://x.com/aryamankhawow/status/2093385343928033312",
@@ -17782,7 +19389,9 @@
       "tools": [
         "Grok",
         "Claude Code",
-        "Codex"
+        "Codex",
+        "Slack",
+        "Email"
       ],
       "bots": [
         {
@@ -17822,7 +19431,9 @@
           "creator": "aryamankhawow",
           "creator_url": "https://x.com/aryamankhawow",
           "tools": [
-            "Grok"
+            "Grok",
+            "Slack",
+            "Email"
           ],
           "category": "Research and Ops",
           "source_url": "https://x.com/aryamankhawow/status/2093385343928033312",
@@ -18471,6 +20082,10 @@
       },
       "tools": [
         "Grok",
+        "Figma",
+        "Notion",
+        "Slack",
+        "Linear",
         "Canva",
         "Google Drive"
       ],
@@ -18482,7 +20097,11 @@
           "creator": "DannyLimanseta",
           "creator_url": "https://x.com/DannyLimanseta",
           "tools": [
-            "Grok"
+            "Grok",
+            "Figma",
+            "Notion",
+            "Slack",
+            "Linear"
           ],
           "category": "Content and Marketing",
           "source_url": "https://x.ai/bot/KQnsHIvv4_Xk7HyhmewP3",
@@ -19030,6 +20649,8 @@
       },
       "tools": [
         "Grok",
+        "X",
+        "Email",
         "Gmail"
       ],
       "bots": [
@@ -19040,7 +20661,9 @@
           "creator": "LisaMAUSA",
           "creator_url": "https://x.com/LisaMAUSA",
           "tools": [
-            "Grok"
+            "Grok",
+            "X",
+            "Email"
           ],
           "category": "Leads and Sales",
           "source_url": "https://x.ai/bot/Aas1Yulx8NCIs8Yu3QU6N",
@@ -19480,6 +21103,7 @@
       },
       "tools": [
         "Grok",
+        "Spaceship.com",
         "n8n",
         "Google Sheets",
         "OpenAI"
@@ -19492,7 +21116,8 @@
           "creator": "ecoay",
           "creator_url": "https://x.com/ecoay",
           "tools": [
-            "Grok"
+            "Grok",
+            "Spaceship.com"
           ],
           "category": "Research and Ops",
           "source_url": "https://x.ai/bot/-pvtsS-vNtsCnB7qfALq5",
@@ -20037,7 +21662,11 @@
         "claim_label": "E"
       },
       "tools": [
-        "Grok"
+        "Grok",
+        "X",
+        "Reddit",
+        "LinkedIn",
+        "Google Sheets"
       ],
       "bots": [
         {
@@ -20047,7 +21676,11 @@
           "creator": "ecoay",
           "creator_url": "https://x.com/ecoay",
           "tools": [
-            "Grok"
+            "Grok",
+            "X",
+            "Reddit",
+            "LinkedIn",
+            "Google Sheets"
           ],
           "category": "Leads and Sales",
           "source_url": "https://x.ai/bot/ptKW9Qlr6VgYe28aQPZ-y",
@@ -20102,7 +21735,8 @@
         "claim_label": "E"
       },
       "tools": [
-        "Grok"
+        "Grok",
+        "GoDaddy"
       ],
       "bots": [
         {
@@ -20112,7 +21746,8 @@
           "creator": "ecoay",
           "creator_url": "https://x.com/ecoay",
           "tools": [
-            "Grok"
+            "Grok",
+            "GoDaddy"
           ],
           "category": "Research and Ops",
           "source_url": "https://x.ai/bot/4VahnRcDJ0RahVUSs-MWt",
@@ -20304,7 +21939,10 @@
         "claim_label": "E"
       },
       "tools": [
-        "Grok"
+        "Grok",
+        "Slack",
+        "Gmail",
+        "Granola"
       ],
       "bots": [
         {
@@ -20314,7 +21952,10 @@
           "creator": "Anoop Baliga",
           "creator_url": "https://x.ai/bot/Rw8d83KAzTYQWBAtAscin",
           "tools": [
-            "Grok"
+            "Grok",
+            "Slack",
+            "Gmail",
+            "Granola"
           ],
           "category": "Customer Support",
           "source_url": "https://x.ai/bot/Rw8d83KAzTYQWBAtAscin",
@@ -20374,7 +22015,8 @@
         "Google Drive",
         "Google Slides",
         "OpenAI",
-        "Grok"
+        "Grok",
+        "SELISE Signature"
       ],
       "bots": [
         {
@@ -20402,7 +22044,8 @@
           "creator": "Julian Andrin Weber",
           "creator_url": "https://x.com/julianweber",
           "tools": [
-            "Grok"
+            "Grok",
+            "SELISE Signature"
           ],
           "category": "Client Services",
           "source_url": "https://x.ai/bot/emH53moZpEP8rqAECJBAd",
@@ -20445,7 +22088,8 @@
       "tools": [
         "Gmail",
         "Google Calendar",
-        "Grok"
+        "Grok",
+        "SELISE Signature"
       ],
       "bots": [
         {
@@ -20470,7 +22114,8 @@
           "creator": "Julian Andrin Weber",
           "creator_url": "https://x.com/julianweber",
           "tools": [
-            "Grok"
+            "Grok",
+            "SELISE Signature"
           ],
           "category": "Client Services",
           "source_url": "https://x.ai/bot/emH53moZpEP8rqAECJBAd",
@@ -20514,7 +22159,8 @@
         "n8n",
         "Google Sheets",
         "OpenAI",
-        "Grok"
+        "Grok",
+        "SELISE Signature"
       ],
       "bots": [
         {
@@ -20540,7 +22186,8 @@
           "creator": "Julian Andrin Weber",
           "creator_url": "https://x.com/julianweber",
           "tools": [
-            "Grok"
+            "Grok",
+            "SELISE Signature"
           ],
           "category": "Client Services",
           "source_url": "https://x.ai/bot/emH53moZpEP8rqAECJBAd",
@@ -20583,7 +22230,8 @@
       "tools": [
         "Gmail",
         "Google Sheets",
-        "Grok"
+        "Grok",
+        "SELISE Signature"
       ],
       "bots": [
         {
@@ -20608,7 +22256,8 @@
           "creator": "Julian Andrin Weber",
           "creator_url": "https://x.com/julianweber",
           "tools": [
-            "Grok"
+            "Grok",
+            "SELISE Signature"
           ],
           "category": "Client Services",
           "source_url": "https://x.ai/bot/emH53moZpEP8rqAECJBAd",
@@ -20651,7 +22300,8 @@
       "tools": [
         "Google Calendar",
         "Google Docs",
-        "Grok"
+        "Grok",
+        "SELISE Signature"
       ],
       "bots": [
         {
@@ -20676,7 +22326,8 @@
           "creator": "Julian Andrin Weber",
           "creator_url": "https://x.com/julianweber",
           "tools": [
-            "Grok"
+            "Grok",
+            "SELISE Signature"
           ],
           "category": "Client Services",
           "source_url": "https://x.ai/bot/emH53moZpEP8rqAECJBAd",
@@ -21256,6 +22907,9 @@
       },
       "tools": [
         "Grok",
+        "Google Sheets",
+        "Google Drive",
+        "Email",
         "QuickBooks"
       ],
       "bots": [
@@ -21266,7 +22920,10 @@
           "creator": "limeunfiltered",
           "creator_url": "https://x.com/limeunfiltered",
           "tools": [
-            "Grok"
+            "Grok",
+            "Google Sheets",
+            "Google Drive",
+            "Email"
           ],
           "category": "Finance",
           "source_url": "https://x.com/limeunfiltered/status/2093890810966339803",
@@ -21728,6 +23385,7 @@
       },
       "tools": [
         "Grok",
+        "LINE Official Account",
         "Gmail"
       ],
       "bots": [
@@ -21738,7 +23396,8 @@
           "creator": "kevin_ai_cp",
           "creator_url": "https://x.com/kevin_ai_cp",
           "tools": [
-            "Grok"
+            "Grok",
+            "LINE Official Account"
           ],
           "category": "Customer Support",
           "source_url": "https://x.ai/bot/rcz99db1XPeP3Ldmc_887",
@@ -21794,6 +23453,7 @@
       },
       "tools": [
         "Grok",
+        "Email",
         "Gmail",
         "Slack"
       ],
@@ -21805,7 +23465,8 @@
           "creator": "0xarthurzs",
           "creator_url": "https://x.com/0xarthurzs",
           "tools": [
-            "Grok"
+            "Grok",
+            "Email"
           ],
           "category": "Leads and Sales",
           "source_url": "https://x.ai/bot/_abcO9nWji9H9yX1r9XGV",
@@ -22064,7 +23725,9 @@
         "claim_label": "E"
       },
       "tools": [
-        "Grok"
+        "Grok",
+        "Slack",
+        "Email"
       ],
       "bots": [
         {
@@ -22074,7 +23737,9 @@
           "creator": "0xarthurzs",
           "creator_url": "https://x.com/0xarthurzs",
           "tools": [
-            "Grok"
+            "Grok",
+            "Slack",
+            "Email"
           ],
           "category": "Research and Ops",
           "source_url": "https://x.ai/bot/y7DRih96Sk_Y6qHddWfID",
@@ -22241,7 +23906,8 @@
         "claim_label": "E"
       },
       "tools": [
-        "Grok"
+        "Grok",
+        "Snowflake"
       ],
       "bots": [
         {
@@ -22251,7 +23917,8 @@
           "creator": "cu30rry_",
           "creator_url": "https://x.com/cu30rry_",
           "tools": [
-            "Grok"
+            "Grok",
+            "Snowflake"
           ],
           "category": "Research and Ops",
           "source_url": "https://x.ai/bot/LI4x0WdC_saRljwVwno4X",
@@ -22317,7 +23984,8 @@
           "creator": "cu30rry_",
           "creator_url": "https://x.com/cu30rry_",
           "tools": [
-            "Grok"
+            "Grok",
+            "Notion"
           ],
           "category": "Research and Ops",
           "source_url": "https://x.ai/bot/yrN-hdSX5YoF0cQ5U0sbb",
@@ -22441,6 +24109,7 @@
       },
       "tools": [
         "Grok",
+        "Mercado Libre",
         "Gmail"
       ],
       "bots": [
@@ -22451,7 +24120,8 @@
           "creator": "maarmapa",
           "creator_url": "https://x.com/maarmapa",
           "tools": [
-            "Grok"
+            "Grok",
+            "Mercado Libre"
           ],
           "category": "E-Commerce",
           "source_url": "https://x.ai/bot/YvxsAro5SITkzr5x6TsWg",
@@ -22704,7 +24374,8 @@
         "claim_label": "E"
       },
       "tools": [
-        "Grok"
+        "Grok",
+        "Email"
       ],
       "bots": [
         {
@@ -22728,7 +24399,8 @@
           "creator": "Jack Smith",
           "creator_url": "https://x.ai/bot/VWAXuVB5VI6ScHdO97Bh0",
           "tools": [
-            "Grok"
+            "Grok",
+            "Email"
           ],
           "category": "Leads and Sales",
           "source_url": "https://x.ai/bot/VWAXuVB5VI6ScHdO97Bh0",

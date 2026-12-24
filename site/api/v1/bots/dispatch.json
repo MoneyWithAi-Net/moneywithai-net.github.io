@@ -6,7 +6,12 @@
   "sub_use_case": "Meetings and follow-up",
   "summary": "Scans email, Slack, LinkedIn and X DMs nightly and books calls that people agreed to but never got an invite for.",
   "tools": [
-    "Grok"
+    "Grok",
+    "Email",
+    "Slack",
+    "LinkedIn",
+    "X",
+    "Google Calendar"
   ],
   "creator": {
     "handle": "FilippoFonseca",

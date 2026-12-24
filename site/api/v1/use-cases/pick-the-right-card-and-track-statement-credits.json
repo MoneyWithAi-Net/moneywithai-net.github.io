@@ -30,14 +30,16 @@
       "role": "Suggests which card to use, tracks statement credits and flags recurring charges on the wrong card.",
       "creator": "Trevin Chow",
       "tools": [
-        "Grok"
+        "Grok",
+        "Grok Finance"
       ],
       "url": "https://moneywithai.net/bots/credit-card-max/",
       "official_share_url": "https://x.ai/bot/q4u8YgzGQqCAOUZcg0Lgt"
     }
   ],
   "tools": [
-    "Grok"
+    "Grok",
+    "Grok Finance"
   ],
   "diagram": {
     "engine": "Grok Bot",
@@ -58,7 +60,8 @@
         "name": "Credit Card Max",
         "does": "Suggests the card to use, tracks credits and flags wrong-card recurring charges",
         "tools": [
-          "Grok"
+          "Grok",
+          "Grok Finance"
         ]
       },
       {
@@ -106,7 +109,7 @@
   ],
   "latest_bot_added_at": "2026-11-12T00:00:00.000Z",
   "featured": {
-    "rank": 165,
+    "rank": 183,
     "score": 77,
     "money": 27,
     "profile": 24,

@@ -29,7 +29,8 @@
       "role": "Summarizes each LINE message and drafts the reply for your OK.",
       "creator": "kevin_ai_cp",
       "tools": [
-        "Grok"
+        "Grok",
+        "LINE Official Account"
       ],
       "url": "https://moneywithai.net/bots/desk-for-line/",
       "official_share_url": "https://x.ai/bot/rcz99db1XPeP3Ldmc_887"
@@ -48,6 +49,7 @@
   ],
   "tools": [
     "Grok",
+    "LINE Official Account",
     "Gmail"
   ],
   "diagram": {
@@ -65,7 +67,8 @@
         "name": "Desk for LINE",
         "does": "Summarizes each message and drafts a reply",
         "tools": [
-          "Grok"
+          "Grok",
+          "LINE Official Account"
         ]
       },
       {
@@ -102,7 +105,7 @@
   "claims": [],
   "latest_bot_added_at": "2026-11-25T10:00:00.000Z",
   "featured": {
-    "rank": 31,
+    "rank": 36,
     "score": 83,
     "money": 27,
     "profile": 26,

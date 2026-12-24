@@ -7,7 +7,16 @@
     "sub_use_case": "CRM hygiene",
     "summary": "Checks each deal that changed stage against your qualifying rules using the call transcripts, shows the evidence and suggests CRM updates for you to approve.",
     "tools": [
-      "Grok"
+      "Grok",
+      "Gong",
+      "Granola",
+      "Salesforce",
+      "HubSpot",
+      "Attio",
+      "Slack",
+      "Gmail",
+      "Notion",
+      "Google Sheets"
     ],
     "creator": {
       "handle": "Jon Grigull",

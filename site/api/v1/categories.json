@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T16:44:30.000Z",
+  "generated_at": "2026-12-24T09:03:19.000Z",
   "api_version": "v1",
   "schema_revision": 2,
   "status_url": "https://moneywithai.net/api/v1/status.json",
@@ -8,8 +8,8 @@
     {
       "slug": "leads-and-sales",
       "label": "Leads and Sales",
-      "bots": 145,
-      "use_cases": 49,
+      "bots": 147,
+      "use_cases": 51,
       "sub_use_cases": [
         {
           "slug": "local-seo-prospect-lists",
@@ -39,12 +39,12 @@
         {
           "slug": "inbound-qualification",
           "label": "Inbound qualification",
-          "bots": 20
+          "bots": 21
         },
         {
           "slug": "speed-to-lead-and-quotes",
           "label": "Speed-to-lead and quotes",
-          "bots": 11
+          "bots": 12
         },
         {
           "slug": "crm-hygiene",
@@ -82,8 +82,8 @@
     {
       "slug": "content-and-marketing",
       "label": "Content and Marketing",
-      "bots": 191,
-      "use_cases": 54,
+      "bots": 192,
+      "use_cases": 55,
       "sub_use_cases": [
         {
           "slug": "x-posting",
@@ -153,7 +153,7 @@
         {
           "slug": "podcasts",
           "label": "Podcasts",
-          "bots": 6
+          "bots": 7
         },
         {
           "slug": "analytics-and-monitoring",
@@ -166,13 +166,13 @@
     {
       "slug": "e-commerce",
       "label": "E-Commerce",
-      "bots": 45,
-      "use_cases": 27,
+      "bots": 49,
+      "use_cases": 31,
       "sub_use_cases": [
         {
           "slug": "store-operations",
           "label": "Store operations",
-          "bots": 27
+          "bots": 31
         },
         {
           "slug": "store-chief-of-staff",
@@ -200,18 +200,18 @@
     {
       "slug": "client-services",
       "label": "Client Services",
-      "bots": 81,
-      "use_cases": 32,
+      "bots": 84,
+      "use_cases": 36,
       "sub_use_cases": [
         {
           "slug": "client-confirmations",
           "label": "Client confirmations",
-          "bots": 25
+          "bots": 26
         },
         {
           "slug": "quotes",
           "label": "Quotes",
-          "bots": 18
+          "bots": 20
         },
         {
           "slug": "client-delivery",
@@ -234,8 +234,8 @@
     {
       "slug": "finance",
       "label": "Finance",
-      "bots": 53,
-      "use_cases": 29,
+      "bots": 57,
+      "use_cases": 33,
       "sub_use_cases": [
         {
           "slug": "invoices",
@@ -250,7 +250,7 @@
         {
           "slug": "accounting-office-ops",
           "label": "Accounting office ops",
-          "bots": 3
+          "bots": 4
         },
         {
           "slug": "expense-reports",
@@ -270,7 +270,7 @@
         {
           "slug": "bookkeeping-and-reporting",
           "label": "Bookkeeping and reporting",
-          "bots": 13
+          "bots": 16
         }
       ],
       "url": "https://moneywithai.net/?category=finance"
@@ -278,8 +278,8 @@
     {
       "slug": "customer-support",
       "label": "Customer Support",
-      "bots": 58,
-      "use_cases": 20,
+      "bots": 59,
+      "use_cases": 21,
       "sub_use_cases": [
         {
           "slug": "ticket-fixing",
@@ -294,7 +294,7 @@
         {
           "slug": "feedback-watch",
           "label": "Feedback watch",
-          "bots": 9
+          "bots": 10
         },
         {
           "slug": "review-replies",
@@ -322,8 +322,8 @@
     {
       "slug": "research-and-ops",
       "label": "Research and Ops",
-      "bots": 276,
-      "use_cases": 58,
+      "bots": 280,
+      "use_cases": 62,
       "sub_use_cases": [
         {
           "slug": "competitor-intel",
@@ -353,7 +353,7 @@
         {
           "slug": "property-maintenance",
           "label": "Property maintenance",
-          "bots": 4
+          "bots": 5
         },
         {
           "slug": "construction-office",
@@ -373,7 +373,7 @@
         {
           "slug": "planning-and-projects",
           "label": "Planning and projects",
-          "bots": 51
+          "bots": 54
         },
         {
           "slug": "product-and-engineering",

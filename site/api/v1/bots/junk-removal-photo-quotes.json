@@ -1,0 +1,46 @@
+{
+  "type": "bot",
+  "slug": "junk-removal-photo-quotes",
+  "name": "Junk Removal Photo Quotes",
+  "category": "Client Services",
+  "sub_use_case": "Quotes",
+  "summary": "An n8n workflow that prices junk removal jobs from photos a customer texts you, asks for your yes on big or unclear jobs, and holds the pickup day.",
+  "tools": [
+    "n8n",
+    "Twilio",
+    "OpenAI",
+    "Google Sheets",
+    "Google Calendar",
+    "Google Drive"
+  ],
+  "creator": {
+    "handle": "Michael Matthews",
+    "url": "https://n8n.io/creators/mikem2233/"
+  },
+  "scouted_by": null,
+  "source": {
+    "kind": "web",
+    "url": "https://n8n.io/workflows/20748-quote-junk-removal-from-texted-photos-with-twilio-openai-and-google/"
+  },
+  "official_share_url": null,
+  "found_via": "https://n8n.io/workflows/20748-quote-junk-removal-from-texted-photos-with-twilio-openai-and-google/",
+  "prompt_included": false,
+  "proof_level": "source_verified",
+  "last_checked": "2026-12-24",
+  "url": "https://moneywithai.net/bots/junk-removal-photo-quotes/",
+  "json_url": "https://moneywithai.net/api/v1/bots/junk-removal-photo-quotes.json",
+  "use_cases": [
+    "https://moneywithai.net/use-cases/quote-junk-removal-jobs-from-customer-photos/"
+  ],
+  "added_at": "2026-12-24T05:00:00.000Z",
+  "featured": {
+    "rank": 288,
+    "score": 79,
+    "money": 27,
+    "profile": 26,
+    "visuals": 20,
+    "difficulty": 6,
+    "override": null,
+    "rules": "https://moneywithai.net/llms.txt"
+  }
+}

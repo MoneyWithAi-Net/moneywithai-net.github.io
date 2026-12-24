@@ -55,7 +55,8 @@
       "role": "Vets incoming invitations.",
       "creator": "SEO",
       "tools": [
-        "Grok"
+        "Grok",
+        "LinkedIn"
       ],
       "url": "https://moneywithai.net/bots/linkedin-desk/",
       "official_share_url": "https://x.ai/bot/tQuoQ94ErUfXNJu4xPqZi"
@@ -124,7 +125,8 @@
         "name": "LinkedIn Desk",
         "does": "Vets invites",
         "tools": [
-          "Grok"
+          "Grok",
+          "LinkedIn"
         ]
       },
       {
@@ -165,7 +167,7 @@
   "claims": [],
   "latest_bot_added_at": "2026-10-25T06:00:00.000Z",
   "featured": {
-    "rank": 152,
+    "rank": 168,
     "score": 79,
     "money": 27,
     "profile": 26,

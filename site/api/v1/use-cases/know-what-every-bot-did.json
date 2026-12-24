@@ -41,14 +41,18 @@
       "role": "Surfaces only the decisions that need you, so the security record does not get lost in your inbox.",
       "creator": "aryamankhawow",
       "tools": [
-        "Grok"
+        "Grok",
+        "Slack",
+        "Email"
       ],
       "url": "https://moneywithai.net/bots/chief-of-staff-aryaman/",
       "official_share_url": "https://x.ai/bot/XjQ-AZTMrGLmQOTeMu3LF"
     }
   ],
   "tools": [
-    "Grok"
+    "Grok",
+    "Slack",
+    "Email"
   ],
   "diagram": {
     "engine": "Grok Bot",
@@ -78,7 +82,9 @@
         "name": "Chief of Staff (Aryaman)",
         "does": "Surfaces only what needs you",
         "tools": [
-          "Grok"
+          "Grok",
+          "Slack",
+          "Email"
         ]
       },
       {
@@ -107,7 +113,7 @@
   "claims": [],
   "latest_bot_added_at": "2026-10-30T10:00:00.000Z",
   "featured": {
-    "rank": 257,
+    "rank": 277,
     "score": 65,
     "money": 13,
     "profile": 26,

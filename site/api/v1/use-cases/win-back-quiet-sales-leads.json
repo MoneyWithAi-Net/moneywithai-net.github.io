@@ -29,7 +29,8 @@
       "role": "Finds quiet threads and drafts a follow-up for each one.",
       "creator": "0xarthurzs",
       "tools": [
-        "Grok"
+        "Grok",
+        "Email"
       ],
       "url": "https://moneywithai.net/bots/rematch/",
       "official_share_url": "https://x.ai/bot/_abcO9nWji9H9yX1r9XGV"
@@ -50,6 +51,7 @@
   ],
   "tools": [
     "Grok",
+    "Email",
     "Gmail",
     "Slack"
   ],
@@ -68,7 +70,8 @@
         "name": "Rematch",
         "does": "Finds quiet threads and drafts follow-ups",
         "tools": [
-          "Grok"
+          "Grok",
+          "Email"
         ]
       },
       {
@@ -107,7 +110,7 @@
   "claims": [],
   "latest_bot_added_at": "2026-11-25T10:00:00.000Z",
   "featured": {
-    "rank": 85,
+    "rank": 90,
     "score": 83,
     "money": 27,
     "profile": 26,

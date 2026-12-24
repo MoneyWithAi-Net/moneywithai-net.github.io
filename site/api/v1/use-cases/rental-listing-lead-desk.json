@@ -29,7 +29,8 @@
       "role": "Answers Marketplace listing leads and books showings.",
       "creator": "HandsomeHenry6",
       "tools": [
-        "Grok"
+        "Grok",
+        "Facebook"
       ],
       "url": "https://moneywithai.net/bots/rentals/",
       "official_share_url": "https://x.ai/bot/JrnQAM0z-7SNI9UtIO3-Z"
@@ -74,13 +75,13 @@
   ],
   "tools": [
     "Grok",
+    "Facebook",
     "n8n",
     "Airtable",
     "Gmail",
     "OpenAI",
     "Google Calendar",
-    "Bland",
-    "Facebook"
+    "Bland"
   ],
   "diagram": {
     "engine": "Grok Bot",
@@ -105,7 +106,8 @@
         "name": "RENTALS",
         "does": "Answers leads and books showings",
         "tools": [
-          "Grok"
+          "Grok",
+          "Facebook"
         ]
       },
       {
@@ -167,7 +169,7 @@
   "claims": [],
   "latest_bot_added_at": "2026-10-25T06:00:00.000Z",
   "featured": {
-    "rank": 112,
+    "rank": 128,
     "score": 79,
     "money": 27,
     "profile": 26,

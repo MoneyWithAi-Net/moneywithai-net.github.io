@@ -7,7 +7,8 @@
     "sub_use_case": "Client delivery",
     "summary": "Builds a 90-day renewal pack per account from usage, tickets, call recordings and your CRM, drafts the commercial note and nudges legal only when terms are stuck.",
     "tools": [
-      "Grok"
+      "Grok",
+      "Gong"
     ],
     "creator": {
       "handle": "SpaceX",

@@ -1,0 +1,144 @@
+{
+  "type": "use-case",
+  "slug": "count-warehouse-stock-by-voice-and-log-every-transfer",
+  "title": "Count Warehouse Stock by Voice and Log Every Transfer",
+  "category": "E-Commerce",
+  "category_slug": "e-commerce",
+  "money_model": "Save costs",
+  "difficulty": "Intermediate",
+  "summary": "Workers count shelves with voice messages in Telegram, and every move between locations gets a record with names, photos and signatures.",
+  "money_potential": {
+    "tier": 2,
+    "symbol": "$$",
+    "label": "Medium",
+    "basis": "Assumes a small warehouse or shop that counts on paper and moves stock between locations.",
+    "claim_label": "E",
+    "note": "Value tiers are our rough estimates (labeled Estimate) of relative value to the business, each with its assumption. They are not promises, income claims or advice. Results depend on your market, offer and effort."
+  },
+  "how_it_makes_money": [
+    "Less time spent typing counts from paper.",
+    "Fewer missing items between two locations."
+  ],
+  "who_its_for": [
+    "Shops with a stock room or a second location.",
+    "Small warehouses with a few workers."
+  ],
+  "stack": [
+    {
+      "bot": "warehouse-voice-stock-count",
+      "name": "Warehouse Voice Stock Count",
+      "role": "Guides the worker through each location and writes the spoken count in the sheet.",
+      "creator": "Samir Saci",
+      "tools": [
+        "n8n",
+        "Telegram",
+        "OpenAI",
+        "Google Sheets"
+      ],
+      "url": "https://moneywithai.net/bots/warehouse-voice-stock-count/",
+      "official_share_url": null
+    },
+    {
+      "bot": "inventory-transfer-ai-agent",
+      "name": "Inventory Transfer AI Agent",
+      "role": "Records the location, people, photos and signatures for each move.",
+      "creator": "Jotform",
+      "tools": [
+        "Jotform"
+      ],
+      "url": "https://moneywithai.net/bots/inventory-transfer-ai-agent/",
+      "official_share_url": null
+    }
+  ],
+  "tools": [
+    "n8n",
+    "Telegram",
+    "OpenAI",
+    "Google Sheets",
+    "Jotform"
+  ],
+  "diagram": {
+    "engine": "Grok Bot",
+    "inputs": [
+      {
+        "label": "Your list of locations",
+        "tool": null
+      },
+      {
+        "label": "Voice counts and transfer details",
+        "tool": null
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "by": "warehouse-voice-stock-count",
+        "name": "Warehouse Voice Stock Count",
+        "does": "Records each count in the sheet",
+        "tools": [
+          "n8n",
+          "Telegram",
+          "OpenAI",
+          "Google Sheets"
+        ]
+      },
+      {
+        "order": 2,
+        "by": "inventory-transfer-ai-agent",
+        "name": "Inventory Transfer AI Agent",
+        "does": "Records people, photos and signatures",
+        "tools": [
+          "Jotform"
+        ]
+      },
+      {
+        "order": 3,
+        "by": "you",
+        "name": "You",
+        "does": "Checks differences and corrects the stock",
+        "tools": []
+      }
+    ],
+    "outputs": [
+      "A count for every location",
+      "A record of each transfer"
+    ]
+  },
+  "steps": [
+    "List every location that needs a count in the sheet.",
+    "Have a worker send /start and count each shelf by voice.",
+    "Record every move between locations with the transfer agent.",
+    "Review the differences and recount any number that looks wrong."
+  ],
+  "guardrails": [
+    "A person checks each large difference before the stock record is corrected.",
+    "Moves need the name of the sender and the receiver."
+  ],
+  "claims": [
+    {
+      "text": "The page says the bot guides the operator to each location and updates the Google Sheet from a voice message.",
+      "label": "V",
+      "source": "https://n8n.io/workflows/11055-ai-warehouse-inventory-cycle-count-bot-using-gpt-telegram-and-google-sheets/",
+      "checked": "2026-12-24"
+    },
+    {
+      "text": "The template page says the agent can collect equipment location, names, email, signatures and pictures.",
+      "label": "V",
+      "source": "https://www.jotform.com/agent-templates/inventory-transfer-ai-agent",
+      "checked": "2026-12-24"
+    }
+  ],
+  "latest_bot_added_at": "2026-12-24T05:00:00.000Z",
+  "featured": {
+    "rank": 96,
+    "score": 83,
+    "money": 27,
+    "profile": 30,
+    "visuals": 20,
+    "difficulty": 6,
+    "override": null,
+    "rules": "https://moneywithai.net/llms.txt"
+  },
+  "url": "https://moneywithai.net/use-cases/count-warehouse-stock-by-voice-and-log-every-transfer/",
+  "json_url": "https://moneywithai.net/api/v1/use-cases/count-warehouse-stock-by-voice-and-log-every-transfer.json"
+}

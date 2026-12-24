@@ -30,7 +30,9 @@
       "role": "Tracks meaningful purchases and alerts before return, refund, warranty or guarantee deadlines expire.",
       "creator": "Liam",
       "tools": [
-        "Grok"
+        "Grok",
+        "Gmail",
+        "Google Drive"
       ],
       "url": "https://moneywithai.net/bots/returns-and-warranties/",
       "official_share_url": "https://x.ai/bot/HmUpwJbVbgLEGisEj0FPt"
@@ -50,7 +52,8 @@
   ],
   "tools": [
     "Grok",
-    "Gmail"
+    "Gmail",
+    "Google Drive"
   ],
   "diagram": {
     "engine": "Grok Bot",
@@ -81,7 +84,9 @@
         "name": "Returns & Warranties",
         "does": "Tracks each meaningful purchase and alerts before its deadline",
         "tools": [
-          "Grok"
+          "Grok",
+          "Gmail",
+          "Google Drive"
         ]
       },
       {
@@ -129,7 +134,7 @@
   ],
   "latest_bot_added_at": "2026-12-04T00:00:00.000Z",
   "featured": {
-    "rank": 28,
+    "rank": 29,
     "score": 87,
     "money": 27,
     "profile": 30,

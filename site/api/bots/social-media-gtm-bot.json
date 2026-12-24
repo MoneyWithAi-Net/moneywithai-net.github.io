@@ -7,7 +7,13 @@
     "sub_use_case": "Brand social",
     "summary": "Acts as head of content across Instagram, TikTok, YouTube, X and LinkedIn, recycling winners and preparing comment-to-DM offers.",
     "tools": [
-      "Grok"
+      "Grok",
+      "Instagram",
+      "TikTok",
+      "YouTube",
+      "X",
+      "LinkedIn",
+      "PlugKit"
     ],
     "creator": {
       "handle": "AntoineBlanco99",

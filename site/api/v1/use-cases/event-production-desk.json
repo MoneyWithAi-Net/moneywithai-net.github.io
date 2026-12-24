@@ -29,7 +29,10 @@
       "role": "Runs partner inbox, commitments and day-of sheets.",
       "creator": "_lovablecurves",
       "tools": [
-        "Grok"
+        "Grok",
+        "Gmail",
+        "Google Drive",
+        "Google Calendar"
       ],
       "url": "https://moneywithai.net/bots/large-event-ops-bot/",
       "official_share_url": "https://x.ai/bot/93Z51EAVqzp-YOvbHFjN3"
@@ -72,11 +75,13 @@
   ],
   "tools": [
     "Grok",
+    "Gmail",
+    "Google Drive",
+    "Google Calendar",
     "Soundcheck",
     "HubSpot",
     "Email",
-    "QuickBooks",
-    "Gmail"
+    "QuickBooks"
   ],
   "diagram": {
     "engine": "Grok Bot",
@@ -97,7 +102,10 @@
         "name": "Large Event Ops Bot",
         "does": "Runs event ops",
         "tools": [
-          "Grok"
+          "Grok",
+          "Gmail",
+          "Google Drive",
+          "Google Calendar"
         ]
       },
       {
@@ -156,7 +164,7 @@
   "claims": [],
   "latest_bot_added_at": "2026-10-25T06:00:00.000Z",
   "featured": {
-    "rank": 177,
+    "rank": 197,
     "score": 76,
     "money": 27,
     "profile": 26,

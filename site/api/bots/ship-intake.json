@@ -7,7 +7,10 @@
     "sub_use_case": "Ticket fixing",
     "summary": "Turns Slack bug reports into shipped fixes through GitHub and a Cursor Cloud Agent, then closes the loop with a human thread reply.",
     "tools": [
-      "Grok"
+      "Grok",
+      "Slack",
+      "GitHub",
+      "Cursor"
     ],
     "creator": {
       "handle": "Anthony",

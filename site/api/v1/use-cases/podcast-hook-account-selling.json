@@ -52,7 +52,13 @@
       "role": "Turns the call into recap slides.",
       "creator": "kristaletz",
       "tools": [
-        "Grok"
+        "Grok",
+        "Figma",
+        "Google Slides",
+        "Granola",
+        "Gong",
+        "Gmail",
+        "Google Calendar"
       ],
       "url": "https://moneywithai.net/bots/echo/",
       "official_share_url": "https://x.ai/bot/ph5mcXqVy2p176Br7BJYi"
@@ -74,6 +80,10 @@
     "X",
     "LinkedIn",
     "Grok",
+    "Figma",
+    "Google Slides",
+    "Granola",
+    "Gong",
     "Gmail",
     "Google Calendar",
     "YouTube"
@@ -116,7 +126,13 @@
         "name": "Echo",
         "does": "Builds recap slides",
         "tools": [
-          "Grok"
+          "Grok",
+          "Figma",
+          "Google Slides",
+          "Granola",
+          "Gong",
+          "Gmail",
+          "Google Calendar"
         ]
       },
       {
@@ -156,7 +172,7 @@
   "claims": [],
   "latest_bot_added_at": "2026-10-25T06:00:00.000Z",
   "featured": {
-    "rank": 175,
+    "rank": 195,
     "score": 76,
     "money": 27,
     "profile": 26,

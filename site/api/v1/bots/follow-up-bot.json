@@ -6,7 +6,9 @@
   "sub_use_case": "Meetings and follow-up",
   "summary": "Turns the people you meet at events into warm, personal follow-ups by email or X DM that you approve, then reminds you when a thread goes quiet.",
   "tools": [
-    "Grok Bot"
+    "Grok Bot",
+    "Email",
+    "X"
   ],
   "creator": {
     "handle": "Day",
@@ -27,7 +29,7 @@
   "use_cases": [],
   "added_at": "2026-12-09T05:10:00.000Z",
   "featured": {
-    "rank": 519,
+    "rank": 544,
     "score": 40,
     "money": 0,
     "profile": 30,

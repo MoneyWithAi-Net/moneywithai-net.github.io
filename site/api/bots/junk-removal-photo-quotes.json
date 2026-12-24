@@ -1,0 +1,34 @@
+{
+  "license_note": "Listings are public facts (name, creator, tools, category, source link) with credit to each creator. Summaries are written by Money With AI. Creator prompts are not included unless the creator opted in. Quote freely with a link back to the listing and the original source. Site code: MIT License; the full notice is at https://moneywithai.net/LICENSE.txt.",
+  "bot": {
+    "slug": "junk-removal-photo-quotes",
+    "name": "Junk Removal Photo Quotes",
+    "category": "Client Services",
+    "sub_use_case": "Quotes",
+    "summary": "An n8n workflow that prices junk removal jobs from photos a customer texts you, asks for your yes on big or unclear jobs, and holds the pickup day.",
+    "tools": [
+      "n8n",
+      "Twilio",
+      "OpenAI",
+      "Google Sheets",
+      "Google Calendar",
+      "Google Drive"
+    ],
+    "creator": {
+      "handle": "Michael Matthews",
+      "url": "https://n8n.io/creators/mikem2233/"
+    },
+    "scouted_by": null,
+    "source": {
+      "kind": "web",
+      "url": "https://n8n.io/workflows/20748-quote-junk-removal-from-texted-photos-with-twilio-openai-and-google/"
+    },
+    "official_share_url": null,
+    "found_via": "https://n8n.io/workflows/20748-quote-junk-removal-from-texted-photos-with-twilio-openai-and-google/",
+    "prompt_included": false,
+    "proof_level": "source_verified",
+    "last_checked": "2026-12-24",
+    "url": "https://moneywithai.net/bots/junk-removal-photo-quotes/",
+    "json_url": "https://moneywithai.net/api/bots/junk-removal-photo-quotes.json"
+  }
+}

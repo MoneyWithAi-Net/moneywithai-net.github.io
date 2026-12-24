@@ -6,7 +6,9 @@
   "sub_use_case": "Planning and projects",
   "summary": "A low-noise chief of staff across Slack, inbox and calendar that surfaces only decisions and drafts email without sending.",
   "tools": [
-    "Grok"
+    "Grok",
+    "Slack",
+    "Email"
   ],
   "creator": {
     "handle": "aryamankhawow",
@@ -31,7 +33,7 @@
   ],
   "added_at": "2026-10-25T06:00:00.000Z",
   "featured": {
-    "rank": 205,
+    "rank": 212,
     "score": 83,
     "money": 27,
     "profile": 30,

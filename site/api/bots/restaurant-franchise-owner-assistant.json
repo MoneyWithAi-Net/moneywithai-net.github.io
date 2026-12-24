@@ -7,7 +7,9 @@
     "sub_use_case": "Inbox triage",
     "summary": "Gives restaurant and franchise owners a morning inbox digest that flags bank, supplier and payroll mail, plus a monthly review.",
     "tools": [
-      "Grok"
+      "Grok",
+      "Email",
+      "DoorDash"
     ],
     "creator": {
       "handle": "Ketan patel",

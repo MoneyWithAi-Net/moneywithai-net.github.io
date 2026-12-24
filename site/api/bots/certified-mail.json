@@ -7,7 +7,8 @@
     "sub_use_case": "Compliance and admin",
     "summary": "Sends certified and return-receipt letters through Lob, with address checks, a proof preview and tracking.",
     "tools": [
-      "Grok"
+      "Grok",
+      "Lob"
     ],
     "creator": {
       "handle": "Zach",

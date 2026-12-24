@@ -7,7 +7,19 @@
     "sub_use_case": "Sales-call support",
     "summary": "After each recorded sales call, drafts the follow-up email, a next-steps note and the CRM field updates your team relies on.",
     "tools": [
-      "Grok"
+      "Grok",
+      "Gong",
+      "Granola",
+      "Salesforce",
+      "HubSpot",
+      "Attio",
+      "Gmail",
+      "Microsoft Outlook",
+      "Google Calendar",
+      "Slack",
+      "Notion",
+      "Linear",
+      "Hex"
     ],
     "creator": {
       "handle": "Daniel Brill",

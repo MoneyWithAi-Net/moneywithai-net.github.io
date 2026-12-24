@@ -1,0 +1,150 @@
+{
+  "type": "use-case",
+  "slug": "win-back-declined-auto-repair-work",
+  "title": "Win Back Declined Auto Repair Work",
+  "category": "Client Services",
+  "category_slug": "client-services",
+  "money_model": "Recover money",
+  "difficulty": "Intermediate",
+  "summary": "Log the repairs a customer turns down, follow up politely by email, and let them book online when they are ready.",
+  "money_potential": {
+    "tier": 2,
+    "symbol": "$$",
+    "label": "Medium",
+    "basis": "Assumes a repair shop that notes declined work but rarely follows up.",
+    "claim_label": "E",
+    "note": "Value tiers are our rough estimates (labeled Estimate) of relative value to the business, each with its assumption. They are not promises, income claims or advice. Results depend on your market, offer and effort."
+  },
+  "how_it_makes_money": [
+    "Declined repairs get a follow-up instead of staying on an old ticket.",
+    "Customers can book without a phone call."
+  ],
+  "who_its_for": [
+    "Independent auto repair shops.",
+    "Service advisors with many open estimates."
+  ],
+  "stack": [
+    {
+      "bot": "declined-auto-repair-follow-up",
+      "name": "Declined Auto Repair Follow-Up",
+      "role": "Keeps the list of declined work and writes each follow-up email.",
+      "creator": "Khaisa Studio",
+      "tools": [
+        "n8n",
+        "Google Sheets",
+        "Gmail",
+        "DeepSeek"
+      ],
+      "url": "https://moneywithai.net/bots/declined-auto-repair-follow-up/",
+      "official_share_url": null
+    },
+    {
+      "bot": "auto-service-chatbot-template",
+      "name": "Auto Service Chatbot Template",
+      "role": "Lets customers book a service on WhatsApp or your website.",
+      "creator": "BotPenguin",
+      "tools": [
+        "BotPenguin",
+        "WhatsApp",
+        "Google Calendar"
+      ],
+      "url": "https://moneywithai.net/bots/auto-service-chatbot-template/",
+      "official_share_url": null
+    }
+  ],
+  "tools": [
+    "n8n",
+    "Google Sheets",
+    "Gmail",
+    "DeepSeek",
+    "BotPenguin",
+    "WhatsApp",
+    "Google Calendar"
+  ],
+  "diagram": {
+    "engine": "Grok Bot",
+    "inputs": [
+      {
+        "label": "Declined items and the quoted total",
+        "tool": null
+      },
+      {
+        "label": "Customer name, email and vehicle",
+        "tool": null
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "by": "declined-auto-repair-follow-up",
+        "name": "Declined Auto Repair Follow-Up",
+        "does": "Writes the follow-up that is due",
+        "tools": [
+          "n8n",
+          "Google Sheets",
+          "Gmail",
+          "DeepSeek"
+        ]
+      },
+      {
+        "order": 2,
+        "by": "you",
+        "name": "You",
+        "does": "Reads, approves and answers questions",
+        "tools": []
+      },
+      {
+        "order": 3,
+        "by": "auto-service-chatbot-template",
+        "name": "Auto Service Chatbot Template",
+        "does": "Takes the booking details in chat",
+        "tools": [
+          "BotPenguin",
+          "WhatsApp",
+          "Google Calendar"
+        ]
+      }
+    ],
+    "outputs": [
+      "Follow-ups you approved",
+      "Booking requests to confirm"
+    ]
+  },
+  "steps": [
+    "Log each declined repair with the quoted total and the type of finding.",
+    "Add an approval step in n8n before each email (our suggestion).",
+    "Read and approve the follow-up emails.",
+    "Confirm every booking and read the Monday report."
+  ],
+  "guardrails": [
+    "As shared, the workflow sends emails without a check. Add an approval step so an advisor reads each one.",
+    "Safety advice comes from your technician, not from the AI model."
+  ],
+  "claims": [
+    {
+      "text": "The page says the prompts forbid diagnosis, safety judgements, invented discounts and deadlines.",
+      "label": "V",
+      "source": "https://n8n.io/workflows/21989-recover-declined-auto-repair-work-with-deepseek-google-sheets-and-gmail/",
+      "checked": "2026-12-24"
+    },
+    {
+      "text": "The template page says customers can book MOT, diagnostic or service appointments through WhatsApp or your website.",
+      "label": "V",
+      "source": "https://botpenguin.com/chatbot-templates/auto-repair",
+      "checked": "2026-12-24"
+    }
+  ],
+  "latest_bot_added_at": "2026-12-24T05:00:00.000Z",
+  "featured": {
+    "rank": 103,
+    "score": 83,
+    "money": 27,
+    "profile": 30,
+    "visuals": 20,
+    "difficulty": 6,
+    "override": null,
+    "rules": "https://moneywithai.net/llms.txt"
+  },
+  "url": "https://moneywithai.net/use-cases/win-back-declined-auto-repair-work/",
+  "json_url": "https://moneywithai.net/api/v1/use-cases/win-back-declined-auto-repair-work.json"
+}

@@ -7,7 +7,8 @@
     "sub_use_case": "Product and engineering",
     "summary": "Answers questions about your Snowflake data in plain English, showing the SQL behind each figure. It only reads.",
     "tools": [
-      "Grok"
+      "Grok",
+      "Snowflake"
     ],
     "creator": {
       "handle": "cu30rry_",

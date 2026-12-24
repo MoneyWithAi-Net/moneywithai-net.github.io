@@ -1,0 +1,32 @@
+{
+  "license_note": "Listings are public facts (name, creator, tools, category, source link) with credit to each creator. Summaries are written by Money With AI. Creator prompts are not included unless the creator opted in. Quote freely with a link back to the listing and the original source. Site code: MIT License; the full notice is at https://moneywithai.net/LICENSE.txt.",
+  "bot": {
+    "slug": "warehouse-voice-stock-count",
+    "name": "Warehouse Voice Stock Count",
+    "category": "E-Commerce",
+    "sub_use_case": "Store operations",
+    "summary": "An n8n workflow that guides a worker from one warehouse location to the next in Telegram and records spoken stock counts in Google Sheets.",
+    "tools": [
+      "n8n",
+      "Telegram",
+      "OpenAI",
+      "Google Sheets"
+    ],
+    "creator": {
+      "handle": "Samir Saci",
+      "url": "https://n8n.io/creators/samirsaci/"
+    },
+    "scouted_by": null,
+    "source": {
+      "kind": "web",
+      "url": "https://n8n.io/workflows/11055-ai-warehouse-inventory-cycle-count-bot-using-gpt-telegram-and-google-sheets/"
+    },
+    "official_share_url": null,
+    "found_via": "https://n8n.io/workflows/11055-ai-warehouse-inventory-cycle-count-bot-using-gpt-telegram-and-google-sheets/",
+    "prompt_included": false,
+    "proof_level": "source_verified",
+    "last_checked": "2026-12-24",
+    "url": "https://moneywithai.net/bots/warehouse-voice-stock-count/",
+    "json_url": "https://moneywithai.net/api/bots/warehouse-voice-stock-count.json"
+  }
+}

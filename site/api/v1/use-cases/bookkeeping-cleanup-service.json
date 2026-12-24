@@ -53,7 +53,10 @@
       "role": "Logs receipts into a sheet.",
       "creator": "limeunfiltered",
       "tools": [
-        "Grok"
+        "Grok",
+        "Google Sheets",
+        "Google Drive",
+        "Email"
       ],
       "url": "https://moneywithai.net/bots/receipt-scanner-expense-tracking/",
       "official_share_url": "https://x.ai/bot/qod4CrNQBlDIMm5wFYVQp"
@@ -86,7 +89,9 @@
     "n8n",
     "Google Sheets",
     "OpenRouter",
-    "Grok"
+    "Grok",
+    "Google Drive",
+    "Email"
   ],
   "diagram": {
     "engine": "Grok Bot",
@@ -127,7 +132,10 @@
         "name": "Receipt Scanner / Expense Tracking",
         "does": "Logs receipts",
         "tools": [
-          "Grok"
+          "Grok",
+          "Google Sheets",
+          "Google Drive",
+          "Email"
         ]
       },
       {

@@ -7,7 +7,9 @@
     "sub_use_case": "Inbox triage",
     "summary": "A chief of staff that runs email, Drive and calendar tasks, watches your inboxes and builds a daily brief.",
     "tools": [
-      "Grok"
+      "Grok",
+      "Email",
+      "Google Drive"
     ],
     "creator": {
       "handle": "Michael Krantz",

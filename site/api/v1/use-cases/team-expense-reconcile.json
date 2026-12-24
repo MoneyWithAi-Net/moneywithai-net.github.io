@@ -41,7 +41,10 @@
       "role": "Logs forwarded receipts.",
       "creator": "limeunfiltered",
       "tools": [
-        "Grok"
+        "Grok",
+        "Google Sheets",
+        "Google Drive",
+        "Email"
       ],
       "url": "https://moneywithai.net/bots/receipt-scanner-expense-tracking/",
       "official_share_url": "https://x.ai/bot/qod4CrNQBlDIMm5wFYVQp"
@@ -77,8 +80,9 @@
     "Gmail",
     "Google Sheets",
     "Grok",
-    "n8n",
     "Google Drive",
+    "Email",
+    "n8n",
     "OpenAI"
   ],
   "diagram": {
@@ -110,7 +114,10 @@
         "name": "Receipt Scanner / Expense Tracking",
         "does": "Logs receipts",
         "tools": [
-          "Grok"
+          "Grok",
+          "Google Sheets",
+          "Google Drive",
+          "Email"
         ]
       },
       {
@@ -161,7 +168,7 @@
   "claims": [],
   "latest_bot_added_at": "2026-10-25T06:00:00.000Z",
   "featured": {
-    "rank": 212,
+    "rank": 232,
     "score": 69,
     "money": 13,
     "profile": 26,

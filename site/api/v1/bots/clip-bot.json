@@ -6,7 +6,8 @@
   "sub_use_case": "Podcasts",
   "summary": "Cuts captioned podcast highlights from YouTube with a source card, saved to your computer ready to post.",
   "tools": [
-    "Grok"
+    "Grok",
+    "YouTube"
   ],
   "creator": {
     "handle": "ThisWeeknAI",
@@ -29,7 +30,7 @@
   ],
   "added_at": "2026-10-25T06:00:00.000Z",
   "featured": {
-    "rank": 207,
+    "rank": 214,
     "score": 83,
     "money": 27,
     "profile": 30,

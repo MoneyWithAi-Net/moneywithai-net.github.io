@@ -6,7 +6,8 @@
   "sub_use_case": "Chat and messaging support",
   "summary": "Handles the daily work of short-term rentals: guest message drafts, arrival checks, a tidy ops inbox and pricing suggestions, all approved by you.",
   "tools": [
-    "Grok"
+    "Grok",
+    "Email"
   ],
   "creator": {
     "handle": "Benjamin",
@@ -29,7 +30,7 @@
   ],
   "added_at": "2026-10-31T16:00:00.000Z",
   "featured": {
-    "rank": 319,
+    "rank": 345,
     "score": 73,
     "money": 13,
     "profile": 30,

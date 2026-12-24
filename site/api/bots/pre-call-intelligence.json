@@ -7,7 +7,14 @@
     "sub_use_case": "Sales-call support",
     "summary": "Builds decision-ready briefs before prospect, client and partner calls, and drafts Slack and CRM notes after them.",
     "tools": [
-      "Grok"
+      "Grok",
+      "SingleBrain Gateway",
+      "Google Sheets",
+      "Google Docs",
+      "Google Calendar",
+      "HubSpot",
+      "Gong",
+      "Slack"
     ],
     "creator": {
       "handle": "Eric Siu",

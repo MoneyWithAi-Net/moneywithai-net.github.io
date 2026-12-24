@@ -1,10 +1,270 @@
 {
-  "generated_at": "2026-12-23T16:44:30.000Z",
+  "generated_at": "2026-12-24T09:03:19.000Z",
   "api_version": "v1",
   "schema_revision": 2,
   "status_url": "https://moneywithai.net/api/v1/status.json",
-  "count": 1118,
+  "count": 1157,
   "items": [
+    {
+      "type": "bot",
+      "slug": "accepted-quote-job-booker",
+      "title": "Accepted Quote Job Booker",
+      "category": "Client Services",
+      "sub_use_case": "Client confirmations",
+      "summary": "An n8n workflow that emails customers a booking link after you mark their quote as accepted, then puts the job in Google Calendar and sends a reminder.",
+      "creator": "Small Hours",
+      "url": "https://moneywithai.net/bots/accepted-quote-job-booker/",
+      "detail_url": "https://moneywithai.net/api/v1/bots/accepted-quote-job-booker.json",
+      "official_share_url": null,
+      "added_at": "2026-12-24T10:00:00.000Z"
+    },
+    {
+      "type": "bot",
+      "slug": "google-review-request-sender",
+      "title": "Google Review Request Sender",
+      "category": "Customer Support",
+      "sub_use_case": "Feedback watch",
+      "summary": "An n8n workflow that emails a client your Google review link two days after a project is marked completed in Google Sheets, and asks only once.",
+      "creator": "Vivek Sharma",
+      "url": "https://moneywithai.net/bots/google-review-request-sender/",
+      "detail_url": "https://moneywithai.net/api/v1/bots/google-review-request-sender.json",
+      "official_share_url": null,
+      "added_at": "2026-12-24T10:00:00.000Z"
+    },
+    {
+      "type": "bot",
+      "slug": "late-supplier-delivery-chaser",
+      "title": "Late Supplier Delivery Chaser",
+      "category": "Research and Ops",
+      "sub_use_case": "Planning and projects",
+      "summary": "An n8n workflow that emails suppliers about late order lines, reads their replies and prepares customer delay notices for your approval.",
+      "creator": "YANG",
+      "url": "https://moneywithai.net/bots/late-supplier-delivery-chaser/",
+      "detail_url": "https://moneywithai.net/api/v1/bots/late-supplier-delivery-chaser.json",
+      "official_share_url": null,
+      "added_at": "2026-12-24T10:00:00.000Z"
+    },
+    {
+      "type": "bot",
+      "slug": "missed-call-text-back",
+      "title": "Missed Call Text Back",
+      "category": "Leads and Sales",
+      "sub_use_case": "Speed-to-lead and quotes",
+      "summary": "An n8n workflow that checks which Twilio calls were really missed, texts the caller your booking link and alerts your team in Slack to call back.",
+      "creator": "Shijil Kumar",
+      "url": "https://moneywithai.net/bots/missed-call-text-back/",
+      "detail_url": "https://moneywithai.net/api/v1/bots/missed-call-text-back.json",
+      "official_share_url": null,
+      "added_at": "2026-12-24T10:00:00.000Z"
+    },
+    {
+      "type": "bot",
+      "slug": "multi-channel-sales-report",
+      "title": "Multi-Channel Sales Report",
+      "category": "Finance",
+      "sub_use_case": "Bookkeeping and reporting",
+      "summary": "An n8n workflow that turns order exports from Shopify, Etsy, Amazon and WooCommerce into one monthly sales report with totals per channel and product.",
+      "creator": "Nam",
+      "url": "https://moneywithai.net/bots/multi-channel-sales-report/",
+      "detail_url": "https://moneywithai.net/api/v1/bots/multi-channel-sales-report.json",
+      "official_share_url": null,
+      "added_at": "2026-12-24T10:00:00.000Z"
+    },
+    {
+      "type": "bot",
+      "slug": "podcast-guest-pitch-screener",
+      "title": "Podcast Guest Pitch Screener",
+      "category": "Content and Marketing",
+      "sub_use_case": "Podcasts",
+      "summary": "An n8n workflow that sorts podcast guest pitches in Gmail by fit, flags spam and pay-to-play offers, and saves reply drafts for you to send.",
+      "creator": "ReadyUpAgents",
+      "url": "https://moneywithai.net/bots/podcast-guest-pitch-screener/",
+      "detail_url": "https://moneywithai.net/api/v1/bots/podcast-guest-pitch-screener.json",
+      "official_share_url": null,
+      "added_at": "2026-12-24T10:00:00.000Z"
+    },
+    {
+      "type": "bot",
+      "slug": "shopify-abandoned-cart-emails",
+      "title": "Shopify Abandoned Cart Emails",
+      "category": "E-Commerce",
+      "sub_use_case": "Store operations",
+      "summary": "An n8n workflow that notices unfinished Shopify checkouts, writes a reminder in the customer's language with OpenAI and stops when the customer buys.",
+      "creator": "HGV Marketminds",
+      "url": "https://moneywithai.net/bots/shopify-abandoned-cart-emails/",
+      "detail_url": "https://moneywithai.net/api/v1/bots/shopify-abandoned-cart-emails.json",
+      "official_share_url": null,
+      "added_at": "2026-12-24T10:00:00.000Z"
+    },
+    {
+      "type": "bot",
+      "slug": "store-return-request-triage",
+      "title": "Store Return Request Triage",
+      "category": "E-Commerce",
+      "sub_use_case": "Store operations",
+      "summary": "An n8n workflow that checks return requests against the order, approves simple ones within your limits and sends the rest to Slack for a person to decide.",
+      "creator": "Ali Abdullah",
+      "url": "https://moneywithai.net/bots/store-return-request-triage/",
+      "detail_url": "https://moneywithai.net/api/v1/bots/store-return-request-triage.json",
+      "official_share_url": null,
+      "added_at": "2026-12-24T10:00:00.000Z"
+    },
+    {
+      "type": "bot",
+      "slug": "website-chat-to-calendly",
+      "title": "Website Chat to Calendly",
+      "category": "Leads and Sales",
+      "sub_use_case": "Inbound qualification",
+      "summary": "An n8n workflow for a simple website chat menu: visitors open your Calendly link, read answers about your services or leave a message that reaches your Gmail.",
+      "creator": "Simon Paule",
+      "url": "https://moneywithai.net/bots/website-chat-to-calendly/",
+      "detail_url": "https://moneywithai.net/api/v1/bots/website-chat-to-calendly.json",
+      "official_share_url": null,
+      "added_at": "2026-12-24T10:00:00.000Z"
+    },
+    {
+      "type": "bot",
+      "slug": "whatsapp-cash-on-delivery-check",
+      "title": "WhatsApp Cash on Delivery Check",
+      "category": "E-Commerce",
+      "sub_use_case": "Store operations",
+      "summary": "An n8n workflow that holds cash-on-delivery orders in WooCommerce until the customer confirms, changes the address or cancels in a WhatsApp poll.",
+      "creator": "uri",
+      "url": "https://moneywithai.net/bots/whatsapp-cash-on-delivery-check/",
+      "detail_url": "https://moneywithai.net/api/v1/bots/whatsapp-cash-on-delivery-check.json",
+      "official_share_url": null,
+      "added_at": "2026-12-24T10:00:00.000Z"
+    },
+    {
+      "type": "bot",
+      "slug": "bookkeeping-client-intake-ai-agent",
+      "title": "Bookkeeping Client Intake AI Agent",
+      "category": "Finance",
+      "sub_use_case": "Accounting office ops",
+      "summary": "A Jotform AI agent template that takes on new bookkeeping clients in a chat, collecting contact, company, transaction, software and payroll details.",
+      "creator": "Jotform",
+      "url": "https://moneywithai.net/bots/bookkeeping-client-intake-ai-agent/",
+      "detail_url": "https://moneywithai.net/api/v1/bots/bookkeeping-client-intake-ai-agent.json",
+      "official_share_url": null,
+      "added_at": "2026-12-24T05:00:00.000Z"
+    },
+    {
+      "type": "bot",
+      "slug": "declined-auto-repair-follow-up",
+      "title": "Declined Auto Repair Follow-Up",
+      "category": "Client Services",
+      "sub_use_case": "Meetings and follow-up",
+      "summary": "An n8n workflow that follows up by email on repair work a customer declined, stops when they book or say no, and sends the owner a Monday report.",
+      "creator": "Khaisa Studio",
+      "url": "https://moneywithai.net/bots/declined-auto-repair-follow-up/",
+      "detail_url": "https://moneywithai.net/api/v1/bots/declined-auto-repair-follow-up.json",
+      "official_share_url": null,
+      "added_at": "2026-12-24T05:00:00.000Z"
+    },
+    {
+      "type": "bot",
+      "slug": "etsy-profit-by-listing",
+      "title": "Etsy Profit by Listing",
+      "category": "Finance",
+      "sub_use_case": "Bookkeeping and reporting",
+      "summary": "An n8n workflow that turns your Etsy statement, order export and cost sheet into a monthly profit report and flags listings that lose money.",
+      "creator": "Stallkit Studio",
+      "url": "https://moneywithai.net/bots/etsy-profit-by-listing/",
+      "detail_url": "https://moneywithai.net/api/v1/bots/etsy-profit-by-listing.json",
+      "official_share_url": null,
+      "added_at": "2026-12-24T05:00:00.000Z"
+    },
+    {
+      "type": "bot",
+      "slug": "junk-removal-photo-quotes",
+      "title": "Junk Removal Photo Quotes",
+      "category": "Client Services",
+      "sub_use_case": "Quotes",
+      "summary": "An n8n workflow that prices junk removal jobs from photos a customer texts you, asks for your yes on big or unclear jobs, and holds the pickup day.",
+      "creator": "Michael Matthews",
+      "url": "https://moneywithai.net/bots/junk-removal-photo-quotes/",
+      "detail_url": "https://moneywithai.net/api/v1/bots/junk-removal-photo-quotes.json",
+      "official_share_url": null,
+      "added_at": "2026-12-24T05:00:00.000Z"
+    },
+    {
+      "type": "bot",
+      "slug": "project-request-triage",
+      "title": "Project Request Triage",
+      "category": "Research and Ops",
+      "sub_use_case": "Planning and projects",
+      "summary": "An n8n workflow that checks each project request for missing details, scores its risk and urgency, and sends risky ones to Slack for approval.",
+      "creator": "Craig",
+      "url": "https://moneywithai.net/bots/project-request-triage/",
+      "detail_url": "https://moneywithai.net/api/v1/bots/project-request-triage.json",
+      "official_share_url": null,
+      "added_at": "2026-12-24T05:00:00.000Z"
+    },
+    {
+      "type": "bot",
+      "slug": "restaurant-prep-list-planner",
+      "title": "Restaurant Prep List Planner",
+      "category": "Research and Ops",
+      "sub_use_case": "Planning and projects",
+      "summary": "An n8n workflow that writes the daily kitchen prep list from your item sheet, sends it to the team in Telegram, and reports each Monday on what was done.",
+      "creator": "Khairul Muhtadin",
+      "url": "https://moneywithai.net/bots/restaurant-prep-list-planner/",
+      "detail_url": "https://moneywithai.net/api/v1/bots/restaurant-prep-list-planner.json",
+      "official_share_url": null,
+      "added_at": "2026-12-24T05:00:00.000Z"
+    },
+    {
+      "type": "bot",
+      "slug": "snow-and-ice-crew-dispatch",
+      "title": "Snow and Ice Crew Dispatch",
+      "category": "Research and Ops",
+      "sub_use_case": "Property maintenance",
+      "summary": "An n8n workflow that checks the snow and ice forecast for each site every 3 hours, sends the crew a brief when a limit is met, and tracks the job.",
+      "creator": "Khairul Muhtadin",
+      "url": "https://moneywithai.net/bots/snow-and-ice-crew-dispatch/",
+      "detail_url": "https://moneywithai.net/api/v1/bots/snow-and-ice-crew-dispatch.json",
+      "official_share_url": null,
+      "added_at": "2026-12-24T05:00:00.000Z"
+    },
+    {
+      "type": "bot",
+      "slug": "supplier-price-list-check",
+      "title": "Supplier Price List Check",
+      "category": "Finance",
+      "sub_use_case": "Bookkeeping and reporting",
+      "summary": "An n8n workflow that compares a new supplier price list with your last accepted prices and shows what each change does to your product costs.",
+      "creator": "SEVENEDGE",
+      "url": "https://moneywithai.net/bots/supplier-price-list-check/",
+      "detail_url": "https://moneywithai.net/api/v1/bots/supplier-price-list-check.json",
+      "official_share_url": null,
+      "added_at": "2026-12-24T05:00:00.000Z"
+    },
+    {
+      "type": "bot",
+      "slug": "warehouse-voice-stock-count",
+      "title": "Warehouse Voice Stock Count",
+      "category": "E-Commerce",
+      "sub_use_case": "Store operations",
+      "summary": "An n8n workflow that guides a worker from one warehouse location to the next in Telegram and records spoken stock counts in Google Sheets.",
+      "creator": "Samir Saci",
+      "url": "https://moneywithai.net/bots/warehouse-voice-stock-count/",
+      "detail_url": "https://moneywithai.net/api/v1/bots/warehouse-voice-stock-count.json",
+      "official_share_url": null,
+      "added_at": "2026-12-24T05:00:00.000Z"
+    },
+    {
+      "type": "bot",
+      "slug": "whatsapp-shipping-quotes",
+      "title": "WhatsApp Shipping Quotes",
+      "category": "Client Services",
+      "sub_use_case": "Quotes",
+      "summary": "An n8n workflow that collects shipment details on WhatsApp, checks rates from several carriers, adds your markup and sends the cheapest and fastest options.",
+      "creator": "iamvaar",
+      "url": "https://moneywithai.net/bots/whatsapp-shipping-quotes/",
+      "detail_url": "https://moneywithai.net/api/v1/bots/whatsapp-shipping-quotes.json",
+      "official_share_url": null,
+      "added_at": "2026-12-24T05:00:00.000Z"
+    },
     {
       "type": "bot",
       "slug": "construction-change-order-ai-agent",
@@ -4189,19 +4449,6 @@
       "url": "https://moneywithai.net/bots/script-it/",
       "detail_url": "https://moneywithai.net/api/v1/bots/script-it.json",
       "official_share_url": "https://x.ai/bot/ySMQW544mSpZFty-DaGml",
-      "added_at": "2026-10-31T17:00:00.000Z"
-    },
-    {
-      "type": "bot",
-      "slug": "scriptsprint",
-      "title": "ScriptSprint",
-      "category": "Client Services",
-      "sub_use_case": "Meetings and follow-up",
-      "summary": "Pulls Otter transcripts or a paste and writes a summary with speakers, decisions and action items next to the raw notes.",
-      "creator": "John Koisch",
-      "url": "https://moneywithai.net/bots/scriptsprint/",
-      "detail_url": "https://moneywithai.net/api/v1/bots/scriptsprint.json",
-      "official_share_url": "https://x.ai/bot/-j00v29rSvOvd-ht6q_vi",
       "added_at": "2026-10-31T17:00:00.000Z"
     },
     {
@@ -11384,6 +11631,33 @@
     },
     {
       "type": "use-case",
+      "slug": "approve-project-requests-before-work-starts",
+      "title": "Approve Project Requests Before Work Starts",
+      "category": "Research and Ops",
+      "summary": "Check each request for missing details, score its risk and urgency, and have a person approve the risky ones before anyone starts.",
+      "bots": [
+        "project-request-triage"
+      ],
+      "url": "https://moneywithai.net/use-cases/approve-project-requests-before-work-starts/",
+      "detail_url": "https://moneywithai.net/api/v1/use-cases/approve-project-requests-before-work-starts.json",
+      "added_at": "2026-10-24T00:00:00.000Z"
+    },
+    {
+      "type": "use-case",
+      "slug": "ask-every-finished-client-for-a-google-review",
+      "title": "Ask Every Finished Client for a Google Review",
+      "category": "Customer Support",
+      "summary": "Send one polite review request after each finished project, then answer the reviews that arrive with replies you approve.",
+      "bots": [
+        "google-review-request-sender",
+        "reply-desk"
+      ],
+      "url": "https://moneywithai.net/use-cases/ask-every-finished-client-for-a-google-review/",
+      "detail_url": "https://moneywithai.net/api/v1/use-cases/ask-every-finished-client-for-a-google-review.json",
+      "added_at": "2026-10-24T00:00:00.000Z"
+    },
+    {
+      "type": "use-case",
       "slug": "audit-google-ads-before-you-change",
       "title": "Audit Google Ads Before You Change Anything",
       "category": "Content and Marketing",
@@ -11646,6 +11920,20 @@
     },
     {
       "type": "use-case",
+      "slug": "chase-late-supplier-orders-and-warn-customers",
+      "title": "Chase Late Supplier Orders and Warn Customers",
+      "category": "Research and Ops",
+      "summary": "Late order lines are chased by email, supplier dates land in your sheet, and customers hear about a delay after you approve the notice.",
+      "bots": [
+        "late-supplier-delivery-chaser",
+        "supplier-price-list-check"
+      ],
+      "url": "https://moneywithai.net/use-cases/chase-late-supplier-orders-and-warn-customers/",
+      "detail_url": "https://moneywithai.net/api/v1/use-cases/chase-late-supplier-orders-and-warn-customers.json",
+      "added_at": "2026-10-24T00:00:00.000Z"
+    },
+    {
+      "type": "use-case",
       "slug": "chase-unpaid-invoices",
       "title": "Chase Unpaid Invoices from One Sheet",
       "category": "Finance",
@@ -11721,6 +12009,20 @@
       ],
       "url": "https://moneywithai.net/use-cases/check-land-before-a-site-visit/",
       "detail_url": "https://moneywithai.net/api/v1/use-cases/check-land-before-a-site-visit.json",
+      "added_at": "2026-10-24T00:00:00.000Z"
+    },
+    {
+      "type": "use-case",
+      "slug": "check-new-supplier-price-lists-before-costs-rise",
+      "title": "Check New Supplier Price Lists Before Your Costs Rise",
+      "category": "Finance",
+      "summary": "Sign up suppliers with the same details each time, then compare every new price list with the last one and see which products cost more.",
+      "bots": [
+        "supplier-registration-ai-agent",
+        "supplier-price-list-check"
+      ],
+      "url": "https://moneywithai.net/use-cases/check-new-supplier-price-lists-before-costs-rise/",
+      "detail_url": "https://moneywithai.net/api/v1/use-cases/check-new-supplier-price-lists-before-costs-rise.json",
       "added_at": "2026-10-24T00:00:00.000Z"
     },
     {
@@ -11848,6 +12150,20 @@
     },
     {
       "type": "use-case",
+      "slug": "confirm-cash-on-delivery-orders-before-shipping",
+      "title": "Confirm Cash-on-Delivery Orders Before Shipping",
+      "category": "E-Commerce",
+      "summary": "Customers confirm, correct or cancel a cash-on-delivery order in WhatsApp, and your team packs only what is confirmed.",
+      "bots": [
+        "whatsapp-cash-on-delivery-check",
+        "order-desk"
+      ],
+      "url": "https://moneywithai.net/use-cases/confirm-cash-on-delivery-orders-before-shipping/",
+      "detail_url": "https://moneywithai.net/api/v1/use-cases/confirm-cash-on-delivery-orders-before-shipping.json",
+      "added_at": "2026-10-24T00:00:00.000Z"
+    },
+    {
+      "type": "use-case",
       "slug": "construction-field-office",
       "title": "Run a Construction Field Office from Your Phone",
       "category": "Research and Ops",
@@ -11925,6 +12241,20 @@
       ],
       "url": "https://moneywithai.net/use-cases/contractor-speed-to-lead/",
       "detail_url": "https://moneywithai.net/api/v1/use-cases/contractor-speed-to-lead.json",
+      "added_at": "2026-10-24T00:00:00.000Z"
+    },
+    {
+      "type": "use-case",
+      "slug": "count-warehouse-stock-by-voice-and-log-every-transfer",
+      "title": "Count Warehouse Stock by Voice and Log Every Transfer",
+      "category": "E-Commerce",
+      "summary": "Workers count shelves with voice messages in Telegram, and every move between locations gets a record with names, photos and signatures.",
+      "bots": [
+        "warehouse-voice-stock-count",
+        "inventory-transfer-ai-agent"
+      ],
+      "url": "https://moneywithai.net/use-cases/count-warehouse-stock-by-voice-and-log-every-transfer/",
+      "detail_url": "https://moneywithai.net/api/v1/use-cases/count-warehouse-stock-by-voice-and-log-every-transfer.json",
       "added_at": "2026-10-24T00:00:00.000Z"
     },
     {
@@ -12239,6 +12569,19 @@
       ],
       "url": "https://moneywithai.net/use-cases/find-email-promises-nobody-closed/",
       "detail_url": "https://moneywithai.net/api/v1/use-cases/find-email-promises-nobody-closed.json",
+      "added_at": "2026-10-24T00:00:00.000Z"
+    },
+    {
+      "type": "use-case",
+      "slug": "find-etsy-listings-that-lose-money",
+      "title": "Find the Etsy Listings That Lose Money",
+      "category": "Finance",
+      "summary": "Turn your monthly Etsy files and your own item costs into a profit view per listing, then decide what to reprice, fix or drop.",
+      "bots": [
+        "etsy-profit-by-listing"
+      ],
+      "url": "https://moneywithai.net/use-cases/find-etsy-listings-that-lose-money/",
+      "detail_url": "https://moneywithai.net/api/v1/use-cases/find-etsy-listings-that-lose-money.json",
       "added_at": "2026-10-24T00:00:00.000Z"
     },
     {
@@ -13344,6 +13687,33 @@
     },
     {
       "type": "use-case",
+      "slug": "plan-snow-and-ice-crews-from-the-forecast",
+      "title": "Plan Snow and Ice Crews from the Forecast",
+      "category": "Research and Ops",
+      "summary": "Collect who can work each week, watch the forecast for every site, and send crews out with a clear brief once you agree.",
+      "bots": [
+        "employee-availability-ai-agent",
+        "snow-and-ice-crew-dispatch"
+      ],
+      "url": "https://moneywithai.net/use-cases/plan-snow-and-ice-crews-from-the-forecast/",
+      "detail_url": "https://moneywithai.net/api/v1/use-cases/plan-snow-and-ice-crews-from-the-forecast.json",
+      "added_at": "2026-10-24T00:00:00.000Z"
+    },
+    {
+      "type": "use-case",
+      "slug": "plan-the-daily-kitchen-prep-list",
+      "title": "Plan the Daily Kitchen Prep List",
+      "category": "Research and Ops",
+      "summary": "Get a draft prep list for each station every morning, have the head chef check it, and see on Monday what was done or skipped.",
+      "bots": [
+        "restaurant-prep-list-planner"
+      ],
+      "url": "https://moneywithai.net/use-cases/plan-the-daily-kitchen-prep-list/",
+      "detail_url": "https://moneywithai.net/api/v1/use-cases/plan-the-daily-kitchen-prep-list.json",
+      "added_at": "2026-10-24T00:00:00.000Z"
+    },
+    {
+      "type": "use-case",
       "slug": "plan-the-holiday-email-run-before-traffic-arrives",
       "title": "Plan the Holiday Email Run Before Traffic Arrives",
       "category": "Content and Marketing",
@@ -13598,6 +13968,19 @@
     },
     {
       "type": "use-case",
+      "slug": "quote-junk-removal-jobs-from-customer-photos",
+      "title": "Quote Junk Removal Jobs from Customer Photos",
+      "category": "Client Services",
+      "summary": "A customer texts photos of a pile, gets a price from your own price list and picks a day. You approve the big and unclear jobs by text.",
+      "bots": [
+        "junk-removal-photo-quotes"
+      ],
+      "url": "https://moneywithai.net/use-cases/quote-junk-removal-jobs-from-customer-photos/",
+      "detail_url": "https://moneywithai.net/api/v1/use-cases/quote-junk-removal-jobs-from-customer-photos.json",
+      "added_at": "2026-10-24T00:00:00.000Z"
+    },
+    {
+      "type": "use-case",
       "slug": "raise-a-round-from-investors-in-your-own-network",
       "title": "Raise a Round from Investors in Your Own LinkedIn Network",
       "category": "Leads and Sales",
@@ -13699,6 +14082,20 @@
       ],
       "url": "https://moneywithai.net/use-cases/regulated-small-business-admin/",
       "detail_url": "https://moneywithai.net/api/v1/use-cases/regulated-small-business-admin.json",
+      "added_at": "2026-10-24T00:00:00.000Z"
+    },
+    {
+      "type": "use-case",
+      "slug": "remind-shoppers-about-unfinished-shopify-orders",
+      "title": "Remind Shoppers About Unfinished Shopify Orders",
+      "category": "E-Commerce",
+      "summary": "Shoppers who leave a checkout open get a short reminder in their own language, with your timing, your limits and your consent rule.",
+      "bots": [
+        "shopify-abandoned-cart-emails",
+        "shopify-whatsapp-support-agent"
+      ],
+      "url": "https://moneywithai.net/use-cases/remind-shoppers-about-unfinished-shopify-orders/",
+      "detail_url": "https://moneywithai.net/api/v1/use-cases/remind-shoppers-about-unfinished-shopify-orders.json",
       "added_at": "2026-10-24T00:00:00.000Z"
     },
     {
@@ -13980,6 +14377,20 @@
     },
     {
       "type": "use-case",
+      "slug": "screen-podcast-pitches-and-prepare-the-guest-brief",
+      "title": "Screen Podcast Pitches and Prepare the Guest Brief",
+      "category": "Content and Marketing",
+      "summary": "Guest pitches are sorted by fit, replies wait as drafts, and each guest you choose gets a research brief before the recording.",
+      "bots": [
+        "podcast-guest-pitch-screener",
+        "podcast-guest-briefer"
+      ],
+      "url": "https://moneywithai.net/use-cases/screen-podcast-pitches-and-prepare-the-guest-brief/",
+      "detail_url": "https://moneywithai.net/api/v1/use-cases/screen-podcast-pitches-and-prepare-the-guest-brief.json",
+      "added_at": "2026-10-24T00:00:00.000Z"
+    },
+    {
+      "type": "use-case",
       "slug": "security-review-deal-acceleration",
       "title": "Keep Enterprise Deals Moving Through Security Review",
       "category": "Leads and Sales",
@@ -14005,6 +14416,20 @@
       ],
       "url": "https://moneywithai.net/use-cases/see-every-contract-stuck-in-review/",
       "detail_url": "https://moneywithai.net/api/v1/use-cases/see-every-contract-stuck-in-review.json",
+      "added_at": "2026-10-24T00:00:00.000Z"
+    },
+    {
+      "type": "use-case",
+      "slug": "see-sales-from-every-store-in-one-monthly-report",
+      "title": "See Sales from Every Store in One Monthly Report",
+      "category": "Finance",
+      "summary": "Export the orders from each store, upload them once a month and get one report per channel and product, with a closer look at Etsy costs.",
+      "bots": [
+        "multi-channel-sales-report",
+        "etsy-profit-by-listing"
+      ],
+      "url": "https://moneywithai.net/use-cases/see-sales-from-every-store-in-one-monthly-report/",
+      "detail_url": "https://moneywithai.net/api/v1/use-cases/see-sales-from-every-store-in-one-monthly-report.json",
       "added_at": "2026-10-24T00:00:00.000Z"
     },
     {
@@ -14134,6 +14559,20 @@
       ],
       "url": "https://moneywithai.net/use-cases/send-service-agreements-after-sales-calls/",
       "detail_url": "https://moneywithai.net/api/v1/use-cases/send-service-agreements-after-sales-calls.json",
+      "added_at": "2026-10-24T00:00:00.000Z"
+    },
+    {
+      "type": "use-case",
+      "slug": "send-shipping-quotes-and-delivery-updates-in-chat",
+      "title": "Send Shipping Quotes and Delivery Updates in Chat",
+      "category": "Client Services",
+      "summary": "Quote a shipment on WhatsApp with rates from several carriers, then let customers check the delivery status in chat after they book.",
+      "bots": [
+        "whatsapp-shipping-quotes",
+        "package-tracking-template"
+      ],
+      "url": "https://moneywithai.net/use-cases/send-shipping-quotes-and-delivery-updates-in-chat/",
+      "detail_url": "https://moneywithai.net/api/v1/use-cases/send-shipping-quotes-and-delivery-updates-in-chat.json",
       "added_at": "2026-10-24T00:00:00.000Z"
     },
     {
@@ -14321,6 +14760,20 @@
     },
     {
       "type": "use-case",
+      "slug": "sort-store-returns-and-approve-the-hard-ones",
+      "title": "Sort Store Returns and Approve the Hard Ones Yourself",
+      "category": "E-Commerce",
+      "summary": "Each return request is checked against the order. Simple cases follow your limits, and a person decides on the rest.",
+      "bots": [
+        "store-return-request-triage",
+        "customer-care"
+      ],
+      "url": "https://moneywithai.net/use-cases/sort-store-returns-and-approve-the-hard-ones/",
+      "detail_url": "https://moneywithai.net/api/v1/use-cases/sort-store-returns-and-approve-the-hard-ones.json",
+      "added_at": "2026-10-24T00:00:00.000Z"
+    },
+    {
+      "type": "use-case",
       "slug": "start-the-day-with-an-ai-brief",
       "title": "Start the Day with an Ai Brief",
       "category": "Research and Ops",
@@ -14470,6 +14923,20 @@
     },
     {
       "type": "use-case",
+      "slug": "take-on-new-bookkeeping-clients-with-complete-details",
+      "title": "Take on New Bookkeeping Clients with Complete Details",
+      "category": "Finance",
+      "summary": "Collect the same details from every new bookkeeping client, then keep an eye on their missing documents and due dates.",
+      "bots": [
+        "bookkeeping-client-intake-ai-agent",
+        "tax-firm-os"
+      ],
+      "url": "https://moneywithai.net/use-cases/take-on-new-bookkeeping-clients-with-complete-details/",
+      "detail_url": "https://moneywithai.net/api/v1/use-cases/take-on-new-bookkeeping-clients-with-complete-details.json",
+      "added_at": "2026-10-24T00:00:00.000Z"
+    },
+    {
+      "type": "use-case",
       "slug": "tax-ready-books-all-year",
       "title": "Be Ready for Tax Time All Year",
       "category": "Finance",
@@ -14578,6 +15045,20 @@
     },
     {
       "type": "use-case",
+      "slug": "text-back-missed-callers-and-return-the-call",
+      "title": "Text Back Missed Callers and Return the Call",
+      "category": "Leads and Sales",
+      "summary": "When nobody answers the phone, the caller gets a text with your booking link and your team gets a Slack alert to call back.",
+      "bots": [
+        "missed-call-text-back",
+        "contractor-front-desk"
+      ],
+      "url": "https://moneywithai.net/use-cases/text-back-missed-callers-and-return-the-call/",
+      "detail_url": "https://moneywithai.net/api/v1/use-cases/text-back-missed-callers-and-return-the-call.json",
+      "added_at": "2026-10-24T00:00:00.000Z"
+    },
+    {
+      "type": "use-case",
       "slug": "thrift-flips-on-ebay",
       "title": "Draft eBay Listings for Your Resale Shop",
       "category": "E-Commerce",
@@ -14675,6 +15156,20 @@
     },
     {
       "type": "use-case",
+      "slug": "turn-accepted-quotes-into-scheduled-jobs",
+      "title": "Turn Accepted Quotes into Scheduled Jobs",
+      "category": "Client Services",
+      "summary": "Follow up on open quotes, mark the accepted ones, and let each customer pick a free job date from your calendar.",
+      "bots": [
+        "quote-follow-up-sequence",
+        "accepted-quote-job-booker"
+      ],
+      "url": "https://moneywithai.net/use-cases/turn-accepted-quotes-into-scheduled-jobs/",
+      "detail_url": "https://moneywithai.net/api/v1/use-cases/turn-accepted-quotes-into-scheduled-jobs.json",
+      "added_at": "2026-10-24T00:00:00.000Z"
+    },
+    {
+      "type": "use-case",
       "slug": "turn-call-notes-into-commitments-you-chase",
       "title": "Turn Call Notes into Commitments You Chase",
       "category": "Client Services",
@@ -14754,6 +15249,20 @@
       ],
       "url": "https://moneywithai.net/use-cases/turn-startup-podcasts-into-founder-notes/",
       "detail_url": "https://moneywithai.net/api/v1/use-cases/turn-startup-podcasts-into-founder-notes.json",
+      "added_at": "2026-10-24T00:00:00.000Z"
+    },
+    {
+      "type": "use-case",
+      "slug": "turn-website-questions-into-booked-calls",
+      "title": "Turn Website Questions into Booked Calls",
+      "category": "Leads and Sales",
+      "summary": "A simple chat menu sends visitors to your booking page or takes a message, and you prepare each call before it starts.",
+      "bots": [
+        "website-chat-to-calendly",
+        "lead-desk"
+      ],
+      "url": "https://moneywithai.net/use-cases/turn-website-questions-into-booked-calls/",
+      "detail_url": "https://moneywithai.net/api/v1/use-cases/turn-website-questions-into-booked-calls.json",
       "added_at": "2026-10-24T00:00:00.000Z"
     },
     {
@@ -14893,6 +15402,20 @@
       ],
       "url": "https://moneywithai.net/use-cases/whatsapp-support-bot-service/",
       "detail_url": "https://moneywithai.net/api/v1/use-cases/whatsapp-support-bot-service.json",
+      "added_at": "2026-10-24T00:00:00.000Z"
+    },
+    {
+      "type": "use-case",
+      "slug": "win-back-declined-auto-repair-work",
+      "title": "Win Back Declined Auto Repair Work",
+      "category": "Client Services",
+      "summary": "Log the repairs a customer turns down, follow up politely by email, and let them book online when they are ready.",
+      "bots": [
+        "declined-auto-repair-follow-up",
+        "auto-service-chatbot-template"
+      ],
+      "url": "https://moneywithai.net/use-cases/win-back-declined-auto-repair-work/",
+      "detail_url": "https://moneywithai.net/api/v1/use-cases/win-back-declined-auto-repair-work.json",
       "added_at": "2026-10-24T00:00:00.000Z"
     },
     {

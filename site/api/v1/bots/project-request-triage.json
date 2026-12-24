@@ -1,0 +1,45 @@
+{
+  "type": "bot",
+  "slug": "project-request-triage",
+  "name": "Project Request Triage",
+  "category": "Research and Ops",
+  "sub_use_case": "Planning and projects",
+  "summary": "An n8n workflow that checks each project request for missing details, scores its risk and urgency, and sends risky ones to Slack for approval.",
+  "tools": [
+    "n8n",
+    "OpenAI",
+    "Airtable",
+    "Slack",
+    "Gmail"
+  ],
+  "creator": {
+    "handle": "Craig",
+    "url": "https://n8n.io/creators/craigio/"
+  },
+  "scouted_by": null,
+  "source": {
+    "kind": "web",
+    "url": "https://n8n.io/workflows/18253-triage-and-route-project-requests-with-airtable-openai-slack-and-gmail/"
+  },
+  "official_share_url": null,
+  "found_via": "https://n8n.io/workflows/18253-triage-and-route-project-requests-with-airtable-openai-slack-and-gmail/",
+  "prompt_included": false,
+  "proof_level": "source_verified",
+  "last_checked": "2026-12-24",
+  "url": "https://moneywithai.net/bots/project-request-triage/",
+  "json_url": "https://moneywithai.net/api/v1/bots/project-request-triage.json",
+  "use_cases": [
+    "https://moneywithai.net/use-cases/approve-project-requests-before-work-starts/"
+  ],
+  "added_at": "2026-12-24T05:00:00.000Z",
+  "featured": {
+    "rank": 301,
+    "score": 79,
+    "money": 27,
+    "profile": 26,
+    "visuals": 20,
+    "difficulty": 6,
+    "override": null,
+    "rules": "https://moneywithai.net/llms.txt"
+  }
+}

@@ -7,7 +7,10 @@
     "sub_use_case": "Expense reports",
     "summary": "Turns forwarded receipt emails and photos into line items in a Google Sheet, with files saved to Drive.",
     "tools": [
-      "Grok"
+      "Grok",
+      "Google Sheets",
+      "Google Drive",
+      "Email"
     ],
     "creator": {
       "handle": "limeunfiltered",

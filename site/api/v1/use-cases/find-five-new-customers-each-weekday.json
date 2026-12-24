@@ -41,14 +41,16 @@
       "role": "Keeps the outreach sequence tidy once you approve a message.",
       "creator": "Jack Smith",
       "tools": [
-        "Grok"
+        "Grok",
+        "Email"
       ],
       "url": "https://moneywithai.net/bots/cold-outreach/",
       "official_share_url": "https://x.ai/bot/VWAXuVB5VI6ScHdO97Bh0"
     }
   ],
   "tools": [
-    "Grok"
+    "Grok",
+    "Email"
   ],
   "diagram": {
     "engine": "Grok Bot",
@@ -74,7 +76,8 @@
         "name": "Cold Outreach",
         "does": "Keeps approved messages organized",
         "tools": [
-          "Grok"
+          "Grok",
+          "Email"
         ]
       },
       {
@@ -102,7 +105,7 @@
   "claims": [],
   "latest_bot_added_at": "2026-11-28T10:00:00.000Z",
   "featured": {
-    "rank": 47,
+    "rank": 52,
     "score": 83,
     "money": 27,
     "profile": 26,
