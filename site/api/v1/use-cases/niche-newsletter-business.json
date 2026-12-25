@@ -56,7 +56,8 @@
       "role": "Turns your saves into a weekly roundup.",
       "creator": "ChaseMc67",
       "tools": [
-        "Grok"
+        "Grok",
+        "X"
       ],
       "url": "https://moneywithai.net/bots/situation-monitor/",
       "official_share_url": "https://x.ai/bot/lkHayxdQjNzVVJIDh7qaF"
@@ -137,7 +138,8 @@
         "name": "Situation monitor",
         "does": "Builds the roundup",
         "tools": [
-          "Grok"
+          "Grok",
+          "X"
         ]
       },
       {

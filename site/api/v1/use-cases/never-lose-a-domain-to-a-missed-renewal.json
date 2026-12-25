@@ -42,7 +42,8 @@
       "role": "Scans email for receipts, renewals and trials and lists what is due in the next two weeks.",
       "creator": "jxckvibe",
       "tools": [
-        "Grok"
+        "Grok",
+        "Gmail"
       ],
       "url": "https://moneywithai.net/bots/watchdog-receipts/",
       "official_share_url": "https://x.ai/bot/PuAEE57P58Df5zskFY3pg"
@@ -64,6 +65,7 @@
   "tools": [
     "Grok",
     "Spaceship.com",
+    "Gmail",
     "n8n",
     "Google Sheets",
     "OpenAI"
@@ -97,7 +99,8 @@
         "name": "Watchdog Receipts",
         "does": "Lists renewals due soon",
         "tools": [
-          "Grok"
+          "Grok",
+          "Gmail"
         ]
       },
       {

@@ -63,7 +63,8 @@
       "role": "Watches hosting health.",
       "creator": "brainflollc",
       "tools": [
-        "Grok"
+        "Grok",
+        "cPanel"
       ],
       "url": "https://moneywithai.net/bots/whm-multi-site-ops-bot/",
       "official_share_url": "https://x.ai/bot/ARg7G2NtVZWu1TT05oS2w"
@@ -85,8 +86,8 @@
     "Grok",
     "Figma",
     "Squarespace",
-    "Gmail",
-    "cPanel"
+    "cPanel",
+    "Gmail"
   ],
   "diagram": {
     "engine": "Grok Bot",
@@ -135,7 +136,8 @@
         "name": "WHM Multi-Site Ops Bot",
         "does": "Watches hosting",
         "tools": [
-          "Grok"
+          "Grok",
+          "cPanel"
         ]
       },
       {

@@ -53,7 +53,8 @@
       "role": "Runs practice back office.",
       "creator": "Amervim",
       "tools": [
-        "Grok"
+        "Grok",
+        "Email"
       ],
       "url": "https://moneywithai.net/bots/tax-firm-os/",
       "official_share_url": "https://x.ai/bot/vJqjJphtZRkdBTYBxmWur"
@@ -115,7 +116,8 @@
         "name": "Tax Firm OS",
         "does": "Runs the office",
         "tools": [
-          "Grok"
+          "Grok",
+          "Email"
         ]
       },
       {

@@ -30,14 +30,16 @@
       "role": "Finds remote jobs that match your must-haves every morning and writes tailored proposals for you to review.",
       "creator": "nico",
       "tools": [
-        "Grok"
+        "Grok",
+        "X"
       ],
       "url": "https://moneywithai.net/bots/remote-job-hunt-and-x-creator/",
       "official_share_url": "https://x.ai/bot/pdtnGmxq4thYIhqWeZylE"
     }
   ],
   "tools": [
-    "Grok"
+    "Grok",
+    "X"
   ],
   "diagram": {
     "engine": "Grok Bot",
@@ -54,7 +56,8 @@
         "name": "Remote Job Hunt & X Creator",
         "does": "Finds matching jobs each morning and drafts proposals",
         "tools": [
-          "Grok"
+          "Grok",
+          "X"
         ]
       },
       {

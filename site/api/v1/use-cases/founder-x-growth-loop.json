@@ -65,7 +65,8 @@
       "role": "Ranks your top fans.",
       "creator": "AdamLowisz",
       "tools": [
-        "Grok"
+        "Grok",
+        "X"
       ],
       "url": "https://moneywithai.net/bots/x-top-100-fans-weekly/",
       "official_share_url": "https://x.ai/bot/HU7XArfGhUgLnzVcr7neB"
@@ -76,7 +77,8 @@
       "role": "Watches mentions and sends a rundown.",
       "creator": "dragosroua",
       "tools": [
-        "Grok"
+        "Grok",
+        "X"
       ],
       "url": "https://moneywithai.net/bots/x-assistant/",
       "official_share_url": "https://x.ai/bot/J7OPBxlsIUZB7IoXoB5wE"
@@ -138,7 +140,8 @@
         "name": "X Top 100 Fans (Weekly)",
         "does": "Ranks fans",
         "tools": [
-          "Grok"
+          "Grok",
+          "X"
         ]
       },
       {
@@ -147,7 +150,8 @@
         "name": "X assistant",
         "does": "Watches mentions",
         "tools": [
-          "Grok"
+          "Grok",
+          "X"
         ]
       },
       {

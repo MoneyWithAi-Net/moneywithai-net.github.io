@@ -40,14 +40,16 @@
       "role": "Covers search and answer-engine visibility for the site.",
       "creator": "Adam Tanguay",
       "tools": [
-        "Grok"
+        "Grok",
+        "Google Search Console"
       ],
       "url": "https://moneywithai.net/bots/seo-and-aeo-desk/",
       "official_share_url": "https://x.ai/bot/0IhyZWxwbf2cFmsmroZQL"
     }
   ],
   "tools": [
-    "Grok"
+    "Grok",
+    "Google Search Console"
   ],
   "diagram": {
     "engine": "Grok Bot",
@@ -73,7 +75,8 @@
         "name": "SEO & AEO Desk",
         "does": "Drafts search visibility tasks",
         "tools": [
-          "Grok"
+          "Grok",
+          "Google Search Console"
         ]
       },
       {

@@ -1,7 +1,7 @@
 {
   "name": "Money With AI: business use cases",
   "url": "https://moneywithai.net/use-cases/",
-  "generated_at": "2026-12-25T17:50:06.000Z",
+  "generated_at": "2026-12-25T18:05:38.000Z",
   "count": 303,
   "license_note": "Listings are public facts (name, creator, tools, category, source link) with credit to each creator. Summaries are written by Money With AI. Creator prompts are not included unless the creator opted in; a starter_prompt is written and tested by Money With AI, not by the creator. Quote freely with a link back to the listing and the original source. Site code: MIT License; the full notice is at https://moneywithai.net/LICENSE.txt.",
   "attribution": "Credit the bot creator (creator.handle, creator.url) and link the original source (source_url) plus our listing page (url). Summaries are ours; no prompt text is included.",
@@ -1634,11 +1634,11 @@
       },
       "tools": [
         "Grok",
+        "Email",
         "Facebook",
         "X",
         "LinkedIn",
-        "Trello",
-        "Email"
+        "Trello"
       ],
       "bots": [
         {
@@ -1648,7 +1648,8 @@
           "creator": "Amervim",
           "creator_url": "https://x.com/Amervim",
           "tools": [
-            "Grok"
+            "Grok",
+            "Email"
           ],
           "category": "Finance",
           "source_url": "https://x.com/Amervim/status/2105949306025128186",
@@ -2346,8 +2347,11 @@
       },
       "tools": [
         "Grok",
-        "Signado",
+        "Reddit",
         "X",
+        "Hacker News",
+        "Bluesky",
+        "Signado",
         "Notion",
         "LinkedIn"
       ],
@@ -2359,7 +2363,11 @@
           "creator": "tarasshyn",
           "creator_url": "https://x.com/tarasshyn",
           "tools": [
-            "Grok"
+            "Grok",
+            "Reddit",
+            "X",
+            "Hacker News",
+            "Bluesky"
           ],
           "category": "Leads and Sales",
           "source_url": "https://x.ai/bot/8aU6ly_uunnMabpybs3hB",
@@ -4637,7 +4645,8 @@
           "creator": "MikkoUusitalo1",
           "creator_url": "https://x.com/MikkoUusitalo1",
           "tools": [
-            "Grok"
+            "Grok",
+            "X"
           ],
           "category": "Content and Marketing",
           "source_url": "https://x.com/MikkoUusitalo1/status/2101311997757243739",
@@ -4784,7 +4793,8 @@
           "creator": "PixelRainbowNFT",
           "creator_url": "https://x.com/PixelRainbowNFT",
           "tools": [
-            "Grok"
+            "Grok",
+            "X"
           ],
           "category": "Content and Marketing",
           "source_url": "https://x.com/PixelRainbowNFT/status/2108638163425972316",
@@ -4812,7 +4822,8 @@
           "creator": "AdamLowisz",
           "creator_url": null,
           "tools": [
-            "Grok"
+            "Grok",
+            "X"
           ],
           "category": "Content and Marketing",
           "source_url": "https://x.ai/bot/HU7XArfGhUgLnzVcr7neB",
@@ -5716,7 +5727,8 @@
           "creator": "ChaseMc67",
           "creator_url": "https://x.com/ChaseMc67",
           "tools": [
-            "Grok"
+            "Grok",
+            "X"
           ],
           "category": "Content and Marketing",
           "source_url": "https://x.com/ChaseMc67/status/2093878821078573520",
@@ -5865,7 +5877,8 @@
           "creator": "AdamLowisz",
           "creator_url": null,
           "tools": [
-            "Grok"
+            "Grok",
+            "X"
           ],
           "category": "Content and Marketing",
           "source_url": "https://x.ai/bot/HU7XArfGhUgLnzVcr7neB",
@@ -5879,7 +5892,8 @@
           "creator": "dragosroua",
           "creator_url": "https://x.com/dragosroua",
           "tools": [
-            "Grok"
+            "Grok",
+            "X"
           ],
           "category": "Content and Marketing",
           "source_url": "https://x.com/dragosroua/status/2108930574274769191",
@@ -5988,7 +6002,8 @@
           "creator": "PixelRainbowNFT",
           "creator_url": "https://x.com/PixelRainbowNFT",
           "tools": [
-            "Grok"
+            "Grok",
+            "X"
           ],
           "category": "Content and Marketing",
           "source_url": "https://x.com/PixelRainbowNFT/status/2108638163425972316",
@@ -6640,7 +6655,8 @@
           "creator": "dragosroua",
           "creator_url": "https://x.com/dragosroua",
           "tools": [
-            "Grok"
+            "Grok",
+            "X"
           ],
           "category": "Content and Marketing",
           "source_url": "https://x.com/dragosroua/status/2108930574274769191",
@@ -9558,8 +9574,8 @@
         "Grok",
         "Figma",
         "Squarespace",
-        "Gmail",
-        "cPanel"
+        "cPanel",
+        "Gmail"
       ],
       "bots": [
         {
@@ -9612,7 +9628,8 @@
           "creator": "brainflollc",
           "creator_url": "https://x.com/brainflollc",
           "tools": [
-            "Grok"
+            "Grok",
+            "cPanel"
           ],
           "category": "Client Services",
           "source_url": "https://x.com/brainflollc/status/2101525270503256265",
@@ -9690,11 +9707,11 @@
       },
       "tools": [
         "Grok",
+        "cPanel",
         "GitHub",
         "DataForSEO",
         "Google Search Console",
-        "Gmail",
-        "cPanel"
+        "Gmail"
       ],
       "bots": [
         {
@@ -9704,7 +9721,8 @@
           "creator": "brainflollc",
           "creator_url": "https://x.com/brainflollc",
           "tools": [
-            "Grok"
+            "Grok",
+            "cPanel"
           ],
           "category": "Client Services",
           "source_url": "https://x.com/brainflollc/status/2101525270503256265",
@@ -10650,7 +10668,8 @@
           "creator": "Amervim",
           "creator_url": "https://x.com/Amervim",
           "tools": [
-            "Grok"
+            "Grok",
+            "Email"
           ],
           "category": "Finance",
           "source_url": "https://x.com/Amervim/status/2105949306025128186",
@@ -10951,6 +10970,8 @@
       "tools": [
         "Grok",
         "Gmail",
+        "Google Drive",
+        "Calendar",
         "Google Sheets",
         "n8n",
         "OpenAI",
@@ -10966,7 +10987,8 @@
           "creator": "jxckvibe",
           "creator_url": "https://x.com/jxckvibe",
           "tools": [
-            "Grok"
+            "Grok",
+            "Gmail"
           ],
           "category": "Finance",
           "source_url": "https://x.ai/bot/PuAEE57P58Df5zskFY3pg",
@@ -10980,7 +11002,10 @@
           "creator": "liam_fallen",
           "creator_url": "https://x.com/liam_fallen",
           "tools": [
-            "Grok"
+            "Grok",
+            "Gmail",
+            "Google Drive",
+            "Calendar"
           ],
           "category": "Finance",
           "source_url": "https://x.com/liam_fallen/status/2093383144334348374",
@@ -11380,7 +11405,8 @@
           "creator": "jxckvibe",
           "creator_url": "https://x.com/jxckvibe",
           "tools": [
-            "Grok"
+            "Grok",
+            "Gmail"
           ],
           "category": "Finance",
           "source_url": "https://x.ai/bot/PuAEE57P58Df5zskFY3pg",
@@ -11478,7 +11504,8 @@
           "creator": "Amervim",
           "creator_url": "https://x.com/Amervim",
           "tools": [
-            "Grok"
+            "Grok",
+            "Email"
           ],
           "category": "Finance",
           "source_url": "https://x.com/Amervim/status/2105949306025128186",
@@ -16164,7 +16191,8 @@
         "claim_label": "E"
       },
       "tools": [
-        "Grok"
+        "Grok",
+        "X"
       ],
       "bots": [
         {
@@ -16174,7 +16202,8 @@
           "creator": "nico",
           "creator_url": "https://x.ai/bot/pdtnGmxq4thYIhqWeZylE",
           "tools": [
-            "Grok"
+            "Grok",
+            "X"
           ],
           "category": "Research and Ops",
           "source_url": "https://x.ai/bot/pdtnGmxq4thYIhqWeZylE",
@@ -17589,7 +17618,8 @@
       },
       "tools": [
         "Jotform",
-        "Grok"
+        "Grok",
+        "Email"
       ],
       "bots": [
         {
@@ -17613,7 +17643,8 @@
           "creator": "Amervim",
           "creator_url": "https://x.com/Amervim",
           "tools": [
-            "Grok"
+            "Grok",
+            "Email"
           ],
           "category": "Finance",
           "source_url": "https://x.com/Amervim/status/2105949306025128186",
@@ -19495,7 +19526,8 @@
         "Grok",
         "Google Sheets",
         "Google Drive",
-        "Email"
+        "Email",
+        "Gmail"
       ],
       "bots": [
         {
@@ -19536,7 +19568,8 @@
           "creator": "jxckvibe",
           "creator_url": "https://x.com/jxckvibe",
           "tools": [
-            "Grok"
+            "Grok",
+            "Gmail"
           ],
           "category": "Finance",
           "source_url": "https://x.ai/bot/PuAEE57P58Df5zskFY3pg",
@@ -19677,7 +19710,8 @@
         "n8n",
         "Google Sheets",
         "OpenAI",
-        "Grok"
+        "Grok",
+        "Gmail"
       ],
       "bots": [
         {
@@ -19703,7 +19737,8 @@
           "creator": "jxckvibe",
           "creator_url": "https://x.com/jxckvibe",
           "tools": [
-            "Grok"
+            "Grok",
+            "Gmail"
           ],
           "category": "Finance",
           "source_url": "https://x.ai/bot/PuAEE57P58Df5zskFY3pg",
@@ -22183,6 +22218,7 @@
       "tools": [
         "Grok",
         "Spaceship.com",
+        "Gmail",
         "n8n",
         "Google Sheets",
         "OpenAI"
@@ -22210,7 +22246,8 @@
           "creator": "jxckvibe",
           "creator_url": "https://x.com/jxckvibe",
           "tools": [
-            "Grok"
+            "Grok",
+            "Gmail"
           ],
           "category": "Finance",
           "source_url": "https://x.ai/bot/PuAEE57P58Df5zskFY3pg",
@@ -22815,7 +22852,8 @@
       },
       "tools": [
         "Grok",
-        "GoDaddy"
+        "GoDaddy",
+        "Gmail"
       ],
       "bots": [
         {
@@ -22840,7 +22878,8 @@
           "creator": "jxckvibe",
           "creator_url": "https://x.com/jxckvibe",
           "tools": [
-            "Grok"
+            "Grok",
+            "Gmail"
           ],
           "category": "Finance",
           "source_url": "https://x.ai/bot/PuAEE57P58Df5zskFY3pg",
@@ -25329,7 +25368,8 @@
         "claim_label": "E"
       },
       "tools": [
-        "Grok"
+        "Grok",
+        "Google Search Console"
       ],
       "bots": [
         {
@@ -25353,7 +25393,8 @@
           "creator": "Adam Tanguay",
           "creator_url": "https://x.ai/bot/0IhyZWxwbf2cFmsmroZQL",
           "tools": [
-            "Grok"
+            "Grok",
+            "Google Search Console"
           ],
           "category": "Content and Marketing",
           "source_url": "https://x.ai/bot/0IhyZWxwbf2cFmsmroZQL",

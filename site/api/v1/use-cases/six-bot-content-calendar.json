@@ -66,7 +66,8 @@
       "role": "Sources, hooks and fact-checks X posts.",
       "creator": "PixelRainbowNFT",
       "tools": [
-        "Grok"
+        "Grok",
+        "X"
       ],
       "url": "https://moneywithai.net/bots/x-posting-curator/",
       "official_share_url": "https://x.ai/bot/fJoloWNDTl7ee9VwxNJxH"
@@ -88,7 +89,8 @@
       "role": "Ranks your top fans weekly.",
       "creator": "AdamLowisz",
       "tools": [
-        "Grok"
+        "Grok",
+        "X"
       ],
       "url": "https://moneywithai.net/bots/x-top-100-fans-weekly/",
       "official_share_url": "https://x.ai/bot/HU7XArfGhUgLnzVcr7neB"
@@ -153,7 +155,8 @@
         "name": "X Posting Curator",
         "does": "Fact-checks posts",
         "tools": [
-          "Grok"
+          "Grok",
+          "X"
         ]
       },
       {
@@ -171,7 +174,8 @@
         "name": "X Top 100 Fans (Weekly)",
         "does": "Ranks top fans",
         "tools": [
-          "Grok"
+          "Grok",
+          "X"
         ]
       },
       {

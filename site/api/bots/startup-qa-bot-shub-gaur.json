@@ -7,7 +7,8 @@
     "sub_use_case": "Product and engineering",
     "summary": "Uses your product each weekday from a test account and reports what shipped, what broke with repro steps and what needs your call.",
     "tools": [
-      "Grok"
+      "Grok",
+      "Email"
     ],
     "creator": {
       "handle": "Shub Gaur",

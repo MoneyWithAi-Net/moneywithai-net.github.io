@@ -6,7 +6,10 @@
   "sub_use_case": "SaaS spend",
   "summary": "Finds recurring tools, processes and obligations that no longer earn their keep so you can cut them.",
   "tools": [
-    "Grok"
+    "Grok",
+    "Gmail",
+    "Google Drive",
+    "Calendar"
   ],
   "creator": {
     "handle": "liam_fallen",

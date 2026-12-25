@@ -6,7 +6,8 @@
   "sub_use_case": "Analytics and monitoring",
   "summary": "Watches your X mentions, topics and product names and sends a short weekday rundown.",
   "tools": [
-    "Grok"
+    "Grok",
+    "X"
   ],
   "creator": {
     "handle": "dragosroua",

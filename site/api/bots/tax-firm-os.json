@@ -7,7 +7,8 @@
     "sub_use_case": "Accounting office ops",
     "summary": "Keeps a tax or accounting office on track with client replies, document chasing and early due-date notices.",
     "tools": [
-      "Grok"
+      "Grok",
+      "Email"
     ],
     "creator": {
       "handle": "Amervim",

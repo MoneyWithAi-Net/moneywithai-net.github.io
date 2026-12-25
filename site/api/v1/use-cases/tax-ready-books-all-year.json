@@ -55,7 +55,8 @@
       "role": "Spots receipts, renewals and trials in your inbox so nothing goes unlogged.",
       "creator": "jxckvibe",
       "tools": [
-        "Grok"
+        "Grok",
+        "Gmail"
       ],
       "url": "https://moneywithai.net/bots/watchdog-receipts/",
       "official_share_url": "https://x.ai/bot/PuAEE57P58Df5zskFY3pg"
@@ -65,7 +66,8 @@
     "Grok",
     "Google Sheets",
     "Google Drive",
-    "Email"
+    "Email",
+    "Gmail"
   ],
   "diagram": {
     "engine": "Grok Bot",
@@ -86,7 +88,8 @@
         "name": "Watchdog Receipts",
         "does": "Finds receipts, renewals and trials",
         "tools": [
-          "Grok"
+          "Grok",
+          "Gmail"
         ]
       },
       {

@@ -7,7 +7,8 @@
     "sub_use_case": "SEO and AI search",
     "summary": "Turns a keyword list or Search Console data into content ideas and writer-ready briefs for search and AI answers.",
     "tools": [
-      "Grok"
+      "Grok",
+      "Google Search Console"
     ],
     "creator": {
       "handle": "Adam Tanguay",

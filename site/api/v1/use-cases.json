@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T17:50:06.000Z",
+  "generated_at": "2026-12-25T18:05:38.000Z",
   "api_version": "v1",
   "schema_revision": 2,
   "status_url": "https://moneywithai.net/api/v1/status.json",
@@ -2924,7 +2924,8 @@
           "role": "Drafts replies, chases documents and tracks due dates.",
           "creator": "Amervim",
           "tools": [
-            "Grok"
+            "Grok",
+            "Email"
           ],
           "url": "https://moneywithai.net/bots/tax-firm-os/",
           "official_share_url": "https://x.ai/bot/vJqjJphtZRkdBTYBxmWur"
@@ -2946,11 +2947,11 @@
       ],
       "tools": [
         "Grok",
+        "Email",
         "Facebook",
         "X",
         "LinkedIn",
-        "Trello",
-        "Email"
+        "Trello"
       ],
       "diagram": {
         "engine": "Grok Bot",
@@ -2983,7 +2984,8 @@
             "name": "Tax Firm OS",
             "does": "Drafts replies and chases documents",
             "tools": [
-              "Grok"
+              "Grok",
+              "Email"
             ]
           },
           {
@@ -4140,7 +4142,11 @@
           "role": "Ranks fresh mentions of your rivals by buying intent.",
           "creator": "tarasshyn",
           "tools": [
-            "Grok"
+            "Grok",
+            "Reddit",
+            "X",
+            "Hacker News",
+            "Bluesky"
           ],
           "url": "https://moneywithai.net/bots/redreplier/",
           "official_share_url": "https://x.ai/bot/8aU6ly_uunnMabpybs3hB"
@@ -4182,8 +4188,11 @@
       ],
       "tools": [
         "Grok",
-        "Signado",
+        "Reddit",
         "X",
+        "Hacker News",
+        "Bluesky",
+        "Signado",
         "Notion",
         "LinkedIn"
       ],
@@ -4210,7 +4219,11 @@
             "name": "RedReplier",
             "does": "Ranks rival mentions by intent",
             "tools": [
-              "Grok"
+              "Grok",
+              "Reddit",
+              "X",
+              "Hacker News",
+              "Bluesky"
             ]
           },
           {
@@ -7542,7 +7555,8 @@
           "role": "Drafts replies in your voice for approval.",
           "creator": "MikkoUusitalo1",
           "tools": [
-            "Grok"
+            "Grok",
+            "X"
           ],
           "url": "https://moneywithai.net/bots/x-agent/",
           "official_share_url": "https://x.ai/bot/7V6XbVZRZ04eHej3tJIAQ"
@@ -7607,7 +7621,8 @@
             "name": "X Agent",
             "does": "Drafts replies",
             "tools": [
-              "Grok"
+              "Grok",
+              "X"
             ]
           },
           {
@@ -7736,7 +7751,8 @@
           "role": "Sources, hooks and fact-checks X posts.",
           "creator": "PixelRainbowNFT",
           "tools": [
-            "Grok"
+            "Grok",
+            "X"
           ],
           "url": "https://moneywithai.net/bots/x-posting-curator/",
           "official_share_url": "https://x.ai/bot/fJoloWNDTl7ee9VwxNJxH"
@@ -7758,7 +7774,8 @@
           "role": "Ranks your top fans weekly.",
           "creator": "AdamLowisz",
           "tools": [
-            "Grok"
+            "Grok",
+            "X"
           ],
           "url": "https://moneywithai.net/bots/x-top-100-fans-weekly/",
           "official_share_url": "https://x.ai/bot/HU7XArfGhUgLnzVcr7neB"
@@ -7823,7 +7840,8 @@
             "name": "X Posting Curator",
             "does": "Fact-checks posts",
             "tools": [
-              "Grok"
+              "Grok",
+              "X"
             ]
           },
           {
@@ -7841,7 +7859,8 @@
             "name": "X Top 100 Fans (Weekly)",
             "does": "Ranks top fans",
             "tools": [
-              "Grok"
+              "Grok",
+              "X"
             ]
           },
           {
@@ -9083,7 +9102,8 @@
           "role": "Turns your saves into a weekly roundup.",
           "creator": "ChaseMc67",
           "tools": [
-            "Grok"
+            "Grok",
+            "X"
           ],
           "url": "https://moneywithai.net/bots/situation-monitor/",
           "official_share_url": "https://x.ai/bot/lkHayxdQjNzVVJIDh7qaF"
@@ -9164,7 +9184,8 @@
             "name": "Situation monitor",
             "does": "Builds the roundup",
             "tools": [
-              "Grok"
+              "Grok",
+              "X"
             ]
           },
           {
@@ -9291,7 +9312,8 @@
           "role": "Ranks your top fans.",
           "creator": "AdamLowisz",
           "tools": [
-            "Grok"
+            "Grok",
+            "X"
           ],
           "url": "https://moneywithai.net/bots/x-top-100-fans-weekly/",
           "official_share_url": "https://x.ai/bot/HU7XArfGhUgLnzVcr7neB"
@@ -9302,7 +9324,8 @@
           "role": "Watches mentions and sends a rundown.",
           "creator": "dragosroua",
           "tools": [
-            "Grok"
+            "Grok",
+            "X"
           ],
           "url": "https://moneywithai.net/bots/x-assistant/",
           "official_share_url": "https://x.ai/bot/J7OPBxlsIUZB7IoXoB5wE"
@@ -9364,7 +9387,8 @@
             "name": "X Top 100 Fans (Weekly)",
             "does": "Ranks fans",
             "tools": [
-              "Grok"
+              "Grok",
+              "X"
             ]
           },
           {
@@ -9373,7 +9397,8 @@
             "name": "X assistant",
             "does": "Watches mentions",
             "tools": [
-              "Grok"
+              "Grok",
+              "X"
             ]
           },
           {
@@ -9472,7 +9497,8 @@
           "role": "Fact-checks every claim.",
           "creator": "PixelRainbowNFT",
           "tools": [
-            "Grok"
+            "Grok",
+            "X"
           ],
           "url": "https://moneywithai.net/bots/x-posting-curator/",
           "official_share_url": "https://x.ai/bot/fJoloWNDTl7ee9VwxNJxH"
@@ -9550,7 +9576,8 @@
             "name": "X Posting Curator",
             "does": "Fact-checks",
             "tools": [
-              "Grok"
+              "Grok",
+              "X"
             ]
           },
           {
@@ -10424,7 +10451,8 @@
           "role": "Watches X mentions.",
           "creator": "dragosroua",
           "tools": [
-            "Grok"
+            "Grok",
+            "X"
           ],
           "url": "https://moneywithai.net/bots/x-assistant/",
           "official_share_url": "https://x.ai/bot/J7OPBxlsIUZB7IoXoB5wE"
@@ -10493,7 +10521,8 @@
             "name": "X assistant",
             "does": "Watches X",
             "tools": [
-              "Grok"
+              "Grok",
+              "X"
             ]
           },
           {
@@ -14793,7 +14822,8 @@
           "role": "Watches hosting health.",
           "creator": "brainflollc",
           "tools": [
-            "Grok"
+            "Grok",
+            "cPanel"
           ],
           "url": "https://moneywithai.net/bots/whm-multi-site-ops-bot/",
           "official_share_url": "https://x.ai/bot/ARg7G2NtVZWu1TT05oS2w"
@@ -14815,8 +14845,8 @@
         "Grok",
         "Figma",
         "Squarespace",
-        "Gmail",
-        "cPanel"
+        "cPanel",
+        "Gmail"
       ],
       "diagram": {
         "engine": "Grok Bot",
@@ -14865,7 +14895,8 @@
             "name": "WHM Multi-Site Ops Bot",
             "does": "Watches hosting",
             "tools": [
-              "Grok"
+              "Grok",
+              "cPanel"
             ]
           },
           {
@@ -14948,7 +14979,8 @@
           "role": "Watches server health across sites.",
           "creator": "brainflollc",
           "tools": [
-            "Grok"
+            "Grok",
+            "cPanel"
           ],
           "url": "https://moneywithai.net/bots/whm-multi-site-ops-bot/",
           "official_share_url": "https://x.ai/bot/ARg7G2NtVZWu1TT05oS2w"
@@ -14992,11 +15024,11 @@
       ],
       "tools": [
         "Grok",
+        "cPanel",
         "GitHub",
         "DataForSEO",
         "Google Search Console",
-        "Gmail",
-        "cPanel"
+        "Gmail"
       ],
       "diagram": {
         "engine": "Grok Bot",
@@ -15017,7 +15049,8 @@
             "name": "WHM Multi-Site Ops Bot",
             "does": "Watches servers",
             "tools": [
-              "Grok"
+              "Grok",
+              "cPanel"
             ]
           },
           {
@@ -16283,7 +16316,8 @@
           "role": "Runs the practice back office.",
           "creator": "Amervim",
           "tools": [
-            "Grok"
+            "Grok",
+            "Email"
           ],
           "url": "https://moneywithai.net/bots/tax-firm-os/",
           "official_share_url": "https://x.ai/bot/vJqjJphtZRkdBTYBxmWur"
@@ -16362,7 +16396,8 @@
             "name": "Tax Firm OS",
             "does": "Runs practice ops",
             "tools": [
-              "Grok"
+              "Grok",
+              "Email"
             ]
           },
           {
@@ -16792,7 +16827,8 @@
           "role": "Lists charges and upcoming renewals.",
           "creator": "jxckvibe",
           "tools": [
-            "Grok"
+            "Grok",
+            "Gmail"
           ],
           "url": "https://moneywithai.net/bots/watchdog-receipts/",
           "official_share_url": "https://x.ai/bot/PuAEE57P58Df5zskFY3pg"
@@ -16803,7 +16839,10 @@
           "role": "Flags tools that no longer earn their keep.",
           "creator": "liam_fallen",
           "tools": [
-            "Grok"
+            "Grok",
+            "Gmail",
+            "Google Drive",
+            "Calendar"
           ],
           "url": "https://moneywithai.net/bots/reaper/",
           "official_share_url": "https://x.ai/bot/Gd-cqXG8xG_RPmKGixa73"
@@ -16851,6 +16890,8 @@
       "tools": [
         "Grok",
         "Gmail",
+        "Google Drive",
+        "Calendar",
         "Google Sheets",
         "n8n",
         "OpenAI",
@@ -16877,7 +16918,8 @@
             "name": "Watchdog Receipts",
             "does": "Lists charges",
             "tools": [
-              "Grok"
+              "Grok",
+              "Gmail"
             ]
           },
           {
@@ -16886,7 +16928,10 @@
             "name": "Reaper",
             "does": "Flags waste",
             "tools": [
-              "Grok"
+              "Grok",
+              "Gmail",
+              "Google Drive",
+              "Calendar"
             ]
           },
           {
@@ -17371,7 +17416,8 @@
           "role": "Lists upcoming renewals.",
           "creator": "jxckvibe",
           "tools": [
-            "Grok"
+            "Grok",
+            "Gmail"
           ],
           "url": "https://moneywithai.net/bots/watchdog-receipts/",
           "official_share_url": "https://x.ai/bot/PuAEE57P58Df5zskFY3pg"
@@ -17436,7 +17482,8 @@
             "name": "Watchdog Receipts",
             "does": "Lists renewals",
             "tools": [
-              "Grok"
+              "Grok",
+              "Gmail"
             ]
           },
           {
@@ -17532,7 +17579,8 @@
           "role": "Runs practice back office.",
           "creator": "Amervim",
           "tools": [
-            "Grok"
+            "Grok",
+            "Email"
           ],
           "url": "https://moneywithai.net/bots/tax-firm-os/",
           "official_share_url": "https://x.ai/bot/vJqjJphtZRkdBTYBxmWur"
@@ -17594,7 +17642,8 @@
             "name": "Tax Firm OS",
             "does": "Runs the office",
             "tools": [
-              "Grok"
+              "Grok",
+              "Email"
             ]
           },
           {
@@ -25697,14 +25746,16 @@
           "role": "Finds remote jobs that match your must-haves every morning and writes tailored proposals for you to review.",
           "creator": "nico",
           "tools": [
-            "Grok"
+            "Grok",
+            "X"
           ],
           "url": "https://moneywithai.net/bots/remote-job-hunt-and-x-creator/",
           "official_share_url": "https://x.ai/bot/pdtnGmxq4thYIhqWeZylE"
         }
       ],
       "tools": [
-        "Grok"
+        "Grok",
+        "X"
       ],
       "diagram": {
         "engine": "Grok Bot",
@@ -25721,7 +25772,8 @@
             "name": "Remote Job Hunt & X Creator",
             "does": "Finds matching jobs each morning and drafts proposals",
             "tools": [
-              "Grok"
+              "Grok",
+              "X"
             ]
           },
           {
@@ -29073,7 +29125,8 @@
           "role": "Reads office email, suggests replies and watches for missing documents and due dates.",
           "creator": "Amervim",
           "tools": [
-            "Grok"
+            "Grok",
+            "Email"
           ],
           "url": "https://moneywithai.net/bots/tax-firm-os/",
           "official_share_url": "https://x.ai/bot/vJqjJphtZRkdBTYBxmWur"
@@ -29081,7 +29134,8 @@
       ],
       "tools": [
         "Jotform",
-        "Grok"
+        "Grok",
+        "Email"
       ],
       "diagram": {
         "engine": "Grok Bot",
@@ -29118,7 +29172,8 @@
             "name": "Tax Firm OS",
             "does": "Suggests replies and watches for missing documents",
             "tools": [
-              "Grok"
+              "Grok",
+              "Email"
             ]
           }
         ],
@@ -32790,7 +32845,7 @@
           "checked": "2026-12-25"
         },
         {
-          "text": "Willen uses ChatGPT and Claude to rebuild the storefront and to help manage Meta advertising, according to TechTimes.",
+          "text": "Willen used ChatGPT and Claude to rebuild one brand's storefront, and AI tools to help manage its Meta advertising, according to TechTimes.",
           "label": "V",
           "source": "https://www.techtimes.co.uk/entrepreneur-runs-online-brands-chatgpt-claude-1809806",
           "checked": "2026-12-25"
@@ -33007,7 +33062,8 @@
           "role": "Spots receipts, renewals and trials in your inbox so nothing goes unlogged.",
           "creator": "jxckvibe",
           "tools": [
-            "Grok"
+            "Grok",
+            "Gmail"
           ],
           "url": "https://moneywithai.net/bots/watchdog-receipts/",
           "official_share_url": "https://x.ai/bot/PuAEE57P58Df5zskFY3pg"
@@ -33017,7 +33073,8 @@
         "Grok",
         "Google Sheets",
         "Google Drive",
-        "Email"
+        "Email",
+        "Gmail"
       ],
       "diagram": {
         "engine": "Grok Bot",
@@ -33038,7 +33095,8 @@
             "name": "Watchdog Receipts",
             "does": "Finds receipts, renewals and trials",
             "tools": [
-              "Grok"
+              "Grok",
+              "Gmail"
             ]
           },
           {
@@ -33293,7 +33351,8 @@
           "role": "Finds renewals and trials hiding in your inbox that are not on the sheet yet.",
           "creator": "jxckvibe",
           "tools": [
-            "Grok"
+            "Grok",
+            "Gmail"
           ],
           "url": "https://moneywithai.net/bots/watchdog-receipts/",
           "official_share_url": "https://x.ai/bot/PuAEE57P58Df5zskFY3pg"
@@ -33303,7 +33362,8 @@
         "n8n",
         "Google Sheets",
         "OpenAI",
-        "Grok"
+        "Grok",
+        "Gmail"
       ],
       "diagram": {
         "engine": "Grok Bot",
@@ -33324,7 +33384,8 @@
             "name": "Watchdog Receipts",
             "does": "Finds renewals and trials in your inbox",
             "tools": [
-              "Grok"
+              "Grok",
+              "Gmail"
             ]
           },
           {
@@ -37544,7 +37605,8 @@
           "role": "Scans email for receipts, renewals and trials and lists what is due in the next two weeks.",
           "creator": "jxckvibe",
           "tools": [
-            "Grok"
+            "Grok",
+            "Gmail"
           ],
           "url": "https://moneywithai.net/bots/watchdog-receipts/",
           "official_share_url": "https://x.ai/bot/PuAEE57P58Df5zskFY3pg"
@@ -37566,6 +37628,7 @@
       "tools": [
         "Grok",
         "Spaceship.com",
+        "Gmail",
         "n8n",
         "Google Sheets",
         "OpenAI"
@@ -37599,7 +37662,8 @@
             "name": "Watchdog Receipts",
             "does": "Lists renewals due soon",
             "tools": [
-              "Grok"
+              "Grok",
+              "Gmail"
             ]
           },
           {
@@ -38633,7 +38697,8 @@
           "role": "Finds domain renewal and billing emails so the costs show up in one place.",
           "creator": "jxckvibe",
           "tools": [
-            "Grok"
+            "Grok",
+            "Gmail"
           ],
           "url": "https://moneywithai.net/bots/watchdog-receipts/",
           "official_share_url": "https://x.ai/bot/PuAEE57P58Df5zskFY3pg"
@@ -38641,7 +38706,8 @@
       ],
       "tools": [
         "Grok",
-        "GoDaddy"
+        "GoDaddy",
+        "Gmail"
       ],
       "diagram": {
         "engine": "Grok Bot",
@@ -38672,7 +38738,8 @@
             "name": "Watchdog Receipts",
             "does": "Finds renewal and billing emails",
             "tools": [
-              "Grok"
+              "Grok",
+              "Gmail"
             ]
           },
           {
@@ -43123,14 +43190,16 @@
           "role": "Covers search and answer-engine visibility for the site.",
           "creator": "Adam Tanguay",
           "tools": [
-            "Grok"
+            "Grok",
+            "Google Search Console"
           ],
           "url": "https://moneywithai.net/bots/seo-and-aeo-desk/",
           "official_share_url": "https://x.ai/bot/0IhyZWxwbf2cFmsmroZQL"
         }
       ],
       "tools": [
-        "Grok"
+        "Grok",
+        "Google Search Console"
       ],
       "diagram": {
         "engine": "Grok Bot",
@@ -43156,7 +43225,8 @@
             "name": "SEO & AEO Desk",
             "does": "Drafts search visibility tasks",
             "tools": [
-              "Grok"
+              "Grok",
+              "Google Search Console"
             ]
           },
           {

@@ -7,7 +7,8 @@
     "sub_use_case": "Client delivery",
     "summary": "Watches cPanel and WHM server health across client sites and drafts priority digests with proposed fixes.",
     "tools": [
-      "Grok"
+      "Grok",
+      "cPanel"
     ],
     "creator": {
       "handle": "brainflollc",

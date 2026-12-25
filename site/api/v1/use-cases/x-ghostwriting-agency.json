@@ -55,7 +55,8 @@
       "role": "Fact-checks every claim.",
       "creator": "PixelRainbowNFT",
       "tools": [
-        "Grok"
+        "Grok",
+        "X"
       ],
       "url": "https://moneywithai.net/bots/x-posting-curator/",
       "official_share_url": "https://x.ai/bot/fJoloWNDTl7ee9VwxNJxH"
@@ -133,7 +134,8 @@
         "name": "X Posting Curator",
         "does": "Fact-checks",
         "tools": [
-          "Grok"
+          "Grok",
+          "X"
         ]
       },
       {

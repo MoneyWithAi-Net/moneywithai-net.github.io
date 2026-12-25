@@ -7,7 +7,8 @@
     "sub_use_case": "Sales-call support",
     "summary": "Reviews Gong calls and leaves timed coaching notes on discovery, objections and presence, with a call score.",
     "tools": [
-      "Grok"
+      "Grok",
+      "Gong"
     ],
     "creator": {
       "handle": "SpaceX",

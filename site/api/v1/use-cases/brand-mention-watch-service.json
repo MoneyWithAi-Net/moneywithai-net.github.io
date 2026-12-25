@@ -42,7 +42,8 @@
       "role": "Watches X mentions.",
       "creator": "dragosroua",
       "tools": [
-        "Grok"
+        "Grok",
+        "X"
       ],
       "url": "https://moneywithai.net/bots/x-assistant/",
       "official_share_url": "https://x.ai/bot/J7OPBxlsIUZB7IoXoB5wE"
@@ -111,7 +112,8 @@
         "name": "X assistant",
         "does": "Watches X",
         "tools": [
-          "Grok"
+          "Grok",
+          "X"
         ]
       },
       {

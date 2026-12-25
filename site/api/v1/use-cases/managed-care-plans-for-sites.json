@@ -29,7 +29,8 @@
       "role": "Watches server health across sites.",
       "creator": "brainflollc",
       "tools": [
-        "Grok"
+        "Grok",
+        "cPanel"
       ],
       "url": "https://moneywithai.net/bots/whm-multi-site-ops-bot/",
       "official_share_url": "https://x.ai/bot/ARg7G2NtVZWu1TT05oS2w"
@@ -73,11 +74,11 @@
   ],
   "tools": [
     "Grok",
+    "cPanel",
     "GitHub",
     "DataForSEO",
     "Google Search Console",
-    "Gmail",
-    "cPanel"
+    "Gmail"
   ],
   "diagram": {
     "engine": "Grok Bot",
@@ -98,7 +99,8 @@
         "name": "WHM Multi-Site Ops Bot",
         "does": "Watches servers",
         "tools": [
-          "Grok"
+          "Grok",
+          "cPanel"
         ]
       },
       {

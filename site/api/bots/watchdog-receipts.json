@@ -7,7 +7,8 @@
     "sub_use_case": "SaaS spend",
     "summary": "Scans email for receipts, renewals and trials and lists what is charging you and what is due in the next two weeks.",
     "tools": [
-      "Grok"
+      "Grok",
+      "Gmail"
     ],
     "creator": {
       "handle": "jxckvibe",

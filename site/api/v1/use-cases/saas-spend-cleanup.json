@@ -29,7 +29,8 @@
       "role": "Lists charges and upcoming renewals.",
       "creator": "jxckvibe",
       "tools": [
-        "Grok"
+        "Grok",
+        "Gmail"
       ],
       "url": "https://moneywithai.net/bots/watchdog-receipts/",
       "official_share_url": "https://x.ai/bot/PuAEE57P58Df5zskFY3pg"
@@ -40,7 +41,10 @@
       "role": "Flags tools that no longer earn their keep.",
       "creator": "liam_fallen",
       "tools": [
-        "Grok"
+        "Grok",
+        "Gmail",
+        "Google Drive",
+        "Calendar"
       ],
       "url": "https://moneywithai.net/bots/reaper/",
       "official_share_url": "https://x.ai/bot/Gd-cqXG8xG_RPmKGixa73"
@@ -88,6 +92,8 @@
   "tools": [
     "Grok",
     "Gmail",
+    "Google Drive",
+    "Calendar",
     "Google Sheets",
     "n8n",
     "OpenAI",
@@ -114,7 +120,8 @@
         "name": "Watchdog Receipts",
         "does": "Lists charges",
         "tools": [
-          "Grok"
+          "Grok",
+          "Gmail"
         ]
       },
       {
@@ -123,7 +130,10 @@
         "name": "Reaper",
         "does": "Flags waste",
         "tools": [
-          "Grok"
+          "Grok",
+          "Gmail",
+          "Google Drive",
+          "Calendar"
         ]
       },
       {

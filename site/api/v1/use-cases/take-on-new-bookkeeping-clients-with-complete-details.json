@@ -41,7 +41,8 @@
       "role": "Reads office email, suggests replies and watches for missing documents and due dates.",
       "creator": "Amervim",
       "tools": [
-        "Grok"
+        "Grok",
+        "Email"
       ],
       "url": "https://moneywithai.net/bots/tax-firm-os/",
       "official_share_url": "https://x.ai/bot/vJqjJphtZRkdBTYBxmWur"
@@ -49,7 +50,8 @@
   ],
   "tools": [
     "Jotform",
-    "Grok"
+    "Grok",
+    "Email"
   ],
   "diagram": {
     "engine": "Grok Bot",
@@ -86,7 +88,8 @@
         "name": "Tax Firm OS",
         "does": "Suggests replies and watches for missing documents",
         "tools": [
-          "Grok"
+          "Grok",
+          "Email"
         ]
       }
     ],

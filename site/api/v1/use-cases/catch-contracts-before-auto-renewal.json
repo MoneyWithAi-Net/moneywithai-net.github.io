@@ -43,7 +43,8 @@
       "role": "Finds renewals and trials hiding in your inbox that are not on the sheet yet.",
       "creator": "jxckvibe",
       "tools": [
-        "Grok"
+        "Grok",
+        "Gmail"
       ],
       "url": "https://moneywithai.net/bots/watchdog-receipts/",
       "official_share_url": "https://x.ai/bot/PuAEE57P58Df5zskFY3pg"
@@ -53,7 +54,8 @@
     "n8n",
     "Google Sheets",
     "OpenAI",
-    "Grok"
+    "Grok",
+    "Gmail"
   ],
   "diagram": {
     "engine": "Grok Bot",
@@ -74,7 +76,8 @@
         "name": "Watchdog Receipts",
         "does": "Finds renewals and trials in your inbox",
         "tools": [
-          "Grok"
+          "Grok",
+          "Gmail"
         ]
       },
       {

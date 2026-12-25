@@ -6,7 +6,8 @@
   "sub_use_case": "Inbox triage",
   "summary": "For new business owners, sorts official-looking solicitations into real, junk or likely scam, with a one-line reason and a weekday digest. It never replies or pays.",
   "tools": [
-    "Grok"
+    "Grok",
+    "Email"
   ],
   "creator": {
     "handle": "Darrell",

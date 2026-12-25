@@ -42,7 +42,8 @@
       "role": "Finds domain renewal and billing emails so the costs show up in one place.",
       "creator": "jxckvibe",
       "tools": [
-        "Grok"
+        "Grok",
+        "Gmail"
       ],
       "url": "https://moneywithai.net/bots/watchdog-receipts/",
       "official_share_url": "https://x.ai/bot/PuAEE57P58Df5zskFY3pg"
@@ -50,7 +51,8 @@
   ],
   "tools": [
     "Grok",
-    "GoDaddy"
+    "GoDaddy",
+    "Gmail"
   ],
   "diagram": {
     "engine": "Grok Bot",
@@ -81,7 +83,8 @@
         "name": "Watchdog Receipts",
         "does": "Finds renewal and billing emails",
         "tools": [
-          "Grok"
+          "Grok",
+          "Gmail"
         ]
       },
       {

@@ -7,7 +7,11 @@
     "sub_use_case": "Outbound prospecting",
     "summary": "Watches Reddit, X, Hacker News and Bluesky for buying-signal mentions of your product or rivals and ranks them by intent.",
     "tools": [
-      "Grok"
+      "Grok",
+      "Reddit",
+      "X",
+      "Hacker News",
+      "Bluesky"
     ],
     "creator": {
       "handle": "tarasshyn",

@@ -1,7 +1,7 @@
 {
   "name": "Money With AI",
   "url": "https://moneywithai.net",
-  "generated_at": "2026-12-25T17:50:06.000Z",
+  "generated_at": "2026-12-25T18:05:38.000Z",
   "count": 878,
   "license_note": "Listings are public facts (name, creator, tools, category, source link) with credit to each creator. Summaries are written by Money With AI. Creator prompts are not included unless the creator opted in; a starter_prompt is written and tested by Money With AI, not by the creator. Quote freely with a link back to the listing and the original source. Site code: MIT License; the full notice is at https://moneywithai.net/LICENSE.txt.",
   "attribution": "Credit the bot creator (creator.handle, creator.url) and link the original source (source_url) plus our listing page (url). Summaries are ours; no prompt text is included.",
@@ -13425,7 +13425,8 @@
       "sub_use_case": "Outbound prospecting",
       "summary": "Runs outbound with the tools you already use: lists, email, replies and meetings.",
       "tools": [
-        "Grok"
+        "Grok",
+        "Slack"
       ],
       "creator": {
         "handle": "brandon_ai",
@@ -17153,7 +17154,8 @@
       "sub_use_case": "Market notes",
       "summary": "Answers product and growth questions from the Lenny's Newsletter data archive once you connect your own account.",
       "tools": [
-        "Grok"
+        "Grok",
+        "Lenny's Newsletter"
       ],
       "creator": {
         "handle": "Lenny Rachitsky",
@@ -24626,7 +24628,10 @@
       "sub_use_case": "SaaS spend",
       "summary": "Finds recurring tools, processes and obligations that no longer earn their keep so you can cut them.",
       "tools": [
-        "Grok"
+        "Grok",
+        "Gmail",
+        "Google Drive",
+        "Calendar"
       ],
       "creator": {
         "handle": "liam_fallen",
@@ -24876,7 +24881,11 @@
       "sub_use_case": "Outbound prospecting",
       "summary": "Watches Reddit, X, Hacker News and Bluesky for buying-signal mentions of your product or rivals and ranks them by intent.",
       "tools": [
-        "Grok"
+        "Grok",
+        "Reddit",
+        "X",
+        "Hacker News",
+        "Bluesky"
       ],
       "creator": {
         "handle": "tarasshyn",
@@ -25083,7 +25092,8 @@
       "sub_use_case": "Opportunity scouting",
       "summary": "Finds remote jobs that match your must-haves every morning, writes tailored proposals, and drafts X posts, including crypto news drafts and daily clip ideas.",
       "tools": [
-        "Grok"
+        "Grok",
+        "X"
       ],
       "creator": {
         "handle": "nico",
@@ -26462,7 +26472,8 @@
       "sub_use_case": "Sales-call support",
       "summary": "Reviews Gong calls and leaves timed coaching notes on discovery, objections and presence, with a call score.",
       "tools": [
-        "Grok"
+        "Grok",
+        "Gong"
       ],
       "creator": {
         "handle": "SpaceX",
@@ -27455,7 +27466,8 @@
       "sub_use_case": "SEO and AI search",
       "summary": "Turns a keyword list or Search Console data into content ideas and writer-ready briefs for search and AI answers.",
       "tools": [
-        "Grok"
+        "Grok",
+        "Google Search Console"
       ],
       "creator": {
         "handle": "Adam Tanguay",
@@ -28832,7 +28844,8 @@
       "sub_use_case": "Threads and articles",
       "summary": "Turns what you save on X into a weekly roundup thread in your voice, held until you approve it.",
       "tools": [
-        "Grok"
+        "Grok",
+        "X"
       ],
       "creator": {
         "handle": "ChaseMc67",
@@ -29472,7 +29485,8 @@
       "sub_use_case": "Brand social",
       "summary": "Learns from your post history and publishes in your voice through Buffer, with auto-posting only if you turn it on.",
       "tools": [
-        "Grok"
+        "Grok",
+        "Buffer"
       ],
       "creator": {
         "handle": "Stacy Burnett",
@@ -29726,7 +29740,8 @@
       "sub_use_case": "Inbox triage",
       "summary": "For new business owners, sorts official-looking solicitations into real, junk or likely scam, with a one-line reason and a weekday digest. It never replies or pays.",
       "tools": [
-        "Grok"
+        "Grok",
+        "Email"
       ],
       "creator": {
         "handle": "Darrell",
@@ -30139,7 +30154,8 @@
       "sub_use_case": "Product and engineering",
       "summary": "Uses your product each weekday from a test account and reports what shipped, what broke with repro steps and what needs your call.",
       "tools": [
-        "Grok"
+        "Grok",
+        "Email"
       ],
       "creator": {
         "handle": "Shub Gaur",
@@ -31461,7 +31477,8 @@
       "sub_use_case": "Accounting office ops",
       "summary": "Keeps a tax or accounting office on track with client replies, document chasing and early due-date notices.",
       "tools": [
-        "Grok"
+        "Grok",
+        "Email"
       ],
       "creator": {
         "handle": "Amervim",
@@ -34046,7 +34063,8 @@
       "sub_use_case": "SaaS spend",
       "summary": "Scans email for receipts, renewals and trials and lists what is charging you and what is due in the next two weeks.",
       "tools": [
-        "Grok"
+        "Grok",
+        "Gmail"
       ],
       "creator": {
         "handle": "jxckvibe",
@@ -34843,7 +34861,8 @@
       "sub_use_case": "Client delivery",
       "summary": "Watches cPanel and WHM server health across client sites and drafts priority digests with proposed fixes.",
       "tools": [
-        "Grok"
+        "Grok",
+        "cPanel"
       ],
       "creator": {
         "handle": "brainflollc",
@@ -35172,7 +35191,8 @@
       "sub_use_case": "X posting",
       "summary": "Scouts AI and coding conversations on X and drafts replies in your voice for approval.",
       "tools": [
-        "Grok"
+        "Grok",
+        "X"
       ],
       "creator": {
         "handle": "MikkoUusitalo1",
@@ -35297,7 +35317,8 @@
       "sub_use_case": "X posting",
       "summary": "An approval-only X growth assistant. It drafts posts and replies in your voice, finds reply opportunities and leads, and reports what is working each week.",
       "tools": [
-        "Grok"
+        "Grok",
+        "X"
       ],
       "creator": {
         "handle": "Gavin Hassett",
@@ -35380,7 +35401,8 @@
       "sub_use_case": "Analytics and monitoring",
       "summary": "Watches your X mentions, topics and product names and sends a short weekday rundown.",
       "tools": [
-        "Grok"
+        "Grok",
+        "X"
       ],
       "creator": {
         "handle": "dragosroua",
@@ -35756,7 +35778,8 @@
       "sub_use_case": "X posting",
       "summary": "An X growth team in one bot: sourcing, hooks, fact-checking and your approval on every post.",
       "tools": [
-        "Grok"
+        "Grok",
+        "X"
       ],
       "creator": {
         "handle": "PixelRainbowNFT",
@@ -36005,7 +36028,8 @@
       "sub_use_case": "Brand social",
       "summary": "Ranks your top 100 X fans each week by engagement so you know whom to thank and nurture.",
       "tools": [
-        "Grok"
+        "Grok",
+        "X"
       ],
       "creator": {
         "handle": "AdamLowisz",

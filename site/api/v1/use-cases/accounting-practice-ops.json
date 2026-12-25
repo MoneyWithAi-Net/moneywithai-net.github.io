@@ -29,7 +29,8 @@
       "role": "Drafts replies, chases documents and tracks due dates.",
       "creator": "Amervim",
       "tools": [
-        "Grok"
+        "Grok",
+        "Email"
       ],
       "url": "https://moneywithai.net/bots/tax-firm-os/",
       "official_share_url": "https://x.ai/bot/vJqjJphtZRkdBTYBxmWur"
@@ -51,11 +52,11 @@
   ],
   "tools": [
     "Grok",
+    "Email",
     "Facebook",
     "X",
     "LinkedIn",
-    "Trello",
-    "Email"
+    "Trello"
   ],
   "diagram": {
     "engine": "Grok Bot",
@@ -88,7 +89,8 @@
         "name": "Tax Firm OS",
         "does": "Drafts replies and chases documents",
         "tools": [
-          "Grok"
+          "Grok",
+          "Email"
         ]
       },
       {
