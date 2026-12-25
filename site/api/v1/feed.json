@@ -1,10 +1,140 @@
 {
-  "generated_at": "2026-12-24T20:40:54.000Z",
+  "generated_at": "2026-12-25T07:46:58.000Z",
   "api_version": "v1",
   "schema_revision": 2,
   "status_url": "https://moneywithai.net/api/v1/status.json",
-  "count": 1157,
+  "count": 1177,
   "items": [
+    {
+      "type": "bot",
+      "slug": "contractor-progress-claim-reconciler",
+      "title": "Contractor Progress Claim Reconciler",
+      "category": "Finance",
+      "sub_use_case": "Invoices",
+      "summary": "An n8n workflow that checks contractor progress claims in a Google Sheet each weekday, emails clients a claim notice when one is due and flags problem rows to your office.",
+      "creator": "yuupenguin",
+      "url": "https://moneywithai.net/bots/contractor-progress-claim-reconciler/",
+      "detail_url": "https://moneywithai.net/api/v1/bots/contractor-progress-claim-reconciler.json",
+      "official_share_url": null,
+      "added_at": "2026-12-25T00:00:00.000Z"
+    },
+    {
+      "type": "bot",
+      "slug": "gumroad-and-payhip-sales-ledger",
+      "title": "Gumroad and Payhip Sales Ledger",
+      "category": "E-Commerce",
+      "sub_use_case": "Store operations",
+      "summary": "An n8n workflow that writes every Gumroad and Payhip sale and refund to one Google Sheet, one row per order, with fees and net amounts.",
+      "creator": "Casey Baker",
+      "url": "https://moneywithai.net/bots/gumroad-and-payhip-sales-ledger/",
+      "detail_url": "https://moneywithai.net/api/v1/bots/gumroad-and-payhip-sales-ledger.json",
+      "official_share_url": null,
+      "added_at": "2026-12-25T00:00:00.000Z"
+    },
+    {
+      "type": "bot",
+      "slug": "jobber-jobs-to-sheets-sync",
+      "title": "Jobber Jobs to Sheets Sync",
+      "category": "Client Services",
+      "sub_use_case": "Quotes",
+      "summary": "An n8n workflow that copies new Jobber jobs and quotes into a Google Sheets tab and emails you for each new record, with a daily alert when the sync fails.",
+      "creator": "Workflow Deli",
+      "url": "https://moneywithai.net/bots/jobber-jobs-to-sheets-sync/",
+      "detail_url": "https://moneywithai.net/api/v1/bots/jobber-jobs-to-sheets-sync.json",
+      "official_share_url": null,
+      "added_at": "2026-12-25T00:00:00.000Z"
+    },
+    {
+      "type": "bot",
+      "slug": "negative-google-review-alerts-to-slack",
+      "title": "Negative Google Review Alerts to Slack",
+      "category": "Customer Support",
+      "sub_use_case": "Review replies",
+      "summary": "An n8n workflow that checks your Google Maps reviews each morning and posts new 1 to 3 star reviews to a Slack channel for a quick reply.",
+      "creator": "API Direct",
+      "url": "https://moneywithai.net/bots/negative-google-review-alerts-to-slack/",
+      "detail_url": "https://moneywithai.net/api/v1/bots/negative-google-review-alerts-to-slack.json",
+      "official_share_url": null,
+      "added_at": "2026-12-25T00:00:00.000Z"
+    },
+    {
+      "type": "bot",
+      "slug": "photo-review-requests-and-moderation",
+      "title": "Photo Review Requests and Moderation",
+      "category": "Customer Support",
+      "sub_use_case": "Feedback watch",
+      "summary": "An n8n workflow that asks recent Shopify buyers for a review by WhatsApp or email, checks text and photos with OpenAI and publishes approved reviews to Judge.me.",
+      "creator": "Rahul Joshi",
+      "url": "https://moneywithai.net/bots/photo-review-requests-and-moderation/",
+      "detail_url": "https://moneywithai.net/api/v1/bots/photo-review-requests-and-moderation.json",
+      "official_share_url": null,
+      "added_at": "2026-12-25T00:00:00.000Z"
+    },
+    {
+      "type": "bot",
+      "slug": "shipping-tracking-email-from-sheet",
+      "title": "Shipping Tracking Email from Sheet",
+      "category": "E-Commerce",
+      "sub_use_case": "Store operations",
+      "summary": "An n8n workflow that emails customers their tracking number when an order in your sheet is marked Shipped, using ShipStation when the sheet has no tracking number.",
+      "creator": "Atharva Ashtekar",
+      "url": "https://moneywithai.net/bots/shipping-tracking-email-from-sheet/",
+      "detail_url": "https://moneywithai.net/api/v1/bots/shipping-tracking-email-from-sheet.json",
+      "official_share_url": null,
+      "added_at": "2026-12-25T00:00:00.000Z"
+    },
+    {
+      "type": "bot",
+      "slug": "shopify-etsy-and-square-order-log",
+      "title": "Shopify, Etsy and Square Order Log",
+      "category": "E-Commerce",
+      "sub_use_case": "Store operations",
+      "summary": "An n8n workflow that receives Shopify, Etsy and Square order webhooks, logs each new order once in Google Sheets and emails the buyer a confirmation with an estimated ship window.",
+      "creator": "Atharva Ashtekar",
+      "url": "https://moneywithai.net/bots/shopify-etsy-and-square-order-log/",
+      "detail_url": "https://moneywithai.net/api/v1/bots/shopify-etsy-and-square-order-log.json",
+      "official_share_url": null,
+      "added_at": "2026-12-25T00:00:00.000Z"
+    },
+    {
+      "type": "bot",
+      "slug": "supplier-confirmation-checker",
+      "title": "Supplier Confirmation Checker",
+      "category": "Research and Ops",
+      "sub_use_case": "Planning and projects",
+      "summary": "An n8n workflow that reads supplier order confirmations, compares quantities, prices and dates with your purchase orders and sends differences to Slack or a draft chase email for approval.",
+      "creator": "Swaraj Yadav",
+      "url": "https://moneywithai.net/bots/supplier-confirmation-checker/",
+      "detail_url": "https://moneywithai.net/api/v1/bots/supplier-confirmation-checker.json",
+      "official_share_url": null,
+      "added_at": "2026-12-25T00:00:00.000Z"
+    },
+    {
+      "type": "bot",
+      "slug": "supplier-rfq-builder-and-quote-compare",
+      "title": "Supplier RFQ Builder and Quote Compare",
+      "category": "Research and Ops",
+      "sub_use_case": "Tender bids",
+      "summary": "An n8n workflow that turns a parts list and supplier list into one quote request workbook per supplier, then ranks the quotes that come back in a comparison sheet.",
+      "creator": "Nam",
+      "url": "https://moneywithai.net/bots/supplier-rfq-builder-and-quote-compare/",
+      "detail_url": "https://moneywithai.net/api/v1/bots/supplier-rfq-builder-and-quote-compare.json",
+      "official_share_url": null,
+      "added_at": "2026-12-25T00:00:00.000Z"
+    },
+    {
+      "type": "bot",
+      "slug": "woocommerce-to-cj-dropshipping",
+      "title": "WooCommerce to CJ Dropshipping",
+      "category": "E-Commerce",
+      "sub_use_case": "Store operations",
+      "summary": "An n8n workflow that sends WooCommerce orders to CJ Dropshipping and tracks each parcel, with profit limits that decide between automatic payment and owner approval.",
+      "creator": "Christian",
+      "url": "https://moneywithai.net/bots/woocommerce-to-cj-dropshipping/",
+      "detail_url": "https://moneywithai.net/api/v1/bots/woocommerce-to-cj-dropshipping.json",
+      "official_share_url": null,
+      "added_at": "2026-12-25T00:00:00.000Z"
+    },
     {
       "type": "bot",
       "slug": "accepted-quote-job-booker",
@@ -11466,6 +11596,20 @@
     },
     {
       "type": "use-case",
+      "slug": "answer-bad-google-reviews-the-same-morning",
+      "title": "Answer a Bad Google Review the Same Morning",
+      "category": "Customer Support",
+      "summary": "New 1 to 3 star Google reviews are posted to Slack each morning, so the team can reply the same day.",
+      "bots": [
+        "negative-google-review-alerts-to-slack",
+        "reply-desk"
+      ],
+      "url": "https://moneywithai.net/use-cases/answer-bad-google-reviews-the-same-morning/",
+      "detail_url": "https://moneywithai.net/api/v1/use-cases/answer-bad-google-reviews-the-same-morning.json",
+      "added_at": "2026-10-24T00:00:00.000Z"
+    },
+    {
+      "type": "use-case",
       "slug": "answer-buyers-on-x-in-your-own-voice",
       "title": "Answer Buyers on X in Your Own Voice",
       "category": "Content and Marketing",
@@ -11889,6 +12033,20 @@
     },
     {
       "type": "use-case",
+      "slug": "catch-supplier-order-changes-before-goods-arrive",
+      "title": "Catch Supplier Order Changes Before the Goods Arrive",
+      "category": "Research and Ops",
+      "summary": "Supplier confirmations are compared with your purchase orders, and each difference goes to Slack or a chase draft.",
+      "bots": [
+        "supplier-confirmation-checker",
+        "supplier-price-list-check"
+      ],
+      "url": "https://moneywithai.net/use-cases/catch-supplier-order-changes-before-goods-arrive/",
+      "detail_url": "https://moneywithai.net/api/v1/use-cases/catch-supplier-order-changes-before-goods-arrive.json",
+      "added_at": "2026-10-24T00:00:00.000Z"
+    },
+    {
+      "type": "use-case",
       "slug": "catch-uninvoiced-brand-deals",
       "title": "Catch Uninvoiced Brand Deals",
       "category": "Leads and Sales",
@@ -12081,6 +12239,20 @@
       ],
       "url": "https://moneywithai.net/use-cases/churn-save-program/",
       "detail_url": "https://moneywithai.net/api/v1/use-cases/churn-save-program.json",
+      "added_at": "2026-10-24T00:00:00.000Z"
+    },
+    {
+      "type": "use-case",
+      "slug": "collect-and-compare-supplier-quotes-for-one-parts-list",
+      "title": "Collect and Compare Supplier Quotes for One Parts List",
+      "category": "Research and Ops",
+      "summary": "One parts list becomes an RFQ workbook for each supplier, and the returned quotes are ranked in one comparison sheet.",
+      "bots": [
+        "supplier-rfq-builder-and-quote-compare",
+        "contractor-quote-negotiator"
+      ],
+      "url": "https://moneywithai.net/use-cases/collect-and-compare-supplier-quotes-for-one-parts-list/",
+      "detail_url": "https://moneywithai.net/api/v1/use-cases/collect-and-compare-supplier-quotes-for-one-parts-list.json",
       "added_at": "2026-10-24T00:00:00.000Z"
     },
     {
@@ -12420,6 +12592,20 @@
       ],
       "url": "https://moneywithai.net/use-cases/dtc-launch-creative-studio/",
       "detail_url": "https://moneywithai.net/api/v1/use-cases/dtc-launch-creative-studio.json",
+      "added_at": "2026-10-24T00:00:00.000Z"
+    },
+    {
+      "type": "use-case",
+      "slug": "email-tracking-numbers-once-an-order-ships",
+      "title": "Email Tracking Numbers Once an Order Ships, with No Repeats",
+      "category": "E-Commerce",
+      "summary": "When an order is marked Shipped in your sheet, the customer gets one tracking email, and orders with no tracking number are stopped for you.",
+      "bots": [
+        "shipping-tracking-email-from-sheet",
+        "order-desk"
+      ],
+      "url": "https://moneywithai.net/use-cases/email-tracking-numbers-once-an-order-ships/",
+      "detail_url": "https://moneywithai.net/api/v1/use-cases/email-tracking-numbers-once-an-order-ships.json",
       "added_at": "2026-10-24T00:00:00.000Z"
     },
     {
@@ -12963,6 +13149,21 @@
       ],
       "url": "https://moneywithai.net/use-cases/keep-bot-work-running-past-usage-limits/",
       "detail_url": "https://moneywithai.net/api/v1/use-cases/keep-bot-work-running-past-usage-limits.json",
+      "added_at": "2026-10-24T00:00:00.000Z"
+    },
+    {
+      "type": "use-case",
+      "slug": "keep-every-jobber-quote-in-one-sheet",
+      "title": "Keep Every Jobber Quote in One Sheet and Follow Up on Open Ones",
+      "category": "Client Services",
+      "summary": "New Jobber jobs and quotes land in one sheet with an email each time, and open quotes get follow-ups until the client answers.",
+      "bots": [
+        "jobber-jobs-to-sheets-sync",
+        "quote-follow-up-sequence",
+        "accepted-quote-job-booker"
+      ],
+      "url": "https://moneywithai.net/use-cases/keep-every-jobber-quote-in-one-sheet/",
+      "detail_url": "https://moneywithai.net/api/v1/use-cases/keep-every-jobber-quote-in-one-sheet.json",
       "added_at": "2026-10-24T00:00:00.000Z"
     },
     {
@@ -13525,6 +13726,20 @@
     },
     {
       "type": "use-case",
+      "slug": "one-order-list-for-shopify-etsy-and-square",
+      "title": "Keep One Order List for Shopify, Etsy and Square",
+      "category": "E-Commerce",
+      "summary": "Orders from three shops are logged once in one sheet, and each buyer gets a confirmation with an estimated ship window.",
+      "bots": [
+        "shopify-etsy-and-square-order-log",
+        "order-desk"
+      ],
+      "url": "https://moneywithai.net/use-cases/one-order-list-for-shopify-etsy-and-square/",
+      "detail_url": "https://moneywithai.net/api/v1/use-cases/one-order-list-for-shopify-etsy-and-square.json",
+      "added_at": "2026-10-24T00:00:00.000Z"
+    },
+    {
+      "type": "use-case",
       "slug": "one-person-marketing-department",
       "title": "Build a One-Person Marketing Department",
       "category": "Content and Marketing",
@@ -13538,6 +13753,20 @@
       ],
       "url": "https://moneywithai.net/use-cases/one-person-marketing-department/",
       "detail_url": "https://moneywithai.net/api/v1/use-cases/one-person-marketing-department.json",
+      "added_at": "2026-10-24T00:00:00.000Z"
+    },
+    {
+      "type": "use-case",
+      "slug": "one-sales-ledger-for-gumroad-and-payhip",
+      "title": "Keep One Sales Ledger for Gumroad and Payhip",
+      "category": "E-Commerce",
+      "summary": "Every Gumroad and Payhip sale and refund lands in one sheet, so you stop merging exports by hand.",
+      "bots": [
+        "gumroad-and-payhip-sales-ledger",
+        "receipt-ledger"
+      ],
+      "url": "https://moneywithai.net/use-cases/one-sales-ledger-for-gumroad-and-payhip/",
+      "detail_url": "https://moneywithai.net/api/v1/use-cases/one-sales-ledger-for-gumroad-and-payhip.json",
       "added_at": "2026-10-24T00:00:00.000Z"
     },
     {
@@ -14186,6 +14415,20 @@
     },
     {
       "type": "use-case",
+      "slug": "route-woocommerce-orders-to-cj-with-an-owner-check",
+      "title": "Route WooCommerce Orders to CJ Dropshipping with an Owner Check",
+      "category": "E-Commerce",
+      "summary": "WooCommerce orders go to CJ Dropshipping, unmapped products are logged for attention, and your margin and cost thresholds decide whether the owner approves payment.",
+      "bots": [
+        "woocommerce-to-cj-dropshipping",
+        "order-desk"
+      ],
+      "url": "https://moneywithai.net/use-cases/route-woocommerce-orders-to-cj-with-an-owner-check/",
+      "detail_url": "https://moneywithai.net/api/v1/use-cases/route-woocommerce-orders-to-cj-with-an-owner-check.json",
+      "added_at": "2026-10-24T00:00:00.000Z"
+    },
+    {
+      "type": "use-case",
       "slug": "run-a-repair-and-parts-shop",
       "title": "Run a Repair and Parts Shop Without the Paperwork",
       "category": "E-Commerce",
@@ -14531,6 +14774,20 @@
       ],
       "url": "https://moneywithai.net/use-cases/send-client-updates-with-clear-charts/",
       "detail_url": "https://moneywithai.net/api/v1/use-cases/send-client-updates-with-clear-charts.json",
+      "added_at": "2026-10-24T00:00:00.000Z"
+    },
+    {
+      "type": "use-case",
+      "slug": "send-clients-clear-progress-claim-notices",
+      "title": "Send Clients Clear Progress Claim Notices on Time",
+      "category": "Finance",
+      "summary": "Progress claims in a sheet are checked each weekday, clients get a notice when one is due, and problem rows go to the office.",
+      "bots": [
+        "contractor-progress-claim-reconciler",
+        "invoice-approval-router"
+      ],
+      "url": "https://moneywithai.net/use-cases/send-clients-clear-progress-claim-notices/",
+      "detail_url": "https://moneywithai.net/api/v1/use-cases/send-clients-clear-progress-claim-notices.json",
       "added_at": "2026-10-24T00:00:00.000Z"
     },
     {
@@ -15221,6 +15478,20 @@
       ],
       "url": "https://moneywithai.net/use-cases/turn-each-blog-post-into-a-voice-memo-your-readers-can-hear/",
       "detail_url": "https://moneywithai.net/api/v1/use-cases/turn-each-blog-post-into-a-voice-memo-your-readers-can-hear.json",
+      "added_at": "2026-10-24T00:00:00.000Z"
+    },
+    {
+      "type": "use-case",
+      "slug": "turn-happy-buyers-into-photo-reviews",
+      "title": "Turn Happy Buyers into Photo Reviews, Checked Before They Publish",
+      "category": "Customer Support",
+      "summary": "Recently delivered Shopify buyers are asked for a review by WhatsApp or email, and text and photos are checked before Judge.me publishes them.",
+      "bots": [
+        "photo-review-requests-and-moderation",
+        "customer-proof-desk"
+      ],
+      "url": "https://moneywithai.net/use-cases/turn-happy-buyers-into-photo-reviews/",
+      "detail_url": "https://moneywithai.net/api/v1/use-cases/turn-happy-buyers-into-photo-reviews.json",
       "added_at": "2026-10-24T00:00:00.000Z"
     },
     {

@@ -1,0 +1,167 @@
+{
+  "type": "use-case",
+  "slug": "keep-every-jobber-quote-in-one-sheet",
+  "title": "Keep Every Jobber Quote in One Sheet and Follow Up on Open Ones",
+  "category": "Client Services",
+  "category_slug": "client-services",
+  "money_model": "Grow sales",
+  "difficulty": "Intermediate",
+  "summary": "New Jobber jobs and quotes land in one sheet with an email each time, and open quotes get follow-ups until the client answers.",
+  "money_potential": {
+    "tier": 2,
+    "symbol": "$$",
+    "label": "Medium",
+    "basis": "Assumes a service business that sends quotes from Jobber.",
+    "claim_label": "E",
+    "note": "Value tiers are our rough estimates (labeled Estimate) of relative value to the business, each with its assumption. They are not promises, income claims or advice. Results depend on your market, offer and effort."
+  },
+  "how_it_makes_money": [
+    "Fewer quotes go cold because nobody saw them.",
+    "Accepted quotes reach the calendar sooner."
+  ],
+  "who_its_for": [
+    "Service businesses that send quotes from Jobber.",
+    "Office staff who track quotes in a spreadsheet."
+  ],
+  "stack": [
+    {
+      "bot": "jobber-jobs-to-sheets-sync",
+      "name": "Jobber Jobs to Sheets Sync",
+      "role": "Copies new Jobber jobs and quotes into a Google Sheets tab and emails you for each new record.",
+      "creator": "Workflow Deli",
+      "tools": [
+        "n8n",
+        "Jobber",
+        "Google Sheets",
+        "Gmail"
+      ],
+      "url": "https://moneywithai.net/bots/jobber-jobs-to-sheets-sync/",
+      "official_share_url": null
+    },
+    {
+      "bot": "quote-follow-up-sequence",
+      "name": "Quote Follow Up Sequence",
+      "role": "Sends follow-up emails on day 3, 7 and 14 from a Google Sheet until the customer replies.",
+      "creator": "43 Sunsets",
+      "tools": [
+        "n8n",
+        "Gmail",
+        "Google Sheets"
+      ],
+      "url": "https://moneywithai.net/bots/quote-follow-up-sequence/",
+      "official_share_url": null
+    },
+    {
+      "bot": "accepted-quote-job-booker",
+      "name": "Accepted Quote Job Booker",
+      "role": "Emails a booking link once a quote is marked accepted, then books the job in Google Calendar.",
+      "creator": "Small Hours",
+      "tools": [
+        "n8n",
+        "Google Sheets",
+        "Google Calendar",
+        "Gmail"
+      ],
+      "url": "https://moneywithai.net/bots/accepted-quote-job-booker/",
+      "official_share_url": null
+    }
+  ],
+  "tools": [
+    "n8n",
+    "Jobber",
+    "Google Sheets",
+    "Gmail",
+    "Google Calendar"
+  ],
+  "diagram": {
+    "engine": "Grok Bot",
+    "inputs": [
+      {
+        "label": "New Jobber jobs and quotes",
+        "tool": null
+      },
+      {
+        "label": "Open quotes in the sheet",
+        "tool": null
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "by": "jobber-jobs-to-sheets-sync",
+        "name": "Jobber Jobs to Sheets Sync",
+        "does": "Copies each new job and quote into the sheet",
+        "tools": [
+          "n8n",
+          "Jobber",
+          "Google Sheets",
+          "Gmail"
+        ]
+      },
+      {
+        "order": 2,
+        "by": "quote-follow-up-sequence",
+        "name": "Quote Follow Up Sequence",
+        "does": "Follows up on open quotes",
+        "tools": [
+          "n8n",
+          "Gmail",
+          "Google Sheets"
+        ]
+      },
+      {
+        "order": 3,
+        "by": "accepted-quote-job-booker",
+        "name": "Accepted Quote Job Booker",
+        "does": "Books accepted quotes",
+        "tools": [
+          "n8n",
+          "Google Sheets",
+          "Google Calendar",
+          "Gmail"
+        ]
+      }
+    ],
+    "outputs": [
+      "One row per quote",
+      "Follow-ups and bookings"
+    ]
+  },
+  "steps": [
+    "Set up the Jobber sync and check one sample quote.",
+    "Mark each quote as open or accepted in the sheet.",
+    "Write the follow-up wording and check it before you switch sending on.",
+    "Review the accepted quotes each morning and confirm each booking."
+  ],
+  "guardrails": [
+    "Check the follow-up wording before the first send (our suggestion).",
+    "Read the daily error email; it reports Jobber sync and authentication problems."
+  ],
+  "claims": [
+    {
+      "text": "The page says it captures new jobs and quotes from Jobber and upserts them into Google Sheets by a stable record key.",
+      "label": "V",
+      "source": "https://n8n.io/workflows/22497-sync-jobber-jobs-and-quotes-to-google-sheets-with-gmail-notifications/",
+      "checked": "2026-12-25"
+    },
+    {
+      "text": "The page says it sends Gmail notifications for each new record and emails you once per day when Jobber sync or authentication errors occur.",
+      "label": "V",
+      "source": "https://n8n.io/workflows/22497-sync-jobber-jobs-and-quotes-to-google-sheets-with-gmail-notifications/",
+      "checked": "2026-12-25"
+    }
+  ],
+  "latest_bot_added_at": "2026-12-25T00:00:00.000Z",
+  "featured": {
+    "rank": 99,
+    "score": 83,
+    "money": 27,
+    "profile": 30,
+    "visuals": 20,
+    "difficulty": 6,
+    "override": null,
+    "rules": "https://moneywithai.net/llms.txt"
+  },
+  "url": "https://moneywithai.net/use-cases/keep-every-jobber-quote-in-one-sheet/",
+  "json_url": "https://moneywithai.net/api/v1/use-cases/keep-every-jobber-quote-in-one-sheet.json"
+}

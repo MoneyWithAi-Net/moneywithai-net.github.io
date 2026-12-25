@@ -1,0 +1,143 @@
+{
+  "type": "use-case",
+  "slug": "email-tracking-numbers-once-an-order-ships",
+  "title": "Email Tracking Numbers Once an Order Ships, with No Repeats",
+  "category": "E-Commerce",
+  "category_slug": "e-commerce",
+  "money_model": "Save costs",
+  "difficulty": "Intermediate",
+  "summary": "When an order is marked Shipped in your sheet, the customer gets one tracking email, and orders with no tracking number are stopped for you.",
+  "money_potential": {
+    "tier": 2,
+    "symbol": "$$",
+    "label": "Medium",
+    "basis": "Assumes a small shop with a shipping list in Google Sheets.",
+    "claim_label": "E",
+    "note": "Value tiers are our rough estimates (labeled Estimate) of relative value to the business, each with its assumption. They are not promises, income claims or advice. Results depend on your market, offer and effort."
+  },
+  "how_it_makes_money": [
+    "Customers get the tracking number without writing in.",
+    "Nobody gets the same tracking email twice."
+  ],
+  "who_its_for": [
+    "Small shops that keep a shipping list in Google Sheets."
+  ],
+  "stack": [
+    {
+      "bot": "shipping-tracking-email-from-sheet",
+      "name": "Shipping Tracking Email from Sheet",
+      "role": "Emails the tracking number once an order is marked Shipped.",
+      "creator": "Atharva Ashtekar",
+      "tools": [
+        "n8n",
+        "Google Sheets",
+        "ShipStation",
+        "Gmail"
+      ],
+      "url": "https://moneywithai.net/bots/shipping-tracking-email-from-sheet/",
+      "official_share_url": null
+    },
+    {
+      "bot": "order-desk",
+      "name": "Order Desk",
+      "role": "Gathers paid orders into a pick list with shipping addresses.",
+      "creator": "ColinMcDermott",
+      "tools": [
+        "Grok"
+      ],
+      "url": "https://moneywithai.net/bots/order-desk/",
+      "official_share_url": "https://x.ai/bot/w6Hlfs7lkauhmLzHSRmX0"
+    }
+  ],
+  "tools": [
+    "n8n",
+    "Google Sheets",
+    "ShipStation",
+    "Gmail",
+    "Grok"
+  ],
+  "diagram": {
+    "engine": "Grok Bot",
+    "inputs": [
+      {
+        "label": "Orders marked Shipped",
+        "tool": null
+      },
+      {
+        "label": "Paid orders",
+        "tool": null
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "by": "shipping-tracking-email-from-sheet",
+        "name": "Shipping Tracking Email from Sheet",
+        "does": "Sends one tracking email per shipped order",
+        "tools": [
+          "n8n",
+          "Google Sheets",
+          "ShipStation",
+          "Gmail"
+        ]
+      },
+      {
+        "order": 2,
+        "by": "order-desk",
+        "name": "Order Desk",
+        "does": "Builds the pick list",
+        "tools": [
+          "Grok"
+        ]
+      },
+      {
+        "order": 3,
+        "by": "you",
+        "name": "You",
+        "does": "Adds missing tracking numbers",
+        "tools": []
+      }
+    ],
+    "outputs": [
+      "Tracking emails",
+      "A list of orders to fix"
+    ]
+  },
+  "steps": [
+    "Set the Orders tab columns the page expects.",
+    "Test with one order in test mode first.",
+    "Check the email text before the first live run.",
+    "Fix any order the workflow stops for lack of a tracking number."
+  ],
+  "guardrails": [
+    "Start in test mode until you have checked a few emails (our suggestion).",
+    "The page says it stops an order with no tracking number, so check those orders by hand."
+  ],
+  "claims": [
+    {
+      "text": "The page says it runs on weekdays at 08:30 and 16:30 and sends a tracking email through Gmail.",
+      "label": "V",
+      "source": "https://n8n.io/workflows/19868-send-shipping-emails-with-tracking-from-google-sheets-via-shipstation-and-gmail/",
+      "checked": "2026-12-25"
+    },
+    {
+      "text": "The page says it records the sent timestamp back in the sheet to prevent duplicates.",
+      "label": "V",
+      "source": "https://n8n.io/workflows/19868-send-shipping-emails-with-tracking-from-google-sheets-via-shipstation-and-gmail/",
+      "checked": "2026-12-25"
+    }
+  ],
+  "latest_bot_added_at": "2026-12-25T00:00:00.000Z",
+  "featured": {
+    "rank": 98,
+    "score": 83,
+    "money": 27,
+    "profile": 30,
+    "visuals": 20,
+    "difficulty": 6,
+    "override": null,
+    "rules": "https://moneywithai.net/llms.txt"
+  },
+  "url": "https://moneywithai.net/use-cases/email-tracking-numbers-once-an-order-ships/",
+  "json_url": "https://moneywithai.net/api/v1/use-cases/email-tracking-numbers-once-an-order-ships.json"
+}

@@ -1,0 +1,45 @@
+{
+  "type": "bot",
+  "slug": "jobber-jobs-to-sheets-sync",
+  "name": "Jobber Jobs to Sheets Sync",
+  "category": "Client Services",
+  "sub_use_case": "Quotes",
+  "summary": "An n8n workflow that copies new Jobber jobs and quotes into a Google Sheets tab and emails you for each new record, with a daily alert when the sync fails.",
+  "tools": [
+    "n8n",
+    "Jobber",
+    "Google Sheets",
+    "Gmail"
+  ],
+  "creator": {
+    "handle": "Workflow Deli",
+    "url": "https://n8n.io/creators/workflowdeli/"
+  },
+  "scouted_by": null,
+  "source": {
+    "kind": "web",
+    "url": "https://n8n.io/workflows/22497-sync-jobber-jobs-and-quotes-to-google-sheets-with-gmail-notifications/",
+    "published": "2026-11-07"
+  },
+  "official_share_url": null,
+  "found_via": "https://n8n.io/workflows/22497-sync-jobber-jobs-and-quotes-to-google-sheets-with-gmail-notifications/",
+  "prompt_included": false,
+  "proof_level": "source_verified",
+  "last_checked": "2026-12-25",
+  "url": "https://moneywithai.net/bots/jobber-jobs-to-sheets-sync/",
+  "json_url": "https://moneywithai.net/api/v1/bots/jobber-jobs-to-sheets-sync.json",
+  "use_cases": [
+    "https://moneywithai.net/use-cases/keep-every-jobber-quote-in-one-sheet/"
+  ],
+  "added_at": "2026-12-25T00:00:00.000Z",
+  "featured": {
+    "rank": 290,
+    "score": 79,
+    "money": 27,
+    "profile": 26,
+    "visuals": 20,
+    "difficulty": 6,
+    "override": null,
+    "rules": "https://moneywithai.net/llms.txt"
+  }
+}

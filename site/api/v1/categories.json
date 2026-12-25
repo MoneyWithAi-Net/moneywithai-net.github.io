@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T20:40:54.000Z",
+  "generated_at": "2026-12-25T07:46:58.000Z",
   "api_version": "v1",
   "schema_revision": 2,
   "status_url": "https://moneywithai.net/api/v1/status.json",
@@ -166,13 +166,13 @@
     {
       "slug": "e-commerce",
       "label": "E-Commerce",
-      "bots": 49,
-      "use_cases": 31,
+      "bots": 53,
+      "use_cases": 35,
       "sub_use_cases": [
         {
           "slug": "store-operations",
           "label": "Store operations",
-          "bots": 31
+          "bots": 35
         },
         {
           "slug": "store-chief-of-staff",
@@ -200,8 +200,8 @@
     {
       "slug": "client-services",
       "label": "Client Services",
-      "bots": 84,
-      "use_cases": 36,
+      "bots": 85,
+      "use_cases": 37,
       "sub_use_cases": [
         {
           "slug": "client-confirmations",
@@ -211,7 +211,7 @@
         {
           "slug": "quotes",
           "label": "Quotes",
-          "bots": 20
+          "bots": 21
         },
         {
           "slug": "client-delivery",
@@ -234,13 +234,13 @@
     {
       "slug": "finance",
       "label": "Finance",
-      "bots": 57,
-      "use_cases": 33,
+      "bots": 58,
+      "use_cases": 34,
       "sub_use_cases": [
         {
           "slug": "invoices",
           "label": "Invoices",
-          "bots": 4
+          "bots": 5
         },
         {
           "slug": "rental-bookkeeping",
@@ -278,8 +278,8 @@
     {
       "slug": "customer-support",
       "label": "Customer Support",
-      "bots": 59,
-      "use_cases": 21,
+      "bots": 61,
+      "use_cases": 23,
       "sub_use_cases": [
         {
           "slug": "ticket-fixing",
@@ -294,12 +294,12 @@
         {
           "slug": "feedback-watch",
           "label": "Feedback watch",
-          "bots": 10
+          "bots": 11
         },
         {
           "slug": "review-replies",
           "label": "Review replies",
-          "bots": 1
+          "bots": 2
         },
         {
           "slug": "phone-answering",
@@ -322,8 +322,8 @@
     {
       "slug": "research-and-ops",
       "label": "Research and Ops",
-      "bots": 280,
-      "use_cases": 62,
+      "bots": 282,
+      "use_cases": 64,
       "sub_use_cases": [
         {
           "slug": "competitor-intel",
@@ -363,7 +363,7 @@
         {
           "slug": "tender-bids",
           "label": "Tender bids",
-          "bots": 3
+          "bots": 4
         },
         {
           "slug": "hiring",
@@ -373,7 +373,7 @@
         {
           "slug": "planning-and-projects",
           "label": "Planning and projects",
-          "bots": 54
+          "bots": 55
         },
         {
           "slug": "product-and-engineering",

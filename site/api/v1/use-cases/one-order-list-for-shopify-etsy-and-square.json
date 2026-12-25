@@ -1,0 +1,145 @@
+{
+  "type": "use-case",
+  "slug": "one-order-list-for-shopify-etsy-and-square",
+  "title": "Keep One Order List for Shopify, Etsy and Square",
+  "category": "E-Commerce",
+  "category_slug": "e-commerce",
+  "money_model": "Save costs",
+  "difficulty": "Intermediate",
+  "summary": "Orders from three shops are logged once in one sheet, and each buyer gets a confirmation with an estimated ship window.",
+  "money_potential": {
+    "tier": 2,
+    "symbol": "$$",
+    "label": "Medium",
+    "basis": "Assumes a shop that sells on Shopify, Etsy and Square.",
+    "claim_label": "E",
+    "note": "Value tiers are our rough estimates (labeled Estimate) of relative value to the business, each with its assumption. They are not promises, income claims or advice. Results depend on your market, offer and effort."
+  },
+  "how_it_makes_money": [
+    "One list for three shops.",
+    "Buyers know roughly when their order ships."
+  ],
+  "who_its_for": [
+    "Shops that sell on Shopify, Etsy and Square."
+  ],
+  "stack": [
+    {
+      "bot": "shopify-etsy-and-square-order-log",
+      "name": "Shopify, Etsy and Square Order Log",
+      "role": "Logs each new order once and emails a confirmation with an estimated ship window.",
+      "creator": "Atharva Ashtekar",
+      "tools": [
+        "n8n",
+        "Shopify",
+        "Etsy",
+        "Square",
+        "Google Sheets",
+        "Gmail"
+      ],
+      "url": "https://moneywithai.net/bots/shopify-etsy-and-square-order-log/",
+      "official_share_url": null
+    },
+    {
+      "bot": "order-desk",
+      "name": "Order Desk",
+      "role": "Gathers paid orders into a pick list with shipping addresses.",
+      "creator": "ColinMcDermott",
+      "tools": [
+        "Grok"
+      ],
+      "url": "https://moneywithai.net/bots/order-desk/",
+      "official_share_url": "https://x.ai/bot/w6Hlfs7lkauhmLzHSRmX0"
+    }
+  ],
+  "tools": [
+    "n8n",
+    "Shopify",
+    "Etsy",
+    "Square",
+    "Google Sheets",
+    "Gmail",
+    "Grok"
+  ],
+  "diagram": {
+    "engine": "Grok Bot",
+    "inputs": [
+      {
+        "label": "Orders from Shopify, Etsy and Square",
+        "tool": null
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "by": "shopify-etsy-and-square-order-log",
+        "name": "Shopify, Etsy and Square Order Log",
+        "does": "Logs each new order once and sends a confirmation",
+        "tools": [
+          "n8n",
+          "Shopify",
+          "Etsy",
+          "Square",
+          "Google Sheets",
+          "Gmail"
+        ]
+      },
+      {
+        "order": 2,
+        "by": "order-desk",
+        "name": "Order Desk",
+        "does": "Builds the pick list",
+        "tools": [
+          "Grok"
+        ]
+      },
+      {
+        "order": 3,
+        "by": "you",
+        "name": "You",
+        "does": "Fixes held orders with unknown SKUs",
+        "tools": []
+      }
+    ],
+    "outputs": [
+      "One order row each",
+      "A pick list"
+    ]
+  },
+  "steps": [
+    "Create the Orders sheet.",
+    "Set the webhooks in each shop.",
+    "Enter your SKU lead times.",
+    "Check one order from each shop."
+  ],
+  "guardrails": [
+    "Keep the lead-time rules current (our suggestion).",
+    "The page can hold orders with unknown SKUs when that setting is on. Check held orders."
+  ],
+  "claims": [
+    {
+      "text": "The page says it receives Shopify, Etsy or Square order webhooks and normalizes them into a single order format.",
+      "label": "V",
+      "source": "https://n8n.io/workflows/19867-log-shopify-etsy-and-square-orders-to-google-sheets-and-confirm-via-gmail/",
+      "checked": "2026-12-25"
+    },
+    {
+      "text": "The page says it logs new orders to a Google Sheets board, deduplicates by a source and order-number key, and sends a Gmail confirmation with an estimated ship window.",
+      "label": "V",
+      "source": "https://n8n.io/workflows/19867-log-shopify-etsy-and-square-orders-to-google-sheets-and-confirm-via-gmail/",
+      "checked": "2026-12-25"
+    }
+  ],
+  "latest_bot_added_at": "2026-12-25T00:00:00.000Z",
+  "featured": {
+    "rank": 100,
+    "score": 83,
+    "money": 27,
+    "profile": 30,
+    "visuals": 20,
+    "difficulty": 6,
+    "override": null,
+    "rules": "https://moneywithai.net/llms.txt"
+  },
+  "url": "https://moneywithai.net/use-cases/one-order-list-for-shopify-etsy-and-square/",
+  "json_url": "https://moneywithai.net/api/v1/use-cases/one-order-list-for-shopify-etsy-and-square.json"
+}

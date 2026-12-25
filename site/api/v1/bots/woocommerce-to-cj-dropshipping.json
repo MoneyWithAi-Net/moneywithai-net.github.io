@@ -1,0 +1,45 @@
+{
+  "type": "bot",
+  "slug": "woocommerce-to-cj-dropshipping",
+  "name": "WooCommerce to CJ Dropshipping",
+  "category": "E-Commerce",
+  "sub_use_case": "Store operations",
+  "summary": "An n8n workflow that sends WooCommerce orders to CJ Dropshipping and tracks each parcel, with profit limits that decide between automatic payment and owner approval.",
+  "tools": [
+    "n8n",
+    "WooCommerce",
+    "CJ Dropshipping",
+    "17TRACK"
+  ],
+  "creator": {
+    "handle": "Christian",
+    "url": "https://n8n.io/creators/christianz/"
+  },
+  "scouted_by": null,
+  "source": {
+    "kind": "web",
+    "url": "https://n8n.io/workflows/22412-fulfil-woocommerce-orders-with-cj-dropshipping-and-17track-tracking/",
+    "published": "2026-11-04"
+  },
+  "official_share_url": null,
+  "found_via": "https://n8n.io/workflows/22412-fulfil-woocommerce-orders-with-cj-dropshipping-and-17track-tracking/",
+  "prompt_included": false,
+  "proof_level": "source_verified",
+  "last_checked": "2026-12-25",
+  "url": "https://moneywithai.net/bots/woocommerce-to-cj-dropshipping/",
+  "json_url": "https://moneywithai.net/api/v1/bots/woocommerce-to-cj-dropshipping.json",
+  "use_cases": [
+    "https://moneywithai.net/use-cases/route-woocommerce-orders-to-cj-with-an-owner-check/"
+  ],
+  "added_at": "2026-12-25T00:00:00.000Z",
+  "featured": {
+    "rank": 352,
+    "score": 76,
+    "money": 27,
+    "profile": 26,
+    "visuals": 20,
+    "difficulty": 3,
+    "override": null,
+    "rules": "https://moneywithai.net/llms.txt"
+  }
+}

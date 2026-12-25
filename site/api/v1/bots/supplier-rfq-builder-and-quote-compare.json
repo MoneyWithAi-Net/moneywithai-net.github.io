@@ -1,0 +1,45 @@
+{
+  "type": "bot",
+  "slug": "supplier-rfq-builder-and-quote-compare",
+  "name": "Supplier RFQ Builder and Quote Compare",
+  "category": "Research and Ops",
+  "sub_use_case": "Tender bids",
+  "summary": "An n8n workflow that turns a parts list and supplier list into one quote request workbook per supplier, then ranks the quotes that come back in a comparison sheet.",
+  "tools": [
+    "n8n",
+    "n8n Forms",
+    "n8n Data Tables",
+    "Excel"
+  ],
+  "creator": {
+    "handle": "Nam",
+    "url": "https://n8n.io/creators/kayntran/"
+  },
+  "scouted_by": null,
+  "source": {
+    "kind": "web",
+    "url": "https://n8n.io/workflows/22453-create-and-compare-supplier-rfqs-from-bom-and-quotes-using-forms-and-data-tables/",
+    "published": "2026-11-05"
+  },
+  "official_share_url": null,
+  "found_via": "https://n8n.io/workflows/22453-create-and-compare-supplier-rfqs-from-bom-and-quotes-using-forms-and-data-tables/",
+  "prompt_included": false,
+  "proof_level": "source_verified",
+  "last_checked": "2026-12-25",
+  "url": "https://moneywithai.net/bots/supplier-rfq-builder-and-quote-compare/",
+  "json_url": "https://moneywithai.net/api/v1/bots/supplier-rfq-builder-and-quote-compare.json",
+  "use_cases": [
+    "https://moneywithai.net/use-cases/collect-and-compare-supplier-quotes-for-one-parts-list/"
+  ],
+  "added_at": "2026-12-25T00:00:00.000Z",
+  "featured": {
+    "rank": 346,
+    "score": 76,
+    "money": 27,
+    "profile": 26,
+    "visuals": 20,
+    "difficulty": 3,
+    "override": null,
+    "rules": "https://moneywithai.net/llms.txt"
+  }
+}

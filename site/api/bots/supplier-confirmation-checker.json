@@ -1,0 +1,33 @@
+{
+  "license_note": "Listings are public facts (name, creator, tools, category, source link) with credit to each creator. Summaries are written by Money With AI. Creator prompts are not included unless the creator opted in; a starter_prompt is written and tested by Money With AI, not by the creator. Quote freely with a link back to the listing and the original source. Site code: MIT License; the full notice is at https://moneywithai.net/LICENSE.txt.",
+  "bot": {
+    "slug": "supplier-confirmation-checker",
+    "name": "Supplier Confirmation Checker",
+    "category": "Research and Ops",
+    "sub_use_case": "Planning and projects",
+    "summary": "An n8n workflow that reads supplier order confirmations, compares quantities, prices and dates with your purchase orders and sends differences to Slack or a draft chase email for approval.",
+    "tools": [
+      "n8n",
+      "Gmail",
+      "Anthropic Claude",
+      "Slack"
+    ],
+    "creator": {
+      "handle": "Swaraj Yadav",
+      "url": "https://n8n.io/creators/swaraj09/"
+    },
+    "scouted_by": null,
+    "source": {
+      "kind": "web",
+      "url": "https://n8n.io/workflows/22345-check-supplier-order-confirmations-against-pos-with-claude-gmail-and-data-tables/",
+      "published": "2026-11-03"
+    },
+    "official_share_url": null,
+    "found_via": "https://n8n.io/workflows/22345-check-supplier-order-confirmations-against-pos-with-claude-gmail-and-data-tables/",
+    "prompt_included": false,
+    "proof_level": "source_verified",
+    "last_checked": "2026-12-25",
+    "url": "https://moneywithai.net/bots/supplier-confirmation-checker/",
+    "json_url": "https://moneywithai.net/api/bots/supplier-confirmation-checker.json"
+  }
+}

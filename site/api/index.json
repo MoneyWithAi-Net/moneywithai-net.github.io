@@ -2,10 +2,10 @@
   "name": "Money With AI by AnthonyToday",
   "url": "https://moneywithai.net",
   "description": "Copy-ready AI bot setups that help you run your business. Each listing credits its creator and links the original source.",
-  "generated_at": "2026-12-24T20:40:54.000Z",
+  "generated_at": "2026-12-25T07:46:58.000Z",
   "counts": {
-    "bots": 868,
-    "use_cases": 289,
+    "bots": 878,
+    "use_cases": 299,
     "bots_with_share_url": 586
   },
   "license_note": "Listings are public facts (name, creator, tools, category, source link) with credit to each creator. Summaries are written by Money With AI. Creator prompts are not included unless the creator opted in; a starter_prompt is written and tested by Money With AI, not by the creator. Quote freely with a link back to the listing and the original source. Site code: MIT License; the full notice is at https://moneywithai.net/LICENSE.txt.",
@@ -14,7 +14,7 @@
   "endpoints": {
     "bots": {
       "url": "https://moneywithai.net/api/bots.json",
-      "count": 868,
+      "count": 878,
       "about": "Every bot: name, slug, creator and link, tools, category, source, official share link, page URL, our summary, credit."
     },
     "bot": {
@@ -23,7 +23,7 @@
     },
     "use_cases": {
       "url": "https://moneywithai.net/api/use-cases.json",
-      "count": 289,
+      "count": 299,
       "about": "Every business use case with its bot stack, tools, money potential (E) and credits."
     },
     "use_case_detail": {
@@ -63,7 +63,7 @@
   "get_help": {
     "name": "AI Done for You",
     "what": "We set up one AI bot on your own accounts, test it with you and hand it over working.",
-    "price": "$1,500 one-time setup fee",
+    "price": "$1,500 one-time setup fee. Then $297 a month for maintenance. Cancel any time after the first 3 months.",
     "not_included": "AI usage (tokens) and tool subscriptions, billed to the client directly by each provider",
     "services_url": "https://moneywithai.net/services/",
     "fit_call_url": "https://cal.com/anthonytoday/qualification",

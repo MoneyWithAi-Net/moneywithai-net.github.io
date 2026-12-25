@@ -1,0 +1,32 @@
+{
+  "license_note": "Listings are public facts (name, creator, tools, category, source link) with credit to each creator. Summaries are written by Money With AI. Creator prompts are not included unless the creator opted in; a starter_prompt is written and tested by Money With AI, not by the creator. Quote freely with a link back to the listing and the original source. Site code: MIT License; the full notice is at https://moneywithai.net/LICENSE.txt.",
+  "bot": {
+    "slug": "contractor-progress-claim-reconciler",
+    "name": "Contractor Progress Claim Reconciler",
+    "category": "Finance",
+    "sub_use_case": "Invoices",
+    "summary": "An n8n workflow that checks contractor progress claims in a Google Sheet each weekday, emails clients a claim notice when one is due and flags problem rows to your office.",
+    "tools": [
+      "n8n",
+      "Google Sheets",
+      "Gmail"
+    ],
+    "creator": {
+      "handle": "yuupenguin",
+      "url": "https://n8n.io/creators/yuupenguin/"
+    },
+    "scouted_by": null,
+    "source": {
+      "kind": "web",
+      "url": "https://n8n.io/workflows/25211-reconcile-contractor-progress-claims-and-email-clients-with-google-sheets-and-gmail/",
+      "published": "2026-12-15"
+    },
+    "official_share_url": null,
+    "found_via": "https://n8n.io/workflows/25211-reconcile-contractor-progress-claims-and-email-clients-with-google-sheets-and-gmail/",
+    "prompt_included": false,
+    "proof_level": "source_verified",
+    "last_checked": "2026-12-25",
+    "url": "https://moneywithai.net/bots/contractor-progress-claim-reconciler/",
+    "json_url": "https://moneywithai.net/api/bots/contractor-progress-claim-reconciler.json"
+  }
+}

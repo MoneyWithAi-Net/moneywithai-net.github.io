@@ -1,0 +1,38 @@
+{
+  "license_note": "Listings are public facts (name, creator, tools, category, source link) with credit to each creator. Summaries are written by Money With AI. Creator prompts are not included unless the creator opted in; a starter_prompt is written and tested by Money With AI, not by the creator. Quote freely with a link back to the listing and the original source. Site code: MIT License; the full notice is at https://moneywithai.net/LICENSE.txt.",
+  "bot": {
+    "slug": "photo-review-requests-and-moderation",
+    "name": "Photo Review Requests and Moderation",
+    "category": "Customer Support",
+    "sub_use_case": "Feedback watch",
+    "summary": "An n8n workflow that asks recent Shopify buyers for a review by WhatsApp or email, checks text and photos with OpenAI and publishes approved reviews to Judge.me.",
+    "tools": [
+      "n8n",
+      "Shopify",
+      "WhatsApp",
+      "Gmail",
+      "OpenAI",
+      "Judge.me",
+      "Google Drive",
+      "Google Sheets",
+      "Slack"
+    ],
+    "creator": {
+      "handle": "Rahul Joshi",
+      "url": "https://n8n.io/creators/rahul08/"
+    },
+    "scouted_by": null,
+    "source": {
+      "kind": "web",
+      "url": "https://n8n.io/workflows/21343-collect-and-moderate-shopify-photo-reviews-with-gpt-4o-judgeme-and-whatsapp/",
+      "published": "2026-10-20"
+    },
+    "official_share_url": null,
+    "found_via": "https://n8n.io/workflows/21343-collect-and-moderate-shopify-photo-reviews-with-gpt-4o-judgeme-and-whatsapp/",
+    "prompt_included": false,
+    "proof_level": "source_verified",
+    "last_checked": "2026-12-25",
+    "url": "https://moneywithai.net/bots/photo-review-requests-and-moderation/",
+    "json_url": "https://moneywithai.net/api/bots/photo-review-requests-and-moderation.json"
+  }
+}

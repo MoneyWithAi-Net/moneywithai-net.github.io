@@ -1,0 +1,151 @@
+{
+  "type": "use-case",
+  "slug": "collect-and-compare-supplier-quotes-for-one-parts-list",
+  "title": "Collect and Compare Supplier Quotes for One Parts List",
+  "category": "Research and Ops",
+  "category_slug": "research-and-ops",
+  "money_model": "Save costs",
+  "difficulty": "Advanced",
+  "summary": "One parts list becomes an RFQ workbook for each supplier, and the returned quotes are ranked in one comparison sheet.",
+  "money_potential": {
+    "tier": 2,
+    "symbol": "$$",
+    "label": "Medium",
+    "basis": "Assumes a buyer who requests quotes for a parts list from several suppliers.",
+    "claim_label": "E",
+    "note": "Value tiers are our rough estimates (labeled Estimate) of relative value to the business, each with its assumption. They are not promises, income claims or advice. Results depend on your market, offer and effort."
+  },
+  "how_it_makes_money": [
+    "Quotes are compared on the same lines.",
+    "Buyers spend less time re-typing supplier answers."
+  ],
+  "who_its_for": [
+    "Small manufacturers and fabricators who buy parts.",
+    "Buyers who collect quotes in spreadsheets."
+  ],
+  "stack": [
+    {
+      "bot": "supplier-rfq-builder-and-quote-compare",
+      "name": "Supplier RFQ Builder and Quote Compare",
+      "role": "Builds one RFQ workbook per supplier and ranks the returned quotes.",
+      "creator": "Nam",
+      "tools": [
+        "n8n",
+        "n8n Forms",
+        "n8n Data Tables",
+        "Excel"
+      ],
+      "url": "https://moneywithai.net/bots/supplier-rfq-builder-and-quote-compare/",
+      "official_share_url": null
+    },
+    {
+      "bot": "contractor-quote-negotiator",
+      "name": "Contractor Quote Negotiator",
+      "role": "Compares quotes in Google Sheets and drafts negotiation emails.",
+      "creator": "benln",
+      "tools": [
+        "Gmail",
+        "Google Sheets"
+      ],
+      "url": "https://moneywithai.net/bots/contractor-quote-negotiator/",
+      "official_share_url": null
+    }
+  ],
+  "tools": [
+    "n8n",
+    "n8n Forms",
+    "n8n Data Tables",
+    "Excel",
+    "Gmail",
+    "Google Sheets"
+  ],
+  "diagram": {
+    "engine": "Grok Bot",
+    "inputs": [
+      {
+        "label": "A parts list",
+        "tool": null
+      },
+      {
+        "label": "A supplier list",
+        "tool": null
+      },
+      {
+        "label": "Returned quote workbooks",
+        "tool": null
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "by": "supplier-rfq-builder-and-quote-compare",
+        "name": "Supplier RFQ Builder and Quote Compare",
+        "does": "Builds the RFQ workbooks and ranks the quotes",
+        "tools": [
+          "n8n",
+          "n8n Forms",
+          "n8n Data Tables",
+          "Excel"
+        ]
+      },
+      {
+        "order": 2,
+        "by": "contractor-quote-negotiator",
+        "name": "Contractor Quote Negotiator",
+        "does": "Drafts negotiation emails for the best quotes",
+        "tools": [
+          "Gmail",
+          "Google Sheets"
+        ]
+      },
+      {
+        "order": 3,
+        "by": "you",
+        "name": "You",
+        "does": "Sends the RFQs and picks a supplier",
+        "tools": []
+      }
+    ],
+    "outputs": [
+      "One RFQ workbook per supplier",
+      "A ranked comparison"
+    ]
+  },
+  "steps": [
+    "Load the parts list and the supplier list through the form.",
+    "Fix the lines in the exceptions workbook.",
+    "Send each supplier its workbook yourself.",
+    "Upload the returned quotes and read the ranking."
+  ],
+  "guardrails": [
+    "The page describes a ZIP download; sending the RFQs is left to your team.",
+    "Check the ranking rules before you pick a supplier (our suggestion)."
+  ],
+  "claims": [
+    {
+      "text": "The page says it builds one Excel RFQ workbook per supplier, plus an exceptions workbook, and returns them as a single ZIP download.",
+      "label": "V",
+      "source": "https://n8n.io/workflows/22453-create-and-compare-supplier-rfqs-from-bom-and-quotes-using-forms-and-data-tables/",
+      "checked": "2026-12-25"
+    },
+    {
+      "text": "The page says returned quote workbooks are ingested and a ranked quote comparison spreadsheet is produced.",
+      "label": "V",
+      "source": "https://n8n.io/workflows/22453-create-and-compare-supplier-rfqs-from-bom-and-quotes-using-forms-and-data-tables/",
+      "checked": "2026-12-25"
+    }
+  ],
+  "latest_bot_added_at": "2026-12-25T00:00:00.000Z",
+  "featured": {
+    "rank": 116,
+    "score": 80,
+    "money": 27,
+    "profile": 30,
+    "visuals": 20,
+    "difficulty": 3,
+    "override": null,
+    "rules": "https://moneywithai.net/llms.txt"
+  },
+  "url": "https://moneywithai.net/use-cases/collect-and-compare-supplier-quotes-for-one-parts-list/",
+  "json_url": "https://moneywithai.net/api/v1/use-cases/collect-and-compare-supplier-quotes-for-one-parts-list.json"
+}

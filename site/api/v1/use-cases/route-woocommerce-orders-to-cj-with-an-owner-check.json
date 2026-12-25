@@ -1,0 +1,143 @@
+{
+  "type": "use-case",
+  "slug": "route-woocommerce-orders-to-cj-with-an-owner-check",
+  "title": "Route WooCommerce Orders to CJ Dropshipping with an Owner Check",
+  "category": "E-Commerce",
+  "category_slug": "e-commerce",
+  "money_model": "Save costs",
+  "difficulty": "Advanced",
+  "summary": "WooCommerce orders go to CJ Dropshipping, unmapped products are logged for attention, and your margin and cost thresholds decide whether the owner approves payment.",
+  "money_potential": {
+    "tier": 2,
+    "symbol": "$$",
+    "label": "Medium",
+    "basis": "Assumes a WooCommerce store that sells CJ Dropshipping products.",
+    "claim_label": "E",
+    "note": "Value tiers are our rough estimates (labeled Estimate) of relative value to the business, each with its assumption. They are not promises, income claims or advice. Results depend on your market, offer and effort."
+  },
+  "how_it_makes_money": [
+    "Orders reach CJ without manual re-entry.",
+    "Payments outside your thresholds wait for you."
+  ],
+  "who_its_for": [
+    "WooCommerce stores that sell CJ Dropshipping products."
+  ],
+  "stack": [
+    {
+      "bot": "woocommerce-to-cj-dropshipping",
+      "name": "WooCommerce to CJ Dropshipping",
+      "role": "Creates CJ orders, tracks shipments and applies your margin and cost thresholds.",
+      "creator": "Christian",
+      "tools": [
+        "n8n",
+        "WooCommerce",
+        "CJ Dropshipping",
+        "17TRACK"
+      ],
+      "url": "https://moneywithai.net/bots/woocommerce-to-cj-dropshipping/",
+      "official_share_url": null
+    },
+    {
+      "bot": "order-desk",
+      "name": "Order Desk",
+      "role": "Gathers paid orders into a pick list for orders you handle yourself.",
+      "creator": "ColinMcDermott",
+      "tools": [
+        "Grok"
+      ],
+      "url": "https://moneywithai.net/bots/order-desk/",
+      "official_share_url": "https://x.ai/bot/w6Hlfs7lkauhmLzHSRmX0"
+    }
+  ],
+  "tools": [
+    "n8n",
+    "WooCommerce",
+    "CJ Dropshipping",
+    "17TRACK",
+    "Grok"
+  ],
+  "diagram": {
+    "engine": "Grok Bot",
+    "inputs": [
+      {
+        "label": "WooCommerce orders",
+        "tool": null
+      },
+      {
+        "label": "Orders you handle yourself",
+        "tool": null
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "by": "woocommerce-to-cj-dropshipping",
+        "name": "WooCommerce to CJ Dropshipping",
+        "does": "Creates CJ orders inside your thresholds or asks the owner",
+        "tools": [
+          "n8n",
+          "WooCommerce",
+          "CJ Dropshipping",
+          "17TRACK"
+        ]
+      },
+      {
+        "order": 2,
+        "by": "order-desk",
+        "name": "Order Desk",
+        "does": "Builds the pick list for manual orders",
+        "tools": [
+          "Grok"
+        ]
+      },
+      {
+        "order": 3,
+        "by": "you",
+        "name": "You",
+        "does": "Approves payments and fixes the product map",
+        "tools": []
+      }
+    ],
+    "outputs": [
+      "CJ orders",
+      "An attention log"
+    ]
+  },
+  "steps": [
+    "Map each product to its CJ variant.",
+    "Set the margin and cost thresholds and the fallback FX rate.",
+    "Keep owner approval on and test one order.",
+    "Review the attention log each morning."
+  ],
+  "guardrails": [
+    "Keep owner approval on until you have checked a week of results (our suggestion).",
+    "Confirm the fallback rate fits the currencies your store accepts, as the page advises."
+  ],
+  "claims": [
+    {
+      "text": "The page says it creates CJ Dropshipping orders from WooCommerce and logs orders that need attention when products are unmapped.",
+      "label": "V",
+      "source": "https://n8n.io/workflows/22412-fulfil-woocommerce-orders-with-cj-dropshipping-and-17track-tracking/",
+      "checked": "2026-12-25"
+    },
+    {
+      "text": "The page says margin and cost thresholds choose between automatic payment from your CJ balance and an owner approval request by email.",
+      "label": "V",
+      "source": "https://n8n.io/workflows/22412-fulfil-woocommerce-orders-with-cj-dropshipping-and-17track-tracking/",
+      "checked": "2026-12-25"
+    }
+  ],
+  "latest_bot_added_at": "2026-12-25T00:00:00.000Z",
+  "featured": {
+    "rank": 118,
+    "score": 80,
+    "money": 27,
+    "profile": 30,
+    "visuals": 20,
+    "difficulty": 3,
+    "override": null,
+    "rules": "https://moneywithai.net/llms.txt"
+  },
+  "url": "https://moneywithai.net/use-cases/route-woocommerce-orders-to-cj-with-an-owner-check/",
+  "json_url": "https://moneywithai.net/api/v1/use-cases/route-woocommerce-orders-to-cj-with-an-owner-check.json"
+}

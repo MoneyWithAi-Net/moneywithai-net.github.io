@@ -33,6 +33,9 @@
   "json_url": "https://moneywithai.net/api/v1/bots/order-desk.json",
   "use_cases": [
     "https://moneywithai.net/use-cases/confirm-cash-on-delivery-orders-before-shipping/",
+    "https://moneywithai.net/use-cases/email-tracking-numbers-once-an-order-ships/",
+    "https://moneywithai.net/use-cases/one-order-list-for-shopify-etsy-and-square/",
+    "https://moneywithai.net/use-cases/route-woocommerce-orders-to-cj-with-an-owner-check/",
     "https://moneywithai.net/use-cases/ship-paid-orders-without-missing-low-stock/"
   ],
   "added_at": "2026-11-28T10:00:00.000Z",

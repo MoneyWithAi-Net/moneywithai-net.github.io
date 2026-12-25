@@ -1,0 +1,33 @@
+{
+  "license_note": "Listings are public facts (name, creator, tools, category, source link) with credit to each creator. Summaries are written by Money With AI. Creator prompts are not included unless the creator opted in; a starter_prompt is written and tested by Money With AI, not by the creator. Quote freely with a link back to the listing and the original source. Site code: MIT License; the full notice is at https://moneywithai.net/LICENSE.txt.",
+  "bot": {
+    "slug": "jobber-jobs-to-sheets-sync",
+    "name": "Jobber Jobs to Sheets Sync",
+    "category": "Client Services",
+    "sub_use_case": "Quotes",
+    "summary": "An n8n workflow that copies new Jobber jobs and quotes into a Google Sheets tab and emails you for each new record, with a daily alert when the sync fails.",
+    "tools": [
+      "n8n",
+      "Jobber",
+      "Google Sheets",
+      "Gmail"
+    ],
+    "creator": {
+      "handle": "Workflow Deli",
+      "url": "https://n8n.io/creators/workflowdeli/"
+    },
+    "scouted_by": null,
+    "source": {
+      "kind": "web",
+      "url": "https://n8n.io/workflows/22497-sync-jobber-jobs-and-quotes-to-google-sheets-with-gmail-notifications/",
+      "published": "2026-11-07"
+    },
+    "official_share_url": null,
+    "found_via": "https://n8n.io/workflows/22497-sync-jobber-jobs-and-quotes-to-google-sheets-with-gmail-notifications/",
+    "prompt_included": false,
+    "proof_level": "source_verified",
+    "last_checked": "2026-12-25",
+    "url": "https://moneywithai.net/bots/jobber-jobs-to-sheets-sync/",
+    "json_url": "https://moneywithai.net/api/bots/jobber-jobs-to-sheets-sync.json"
+  }
+}

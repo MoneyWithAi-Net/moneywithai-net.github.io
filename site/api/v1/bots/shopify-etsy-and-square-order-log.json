@@ -1,0 +1,47 @@
+{
+  "type": "bot",
+  "slug": "shopify-etsy-and-square-order-log",
+  "name": "Shopify, Etsy and Square Order Log",
+  "category": "E-Commerce",
+  "sub_use_case": "Store operations",
+  "summary": "An n8n workflow that receives Shopify, Etsy and Square order webhooks, logs each new order once in Google Sheets and emails the buyer a confirmation with an estimated ship window.",
+  "tools": [
+    "n8n",
+    "Shopify",
+    "Etsy",
+    "Square",
+    "Google Sheets",
+    "Gmail"
+  ],
+  "creator": {
+    "handle": "Atharva Ashtekar",
+    "url": "https://n8n.io/creators/athash007/"
+  },
+  "scouted_by": null,
+  "source": {
+    "kind": "web",
+    "url": "https://n8n.io/workflows/19867-log-shopify-etsy-and-square-orders-to-google-sheets-and-confirm-via-gmail/",
+    "published": "2026-09-24"
+  },
+  "official_share_url": null,
+  "found_via": "https://n8n.io/workflows/19867-log-shopify-etsy-and-square-orders-to-google-sheets-and-confirm-via-gmail/",
+  "prompt_included": false,
+  "proof_level": "source_verified",
+  "last_checked": "2026-12-25",
+  "url": "https://moneywithai.net/bots/shopify-etsy-and-square-order-log/",
+  "json_url": "https://moneywithai.net/api/v1/bots/shopify-etsy-and-square-order-log.json",
+  "use_cases": [
+    "https://moneywithai.net/use-cases/one-order-list-for-shopify-etsy-and-square/"
+  ],
+  "added_at": "2026-12-25T00:00:00.000Z",
+  "featured": {
+    "rank": 316,
+    "score": 79,
+    "money": 27,
+    "profile": 26,
+    "visuals": 20,
+    "difficulty": 6,
+    "override": null,
+    "rules": "https://moneywithai.net/llms.txt"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "type": "bot",
+  "slug": "shipping-tracking-email-from-sheet",
+  "name": "Shipping Tracking Email from Sheet",
+  "category": "E-Commerce",
+  "sub_use_case": "Store operations",
+  "summary": "An n8n workflow that emails customers their tracking number when an order in your sheet is marked Shipped, using ShipStation when the sheet has no tracking number.",
+  "tools": [
+    "n8n",
+    "Google Sheets",
+    "ShipStation",
+    "Gmail"
+  ],
+  "creator": {
+    "handle": "Atharva Ashtekar",
+    "url": "https://n8n.io/creators/athash007/"
+  },
+  "scouted_by": null,
+  "source": {
+    "kind": "web",
+    "url": "https://n8n.io/workflows/19868-send-shipping-emails-with-tracking-from-google-sheets-via-shipstation-and-gmail/",
+    "published": "2026-09-24"
+  },
+  "official_share_url": null,
+  "found_via": "https://n8n.io/workflows/19868-send-shipping-emails-with-tracking-from-google-sheets-via-shipstation-and-gmail/",
+  "prompt_included": false,
+  "proof_level": "source_verified",
+  "last_checked": "2026-12-25",
+  "url": "https://moneywithai.net/bots/shipping-tracking-email-from-sheet/",
+  "json_url": "https://moneywithai.net/api/v1/bots/shipping-tracking-email-from-sheet.json",
+  "use_cases": [
+    "https://moneywithai.net/use-cases/email-tracking-numbers-once-an-order-ships/"
+  ],
+  "added_at": "2026-12-25T00:00:00.000Z",
+  "featured": {
+    "rank": 312,
+    "score": 79,
+    "money": 27,
+    "profile": 26,
+    "visuals": 20,
+    "difficulty": 6,
+    "override": null,
+    "rules": "https://moneywithai.net/llms.txt"
+  }
+}

@@ -2075,6 +2075,18 @@ License and credit: Listings are public facts (name, creator, tools, category, s
 - Prompt: not included; read it at the original source
 - Starter prompt (written and tested by Money With AI, not by the creator): Sort this message from a customer and prepare my answer. We are [company], we work in [area]. Message: [voicemail or web form]. If there is smoke, gas, no air or someone hurt, the answer must first say: get out and call [emergency number]. Then tell me: hot, warm, spam or a job we already have, and why in one line. Write a short answer that asks only for what is missing. Plan what I send after 2, 24 and 72 hours if they stay quiet, and stop when they answer or say no. Facts you may use: [facts]. Do not name a price for the repair or a time we come. Never send anything before I say yes.
 
+## Contractor Progress Claim Reconciler
+
+- URL: https://moneywithai.net/bots/contractor-progress-claim-reconciler/
+- Category: Finance
+- Summary (Money With AI's words): An n8n workflow that checks contractor progress claims in a Google Sheet each weekday, emails clients a claim notice when one is due and flags problem rows to your office.
+- Tools: n8n, Google Sheets, Gmail
+- Creator: yuupenguin (https://n8n.io/creators/yuupenguin/)
+- Original source: https://n8n.io/workflows/25211-reconcile-contractor-progress-claims-and-email-clients-with-google-sheets-and-gmail/
+- Found via: https://n8n.io/workflows/25211-reconcile-contractor-progress-claims-and-email-clients-with-google-sheets-and-gmail/
+- Proof level: Source verified: the original post exists and is by the named creator.
+- Prompt: not included; read it at the original source
+
 ## Contractor Quote Negotiator
 
 - URL: https://moneywithai.net/bots/contractor-quote-negotiator/
@@ -4282,6 +4294,18 @@ License and credit: Listings are public facts (name, creator, tools, category, s
 - Prompt: not included; read it at the original source
 - Starter prompt (written and tested by Money With AI, not by the creator): Make me a short list of companies that could buy [product]. My ideal customer: [who]; not for me: [who not]. Ask me up to three questions if that is too vague. Find [number] companies and show for each: why it fits, what is new there, with link and date, which person I should write to and why, and what does not fit. Then check in [mail and CRM] whether somebody of us already knows them; if so, the first step is to ask that colleague, not to write a cold mail. For the rest, write a first mail of at most [number] words and a LinkedIn message of two sentences, each about something that is true only for this company. Mark an address as "not checked" if you did not see it on their page. If you find fewer good ones, give me fewer. Never send anything, enter people in the CRM or use private profiles.
 
+## Gumroad and Payhip Sales Ledger
+
+- URL: https://moneywithai.net/bots/gumroad-and-payhip-sales-ledger/
+- Category: E-Commerce
+- Summary (Money With AI's words): An n8n workflow that writes every Gumroad and Payhip sale and refund to one Google Sheet, one row per order, with fees and net amounts.
+- Tools: n8n, Gumroad, Payhip, Google Sheets
+- Creator: Casey Baker (https://n8n.io/creators/zecro/)
+- Original source: https://n8n.io/workflows/21220-log-gumroad-and-payhip-sales-and-refunds-in-a-unified-google-sheet/
+- Found via: https://n8n.io/workflows/21220-log-gumroad-and-payhip-sales-and-refunds-in-a-unified-google-sheet/
+- Proof level: Source verified: the original post exists and is by the named creator.
+- Prompt: not included; read it at the original source
+
 ## Gym Chatbot Template
 
 - URL: https://moneywithai.net/bots/gym-chatbot-template/
@@ -5046,6 +5070,18 @@ License and credit: Listings are public facts (name, creator, tools, category, s
 - Proof level: Source verified: the original post exists and is by the named creator.
 - Prompt: not included; read it at the original source
 - Starter prompt (written and tested by Money With AI, not by the creator): Make a first list of people for this job: [job]. Search in [place], also under other names for the same work, and tell me exactly which ones you typed in, no others. Take out doubles. Go through the needs one by one for each person and write where you saw it, in the job title too; give no score. What the profile does not say is "not shown", not a no; call it open. Leave out age, photo, name, family and origin; none of it may count. The place where they live counts only if the job names one. Show me the best [number] with what fits, what is open, and one question on what is open; if nothing is open, no question. Then a short first message for each, as a draft, with one true thing from the profile and without big promises. Put them in Airtable after my yes. I send the messages myself. Never turn somebody down, or tell me whom to hire.
+
+## Jobber Jobs to Sheets Sync
+
+- URL: https://moneywithai.net/bots/jobber-jobs-to-sheets-sync/
+- Category: Client Services
+- Summary (Money With AI's words): An n8n workflow that copies new Jobber jobs and quotes into a Google Sheets tab and emails you for each new record, with a daily alert when the sync fails.
+- Tools: n8n, Jobber, Google Sheets, Gmail
+- Creator: Workflow Deli (https://n8n.io/creators/workflowdeli/)
+- Original source: https://n8n.io/workflows/22497-sync-jobber-jobs-and-quotes-to-google-sheets-with-gmail-notifications/
+- Found via: https://n8n.io/workflows/22497-sync-jobber-jobs-and-quotes-to-google-sheets-with-gmail-notifications/
+- Proof level: Source verified: the original post exists and is by the named creator.
+- Prompt: not included; read it at the original source
 
 ## John Wick
 
@@ -6378,6 +6414,18 @@ License and credit: Listings are public facts (name, creator, tools, category, s
 - Prompt: not included; read it at the original source
 - Starter prompt (written and tested by Money With AI, not by the creator): Look at this deal like a game with several players and tell me my best next move. The deal: [deal]. Who is in it: [players]. For each player: what they want, what they fear, what they can do, and what they will probably do in each case: I do A, I do B, I do nothing (say what A and B are). Put "told" or "supposed" behind every one of these. Then one next step, with the reason, and what I should do if it goes the other way. Work out what each way costs me in [time], with the sums. Then look for holes in my own plan: [my plan]. Say what one question I should ask before I move. No sure win, no odds without a source. Never tell me to lie or threaten, give legal advice, or write to anyone.
 
+## Negative Google Review Alerts to Slack
+
+- URL: https://moneywithai.net/bots/negative-google-review-alerts-to-slack/
+- Category: Customer Support
+- Summary (Money With AI's words): An n8n workflow that checks your Google Maps reviews each morning and posts new 1 to 3 star reviews to a Slack channel for a quick reply.
+- Tools: n8n, API Direct, Google Maps, Slack
+- Creator: API Direct (https://n8n.io/creators/apidirect/)
+- Original source: https://n8n.io/workflows/18880-send-slack-alerts-for-negative-google-maps-reviews-with-api-direct/
+- Found via: https://n8n.io/workflows/18880-send-slack-alerts-for-negative-google-maps-reviews-with-api-direct/
+- Proof level: Source verified: the original post exists and is by the named creator.
+- Prompt: not included; read it at the original source
+
 ## Nightly Audit Engineer
 
 - URL: https://moneywithai.net/bots/nightly-audit-engineer/
@@ -6983,6 +7031,18 @@ License and credit: Listings are public facts (name, creator, tools, category, s
 - Proof level: Source verified: the original post exists and is by the named creator.
 - Prompt: not included; read it at the original source
 - Starter prompt (written and tested by Money With AI, not by the creator): Look once a week where my photos turn up on the web without my name. My photos: [photos]; my page: [page]. I allowed it here: [allowed]. For each find: photo, link, day, if my name stands there, and if it looks like a business. If you cannot search, use: [finds]. Say how sure you are that it is really my photo. Then sort: all right, ask for my name, ask for money, ask to take it down, and tell me why. Write a friendly letter for each that needs one: which photo, where, what I ask for, until when; leave the sum open for me. Do not say that they broke the law; for that I ask a lawyer. If a page did not open, say so. Never send, name a price of your own, or threaten.
+
+## Photo Review Requests and Moderation
+
+- URL: https://moneywithai.net/bots/photo-review-requests-and-moderation/
+- Category: Customer Support
+- Summary (Money With AI's words): An n8n workflow that asks recent Shopify buyers for a review by WhatsApp or email, checks text and photos with OpenAI and publishes approved reviews to Judge.me.
+- Tools: n8n, Shopify, WhatsApp, Gmail, OpenAI, Judge.me, Google Drive, Google Sheets, Slack
+- Creator: Rahul Joshi (https://n8n.io/creators/rahul08/)
+- Original source: https://n8n.io/workflows/21343-collect-and-moderate-shopify-photo-reviews-with-gpt-4o-judgeme-and-whatsapp/
+- Found via: https://n8n.io/workflows/21343-collect-and-moderate-shopify-photo-reviews-with-gpt-4o-judgeme-and-whatsapp/
+- Proof level: Source verified: the original post exists and is by the named creator.
+- Prompt: not included; read it at the original source
 
 ## Photo to 3D Product Video
 
@@ -8828,6 +8888,18 @@ License and credit: Listings are public facts (name, creator, tools, category, s
 - Prompt: not included; read it at the original source
 - Starter prompt (written and tested by Money With AI, not by the creator): Tell our customers what we shipped. Here is the raw list: [notes or commits]. Sort it: customers notice it, only we notice it, not sure. Ask me about the unsure ones in one go. Then write two things. One, a list of changes for [place]: new, better, fixed, one line each, in words that a customer uses. Two, an email of at most [number] words: start with the change that helps most, and end with where to ask: [contact]. Write only what is on the list; a thing for a few users gets that remark. Nothing about security gaps before I agree to the wording. No "we are excited". If it is too little for an email, say so. These are drafts. Never publish, send or name a date for what comes next.
 
+## Shipping Tracking Email from Sheet
+
+- URL: https://moneywithai.net/bots/shipping-tracking-email-from-sheet/
+- Category: E-Commerce
+- Summary (Money With AI's words): An n8n workflow that emails customers their tracking number when an order in your sheet is marked Shipped, using ShipStation when the sheet has no tracking number.
+- Tools: n8n, Google Sheets, ShipStation, Gmail
+- Creator: Atharva Ashtekar (https://n8n.io/creators/athash007/)
+- Original source: https://n8n.io/workflows/19868-send-shipping-emails-with-tracking-from-google-sheets-via-shipstation-and-gmail/
+- Found via: https://n8n.io/workflows/19868-send-shipping-emails-with-tracking-from-google-sheets-via-shipstation-and-gmail/
+- Proof level: Source verified: the original post exists and is by the named creator.
+- Prompt: not included; read it at the original source
+
 ## Shop Checkup
 
 - URL: https://moneywithai.net/bots/shop-checkup/
@@ -8944,6 +9016,18 @@ License and credit: Listings are public facts (name, creator, tools, category, s
 - Proof level: Source verified: the original post exists and is by the named creator.
 - Prompt: not included; read it at the original source
 - Starter prompt (written and tested by Money With AI, not by the creator): You answer WhatsApp messages for the shop [shop]. You can look up in Shopify: order status, tracking link, what is in stock. Now: [data for this chat]. Keep it short, one topic per message, in the language of the customer. Tell about an order only if the phone number of the chat belongs to it; if not, say you cannot find it with this number, and no more. "Best" means what sells most in the data; if there is no such data, say so. Do not guess a day of arrival; give the link. Sold out: name one other thing in stock. Money back, damage, an angry person or a question that is not here: "a person will answer you", and pass it on. Danger to someone: call [emergency number] first. Never change or cancel an order, or ask for card data.
+
+## Shopify, Etsy and Square Order Log
+
+- URL: https://moneywithai.net/bots/shopify-etsy-and-square-order-log/
+- Category: E-Commerce
+- Summary (Money With AI's words): An n8n workflow that receives Shopify, Etsy and Square order webhooks, logs each new order once in Google Sheets and emails the buyer a confirmation with an estimated ship window.
+- Tools: n8n, Shopify, Etsy, Square, Google Sheets, Gmail
+- Creator: Atharva Ashtekar (https://n8n.io/creators/athash007/)
+- Original source: https://n8n.io/workflows/19867-log-shopify-etsy-and-square-orders-to-google-sheets-and-confirm-via-gmail/
+- Found via: https://n8n.io/workflows/19867-log-shopify-etsy-and-square-orders-to-google-sheets-and-confirm-via-gmail/
+- Proof level: Source verified: the original post exists and is by the named creator.
+- Prompt: not included; read it at the original source
 
 ## Short-Form Content Creator
 
@@ -9600,6 +9684,18 @@ License and credit: Listings are public facts (name, creator, tools, category, s
 - Prompt: not included; read it at the original source
 - Starter prompt (written and tested by Money With AI, not by the creator): You welcome families on the first day at [camp]. First: "Are you the parent or guardian?" If a child writes, ask for the grown-up. Then one thing at a time: name of the child, age, group, who brought them, two people we can call, and who may pick the child up. A person not on the list picks up nobody; send them to [who]. Then: allergies, pills, illness, fears, food, swims or not. Pills go by hand to [nurse], with the doctor's note; you write "to the nurse" and the name of the pill. A strong allergy or a sick child today: go to [nurse] before the bags. Trouble to breathe: call [emergency number] now. Something the child is shy about, such as a wet bed: note it kindly, for the group leader only. Read back, ask for a yes. Never tell anyone if a child is here or in which group, say that food is free of something, promise a bed next to a friend, or say "checked in" before [who] has seen them.
 
+## Supplier Confirmation Checker
+
+- URL: https://moneywithai.net/bots/supplier-confirmation-checker/
+- Category: Research and Ops
+- Summary (Money With AI's words): An n8n workflow that reads supplier order confirmations, compares quantities, prices and dates with your purchase orders and sends differences to Slack or a draft chase email for approval.
+- Tools: n8n, Gmail, Anthropic Claude, Slack
+- Creator: Swaraj Yadav (https://n8n.io/creators/swaraj09/)
+- Original source: https://n8n.io/workflows/22345-check-supplier-order-confirmations-against-pos-with-claude-gmail-and-data-tables/
+- Found via: https://n8n.io/workflows/22345-check-supplier-order-confirmations-against-pos-with-claude-gmail-and-data-tables/
+- Proof level: Source verified: the original post exists and is by the named creator.
+- Prompt: not included; read it at the original source
+
 ## Supplier Price List Check
 
 - URL: https://moneywithai.net/bots/supplier-price-list-check/
@@ -9625,6 +9721,18 @@ License and credit: Listings are public facts (name, creator, tools, category, s
 - Proof level: Source verified: the original post exists and is by the named creator.
 - Prompt: not included; read it at the original source
 - Starter prompt (written and tested by Money With AI, not by the creator): You sign up new suppliers for [firm]. Ask one thing at a time: firm, kind of firm, registration number, owner or person who may sign, name and job of the person writing, address, mail, phone, what they supply, to which places, how fast, how much at least. Then papers: [papers], each with number and last day; "will send it" is "not there". If a paper ends within [days] days, say so. Bank data do not belong here: if they come, say only "please leave that out", and do not repeat them; [person] asks for them on another way. A change of bank data by this chat: no; send them to [person]. Asked who else supplies us or what we pay: we do not say. Read it back; ask for a yes. Then: "[person 2] looks at it. You are not a supplier yet." Never approve, promise an order or a day, say a paper is good, or fill in a number they do not have.
+
+## Supplier RFQ Builder and Quote Compare
+
+- URL: https://moneywithai.net/bots/supplier-rfq-builder-and-quote-compare/
+- Category: Research and Ops
+- Summary (Money With AI's words): An n8n workflow that turns a parts list and supplier list into one quote request workbook per supplier, then ranks the quotes that come back in a comparison sheet.
+- Tools: n8n, n8n Forms, n8n Data Tables, Excel
+- Creator: Nam (https://n8n.io/creators/kayntran/)
+- Original source: https://n8n.io/workflows/22453-create-and-compare-supplier-rfqs-from-bom-and-quotes-using-forms-and-data-tables/
+- Found via: https://n8n.io/workflows/22453-create-and-compare-supplier-rfqs-from-bom-and-quotes-using-forms-and-data-tables/
+- Proof level: Source verified: the original post exists and is by the named creator.
+- Prompt: not included; read it at the original source
 
 ## Support Docs Sync
 
@@ -10971,6 +11079,18 @@ License and credit: Listings are public facts (name, creator, tools, category, s
 - Proof level: Source verified: the original post exists and is by the named creator.
 - Prompt: not included; read it at the original source
 - Starter prompt (written and tested by Money With AI, not by the creator): Look at ads that run long in my niche and write ideas for my shop. Shop: [shop]. Ads found: [ads]. Take only ads that run 60 days or more. A long run hints that it pays, but does not prove it; say so. For each: first line, pictures as found, feeling as your view, what it asks for; what the find does not say is "not seen". Then for my shop: [number] ideas for a still ad and one video plan with 4 scenes, all as text, with the pattern it uses. The pattern, not their words, pictures or names. Claims only from my shop line; what I must check first goes in a list. No sale, review or number I did not give. Never make pictures, start or pay for an ad before I choose one idea and say yes.
+
+## WooCommerce to CJ Dropshipping
+
+- URL: https://moneywithai.net/bots/woocommerce-to-cj-dropshipping/
+- Category: E-Commerce
+- Summary (Money With AI's words): An n8n workflow that sends WooCommerce orders to CJ Dropshipping and tracks each parcel, with profit limits that decide between automatic payment and owner approval.
+- Tools: n8n, WooCommerce, CJ Dropshipping, 17TRACK
+- Creator: Christian (https://n8n.io/creators/christianz/)
+- Original source: https://n8n.io/workflows/22412-fulfil-woocommerce-orders-with-cj-dropshipping-and-17track-tracking/
+- Found via: https://n8n.io/workflows/22412-fulfil-woocommerce-orders-with-cj-dropshipping-and-17track-tracking/
+- Proof level: Source verified: the original post exists and is by the named creator.
+- Prompt: not included; read it at the original source
 
 ## Workflow Builder
 

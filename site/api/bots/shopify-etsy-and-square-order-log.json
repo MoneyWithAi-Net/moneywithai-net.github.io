@@ -1,0 +1,35 @@
+{
+  "license_note": "Listings are public facts (name, creator, tools, category, source link) with credit to each creator. Summaries are written by Money With AI. Creator prompts are not included unless the creator opted in; a starter_prompt is written and tested by Money With AI, not by the creator. Quote freely with a link back to the listing and the original source. Site code: MIT License; the full notice is at https://moneywithai.net/LICENSE.txt.",
+  "bot": {
+    "slug": "shopify-etsy-and-square-order-log",
+    "name": "Shopify, Etsy and Square Order Log",
+    "category": "E-Commerce",
+    "sub_use_case": "Store operations",
+    "summary": "An n8n workflow that receives Shopify, Etsy and Square order webhooks, logs each new order once in Google Sheets and emails the buyer a confirmation with an estimated ship window.",
+    "tools": [
+      "n8n",
+      "Shopify",
+      "Etsy",
+      "Square",
+      "Google Sheets",
+      "Gmail"
+    ],
+    "creator": {
+      "handle": "Atharva Ashtekar",
+      "url": "https://n8n.io/creators/athash007/"
+    },
+    "scouted_by": null,
+    "source": {
+      "kind": "web",
+      "url": "https://n8n.io/workflows/19867-log-shopify-etsy-and-square-orders-to-google-sheets-and-confirm-via-gmail/",
+      "published": "2026-09-24"
+    },
+    "official_share_url": null,
+    "found_via": "https://n8n.io/workflows/19867-log-shopify-etsy-and-square-orders-to-google-sheets-and-confirm-via-gmail/",
+    "prompt_included": false,
+    "proof_level": "source_verified",
+    "last_checked": "2026-12-25",
+    "url": "https://moneywithai.net/bots/shopify-etsy-and-square-order-log/",
+    "json_url": "https://moneywithai.net/api/bots/shopify-etsy-and-square-order-log.json"
+  }
+}

@@ -34,11 +34,12 @@
   "json_url": "https://moneywithai.net/api/v1/bots/supplier-price-list-check.json",
   "use_cases": [
     "https://moneywithai.net/use-cases/check-new-supplier-price-lists-before-costs-rise/",
-    "https://moneywithai.net/use-cases/chase-late-supplier-orders-and-warn-customers/"
+    "https://moneywithai.net/use-cases/chase-late-supplier-orders-and-warn-customers/",
+    "https://moneywithai.net/use-cases/catch-supplier-order-changes-before-goods-arrive/"
   ],
   "added_at": "2026-12-24T05:00:00.000Z",
   "featured": {
-    "rank": 314,
+    "rank": 319,
     "score": 79,
     "money": 27,
     "profile": 26,

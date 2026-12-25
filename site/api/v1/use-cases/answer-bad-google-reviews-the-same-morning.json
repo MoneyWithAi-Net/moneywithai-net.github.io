@@ -1,0 +1,140 @@
+{
+  "type": "use-case",
+  "slug": "answer-bad-google-reviews-the-same-morning",
+  "title": "Answer a Bad Google Review the Same Morning",
+  "category": "Customer Support",
+  "category_slug": "customer-support",
+  "money_model": "Grow sales",
+  "difficulty": "Beginner",
+  "summary": "New 1 to 3 star Google reviews are posted to Slack each morning, so the team can reply the same day.",
+  "money_potential": {
+    "tier": 2,
+    "symbol": "$$",
+    "label": "Medium",
+    "basis": "Assumes a local business with a Google Maps listing and a Slack channel.",
+    "claim_label": "E",
+    "note": "Value tiers are our rough estimates (labeled Estimate) of relative value to the business, each with its assumption. They are not promises, income claims or advice. Results depend on your market, offer and effort."
+  },
+  "how_it_makes_money": [
+    "A same-day reply gives an unhappy customer a chance to come back.",
+    "Your team sees every low rating, not only the ones you find by chance."
+  ],
+  "who_its_for": [
+    "Local businesses that rely on Google reviews.",
+    "Owners who check reviews on their phone."
+  ],
+  "stack": [
+    {
+      "bot": "negative-google-review-alerts-to-slack",
+      "name": "Negative Google Review Alerts to Slack",
+      "role": "Posts each new 1 to 3 star review to Slack each morning.",
+      "creator": "API Direct",
+      "tools": [
+        "n8n",
+        "API Direct",
+        "Google Maps",
+        "Slack"
+      ],
+      "url": "https://moneywithai.net/bots/negative-google-review-alerts-to-slack/",
+      "official_share_url": null
+    },
+    {
+      "bot": "reply-desk",
+      "name": "Reply Desk",
+      "role": "Drafts replies to customer reviews for a person to send.",
+      "creator": "lonzom10",
+      "tools": [
+        "Email"
+      ],
+      "url": "https://moneywithai.net/bots/reply-desk/",
+      "official_share_url": "https://x.ai/bot/8lLjBC7bXUqbfh-vLG9jf"
+    }
+  ],
+  "tools": [
+    "n8n",
+    "API Direct",
+    "Google Maps",
+    "Slack",
+    "Email"
+  ],
+  "diagram": {
+    "engine": "Grok Bot",
+    "inputs": [
+      {
+        "label": "New Google reviews rated 1 to 3 stars",
+        "tool": null
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "by": "negative-google-review-alerts-to-slack",
+        "name": "Negative Google Review Alerts to Slack",
+        "does": "Posts each low review to Slack",
+        "tools": [
+          "n8n",
+          "API Direct",
+          "Google Maps",
+          "Slack"
+        ]
+      },
+      {
+        "order": 2,
+        "by": "reply-desk",
+        "name": "Reply Desk",
+        "does": "Drafts a reply",
+        "tools": [
+          "Email"
+        ]
+      },
+      {
+        "order": 3,
+        "by": "you",
+        "name": "You",
+        "does": "Posts the reply on Google",
+        "tools": []
+      }
+    ],
+    "outputs": [
+      "A Slack alert",
+      "A reply drafted for review"
+    ]
+  },
+  "steps": [
+    "Set the business search text and the Slack channel.",
+    "Check the first alert against the listing on Google.",
+    "Ask Reply Desk for a draft for each review.",
+    "Post the reply yourself on Google."
+  ],
+  "guardrails": [
+    "Nobody posts a reply without a person reading it first (our suggestion).",
+    "Replies should promise nothing you cannot keep (our suggestion)."
+  ],
+  "claims": [
+    {
+      "text": "The page says it runs every morning and posts new reviews rated 1 to 3 stars to Slack.",
+      "label": "V",
+      "source": "https://n8n.io/workflows/18880-send-slack-alerts-for-negative-google-maps-reviews-with-api-direct/",
+      "checked": "2026-12-25"
+    },
+    {
+      "text": "The page says it remembers the review IDs it has already seen, so the same review is not posted again.",
+      "label": "V",
+      "source": "https://n8n.io/workflows/18880-send-slack-alerts-for-negative-google-maps-reviews-with-api-direct/",
+      "checked": "2026-12-25"
+    }
+  ],
+  "latest_bot_added_at": "2026-12-25T00:00:00.000Z",
+  "featured": {
+    "rank": 27,
+    "score": 87,
+    "money": 27,
+    "profile": 30,
+    "visuals": 20,
+    "difficulty": 10,
+    "override": null,
+    "rules": "https://moneywithai.net/llms.txt"
+  },
+  "url": "https://moneywithai.net/use-cases/answer-bad-google-reviews-the-same-morning/",
+  "json_url": "https://moneywithai.net/api/v1/use-cases/answer-bad-google-reviews-the-same-morning.json"
+}

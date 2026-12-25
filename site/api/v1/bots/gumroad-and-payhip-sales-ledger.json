@@ -1,0 +1,45 @@
+{
+  "type": "bot",
+  "slug": "gumroad-and-payhip-sales-ledger",
+  "name": "Gumroad and Payhip Sales Ledger",
+  "category": "E-Commerce",
+  "sub_use_case": "Store operations",
+  "summary": "An n8n workflow that writes every Gumroad and Payhip sale and refund to one Google Sheet, one row per order, with fees and net amounts.",
+  "tools": [
+    "n8n",
+    "Gumroad",
+    "Payhip",
+    "Google Sheets"
+  ],
+  "creator": {
+    "handle": "Casey Baker",
+    "url": "https://n8n.io/creators/zecro/"
+  },
+  "scouted_by": null,
+  "source": {
+    "kind": "web",
+    "url": "https://n8n.io/workflows/21220-log-gumroad-and-payhip-sales-and-refunds-in-a-unified-google-sheet/",
+    "published": "2026-10-19"
+  },
+  "official_share_url": null,
+  "found_via": "https://n8n.io/workflows/21220-log-gumroad-and-payhip-sales-and-refunds-in-a-unified-google-sheet/",
+  "prompt_included": false,
+  "proof_level": "source_verified",
+  "last_checked": "2026-12-25",
+  "url": "https://moneywithai.net/bots/gumroad-and-payhip-sales-ledger/",
+  "json_url": "https://moneywithai.net/api/v1/bots/gumroad-and-payhip-sales-ledger.json",
+  "use_cases": [
+    "https://moneywithai.net/use-cases/one-sales-ledger-for-gumroad-and-payhip/"
+  ],
+  "added_at": "2026-12-25T00:00:00.000Z",
+  "featured": {
+    "rank": 288,
+    "score": 79,
+    "money": 27,
+    "profile": 26,
+    "visuals": 20,
+    "difficulty": 6,
+    "override": null,
+    "rules": "https://moneywithai.net/llms.txt"
+  }
+}

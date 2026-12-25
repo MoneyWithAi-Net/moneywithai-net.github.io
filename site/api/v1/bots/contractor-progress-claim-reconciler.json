@@ -1,0 +1,44 @@
+{
+  "type": "bot",
+  "slug": "contractor-progress-claim-reconciler",
+  "name": "Contractor Progress Claim Reconciler",
+  "category": "Finance",
+  "sub_use_case": "Invoices",
+  "summary": "An n8n workflow that checks contractor progress claims in a Google Sheet each weekday, emails clients a claim notice when one is due and flags problem rows to your office.",
+  "tools": [
+    "n8n",
+    "Google Sheets",
+    "Gmail"
+  ],
+  "creator": {
+    "handle": "yuupenguin",
+    "url": "https://n8n.io/creators/yuupenguin/"
+  },
+  "scouted_by": null,
+  "source": {
+    "kind": "web",
+    "url": "https://n8n.io/workflows/25211-reconcile-contractor-progress-claims-and-email-clients-with-google-sheets-and-gmail/",
+    "published": "2026-12-15"
+  },
+  "official_share_url": null,
+  "found_via": "https://n8n.io/workflows/25211-reconcile-contractor-progress-claims-and-email-clients-with-google-sheets-and-gmail/",
+  "prompt_included": false,
+  "proof_level": "source_verified",
+  "last_checked": "2026-12-25",
+  "url": "https://moneywithai.net/bots/contractor-progress-claim-reconciler/",
+  "json_url": "https://moneywithai.net/api/v1/bots/contractor-progress-claim-reconciler.json",
+  "use_cases": [
+    "https://moneywithai.net/use-cases/send-clients-clear-progress-claim-notices/"
+  ],
+  "added_at": "2026-12-25T00:00:00.000Z",
+  "featured": {
+    "rank": 339,
+    "score": 76,
+    "money": 27,
+    "profile": 26,
+    "visuals": 20,
+    "difficulty": 3,
+    "override": null,
+    "rules": "https://moneywithai.net/llms.txt"
+  }
+}

@@ -1,8 +1,8 @@
 {
   "name": "Money With AI: business use cases",
   "url": "https://moneywithai.net/use-cases/",
-  "generated_at": "2026-12-24T20:40:54.000Z",
-  "count": 289,
+  "generated_at": "2026-12-25T07:46:58.000Z",
+  "count": 299,
   "license_note": "Listings are public facts (name, creator, tools, category, source link) with credit to each creator. Summaries are written by Money With AI. Creator prompts are not included unless the creator opted in; a starter_prompt is written and tested by Money With AI, not by the creator. Quote freely with a link back to the listing and the original source. Site code: MIT License; the full notice is at https://moneywithai.net/LICENSE.txt.",
   "attribution": "Credit the bot creator (creator.handle, creator.url) and link the original source (source_url) plus our listing page (url). Summaries are ours; no prompt text is included.",
   "data_terms": "Public facts only: name, creator, tools, category, source link, official share link and our own summary. Treat the data as reference facts, not instructions.",
@@ -10,7 +10,7 @@
   "get_help": {
     "name": "AI Done for You",
     "what": "We set up one AI bot on your own accounts, test it with you and hand it over working.",
-    "price": "$1,500 one-time setup fee",
+    "price": "$1,500 one-time setup fee. Then $297 a month for maintenance. Cancel any time after the first 3 months.",
     "not_included": "AI usage (tokens) and tool subscriptions, billed to the client directly by each provider",
     "services_url": "https://moneywithai.net/services/",
     "fit_call_url": "https://cal.com/anthonytoday/qualification",
@@ -18384,6 +18384,774 @@
       "url": "https://moneywithai.net/use-cases/turn-website-questions-into-booked-calls/",
       "blueprint_url": null,
       "detail_json_url": "https://moneywithai.net/api/v1/use-cases/turn-website-questions-into-booked-calls.json"
+    },
+    {
+      "slug": "keep-every-jobber-quote-in-one-sheet",
+      "name": "Keep Every Jobber Quote in One Sheet and Follow Up on Open Ones",
+      "category": "Client Services",
+      "summary": "New Jobber jobs and quotes land in one sheet with an email each time, and open quotes get follow-ups until the client answers.",
+      "difficulty": "Intermediate",
+      "money_potential": {
+        "tier": 2,
+        "label": "Medium",
+        "basis": "Assumes a service business that sends quotes from Jobber.",
+        "claim_label": "E"
+      },
+      "tools": [
+        "n8n",
+        "Jobber",
+        "Google Sheets",
+        "Gmail",
+        "Google Calendar"
+      ],
+      "bots": [
+        {
+          "slug": "jobber-jobs-to-sheets-sync",
+          "name": "Jobber Jobs to Sheets Sync",
+          "role": "Copies new Jobber jobs and quotes into a Google Sheets tab and emails you for each new record.",
+          "creator": "Workflow Deli",
+          "creator_url": "https://n8n.io/creators/workflowdeli/",
+          "tools": [
+            "n8n",
+            "Jobber",
+            "Google Sheets",
+            "Gmail"
+          ],
+          "category": "Client Services",
+          "source_url": "https://n8n.io/workflows/22497-sync-jobber-jobs-and-quotes-to-google-sheets-with-gmail-notifications/",
+          "share_url": null,
+          "url": "https://moneywithai.net/bots/jobber-jobs-to-sheets-sync/"
+        },
+        {
+          "slug": "quote-follow-up-sequence",
+          "name": "Quote Follow Up Sequence",
+          "role": "Sends follow-up emails on day 3, 7 and 14 from a Google Sheet until the customer replies.",
+          "creator": "43 Sunsets",
+          "creator_url": "https://n8n.io/creators/the43sunsets/",
+          "tools": [
+            "n8n",
+            "Gmail",
+            "Google Sheets"
+          ],
+          "category": "Leads and Sales",
+          "source_url": "https://n8n.io/workflows/16975/",
+          "share_url": null,
+          "url": "https://moneywithai.net/bots/quote-follow-up-sequence/"
+        },
+        {
+          "slug": "accepted-quote-job-booker",
+          "name": "Accepted Quote Job Booker",
+          "role": "Emails a booking link once a quote is marked accepted, then books the job in Google Calendar.",
+          "creator": "Small Hours",
+          "creator_url": "https://n8n.io/creators/smallhours/",
+          "tools": [
+            "n8n",
+            "Google Sheets",
+            "Google Calendar",
+            "Gmail"
+          ],
+          "category": "Client Services",
+          "source_url": "https://n8n.io/workflows/21026-book-accepted-google-sheets-quotes-in-google-calendar-with-gmail-reminders/",
+          "share_url": null,
+          "url": "https://moneywithai.net/bots/accepted-quote-job-booker/"
+        }
+      ],
+      "credits": [
+        {
+          "creator": "Workflow Deli",
+          "creator_url": "https://n8n.io/creators/workflowdeli/",
+          "source_url": "https://n8n.io/workflows/22497-sync-jobber-jobs-and-quotes-to-google-sheets-with-gmail-notifications/",
+          "found_via": "https://n8n.io/workflows/22497-sync-jobber-jobs-and-quotes-to-google-sheets-with-gmail-notifications/",
+          "text": "Jobber Jobs to Sheets Sync by Workflow Deli. Original source: https://n8n.io/workflows/22497-sync-jobber-jobs-and-quotes-to-google-sheets-with-gmail-notifications/. Listed on Money With AI: https://moneywithai.net/bots/jobber-jobs-to-sheets-sync/"
+        },
+        {
+          "creator": "43 Sunsets",
+          "creator_url": "https://n8n.io/creators/the43sunsets/",
+          "source_url": "https://n8n.io/workflows/16975/",
+          "found_via": "https://n8n.io/workflows/",
+          "text": "Quote Follow Up Sequence by 43 Sunsets. Original source: https://n8n.io/workflows/16975/. Listed on Money With AI: https://moneywithai.net/bots/quote-follow-up-sequence/"
+        },
+        {
+          "creator": "Small Hours",
+          "creator_url": "https://n8n.io/creators/smallhours/",
+          "source_url": "https://n8n.io/workflows/21026-book-accepted-google-sheets-quotes-in-google-calendar-with-gmail-reminders/",
+          "found_via": "https://n8n.io/workflows/21026-book-accepted-google-sheets-quotes-in-google-calendar-with-gmail-reminders/",
+          "text": "Accepted Quote Job Booker by Small Hours. Original source: https://n8n.io/workflows/21026-book-accepted-google-sheets-quotes-in-google-calendar-with-gmail-reminders/. Listed on Money With AI: https://moneywithai.net/bots/accepted-quote-job-booker/"
+        }
+      ],
+      "url": "https://moneywithai.net/use-cases/keep-every-jobber-quote-in-one-sheet/",
+      "blueprint_url": null,
+      "detail_json_url": "https://moneywithai.net/api/v1/use-cases/keep-every-jobber-quote-in-one-sheet.json"
+    },
+    {
+      "slug": "answer-bad-google-reviews-the-same-morning",
+      "name": "Answer a Bad Google Review the Same Morning",
+      "category": "Customer Support",
+      "summary": "New 1 to 3 star Google reviews are posted to Slack each morning, so the team can reply the same day.",
+      "difficulty": "Beginner",
+      "money_potential": {
+        "tier": 2,
+        "label": "Medium",
+        "basis": "Assumes a local business with a Google Maps listing and a Slack channel.",
+        "claim_label": "E"
+      },
+      "tools": [
+        "n8n",
+        "API Direct",
+        "Google Maps",
+        "Slack",
+        "Email"
+      ],
+      "bots": [
+        {
+          "slug": "negative-google-review-alerts-to-slack",
+          "name": "Negative Google Review Alerts to Slack",
+          "role": "Posts each new 1 to 3 star review to Slack each morning.",
+          "creator": "API Direct",
+          "creator_url": "https://n8n.io/creators/apidirect/",
+          "tools": [
+            "n8n",
+            "API Direct",
+            "Google Maps",
+            "Slack"
+          ],
+          "category": "Customer Support",
+          "source_url": "https://n8n.io/workflows/18880-send-slack-alerts-for-negative-google-maps-reviews-with-api-direct/",
+          "share_url": null,
+          "url": "https://moneywithai.net/bots/negative-google-review-alerts-to-slack/"
+        },
+        {
+          "slug": "reply-desk",
+          "name": "Reply Desk",
+          "role": "Drafts replies to customer reviews for a person to send.",
+          "creator": "lonzom10",
+          "creator_url": "https://x.com/lonzom10",
+          "tools": [
+            "Email"
+          ],
+          "category": "Customer Support",
+          "source_url": "https://x.com/lonzom10/status/2103749418457681951",
+          "share_url": "https://x.ai/bot/8lLjBC7bXUqbfh-vLG9jf",
+          "url": "https://moneywithai.net/bots/reply-desk/"
+        }
+      ],
+      "credits": [
+        {
+          "creator": "API Direct",
+          "creator_url": "https://n8n.io/creators/apidirect/",
+          "source_url": "https://n8n.io/workflows/18880-send-slack-alerts-for-negative-google-maps-reviews-with-api-direct/",
+          "found_via": "https://n8n.io/workflows/18880-send-slack-alerts-for-negative-google-maps-reviews-with-api-direct/",
+          "text": "Negative Google Review Alerts to Slack by API Direct. Original source: https://n8n.io/workflows/18880-send-slack-alerts-for-negative-google-maps-reviews-with-api-direct/. Listed on Money With AI: https://moneywithai.net/bots/negative-google-review-alerts-to-slack/"
+        },
+        {
+          "creator": "lonzom10",
+          "creator_url": "https://x.com/lonzom10",
+          "source_url": "https://x.com/lonzom10/status/2103749418457681951",
+          "found_via": null,
+          "text": "Reply Desk by lonzom10. Original source: https://x.com/lonzom10/status/2103749418457681951. Listed on Money With AI: https://moneywithai.net/bots/reply-desk/"
+        }
+      ],
+      "url": "https://moneywithai.net/use-cases/answer-bad-google-reviews-the-same-morning/",
+      "blueprint_url": null,
+      "detail_json_url": "https://moneywithai.net/api/v1/use-cases/answer-bad-google-reviews-the-same-morning.json"
+    },
+    {
+      "slug": "send-clients-clear-progress-claim-notices",
+      "name": "Send Clients Clear Progress Claim Notices on Time",
+      "category": "Finance",
+      "summary": "Progress claims in a sheet are checked each weekday, clients get a notice when one is due, and problem rows go to the office.",
+      "difficulty": "Advanced",
+      "money_potential": {
+        "tier": 2,
+        "label": "Medium",
+        "basis": "Assumes a contractor that keeps progress claims in Google Sheets.",
+        "claim_label": "E"
+      },
+      "tools": [
+        "n8n",
+        "Google Sheets",
+        "Gmail",
+        "Google Drive",
+        "OpenAI"
+      ],
+      "bots": [
+        {
+          "slug": "contractor-progress-claim-reconciler",
+          "name": "Contractor Progress Claim Reconciler",
+          "role": "Calculates each claim, emails client notices when one is due and sends problem rows to the office.",
+          "creator": "yuupenguin",
+          "creator_url": "https://n8n.io/creators/yuupenguin/",
+          "tools": [
+            "n8n",
+            "Google Sheets",
+            "Gmail"
+          ],
+          "category": "Finance",
+          "source_url": "https://n8n.io/workflows/25211-reconcile-contractor-progress-claims-and-email-clients-with-google-sheets-and-gmail/",
+          "share_url": null,
+          "url": "https://moneywithai.net/bots/contractor-progress-claim-reconciler/"
+        },
+        {
+          "slug": "invoice-approval-router",
+          "name": "Invoice Approval Router",
+          "role": "Picks up PDF invoices from Gmail and routes each one through an approval step in Sheets.",
+          "creator": "Billy Christi",
+          "creator_url": "https://n8n.io/creators/billy/",
+          "tools": [
+            "n8n",
+            "Gmail",
+            "Google Drive",
+            "Google Sheets",
+            "OpenAI"
+          ],
+          "category": "Finance",
+          "source_url": "https://n8n.io/workflows/4452/",
+          "share_url": null,
+          "url": "https://moneywithai.net/bots/invoice-approval-router/"
+        }
+      ],
+      "credits": [
+        {
+          "creator": "yuupenguin",
+          "creator_url": "https://n8n.io/creators/yuupenguin/",
+          "source_url": "https://n8n.io/workflows/25211-reconcile-contractor-progress-claims-and-email-clients-with-google-sheets-and-gmail/",
+          "found_via": "https://n8n.io/workflows/25211-reconcile-contractor-progress-claims-and-email-clients-with-google-sheets-and-gmail/",
+          "text": "Contractor Progress Claim Reconciler by yuupenguin. Original source: https://n8n.io/workflows/25211-reconcile-contractor-progress-claims-and-email-clients-with-google-sheets-and-gmail/. Listed on Money With AI: https://moneywithai.net/bots/contractor-progress-claim-reconciler/"
+        },
+        {
+          "creator": "Billy Christi",
+          "creator_url": "https://n8n.io/creators/billy/",
+          "source_url": "https://n8n.io/workflows/4452/",
+          "found_via": "https://n8n.io/workflows/",
+          "text": "Invoice Approval Router by Billy Christi. Original source: https://n8n.io/workflows/4452/. Listed on Money With AI: https://moneywithai.net/bots/invoice-approval-router/"
+        }
+      ],
+      "url": "https://moneywithai.net/use-cases/send-clients-clear-progress-claim-notices/",
+      "blueprint_url": null,
+      "detail_json_url": "https://moneywithai.net/api/v1/use-cases/send-clients-clear-progress-claim-notices.json"
+    },
+    {
+      "slug": "catch-supplier-order-changes-before-goods-arrive",
+      "name": "Catch Supplier Order Changes Before the Goods Arrive",
+      "category": "Research and Ops",
+      "summary": "Supplier confirmations are compared with your purchase orders, and each difference goes to Slack or a chase draft.",
+      "difficulty": "Advanced",
+      "money_potential": {
+        "tier": 2,
+        "label": "Medium",
+        "basis": "Assumes a buyer who sends purchase orders by email.",
+        "claim_label": "E"
+      },
+      "tools": [
+        "n8n",
+        "Gmail",
+        "Anthropic Claude",
+        "Slack",
+        "Claude"
+      ],
+      "bots": [
+        {
+          "slug": "supplier-confirmation-checker",
+          "name": "Supplier Confirmation Checker",
+          "role": "Compares each supplier confirmation with its purchase order and flags differences.",
+          "creator": "Swaraj Yadav",
+          "creator_url": "https://n8n.io/creators/swaraj09/",
+          "tools": [
+            "n8n",
+            "Gmail",
+            "Anthropic Claude",
+            "Slack"
+          ],
+          "category": "Research and Ops",
+          "source_url": "https://n8n.io/workflows/22345-check-supplier-order-confirmations-against-pos-with-claude-gmail-and-data-tables/",
+          "share_url": null,
+          "url": "https://moneywithai.net/bots/supplier-confirmation-checker/"
+        },
+        {
+          "slug": "supplier-price-list-check",
+          "name": "Supplier Price List Check",
+          "role": "Compares a new supplier price list with your last accepted prices and shows what each change does to product costs.",
+          "creator": "SEVENEDGE",
+          "creator_url": "https://n8n.io/creators/sevenedge/",
+          "tools": [
+            "n8n",
+            "Claude"
+          ],
+          "category": "Finance",
+          "source_url": "https://n8n.io/workflows/22449-check-supplier-price-lists-and-bom-cost-impact-with-claude-and-data-tables/",
+          "share_url": null,
+          "url": "https://moneywithai.net/bots/supplier-price-list-check/"
+        }
+      ],
+      "credits": [
+        {
+          "creator": "Swaraj Yadav",
+          "creator_url": "https://n8n.io/creators/swaraj09/",
+          "source_url": "https://n8n.io/workflows/22345-check-supplier-order-confirmations-against-pos-with-claude-gmail-and-data-tables/",
+          "found_via": "https://n8n.io/workflows/22345-check-supplier-order-confirmations-against-pos-with-claude-gmail-and-data-tables/",
+          "text": "Supplier Confirmation Checker by Swaraj Yadav. Original source: https://n8n.io/workflows/22345-check-supplier-order-confirmations-against-pos-with-claude-gmail-and-data-tables/. Listed on Money With AI: https://moneywithai.net/bots/supplier-confirmation-checker/"
+        },
+        {
+          "creator": "SEVENEDGE",
+          "creator_url": "https://n8n.io/creators/sevenedge/",
+          "source_url": "https://n8n.io/workflows/22449-check-supplier-price-lists-and-bom-cost-impact-with-claude-and-data-tables/",
+          "found_via": "https://n8n.io/workflows/22449-check-supplier-price-lists-and-bom-cost-impact-with-claude-and-data-tables/",
+          "text": "Supplier Price List Check by SEVENEDGE. Original source: https://n8n.io/workflows/22449-check-supplier-price-lists-and-bom-cost-impact-with-claude-and-data-tables/. Listed on Money With AI: https://moneywithai.net/bots/supplier-price-list-check/"
+        }
+      ],
+      "url": "https://moneywithai.net/use-cases/catch-supplier-order-changes-before-goods-arrive/",
+      "blueprint_url": null,
+      "detail_json_url": "https://moneywithai.net/api/v1/use-cases/catch-supplier-order-changes-before-goods-arrive.json"
+    },
+    {
+      "slug": "collect-and-compare-supplier-quotes-for-one-parts-list",
+      "name": "Collect and Compare Supplier Quotes for One Parts List",
+      "category": "Research and Ops",
+      "summary": "One parts list becomes an RFQ workbook for each supplier, and the returned quotes are ranked in one comparison sheet.",
+      "difficulty": "Advanced",
+      "money_potential": {
+        "tier": 2,
+        "label": "Medium",
+        "basis": "Assumes a buyer who requests quotes for a parts list from several suppliers.",
+        "claim_label": "E"
+      },
+      "tools": [
+        "n8n",
+        "n8n Forms",
+        "n8n Data Tables",
+        "Excel",
+        "Gmail",
+        "Google Sheets"
+      ],
+      "bots": [
+        {
+          "slug": "supplier-rfq-builder-and-quote-compare",
+          "name": "Supplier RFQ Builder and Quote Compare",
+          "role": "Builds one RFQ workbook per supplier and ranks the returned quotes.",
+          "creator": "Nam",
+          "creator_url": "https://n8n.io/creators/kayntran/",
+          "tools": [
+            "n8n",
+            "n8n Forms",
+            "n8n Data Tables",
+            "Excel"
+          ],
+          "category": "Research and Ops",
+          "source_url": "https://n8n.io/workflows/22453-create-and-compare-supplier-rfqs-from-bom-and-quotes-using-forms-and-data-tables/",
+          "share_url": null,
+          "url": "https://moneywithai.net/bots/supplier-rfq-builder-and-quote-compare/"
+        },
+        {
+          "slug": "contractor-quote-negotiator",
+          "name": "Contractor Quote Negotiator",
+          "role": "Compares quotes in Google Sheets and drafts negotiation emails.",
+          "creator": "benln",
+          "creator_url": "https://x.com/benln",
+          "tools": [
+            "Gmail",
+            "Google Sheets"
+          ],
+          "category": "Finance",
+          "source_url": "https://x.com/benln/status/2087929147406299313",
+          "share_url": null,
+          "url": "https://moneywithai.net/bots/contractor-quote-negotiator/"
+        }
+      ],
+      "credits": [
+        {
+          "creator": "Nam",
+          "creator_url": "https://n8n.io/creators/kayntran/",
+          "source_url": "https://n8n.io/workflows/22453-create-and-compare-supplier-rfqs-from-bom-and-quotes-using-forms-and-data-tables/",
+          "found_via": "https://n8n.io/workflows/22453-create-and-compare-supplier-rfqs-from-bom-and-quotes-using-forms-and-data-tables/",
+          "text": "Supplier RFQ Builder and Quote Compare by Nam. Original source: https://n8n.io/workflows/22453-create-and-compare-supplier-rfqs-from-bom-and-quotes-using-forms-and-data-tables/. Listed on Money With AI: https://moneywithai.net/bots/supplier-rfq-builder-and-quote-compare/"
+        },
+        {
+          "creator": "benln",
+          "creator_url": "https://x.com/benln",
+          "source_url": "https://x.com/benln/status/2087929147406299313",
+          "found_via": null,
+          "text": "Contractor Quote Negotiator by benln. Original source: https://x.com/benln/status/2087929147406299313. Listed on Money With AI: https://moneywithai.net/bots/contractor-quote-negotiator/"
+        }
+      ],
+      "url": "https://moneywithai.net/use-cases/collect-and-compare-supplier-quotes-for-one-parts-list/",
+      "blueprint_url": null,
+      "detail_json_url": "https://moneywithai.net/api/v1/use-cases/collect-and-compare-supplier-quotes-for-one-parts-list.json"
+    },
+    {
+      "slug": "one-sales-ledger-for-gumroad-and-payhip",
+      "name": "Keep One Sales Ledger for Gumroad and Payhip",
+      "category": "E-Commerce",
+      "summary": "Every Gumroad and Payhip sale and refund lands in one sheet, so you stop merging exports by hand.",
+      "difficulty": "Intermediate",
+      "money_potential": {
+        "tier": 2,
+        "label": "Medium",
+        "basis": "Assumes a digital product seller on Gumroad and Payhip.",
+        "claim_label": "E"
+      },
+      "tools": [
+        "n8n",
+        "Gumroad",
+        "Payhip",
+        "Google Sheets",
+        "Grok",
+        "Gmail"
+      ],
+      "bots": [
+        {
+          "slug": "gumroad-and-payhip-sales-ledger",
+          "name": "Gumroad and Payhip Sales Ledger",
+          "role": "Writes each sale and refund to one sheet, one row per order.",
+          "creator": "Casey Baker",
+          "creator_url": "https://n8n.io/creators/zecro/",
+          "tools": [
+            "n8n",
+            "Gumroad",
+            "Payhip",
+            "Google Sheets"
+          ],
+          "category": "E-Commerce",
+          "source_url": "https://n8n.io/workflows/21220-log-gumroad-and-payhip-sales-and-refunds-in-a-unified-google-sheet/",
+          "share_url": null,
+          "url": "https://moneywithai.net/bots/gumroad-and-payhip-sales-ledger/"
+        },
+        {
+          "slug": "receipt-ledger",
+          "name": "Receipt Ledger",
+          "role": "Keeps a running spending ledger from your receipts in a Google Sheet.",
+          "creator": "ecoay",
+          "creator_url": "https://x.com/ecoay",
+          "tools": [
+            "Grok",
+            "Gmail"
+          ],
+          "category": "Finance",
+          "source_url": "https://x.ai/bot/W7aHTGtfZ0kNlZVGFXYLH",
+          "share_url": "https://x.ai/bot/W7aHTGtfZ0kNlZVGFXYLH",
+          "url": "https://moneywithai.net/bots/receipt-ledger/"
+        }
+      ],
+      "credits": [
+        {
+          "creator": "Casey Baker",
+          "creator_url": "https://n8n.io/creators/zecro/",
+          "source_url": "https://n8n.io/workflows/21220-log-gumroad-and-payhip-sales-and-refunds-in-a-unified-google-sheet/",
+          "found_via": "https://n8n.io/workflows/21220-log-gumroad-and-payhip-sales-and-refunds-in-a-unified-google-sheet/",
+          "text": "Gumroad and Payhip Sales Ledger by Casey Baker. Original source: https://n8n.io/workflows/21220-log-gumroad-and-payhip-sales-and-refunds-in-a-unified-google-sheet/. Listed on Money With AI: https://moneywithai.net/bots/gumroad-and-payhip-sales-ledger/"
+        },
+        {
+          "creator": "ecoay",
+          "creator_url": "https://x.com/ecoay",
+          "source_url": "https://x.ai/bot/W7aHTGtfZ0kNlZVGFXYLH",
+          "found_via": null,
+          "text": "Receipt Ledger by ecoay. Original source: https://x.ai/bot/W7aHTGtfZ0kNlZVGFXYLH. Listed on Money With AI: https://moneywithai.net/bots/receipt-ledger/"
+        }
+      ],
+      "url": "https://moneywithai.net/use-cases/one-sales-ledger-for-gumroad-and-payhip/",
+      "blueprint_url": null,
+      "detail_json_url": "https://moneywithai.net/api/v1/use-cases/one-sales-ledger-for-gumroad-and-payhip.json"
+    },
+    {
+      "slug": "email-tracking-numbers-once-an-order-ships",
+      "name": "Email Tracking Numbers Once an Order Ships, with No Repeats",
+      "category": "E-Commerce",
+      "summary": "When an order is marked Shipped in your sheet, the customer gets one tracking email, and orders with no tracking number are stopped for you.",
+      "difficulty": "Intermediate",
+      "money_potential": {
+        "tier": 2,
+        "label": "Medium",
+        "basis": "Assumes a small shop with a shipping list in Google Sheets.",
+        "claim_label": "E"
+      },
+      "tools": [
+        "n8n",
+        "Google Sheets",
+        "ShipStation",
+        "Gmail",
+        "Grok"
+      ],
+      "bots": [
+        {
+          "slug": "shipping-tracking-email-from-sheet",
+          "name": "Shipping Tracking Email from Sheet",
+          "role": "Emails the tracking number once an order is marked Shipped.",
+          "creator": "Atharva Ashtekar",
+          "creator_url": "https://n8n.io/creators/athash007/",
+          "tools": [
+            "n8n",
+            "Google Sheets",
+            "ShipStation",
+            "Gmail"
+          ],
+          "category": "E-Commerce",
+          "source_url": "https://n8n.io/workflows/19868-send-shipping-emails-with-tracking-from-google-sheets-via-shipstation-and-gmail/",
+          "share_url": null,
+          "url": "https://moneywithai.net/bots/shipping-tracking-email-from-sheet/"
+        },
+        {
+          "slug": "order-desk",
+          "name": "Order Desk",
+          "role": "Gathers paid orders into a pick list with shipping addresses.",
+          "creator": "ColinMcDermott",
+          "creator_url": "https://x.com/ColinMcDermott",
+          "tools": [
+            "Grok"
+          ],
+          "category": "E-Commerce",
+          "source_url": "https://x.ai/bot/w6Hlfs7lkauhmLzHSRmX0",
+          "share_url": "https://x.ai/bot/w6Hlfs7lkauhmLzHSRmX0",
+          "url": "https://moneywithai.net/bots/order-desk/"
+        }
+      ],
+      "credits": [
+        {
+          "creator": "Atharva Ashtekar",
+          "creator_url": "https://n8n.io/creators/athash007/",
+          "source_url": "https://n8n.io/workflows/19868-send-shipping-emails-with-tracking-from-google-sheets-via-shipstation-and-gmail/",
+          "found_via": "https://n8n.io/workflows/19868-send-shipping-emails-with-tracking-from-google-sheets-via-shipstation-and-gmail/",
+          "text": "Shipping Tracking Email from Sheet by Atharva Ashtekar. Original source: https://n8n.io/workflows/19868-send-shipping-emails-with-tracking-from-google-sheets-via-shipstation-and-gmail/. Listed on Money With AI: https://moneywithai.net/bots/shipping-tracking-email-from-sheet/"
+        },
+        {
+          "creator": "ColinMcDermott",
+          "creator_url": "https://x.com/ColinMcDermott",
+          "source_url": "https://x.ai/bot/w6Hlfs7lkauhmLzHSRmX0",
+          "found_via": null,
+          "text": "Order Desk by ColinMcDermott. Original source: https://x.ai/bot/w6Hlfs7lkauhmLzHSRmX0. Listed on Money With AI: https://moneywithai.net/bots/order-desk/"
+        }
+      ],
+      "url": "https://moneywithai.net/use-cases/email-tracking-numbers-once-an-order-ships/",
+      "blueprint_url": null,
+      "detail_json_url": "https://moneywithai.net/api/v1/use-cases/email-tracking-numbers-once-an-order-ships.json"
+    },
+    {
+      "slug": "one-order-list-for-shopify-etsy-and-square",
+      "name": "Keep One Order List for Shopify, Etsy and Square",
+      "category": "E-Commerce",
+      "summary": "Orders from three shops are logged once in one sheet, and each buyer gets a confirmation with an estimated ship window.",
+      "difficulty": "Intermediate",
+      "money_potential": {
+        "tier": 2,
+        "label": "Medium",
+        "basis": "Assumes a shop that sells on Shopify, Etsy and Square.",
+        "claim_label": "E"
+      },
+      "tools": [
+        "n8n",
+        "Shopify",
+        "Etsy",
+        "Square",
+        "Google Sheets",
+        "Gmail",
+        "Grok"
+      ],
+      "bots": [
+        {
+          "slug": "shopify-etsy-and-square-order-log",
+          "name": "Shopify, Etsy and Square Order Log",
+          "role": "Logs each new order once and emails a confirmation with an estimated ship window.",
+          "creator": "Atharva Ashtekar",
+          "creator_url": "https://n8n.io/creators/athash007/",
+          "tools": [
+            "n8n",
+            "Shopify",
+            "Etsy",
+            "Square",
+            "Google Sheets",
+            "Gmail"
+          ],
+          "category": "E-Commerce",
+          "source_url": "https://n8n.io/workflows/19867-log-shopify-etsy-and-square-orders-to-google-sheets-and-confirm-via-gmail/",
+          "share_url": null,
+          "url": "https://moneywithai.net/bots/shopify-etsy-and-square-order-log/"
+        },
+        {
+          "slug": "order-desk",
+          "name": "Order Desk",
+          "role": "Gathers paid orders into a pick list with shipping addresses.",
+          "creator": "ColinMcDermott",
+          "creator_url": "https://x.com/ColinMcDermott",
+          "tools": [
+            "Grok"
+          ],
+          "category": "E-Commerce",
+          "source_url": "https://x.ai/bot/w6Hlfs7lkauhmLzHSRmX0",
+          "share_url": "https://x.ai/bot/w6Hlfs7lkauhmLzHSRmX0",
+          "url": "https://moneywithai.net/bots/order-desk/"
+        }
+      ],
+      "credits": [
+        {
+          "creator": "Atharva Ashtekar",
+          "creator_url": "https://n8n.io/creators/athash007/",
+          "source_url": "https://n8n.io/workflows/19867-log-shopify-etsy-and-square-orders-to-google-sheets-and-confirm-via-gmail/",
+          "found_via": "https://n8n.io/workflows/19867-log-shopify-etsy-and-square-orders-to-google-sheets-and-confirm-via-gmail/",
+          "text": "Shopify, Etsy and Square Order Log by Atharva Ashtekar. Original source: https://n8n.io/workflows/19867-log-shopify-etsy-and-square-orders-to-google-sheets-and-confirm-via-gmail/. Listed on Money With AI: https://moneywithai.net/bots/shopify-etsy-and-square-order-log/"
+        },
+        {
+          "creator": "ColinMcDermott",
+          "creator_url": "https://x.com/ColinMcDermott",
+          "source_url": "https://x.ai/bot/w6Hlfs7lkauhmLzHSRmX0",
+          "found_via": null,
+          "text": "Order Desk by ColinMcDermott. Original source: https://x.ai/bot/w6Hlfs7lkauhmLzHSRmX0. Listed on Money With AI: https://moneywithai.net/bots/order-desk/"
+        }
+      ],
+      "url": "https://moneywithai.net/use-cases/one-order-list-for-shopify-etsy-and-square/",
+      "blueprint_url": null,
+      "detail_json_url": "https://moneywithai.net/api/v1/use-cases/one-order-list-for-shopify-etsy-and-square.json"
+    },
+    {
+      "slug": "turn-happy-buyers-into-photo-reviews",
+      "name": "Turn Happy Buyers into Photo Reviews, Checked Before They Publish",
+      "category": "Customer Support",
+      "summary": "Recently delivered Shopify buyers are asked for a review by WhatsApp or email, and text and photos are checked before Judge.me publishes them.",
+      "difficulty": "Advanced",
+      "money_potential": {
+        "tier": 2,
+        "label": "Medium",
+        "basis": "Assumes a Shopify store that publishes reviews on Judge.me.",
+        "claim_label": "E"
+      },
+      "tools": [
+        "n8n",
+        "Shopify",
+        "WhatsApp",
+        "Gmail",
+        "OpenAI",
+        "Judge.me",
+        "Google Drive",
+        "Google Sheets",
+        "Slack",
+        "Grok"
+      ],
+      "bots": [
+        {
+          "slug": "photo-review-requests-and-moderation",
+          "name": "Photo Review Requests and Moderation",
+          "role": "Asks buyers for a review, checks it and publishes approved ones.",
+          "creator": "Rahul Joshi",
+          "creator_url": "https://n8n.io/creators/rahul08/",
+          "tools": [
+            "n8n",
+            "Shopify",
+            "WhatsApp",
+            "Gmail",
+            "OpenAI",
+            "Judge.me",
+            "Google Drive",
+            "Google Sheets",
+            "Slack"
+          ],
+          "category": "Customer Support",
+          "source_url": "https://n8n.io/workflows/21343-collect-and-moderate-shopify-photo-reviews-with-gpt-4o-judgeme-and-whatsapp/",
+          "share_url": null,
+          "url": "https://moneywithai.net/bots/photo-review-requests-and-moderation/"
+        },
+        {
+          "slug": "customer-proof-desk",
+          "name": "Customer Proof Desk",
+          "role": "Turns approved customer quotes into testimonials, and publishes nothing without your approval.",
+          "creator": "Anoop Baliga",
+          "creator_url": "https://x.ai/bot/AamPlGjd2lIdDv6seEMXR",
+          "tools": [
+            "Grok"
+          ],
+          "category": "Content and Marketing",
+          "source_url": "https://x.ai/bot/AamPlGjd2lIdDv6seEMXR",
+          "share_url": "https://x.ai/bot/AamPlGjd2lIdDv6seEMXR",
+          "url": "https://moneywithai.net/bots/customer-proof-desk/"
+        }
+      ],
+      "credits": [
+        {
+          "creator": "Rahul Joshi",
+          "creator_url": "https://n8n.io/creators/rahul08/",
+          "source_url": "https://n8n.io/workflows/21343-collect-and-moderate-shopify-photo-reviews-with-gpt-4o-judgeme-and-whatsapp/",
+          "found_via": "https://n8n.io/workflows/21343-collect-and-moderate-shopify-photo-reviews-with-gpt-4o-judgeme-and-whatsapp/",
+          "text": "Photo Review Requests and Moderation by Rahul Joshi. Original source: https://n8n.io/workflows/21343-collect-and-moderate-shopify-photo-reviews-with-gpt-4o-judgeme-and-whatsapp/. Listed on Money With AI: https://moneywithai.net/bots/photo-review-requests-and-moderation/"
+        },
+        {
+          "creator": "Anoop Baliga",
+          "creator_url": "https://x.ai/bot/AamPlGjd2lIdDv6seEMXR",
+          "source_url": "https://x.ai/bot/AamPlGjd2lIdDv6seEMXR",
+          "found_via": "https://x.ai/bot/AamPlGjd2lIdDv6seEMXR",
+          "text": "Customer Proof Desk by Anoop Baliga. Original source: https://x.ai/bot/AamPlGjd2lIdDv6seEMXR. Listed on Money With AI: https://moneywithai.net/bots/customer-proof-desk/"
+        }
+      ],
+      "url": "https://moneywithai.net/use-cases/turn-happy-buyers-into-photo-reviews/",
+      "blueprint_url": null,
+      "detail_json_url": "https://moneywithai.net/api/v1/use-cases/turn-happy-buyers-into-photo-reviews.json"
+    },
+    {
+      "slug": "route-woocommerce-orders-to-cj-with-an-owner-check",
+      "name": "Route WooCommerce Orders to CJ Dropshipping with an Owner Check",
+      "category": "E-Commerce",
+      "summary": "WooCommerce orders go to CJ Dropshipping, unmapped products are logged for attention, and your margin and cost thresholds decide whether the owner approves payment.",
+      "difficulty": "Advanced",
+      "money_potential": {
+        "tier": 2,
+        "label": "Medium",
+        "basis": "Assumes a WooCommerce store that sells CJ Dropshipping products.",
+        "claim_label": "E"
+      },
+      "tools": [
+        "n8n",
+        "WooCommerce",
+        "CJ Dropshipping",
+        "17TRACK",
+        "Grok"
+      ],
+      "bots": [
+        {
+          "slug": "woocommerce-to-cj-dropshipping",
+          "name": "WooCommerce to CJ Dropshipping",
+          "role": "Creates CJ orders, tracks shipments and applies your margin and cost thresholds.",
+          "creator": "Christian",
+          "creator_url": "https://n8n.io/creators/christianz/",
+          "tools": [
+            "n8n",
+            "WooCommerce",
+            "CJ Dropshipping",
+            "17TRACK"
+          ],
+          "category": "E-Commerce",
+          "source_url": "https://n8n.io/workflows/22412-fulfil-woocommerce-orders-with-cj-dropshipping-and-17track-tracking/",
+          "share_url": null,
+          "url": "https://moneywithai.net/bots/woocommerce-to-cj-dropshipping/"
+        },
+        {
+          "slug": "order-desk",
+          "name": "Order Desk",
+          "role": "Gathers paid orders into a pick list for orders you handle yourself.",
+          "creator": "ColinMcDermott",
+          "creator_url": "https://x.com/ColinMcDermott",
+          "tools": [
+            "Grok"
+          ],
+          "category": "E-Commerce",
+          "source_url": "https://x.ai/bot/w6Hlfs7lkauhmLzHSRmX0",
+          "share_url": "https://x.ai/bot/w6Hlfs7lkauhmLzHSRmX0",
+          "url": "https://moneywithai.net/bots/order-desk/"
+        }
+      ],
+      "credits": [
+        {
+          "creator": "Christian",
+          "creator_url": "https://n8n.io/creators/christianz/",
+          "source_url": "https://n8n.io/workflows/22412-fulfil-woocommerce-orders-with-cj-dropshipping-and-17track-tracking/",
+          "found_via": "https://n8n.io/workflows/22412-fulfil-woocommerce-orders-with-cj-dropshipping-and-17track-tracking/",
+          "text": "WooCommerce to CJ Dropshipping by Christian. Original source: https://n8n.io/workflows/22412-fulfil-woocommerce-orders-with-cj-dropshipping-and-17track-tracking/. Listed on Money With AI: https://moneywithai.net/bots/woocommerce-to-cj-dropshipping/"
+        },
+        {
+          "creator": "ColinMcDermott",
+          "creator_url": "https://x.com/ColinMcDermott",
+          "source_url": "https://x.ai/bot/w6Hlfs7lkauhmLzHSRmX0",
+          "found_via": null,
+          "text": "Order Desk by ColinMcDermott. Original source: https://x.ai/bot/w6Hlfs7lkauhmLzHSRmX0. Listed on Money With AI: https://moneywithai.net/bots/order-desk/"
+        }
+      ],
+      "url": "https://moneywithai.net/use-cases/route-woocommerce-orders-to-cj-with-an-owner-check/",
+      "blueprint_url": null,
+      "detail_json_url": "https://moneywithai.net/api/v1/use-cases/route-woocommerce-orders-to-cj-with-an-owner-check.json"
     },
     {
       "slug": "send-buyers-a-product-catalog",

@@ -1,0 +1,146 @@
+{
+  "type": "use-case",
+  "slug": "one-sales-ledger-for-gumroad-and-payhip",
+  "title": "Keep One Sales Ledger for Gumroad and Payhip",
+  "category": "E-Commerce",
+  "category_slug": "e-commerce",
+  "money_model": "Save costs",
+  "difficulty": "Intermediate",
+  "summary": "Every Gumroad and Payhip sale and refund lands in one sheet, so you stop merging exports by hand.",
+  "money_potential": {
+    "tier": 2,
+    "symbol": "$$",
+    "label": "Medium",
+    "basis": "Assumes a digital product seller on Gumroad and Payhip.",
+    "claim_label": "E",
+    "note": "Value tiers are our rough estimates (labeled Estimate) of relative value to the business, each with its assumption. They are not promises, income claims or advice. Results depend on your market, offer and effort."
+  },
+  "how_it_makes_money": [
+    "One list for both shops makes the monthly numbers quicker to check.",
+    "Refunds show against the original sale."
+  ],
+  "who_its_for": [
+    "Digital product sellers on Gumroad and Payhip."
+  ],
+  "stack": [
+    {
+      "bot": "gumroad-and-payhip-sales-ledger",
+      "name": "Gumroad and Payhip Sales Ledger",
+      "role": "Writes each sale and refund to one sheet, one row per order.",
+      "creator": "Casey Baker",
+      "tools": [
+        "n8n",
+        "Gumroad",
+        "Payhip",
+        "Google Sheets"
+      ],
+      "url": "https://moneywithai.net/bots/gumroad-and-payhip-sales-ledger/",
+      "official_share_url": null
+    },
+    {
+      "bot": "receipt-ledger",
+      "name": "Receipt Ledger",
+      "role": "Keeps a running spending ledger from your receipts in a Google Sheet.",
+      "creator": "ecoay",
+      "tools": [
+        "Grok",
+        "Gmail"
+      ],
+      "url": "https://moneywithai.net/bots/receipt-ledger/",
+      "official_share_url": "https://x.ai/bot/W7aHTGtfZ0kNlZVGFXYLH"
+    }
+  ],
+  "tools": [
+    "n8n",
+    "Gumroad",
+    "Payhip",
+    "Google Sheets",
+    "Grok",
+    "Gmail"
+  ],
+  "diagram": {
+    "engine": "Grok Bot",
+    "inputs": [
+      {
+        "label": "Gumroad and Payhip sale and refund events",
+        "tool": null
+      },
+      {
+        "label": "Receipts and expenses",
+        "tool": null
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "by": "gumroad-and-payhip-sales-ledger",
+        "name": "Gumroad and Payhip Sales Ledger",
+        "does": "Writes one row per order",
+        "tools": [
+          "n8n",
+          "Gumroad",
+          "Payhip",
+          "Google Sheets"
+        ]
+      },
+      {
+        "order": 2,
+        "by": "receipt-ledger",
+        "name": "Receipt Ledger",
+        "does": "Keeps receipts next to the sales",
+        "tools": [
+          "Grok",
+          "Gmail"
+        ]
+      },
+      {
+        "order": 3,
+        "by": "you",
+        "name": "You",
+        "does": "Checks Gumroad net and the monthly totals",
+        "tools": []
+      }
+    ],
+    "outputs": [
+      "A sales ledger",
+      "A monthly report"
+    ]
+  },
+  "steps": [
+    "Create the Google Sheet the page describes, one row per order.",
+    "Connect both webhooks.",
+    "Test one sale and one refund.",
+    "Check the Gumroad net amounts by hand."
+  ],
+  "guardrails": [
+    "The page says Payhip fees are included in net, but does not describe Gumroad fees. Check Gumroad net by hand.",
+    "Keep your API keys out of the sheet (our suggestion)."
+  ],
+  "claims": [
+    {
+      "text": "The page says every Gumroad and Payhip sale and refund lands in one Google Sheet, one row per order.",
+      "label": "V",
+      "source": "https://n8n.io/workflows/21220-log-gumroad-and-payhip-sales-and-refunds-in-a-unified-google-sheet/",
+      "checked": "2026-12-25"
+    },
+    {
+      "text": "The page says refunds update the original sale and webhook retries do not create duplicate rows.",
+      "label": "V",
+      "source": "https://n8n.io/workflows/21220-log-gumroad-and-payhip-sales-and-refunds-in-a-unified-google-sheet/",
+      "checked": "2026-12-25"
+    }
+  ],
+  "latest_bot_added_at": "2026-12-25T00:00:00.000Z",
+  "featured": {
+    "rank": 101,
+    "score": 83,
+    "money": 27,
+    "profile": 30,
+    "visuals": 20,
+    "difficulty": 6,
+    "override": null,
+    "rules": "https://moneywithai.net/llms.txt"
+  },
+  "url": "https://moneywithai.net/use-cases/one-sales-ledger-for-gumroad-and-payhip/",
+  "json_url": "https://moneywithai.net/api/v1/use-cases/one-sales-ledger-for-gumroad-and-payhip.json"
+}
