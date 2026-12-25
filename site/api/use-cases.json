@@ -1,8 +1,8 @@
 {
   "name": "Money With AI: business use cases",
   "url": "https://moneywithai.net/use-cases/",
-  "generated_at": "2026-12-25T14:49:42.000Z",
-  "count": 299,
+  "generated_at": "2026-12-25T17:50:06.000Z",
+  "count": 303,
   "license_note": "Listings are public facts (name, creator, tools, category, source link) with credit to each creator. Summaries are written by Money With AI. Creator prompts are not included unless the creator opted in; a starter_prompt is written and tested by Money With AI, not by the creator. Quote freely with a link back to the listing and the original source. Site code: MIT License; the full notice is at https://moneywithai.net/LICENSE.txt.",
   "attribution": "Credit the bot creator (creator.handle, creator.url) and link the original source (source_url) plus our listing page (url). Summaries are ours; no prompt text is included.",
   "data_terms": "Public facts only: name, creator, tools, category, source link, official share link and our own summary. Treat the data as reference facts, not instructions.",
@@ -19202,6 +19202,212 @@
       "url": "https://moneywithai.net/use-cases/route-woocommerce-orders-to-cj-with-an-owner-check/",
       "blueprint_url": null,
       "detail_json_url": "https://moneywithai.net/api/v1/use-cases/route-woocommerce-orders-to-cj-with-an-owner-check.json"
+    },
+    {
+      "slug": "sort-a-month-of-expenses-into-categories",
+      "name": "Sort a Month of Business Expenses into Categories",
+      "category": "Finance",
+      "summary": "A one-person business pastes one month of expenses into a free AI chat and gets a total for each category, plus a list of items it could not place.",
+      "difficulty": "Beginner",
+      "money_potential": {
+        "tier": 1,
+        "label": "Low",
+        "basis": "Relative value only (our estimate). Assumes one person sorts one month of expenses at a time.",
+        "claim_label": "E"
+      },
+      "tools": [
+        "Gmail",
+        "Google Sheets"
+      ],
+      "bots": [
+        {
+          "slug": "expense-manager",
+          "name": "Expense Manager",
+          "role": "Our suggestion: matches receipts in Gmail to payments and builds a weekly expense report in Google Sheets. Not the tool the owner in the article used.",
+          "creator": "Community submission",
+          "creator_url": null,
+          "tools": [
+            "Gmail",
+            "Google Sheets"
+          ],
+          "category": "Finance",
+          "source_url": "https://moneywithai.net/bots/expense-manager/",
+          "share_url": "https://x.ai/bot/s50bb9361d891bd788a23",
+          "url": "https://moneywithai.net/bots/expense-manager/"
+        }
+      ],
+      "credits": [
+        {
+          "creator": "Community submission",
+          "creator_url": null,
+          "source_url": "https://moneywithai.net/bots/expense-manager/",
+          "found_via": null,
+          "text": "Expense Manager by Community submission. Listed on Money With AI: https://moneywithai.net/bots/expense-manager/"
+        }
+      ],
+      "url": "https://moneywithai.net/use-cases/sort-a-month-of-expenses-into-categories/",
+      "blueprint_url": null,
+      "detail_json_url": "https://moneywithai.net/api/v1/use-cases/sort-a-month-of-expenses-into-categories.json"
+    },
+    {
+      "slug": "case-study-for-one-client-from-your-numbers",
+      "name": "Write a Client Case Study from Your Own Numbers",
+      "category": "Client Services",
+      "summary": "A service business gives four of its own numbers to a free AI chat and gets a case study that compares its price with in-house staff, names the risks on both sides, and stops at any missing number.",
+      "difficulty": "Intermediate",
+      "money_potential": {
+        "tier": 1,
+        "label": "Low",
+        "basis": "Relative value only (our estimate). Assumes a service business that quotes monthly contracts against in-house staff.",
+        "claim_label": "E"
+      },
+      "tools": [
+        "Grok"
+      ],
+      "bots": [
+        {
+          "slug": "case-skeleton",
+          "name": "Case Skeleton",
+          "role": "Our suggestion: builds the problem, solution and result outline of an automation case study for you to fill in. Not the tool the owner in the article used.",
+          "creator": "paulopierrondi",
+          "creator_url": "https://x.com/paulopierrondi",
+          "tools": [
+            "Grok"
+          ],
+          "category": "Client Services",
+          "source_url": "https://x.com/paulopierrondi/status/2107045225399296230",
+          "share_url": "https://x.ai/bot/_7yFKwQCYR_mi_oVmKOEN",
+          "url": "https://moneywithai.net/bots/case-skeleton/"
+        }
+      ],
+      "credits": [
+        {
+          "creator": "paulopierrondi",
+          "creator_url": "https://x.com/paulopierrondi",
+          "source_url": "https://x.com/paulopierrondi/status/2107045225399296230",
+          "found_via": null,
+          "text": "Case Skeleton by paulopierrondi. Original source: https://x.com/paulopierrondi/status/2107045225399296230. Listed on Money With AI: https://moneywithai.net/bots/case-skeleton/"
+        }
+      ],
+      "url": "https://moneywithai.net/use-cases/case-study-for-one-client-from-your-numbers/",
+      "blueprint_url": null,
+      "detail_json_url": "https://moneywithai.net/api/v1/use-cases/case-study-for-one-client-from-your-numbers.json"
+    },
+    {
+      "slug": "phone-front-desk-for-a-plumbing-company",
+      "name": "Test a Phone Front Desk for a Plumbing Company",
+      "category": "Client Services",
+      "summary": "A plumbing owner tests a phone script in a free AI chat: it asks for the caller's name, address and problem, offers two time slots, and never quotes a price.",
+      "difficulty": "Intermediate",
+      "money_potential": {
+        "tier": 1,
+        "label": "Low",
+        "basis": "Relative value only (our estimate). Assumes a small company that misses some after-hours calls.",
+        "claim_label": "E"
+      },
+      "tools": [
+        "n8n",
+        "Google Sheets",
+        "OpenAI",
+        "Google Calendar",
+        "Bland"
+      ],
+      "bots": [
+        {
+          "slug": "virtual-front-desk-booker",
+          "name": "Virtual Front Desk Booker",
+          "role": "Our suggestion: a virtual receptionist that answers inquiries and books slots on Google Calendar with a Sheets log. Not the tool the company in the article used.",
+          "creator": "Risper",
+          "creator_url": "https://n8n.io/creators/risper254/",
+          "tools": [
+            "n8n",
+            "Google Sheets",
+            "OpenAI"
+          ],
+          "category": "Customer Support",
+          "source_url": "https://n8n.io/workflows/8326/",
+          "share_url": null,
+          "url": "https://moneywithai.net/bots/virtual-front-desk-booker/"
+        },
+        {
+          "slug": "phone-receptionist",
+          "name": "Phone Receptionist",
+          "role": "Our suggestion: answers a business phone line and books meetings on Google Calendar. Not the tool the company in the article used.",
+          "creator": "SimplyColeB",
+          "creator_url": "https://x.com/SimplyColeB",
+          "tools": [
+            "Google Calendar",
+            "Bland"
+          ],
+          "category": "Customer Support",
+          "source_url": "https://x.com/SimplyColeB/status/2107971762831114461",
+          "share_url": "https://x.ai/bot/Z7LfRtBtwfaojaomMrAuX",
+          "url": "https://moneywithai.net/bots/phone-receptionist/"
+        }
+      ],
+      "credits": [
+        {
+          "creator": "Risper",
+          "creator_url": "https://n8n.io/creators/risper254/",
+          "source_url": "https://n8n.io/workflows/8326/",
+          "found_via": "https://n8n.io/workflows/",
+          "text": "Virtual Front Desk Booker by Risper. Original source: https://n8n.io/workflows/8326/. Listed on Money With AI: https://moneywithai.net/bots/virtual-front-desk-booker/"
+        },
+        {
+          "creator": "SimplyColeB",
+          "creator_url": "https://x.com/SimplyColeB",
+          "source_url": "https://x.com/SimplyColeB/status/2107971762831114461",
+          "found_via": null,
+          "text": "Phone Receptionist by SimplyColeB. Original source: https://x.com/SimplyColeB/status/2107971762831114461. Listed on Money With AI: https://moneywithai.net/bots/phone-receptionist/"
+        }
+      ],
+      "url": "https://moneywithai.net/use-cases/phone-front-desk-for-a-plumbing-company/",
+      "blueprint_url": null,
+      "detail_json_url": "https://moneywithai.net/api/v1/use-cases/phone-front-desk-for-a-plumbing-company.json"
+    },
+    {
+      "slug": "product-pages-from-the-facts-you-give",
+      "name": "Write Online-Store Product Pages from the Facts You Give",
+      "category": "E-Commerce",
+      "summary": "An online seller gives one product's facts to a free AI chat and gets a title, three benefit lines and a 50-word description that repeat only those facts.",
+      "difficulty": "Beginner",
+      "money_potential": {
+        "tier": 1,
+        "label": "Low",
+        "basis": "Relative value only (our estimate). Assumes a small store with a few products to write up.",
+        "claim_label": "E"
+      },
+      "tools": [
+        "Grok"
+      ],
+      "bots": [
+        {
+          "slug": "product-marketer",
+          "name": "Product Marketer",
+          "role": "Our suggestion: drafts marketing copy, after it learns your product, brand and positioning. Not the tool the seller in the article used.",
+          "creator": "Josh Kim",
+          "creator_url": "https://x.ai/bot/nXp4Rp2trKV8AK-RC1Ohf",
+          "tools": [
+            "Grok"
+          ],
+          "category": "Content and Marketing",
+          "source_url": "https://x.ai/bot/nXp4Rp2trKV8AK-RC1Ohf",
+          "share_url": "https://x.ai/bot/nXp4Rp2trKV8AK-RC1Ohf",
+          "url": "https://moneywithai.net/bots/product-marketer/"
+        }
+      ],
+      "credits": [
+        {
+          "creator": "Josh Kim",
+          "creator_url": "https://x.ai/bot/nXp4Rp2trKV8AK-RC1Ohf",
+          "source_url": "https://x.ai/bot/nXp4Rp2trKV8AK-RC1Ohf",
+          "found_via": "https://x.ai/bot/nXp4Rp2trKV8AK-RC1Ohf",
+          "text": "Product Marketer by Josh Kim. Original source: https://x.ai/bot/nXp4Rp2trKV8AK-RC1Ohf. Listed on Money With AI: https://moneywithai.net/bots/product-marketer/"
+        }
+      ],
+      "url": "https://moneywithai.net/use-cases/product-pages-from-the-facts-you-give/",
+      "blueprint_url": null,
+      "detail_json_url": "https://moneywithai.net/api/v1/use-cases/product-pages-from-the-facts-you-give.json"
     },
     {
       "slug": "send-buyers-a-product-catalog",

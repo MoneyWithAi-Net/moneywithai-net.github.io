@@ -1,0 +1,138 @@
+{
+  "type": "use-case",
+  "slug": "sort-a-month-of-expenses-into-categories",
+  "title": "Sort a Month of Business Expenses into Categories",
+  "category": "Finance",
+  "category_slug": "finance",
+  "money_model": "Save costs",
+  "difficulty": "Beginner",
+  "summary": "A one-person business pastes one month of expenses into a free AI chat and gets a total for each category, plus a list of items it could not place.",
+  "money_potential": {
+    "tier": 1,
+    "symbol": "$",
+    "label": "Low",
+    "basis": "Relative value only (our estimate). Assumes one person sorts one month of expenses at a time.",
+    "claim_label": "E",
+    "note": "Value tiers are our rough estimates (labeled Estimate) of relative value to the business, each with its assumption. They are not promises, income claims or advice. Results depend on your market, offer and effort."
+  },
+  "how_it_makes_money": [
+    "Less bookkeeper time each month, by the owner's own account.",
+    "A first pass at categories before your bookkeeper or accountant sees the list."
+  ],
+  "who_its_for": [
+    "One-person businesses that pay someone to sort expenses each month.",
+    "Owners who want a first pass before the books go to an accountant."
+  ],
+  "stack": [
+    {
+      "bot": "expense-manager",
+      "name": "Expense Manager",
+      "role": "Our suggestion: matches receipts in Gmail to payments and builds a weekly expense report in Google Sheets. Not the tool the owner in the article used.",
+      "creator": "Community submission",
+      "tools": [
+        "Gmail",
+        "Google Sheets"
+      ],
+      "url": "https://moneywithai.net/bots/expense-manager/",
+      "official_share_url": "https://x.ai/bot/s50bb9361d891bd788a23"
+    }
+  ],
+  "tools": [
+    "Gmail",
+    "Google Sheets"
+  ],
+  "diagram": {
+    "engine": "Grok Bot",
+    "inputs": [
+      {
+        "label": "One month of expenses",
+        "tool": null
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "by": "you",
+        "name": "You",
+        "does": "Pastes the list and the prompt into a free AI chat",
+        "tools": []
+      },
+      {
+        "order": 2,
+        "by": "expense-manager",
+        "name": "Expense Manager",
+        "does": "Our suggestion: matches receipts to payments and builds an expense report",
+        "tools": [
+          "Gmail",
+          "Google Sheets"
+        ]
+      },
+      {
+        "order": 3,
+        "by": "you",
+        "name": "You",
+        "does": "Checks the totals and sends unplaced items to the bookkeeper",
+        "tools": []
+      }
+    ],
+    "outputs": [
+      "Totals by category",
+      "A list of items to check"
+    ]
+  },
+  "steps": [
+    "Copy this prompt word for word into a free AI chat: \"Here is a list of my [month] expenses: [date, description, amount]. Group them into categories such as marketing, software, contractors and bank fees. Total each category. List every item you cannot place, and say why. Do not give tax advice. Stop there and wait.\"",
+    "Paste one month of expenses as date, description and amount.",
+    "Check each category total against your bank statement.",
+    "Send the items the chat could not place to your bookkeeper. Do not guess their category."
+  ],
+  "guardrails": [
+    "Remove account numbers before you paste anything (our suggestion).",
+    "Do not use the output for a tax return without a bookkeeper or accountant (our suggestion)."
+  ],
+  "claims": [
+    {
+      "text": "WPTV reports that Alex Jandick owns 131 Cash Home Buyers in St. Petersburg, Florida, a one-person business, and that Claude now handles his marketing and bookkeeping for $100 a month.",
+      "label": "V",
+      "source": "https://www.wptv.com/news/state/florida-investor-saves-41k-a-year-by-replacing-contractors-with-ai",
+      "checked": "2026-12-25"
+    },
+    {
+      "text": "Jandick says he paid $2,500 a month for marketing and nearly $1,000 a month for a bookkeeper before the switch, and that the savings are more than $41,000 a year.",
+      "label": "A",
+      "source": "https://www.wptv.com/news/state/florida-investor-saves-41k-a-year-by-replacing-contractors-with-ai",
+      "checked": "2026-12-25"
+    },
+    {
+      "text": "Our arithmetic: $2,500 plus nearly $1,000 a month, less $100, is about $40,800 a year. The article says more than $41,000.",
+      "label": "E",
+      "source": "https://www.wptv.com/news/state/florida-investor-saves-41k-a-year-by-replacing-contractors-with-ai",
+      "checked": "2026-12-25"
+    },
+    {
+      "text": "WPTV quotes Jandick saying that a human still has to verify the information and input the correct prompts.",
+      "label": "A",
+      "source": "https://www.wptv.com/news/state/florida-investor-saves-41k-a-year-by-replacing-contractors-with-ai",
+      "checked": "2026-12-25"
+    },
+    {
+      "text": "The Claude pricing page lists a Free plan at €0 and a Pro plan at €21.42 a month billed monthly (€17.85 a month on annual billing), with prices including 19% VAT.",
+      "label": "V",
+      "source": "https://claude.com/pricing",
+      "checked": "2026-12-25"
+    }
+  ],
+  "latest_bot_added_at": "2026-10-25T06:00:00.000Z",
+  "featured": {
+    "rank": 282,
+    "score": 67,
+    "money": 13,
+    "profile": 24,
+    "visuals": 20,
+    "difficulty": 10,
+    "override": null,
+    "rules": "https://moneywithai.net/llms.txt"
+  },
+  "url": "https://moneywithai.net/use-cases/sort-a-month-of-expenses-into-categories/",
+  "json_url": "https://moneywithai.net/api/v1/use-cases/sort-a-month-of-expenses-into-categories.json"
+}

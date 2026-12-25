@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-25T14:49:42.000Z",
+  "generated_at": "2026-12-25T17:50:06.000Z",
   "api_version": "v1",
   "schema_revision": 2,
   "status_url": "https://moneywithai.net/api/v1/status.json",
-  "count": 1177,
+  "count": 1181,
   "items": [
     {
       "type": "bot",
@@ -11952,6 +11952,19 @@
     },
     {
       "type": "use-case",
+      "slug": "case-study-for-one-client-from-your-numbers",
+      "title": "Write a Client Case Study from Your Own Numbers",
+      "category": "Client Services",
+      "summary": "A service business gives four of its own numbers to a free AI chat and gets a case study that compares its price with in-house staff, names the risks on both sides, and stops at any missing number.",
+      "bots": [
+        "case-skeleton"
+      ],
+      "url": "https://moneywithai.net/use-cases/case-study-for-one-client-from-your-numbers/",
+      "detail_url": "https://moneywithai.net/api/v1/use-cases/case-study-for-one-client-from-your-numbers.json",
+      "added_at": "2026-10-24T00:00:00.000Z"
+    },
+    {
+      "type": "use-case",
       "slug": "catch-contracts-before-auto-renewal",
       "title": "Catch Vendor Contracts Before They Auto-Renew",
       "category": "Finance",
@@ -13786,6 +13799,20 @@
     },
     {
       "type": "use-case",
+      "slug": "phone-front-desk-for-a-plumbing-company",
+      "title": "Test a Phone Front Desk for a Plumbing Company",
+      "category": "Client Services",
+      "summary": "A plumbing owner tests a phone script in a free AI chat: it asks for the caller's name, address and problem, offers two time slots, and never quotes a price.",
+      "bots": [
+        "virtual-front-desk-booker",
+        "phone-receptionist"
+      ],
+      "url": "https://moneywithai.net/use-cases/phone-front-desk-for-a-plumbing-company/",
+      "detail_url": "https://moneywithai.net/api/v1/use-cases/phone-front-desk-for-a-plumbing-company.json",
+      "added_at": "2026-10-24T00:00:00.000Z"
+    },
+    {
+      "type": "use-case",
       "slug": "photographer-licensing-and-open-calls",
       "title": "Manage Photo Licensing and Open-Call Submissions",
       "category": "Client Services",
@@ -14134,6 +14161,19 @@
       ],
       "url": "https://moneywithai.net/use-cases/product-launch-campaign/",
       "detail_url": "https://moneywithai.net/api/v1/use-cases/product-launch-campaign.json",
+      "added_at": "2026-10-24T00:00:00.000Z"
+    },
+    {
+      "type": "use-case",
+      "slug": "product-pages-from-the-facts-you-give",
+      "title": "Write Online-Store Product Pages from the Facts You Give",
+      "category": "E-Commerce",
+      "summary": "An online seller gives one product's facts to a free AI chat and gets a title, three benefit lines and a 50-word description that repeat only those facts.",
+      "bots": [
+        "product-marketer"
+      ],
+      "url": "https://moneywithai.net/use-cases/product-pages-from-the-facts-you-give/",
+      "detail_url": "https://moneywithai.net/api/v1/use-cases/product-pages-from-the-facts-you-give.json",
       "added_at": "2026-10-24T00:00:00.000Z"
     },
     {
@@ -14999,6 +15039,19 @@
       ],
       "url": "https://moneywithai.net/use-cases/six-bot-content-calendar/",
       "detail_url": "https://moneywithai.net/api/v1/use-cases/six-bot-content-calendar.json",
+      "added_at": "2026-10-24T00:00:00.000Z"
+    },
+    {
+      "type": "use-case",
+      "slug": "sort-a-month-of-expenses-into-categories",
+      "title": "Sort a Month of Business Expenses into Categories",
+      "category": "Finance",
+      "summary": "A one-person business pastes one month of expenses into a free AI chat and gets a total for each category, plus a list of items it could not place.",
+      "bots": [
+        "expense-manager"
+      ],
+      "url": "https://moneywithai.net/use-cases/sort-a-month-of-expenses-into-categories/",
+      "detail_url": "https://moneywithai.net/api/v1/use-cases/sort-a-month-of-expenses-into-categories.json",
       "added_at": "2026-10-24T00:00:00.000Z"
     },
     {
