@@ -30,7 +30,8 @@
       "creator": "JyKim90832",
       "tools": [
         "Grok",
-        "Email"
+        "Email",
+        "Calendar"
       ],
       "url": "https://moneywithai.net/bots/ceo-morning-secretary/",
       "official_share_url": "https://x.ai/bot/Xs4d8TKbYwAGEY3voOBaX"
@@ -44,7 +45,8 @@
         "Grok",
         "Email",
         "Notion",
-        "Slack"
+        "Slack",
+        "Calendar"
       ],
       "url": "https://moneywithai.net/bots/jess-executive-assistant/",
       "official_share_url": "https://x.ai/bot/Nmv2fCQEcQc3EHzVXJZKN"
@@ -77,6 +79,7 @@
   "tools": [
     "Grok",
     "Email",
+    "Calendar",
     "Notion",
     "Slack",
     "Gmail",
@@ -104,7 +107,8 @@
         "does": "Writes morning brief",
         "tools": [
           "Grok",
-          "Email"
+          "Email",
+          "Calendar"
         ]
       },
       {
@@ -116,7 +120,8 @@
           "Grok",
           "Email",
           "Notion",
-          "Slack"
+          "Slack",
+          "Calendar"
         ]
       },
       {

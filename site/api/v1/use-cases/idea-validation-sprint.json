@@ -29,7 +29,8 @@
       "role": "Pulls pain points from Reddit.",
       "creator": "tinkerersanky",
       "tools": [
-        "Grok"
+        "Grok",
+        "Reddit"
       ],
       "url": "https://moneywithai.net/bots/lurk-reddit-researcher/",
       "official_share_url": "https://x.ai/bot/12Gbp1lPVsfTVAHPXKd3B"
@@ -73,7 +74,15 @@
       "role": "Shows what people said lately.",
       "creator": "mvanhorn",
       "tools": [
-        "Grok"
+        "Grok",
+        "ScrapeCreators",
+        "GitHub",
+        "X",
+        "YouTube",
+        "Reddit",
+        "TikTok",
+        "Hacker News",
+        "Polymarket"
       ],
       "url": "https://moneywithai.net/bots/last30days/",
       "official_share_url": "https://x.ai/bot/ANv3NrqPfRcS9PdXku7h8"
@@ -81,8 +90,15 @@
   ],
   "tools": [
     "Grok",
+    "Reddit",
     "Trends.vc",
-    "Reddit"
+    "ScrapeCreators",
+    "GitHub",
+    "X",
+    "YouTube",
+    "TikTok",
+    "Hacker News",
+    "Polymarket"
   ],
   "diagram": {
     "engine": "Grok Bot",
@@ -103,7 +119,8 @@
         "name": "Lurk (Reddit Researcher)",
         "does": "Pulls pain points",
         "tools": [
-          "Grok"
+          "Grok",
+          "Reddit"
         ]
       },
       {
@@ -139,7 +156,15 @@
         "name": "last30days",
         "does": "Checks recent talk",
         "tools": [
-          "Grok"
+          "Grok",
+          "ScrapeCreators",
+          "GitHub",
+          "X",
+          "YouTube",
+          "Reddit",
+          "TikTok",
+          "Hacker News",
+          "Polymarket"
         ]
       },
       {

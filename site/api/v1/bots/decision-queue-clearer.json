@@ -7,7 +7,8 @@
   "summary": "Collects every question your bots, inbox and calendar are waiting on, drafts a default answer for each and sends one short daily card.",
   "tools": [
     "Grok",
-    "Email"
+    "Email",
+    "Calendar"
   ],
   "creator": {
     "handle": "Prithvi Datla",

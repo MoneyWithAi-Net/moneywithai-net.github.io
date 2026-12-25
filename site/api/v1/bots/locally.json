@@ -6,7 +6,8 @@
   "sub_use_case": "Product and engineering",
   "summary": "Plans and reviews your coding jobs while your own local model writes the code.",
   "tools": [
-    "Grok"
+    "Grok",
+    "Tailscale"
   ],
   "creator": {
     "handle": "Mia AI Lab",

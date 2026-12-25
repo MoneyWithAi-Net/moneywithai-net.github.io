@@ -7,7 +7,8 @@
     "sub_use_case": "Planning and projects",
     "summary": "A work-travel desk that plans bag-inclusive flights, hotels near the venue, transfers and calendar conflicts, and stays draft-only until you approve spend.",
     "tools": [
-      "Grok"
+      "Grok",
+      "Calendar"
     ],
     "creator": {
       "handle": "ladybarrelmaker",

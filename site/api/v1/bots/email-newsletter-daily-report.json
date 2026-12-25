@@ -6,7 +6,8 @@
   "sub_use_case": "Market notes",
   "summary": "Reads the newsletters and podcasts you subscribe it to and sends one daily report with summaries and a uniqueness rating.",
   "tools": [
-    "Grok"
+    "Grok",
+    "Email"
   ],
   "creator": {
     "handle": "Brian",

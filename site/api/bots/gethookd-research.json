@@ -7,7 +7,8 @@
     "sub_use_case": "Paid ads",
     "summary": "Finds long-running Meta ads in GetHookd, groups them by angle and points out gaps you could test in your own creative.",
     "tools": [
-      "Grok"
+      "Grok",
+      "GetHookd"
     ],
     "creator": {
       "handle": "Krste Kovaceski",

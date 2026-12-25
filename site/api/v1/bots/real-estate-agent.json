@@ -6,7 +6,8 @@
   "sub_use_case": "Real estate leads",
   "summary": "Turns a licensed agent's leads, listings and deadlines into ranked follow-ups, calendar holds and drafts to approve.",
   "tools": [
-    "Grok"
+    "Grok",
+    "Calendar"
   ],
   "creator": {
     "handle": "JORGE GALEANO",

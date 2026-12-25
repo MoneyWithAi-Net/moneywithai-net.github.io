@@ -7,7 +7,9 @@
     "sub_use_case": "Bookkeeping and reporting",
     "summary": "Handles recurring finance admin in a self-hosted finance system: reviews, categorizing and reminders.",
     "tools": [
-      "Grok"
+      "Grok",
+      "Wise",
+      "PayPal"
     ],
     "creator": {
       "handle": "Voxyz_ai",

@@ -6,7 +6,9 @@
   "sub_use_case": "Bookkeeping and reporting",
   "summary": "Reads a business mailbox without write access, logs money in and out as rows in a ledger, and builds a month-end profit and loss statement from those rows.",
   "tools": [
-    "Grok"
+    "Grok",
+    "Email",
+    "Google Sheets"
   ],
   "creator": {
     "handle": "johnboyle",

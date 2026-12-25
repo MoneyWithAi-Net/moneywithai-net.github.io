@@ -6,7 +6,14 @@
   "sub_use_case": "Client delivery",
   "summary": "Turns event details into a run of show, guest list and day-of checklist and tracks vendors, guests and travel.",
   "tools": [
-    "Grok"
+    "Grok",
+    "Slack",
+    "Notion",
+    "Linear",
+    "Figma",
+    "Gmail",
+    "Google Calendar",
+    "Google Sheets"
   ],
   "creator": {
     "handle": "Jenna Nanpei",

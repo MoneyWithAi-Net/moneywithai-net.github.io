@@ -6,7 +6,8 @@
   "sub_use_case": "Newsletters and email",
   "summary": "Drafts a monthly member email covering last month, this month, upcoming events and calls to action.",
   "tools": [
-    "Grok"
+    "Grok",
+    "Mailchimp"
   ],
   "creator": {
     "handle": "_lovablecurves",

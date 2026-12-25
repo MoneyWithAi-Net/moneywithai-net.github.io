@@ -43,7 +43,8 @@
       "tools": [
         "Grok",
         "Slack",
-        "Email"
+        "Email",
+        "Calendar"
       ],
       "url": "https://moneywithai.net/bots/chief-of-staff-aryaman/",
       "official_share_url": "https://x.ai/bot/XjQ-AZTMrGLmQOTeMu3LF"
@@ -52,7 +53,8 @@
   "tools": [
     "Grok",
     "Slack",
-    "Email"
+    "Email",
+    "Calendar"
   ],
   "diagram": {
     "engine": "Grok Bot",
@@ -84,7 +86,8 @@
         "tools": [
           "Grok",
           "Slack",
-          "Email"
+          "Email",
+          "Calendar"
         ]
       },
       {

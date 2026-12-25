@@ -63,7 +63,8 @@
       "role": "Sends a monthly member update.",
       "creator": "_lovablecurves",
       "tools": [
-        "Grok"
+        "Grok",
+        "Mailchimp"
       ],
       "url": "https://moneywithai.net/bots/mailchimp-monthly-blast/",
       "official_share_url": "https://x.ai/bot/lcGQv8_I7UvJEWs3833LR"
@@ -122,7 +123,8 @@
         "name": "Mailchimp Monthly Blast",
         "does": "Sends updates",
         "tools": [
-          "Grok"
+          "Grok",
+          "Mailchimp"
         ]
       },
       {

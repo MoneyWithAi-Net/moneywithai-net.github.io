@@ -6,7 +6,13 @@
   "sub_use_case": "Outbound prospecting",
   "summary": "Finds warm ways into a target account through mutual contacts and past conversations, ranks them and drafts the intro request.",
   "tools": [
-    "Grok"
+    "Grok",
+    "Gmail",
+    "Google Calendar",
+    "Salesforce",
+    "Notion",
+    "Google Sheets",
+    "Slack"
   ],
   "creator": {
     "handle": "Brian Joseph",

@@ -6,7 +6,8 @@
   "sub_use_case": "Outbound prospecting",
   "summary": "Finds the person inside a target company who can move the decision and helps you get the conversation.",
   "tools": [
-    "Grok"
+    "Grok",
+    "Email"
   ],
   "creator": {
     "handle": "liam_fallen",

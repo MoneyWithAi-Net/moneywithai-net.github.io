@@ -41,14 +41,16 @@
       "role": "Handles scheduling once you choose a task for the agent.",
       "creator": "@josephscottelli",
       "tools": [
-        "Grok"
+        "Grok",
+        "Calendar"
       ],
       "url": "https://moneywithai.net/bots/calendar-manager/",
       "official_share_url": "https://x.ai/bot/Awo50vxQeDKxmot5ZjphN"
     }
   ],
   "tools": [
-    "Grok"
+    "Grok",
+    "Calendar"
   ],
   "diagram": {
     "engine": "Grok Bot",
@@ -74,7 +76,8 @@
         "name": "Calendar Manager",
         "does": "Books the trial session on your calendar",
         "tools": [
-          "Grok"
+          "Grok",
+          "Calendar"
         ]
       },
       {

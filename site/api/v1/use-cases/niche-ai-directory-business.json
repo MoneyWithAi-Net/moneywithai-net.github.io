@@ -41,7 +41,15 @@
       "role": "Finds what people discussed lately.",
       "creator": "mvanhorn",
       "tools": [
-        "Grok"
+        "Grok",
+        "ScrapeCreators",
+        "GitHub",
+        "X",
+        "YouTube",
+        "Reddit",
+        "TikTok",
+        "Hacker News",
+        "Polymarket"
       ],
       "url": "https://moneywithai.net/bots/last30days/",
       "official_share_url": "https://x.ai/bot/ANv3NrqPfRcS9PdXku7h8"
@@ -84,6 +92,12 @@
     "X",
     "YouTube",
     "Grok",
+    "ScrapeCreators",
+    "GitHub",
+    "Reddit",
+    "TikTok",
+    "Hacker News",
+    "Polymarket",
     "Gmail"
   ],
   "diagram": {
@@ -115,7 +129,15 @@
         "name": "last30days",
         "does": "Finds new topics",
         "tools": [
-          "Grok"
+          "Grok",
+          "ScrapeCreators",
+          "GitHub",
+          "X",
+          "YouTube",
+          "Reddit",
+          "TikTok",
+          "Hacker News",
+          "Polymarket"
         ]
       },
       {

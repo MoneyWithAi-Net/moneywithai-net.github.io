@@ -30,14 +30,16 @@
       "role": "Scans pending calendar invites each weekday and drafts accept, decline, tentative or propose-new-time replies for your yes.",
       "creator": "Mike Mosley",
       "tools": [
-        "Grok"
+        "Grok",
+        "Calendar"
       ],
       "url": "https://moneywithai.net/bots/invite-rsvp-desk/",
       "official_share_url": "https://x.ai/bot/d6V6qGTZjc2lGt2OIk_C_"
     }
   ],
   "tools": [
-    "Grok"
+    "Grok",
+    "Calendar"
   ],
   "diagram": {
     "engine": "Grok Bot",
@@ -54,7 +56,8 @@
         "name": "Invite RSVP Desk",
         "does": "Drafts accept, decline, tentative or new-time replies each weekday",
         "tools": [
-          "Grok"
+          "Grok",
+          "Calendar"
         ]
       },
       {

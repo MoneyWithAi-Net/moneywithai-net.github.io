@@ -7,7 +7,8 @@
     "sub_use_case": "SEO and AI search",
     "summary": "An SEO and answer-engine teammate that reads your connected tools, recommends a stack and runs the program.",
     "tools": [
-      "Grok"
+      "Grok",
+      "Google Search Console"
     ],
     "creator": {
       "handle": "adamta",

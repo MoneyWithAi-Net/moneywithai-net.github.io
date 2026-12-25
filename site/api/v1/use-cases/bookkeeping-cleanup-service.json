@@ -67,7 +67,9 @@
       "role": "Handles recurring finance admin.",
       "creator": "Voxyz_ai",
       "tools": [
-        "Grok"
+        "Grok",
+        "Wise",
+        "PayPal"
       ],
       "url": "https://moneywithai.net/bots/ledger/",
       "official_share_url": null
@@ -91,7 +93,9 @@
     "OpenRouter",
     "Grok",
     "Google Drive",
-    "Email"
+    "Email",
+    "Wise",
+    "PayPal"
   ],
   "diagram": {
     "engine": "Grok Bot",
@@ -144,7 +148,9 @@
         "name": "Ledger",
         "does": "Runs monthly admin",
         "tools": [
-          "Grok"
+          "Grok",
+          "Wise",
+          "PayPal"
         ]
       },
       {

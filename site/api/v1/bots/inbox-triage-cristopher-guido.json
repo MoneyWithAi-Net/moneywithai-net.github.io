@@ -6,7 +6,8 @@
   "sub_use_case": "Inbox triage",
   "summary": "Gives small business owners and freelancers the few emails that need them each weekday morning, each with a short draft reply.",
   "tools": [
-    "Grok"
+    "Grok",
+    "Email"
   ],
   "creator": {
     "handle": "Cristopher Guido",

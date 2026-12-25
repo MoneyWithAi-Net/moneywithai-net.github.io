@@ -64,7 +64,8 @@
       "role": "Drafts a monthly customer email.",
       "creator": "_lovablecurves",
       "tools": [
-        "Grok"
+        "Grok",
+        "Mailchimp"
       ],
       "url": "https://moneywithai.net/bots/mailchimp-monthly-blast/",
       "official_share_url": "https://x.ai/bot/lcGQv8_I7UvJEWs3833LR"
@@ -75,8 +76,8 @@
     "OpenAI",
     "Grok",
     "Email",
-    "Shopify",
-    "Mailchimp"
+    "Mailchimp",
+    "Shopify"
   ],
   "diagram": {
     "engine": "Grok Bot",
@@ -126,7 +127,8 @@
         "name": "Mailchimp Monthly Blast",
         "does": "Drafts monthly email",
         "tools": [
-          "Grok"
+          "Grok",
+          "Mailchimp"
         ]
       },
       {

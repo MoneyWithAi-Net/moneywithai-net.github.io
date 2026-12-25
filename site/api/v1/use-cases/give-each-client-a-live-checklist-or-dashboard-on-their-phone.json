@@ -30,14 +30,16 @@
       "role": "Builds private live web pages such as dashboards, checklists and forms, and updates them when someone taps.",
       "creator": "Yin Lai",
       "tools": [
-        "Grok"
+        "Grok",
+        "Tailscale"
       ],
       "url": "https://moneywithai.net/bots/live-pages/",
       "official_share_url": "https://x.ai/bot/ignLvLJlOxOIenZPr-tTA"
     }
   ],
   "tools": [
-    "Grok"
+    "Grok",
+    "Tailscale"
   ],
   "diagram": {
     "engine": "Grok Bot",
@@ -58,7 +60,8 @@
         "name": "Live Pages",
         "does": "Builds the private page and updates it when a client taps",
         "tools": [
-          "Grok"
+          "Grok",
+          "Tailscale"
         ]
       },
       {

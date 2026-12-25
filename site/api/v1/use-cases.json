@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T10:19:26.000Z",
+  "generated_at": "2026-12-25T14:49:42.000Z",
   "api_version": "v1",
   "schema_revision": 2,
   "status_url": "https://moneywithai.net/api/v1/status.json",
@@ -6486,7 +6486,8 @@
           "role": "Pulls pain points from your keywords.",
           "creator": "tinkerersanky",
           "tools": [
-            "Grok"
+            "Grok",
+            "Reddit"
           ],
           "url": "https://moneywithai.net/bots/lurk-reddit-researcher/",
           "official_share_url": "https://x.ai/bot/12Gbp1lPVsfTVAHPXKd3B"
@@ -6547,7 +6548,8 @@
             "name": "Lurk (Reddit Researcher)",
             "does": "Pulls pain points",
             "tools": [
-              "Grok"
+              "Grok",
+              "Reddit"
             ]
           },
           {
@@ -11536,7 +11538,8 @@
           "role": "Drafts the monthly member email.",
           "creator": "_lovablecurves",
           "tools": [
-            "Grok"
+            "Grok",
+            "Mailchimp"
           ],
           "url": "https://moneywithai.net/bots/mailchimp-monthly-blast/",
           "official_share_url": "https://x.ai/bot/lcGQv8_I7UvJEWs3833LR"
@@ -11592,7 +11595,8 @@
             "name": "Mailchimp Monthly Blast",
             "does": "Drafts the email",
             "tools": [
-              "Grok"
+              "Grok",
+              "Mailchimp"
             ]
           },
           {
@@ -11665,7 +11669,8 @@
           "role": "Drafts the monthly email.",
           "creator": "_lovablecurves",
           "tools": [
-            "Grok"
+            "Grok",
+            "Mailchimp"
           ],
           "url": "https://moneywithai.net/bots/mailchimp-monthly-blast/",
           "official_share_url": "https://x.ai/bot/lcGQv8_I7UvJEWs3833LR"
@@ -11707,8 +11712,8 @@
       ],
       "tools": [
         "Grok",
-        "Email",
-        "Mailchimp"
+        "Mailchimp",
+        "Email"
       ],
       "diagram": {
         "engine": "Grok Bot",
@@ -11729,7 +11734,8 @@
             "name": "Mailchimp Monthly Blast",
             "does": "Drafts monthly email",
             "tools": [
-              "Grok"
+              "Grok",
+              "Mailchimp"
             ]
           },
           {
@@ -13489,7 +13495,8 @@
           "role": "Drafts a monthly customer email.",
           "creator": "_lovablecurves",
           "tools": [
-            "Grok"
+            "Grok",
+            "Mailchimp"
           ],
           "url": "https://moneywithai.net/bots/mailchimp-monthly-blast/",
           "official_share_url": "https://x.ai/bot/lcGQv8_I7UvJEWs3833LR"
@@ -13500,8 +13507,8 @@
         "OpenAI",
         "Grok",
         "Email",
-        "Shopify",
-        "Mailchimp"
+        "Mailchimp",
+        "Shopify"
       ],
       "diagram": {
         "engine": "Grok Bot",
@@ -13551,7 +13558,8 @@
             "name": "Mailchimp Monthly Blast",
             "does": "Drafts monthly email",
             "tools": [
-              "Grok"
+              "Grok",
+              "Mailchimp"
             ]
           },
           {
@@ -16262,7 +16270,9 @@
           "role": "Handles recurring finance admin.",
           "creator": "Voxyz_ai",
           "tools": [
-            "Grok"
+            "Grok",
+            "Wise",
+            "PayPal"
           ],
           "url": "https://moneywithai.net/bots/ledger/",
           "official_share_url": null
@@ -16286,7 +16296,9 @@
         "OpenRouter",
         "Grok",
         "Google Drive",
-        "Email"
+        "Email",
+        "Wise",
+        "PayPal"
       ],
       "diagram": {
         "engine": "Grok Bot",
@@ -16339,7 +16351,9 @@
             "name": "Ledger",
             "does": "Runs monthly admin",
             "tools": [
-              "Grok"
+              "Grok",
+              "Wise",
+              "PayPal"
             ]
           },
           {
@@ -18916,7 +18930,8 @@
           "role": "Sends a monthly member update.",
           "creator": "_lovablecurves",
           "tools": [
-            "Grok"
+            "Grok",
+            "Mailchimp"
           ],
           "url": "https://moneywithai.net/bots/mailchimp-monthly-blast/",
           "official_share_url": "https://x.ai/bot/lcGQv8_I7UvJEWs3833LR"
@@ -18975,7 +18990,8 @@
             "name": "Mailchimp Monthly Blast",
             "does": "Sends updates",
             "tools": [
-              "Grok"
+              "Grok",
+              "Mailchimp"
             ]
           },
           {
@@ -19380,7 +19396,8 @@
           "role": "Pulls pain points from Reddit.",
           "creator": "tinkerersanky",
           "tools": [
-            "Grok"
+            "Grok",
+            "Reddit"
           ],
           "url": "https://moneywithai.net/bots/lurk-reddit-researcher/",
           "official_share_url": "https://x.ai/bot/12Gbp1lPVsfTVAHPXKd3B"
@@ -19424,7 +19441,15 @@
           "role": "Shows what people said lately.",
           "creator": "mvanhorn",
           "tools": [
-            "Grok"
+            "Grok",
+            "ScrapeCreators",
+            "GitHub",
+            "X",
+            "YouTube",
+            "Reddit",
+            "TikTok",
+            "Hacker News",
+            "Polymarket"
           ],
           "url": "https://moneywithai.net/bots/last30days/",
           "official_share_url": "https://x.ai/bot/ANv3NrqPfRcS9PdXku7h8"
@@ -19432,8 +19457,15 @@
       ],
       "tools": [
         "Grok",
+        "Reddit",
         "Trends.vc",
-        "Reddit"
+        "ScrapeCreators",
+        "GitHub",
+        "X",
+        "YouTube",
+        "TikTok",
+        "Hacker News",
+        "Polymarket"
       ],
       "diagram": {
         "engine": "Grok Bot",
@@ -19454,7 +19486,8 @@
             "name": "Lurk (Reddit Researcher)",
             "does": "Pulls pain points",
             "tools": [
-              "Grok"
+              "Grok",
+              "Reddit"
             ]
           },
           {
@@ -19490,7 +19523,15 @@
             "name": "last30days",
             "does": "Checks recent talk",
             "tools": [
-              "Grok"
+              "Grok",
+              "ScrapeCreators",
+              "GitHub",
+              "X",
+              "YouTube",
+              "Reddit",
+              "TikTok",
+              "Hacker News",
+              "Polymarket"
             ]
           },
           {
@@ -20336,7 +20377,8 @@
           "tools": [
             "Grok",
             "Slack",
-            "Email"
+            "Email",
+            "Calendar"
           ],
           "url": "https://moneywithai.net/bots/chief-of-staff-aryaman/",
           "official_share_url": "https://x.ai/bot/XjQ-AZTMrGLmQOTeMu3LF"
@@ -20390,6 +20432,7 @@
         "Grok",
         "Slack",
         "Email",
+        "Calendar",
         "Notion",
         "Gmail",
         "Google Calendar"
@@ -20419,7 +20462,8 @@
             "tools": [
               "Grok",
               "Slack",
-              "Email"
+              "Email",
+              "Calendar"
             ]
           },
           {
@@ -20529,7 +20573,8 @@
           "creator": "JyKim90832",
           "tools": [
             "Grok",
-            "Email"
+            "Email",
+            "Calendar"
           ],
           "url": "https://moneywithai.net/bots/ceo-morning-secretary/",
           "official_share_url": "https://x.ai/bot/Xs4d8TKbYwAGEY3voOBaX"
@@ -20543,7 +20588,8 @@
             "Grok",
             "Email",
             "Notion",
-            "Slack"
+            "Slack",
+            "Calendar"
           ],
           "url": "https://moneywithai.net/bots/jess-executive-assistant/",
           "official_share_url": "https://x.ai/bot/Nmv2fCQEcQc3EHzVXJZKN"
@@ -20576,6 +20622,7 @@
       "tools": [
         "Grok",
         "Email",
+        "Calendar",
         "Notion",
         "Slack",
         "Gmail",
@@ -20603,7 +20650,8 @@
             "does": "Writes morning brief",
             "tools": [
               "Grok",
-              "Email"
+              "Email",
+              "Calendar"
             ]
           },
           {
@@ -20615,7 +20663,8 @@
               "Grok",
               "Email",
               "Notion",
-              "Slack"
+              "Slack",
+              "Calendar"
             ]
           },
           {
@@ -21413,7 +21462,15 @@
           "role": "Finds what people discussed lately.",
           "creator": "mvanhorn",
           "tools": [
-            "Grok"
+            "Grok",
+            "ScrapeCreators",
+            "GitHub",
+            "X",
+            "YouTube",
+            "Reddit",
+            "TikTok",
+            "Hacker News",
+            "Polymarket"
           ],
           "url": "https://moneywithai.net/bots/last30days/",
           "official_share_url": "https://x.ai/bot/ANv3NrqPfRcS9PdXku7h8"
@@ -21456,6 +21513,12 @@
         "X",
         "YouTube",
         "Grok",
+        "ScrapeCreators",
+        "GitHub",
+        "Reddit",
+        "TikTok",
+        "Hacker News",
+        "Polymarket",
         "Gmail"
       ],
       "diagram": {
@@ -21487,7 +21550,15 @@
             "name": "last30days",
             "does": "Finds new topics",
             "tools": [
-              "Grok"
+              "Grok",
+              "ScrapeCreators",
+              "GitHub",
+              "X",
+              "YouTube",
+              "Reddit",
+              "TikTok",
+              "Hacker News",
+              "Polymarket"
             ]
           },
           {
@@ -24091,14 +24162,16 @@
           "role": "Reads the newsletters and podcasts you subscribe to its email and sends one daily report with summaries and 1 to 10 uniqueness ratings.",
           "creator": "Brian",
           "tools": [
-            "Grok"
+            "Grok",
+            "Email"
           ],
           "url": "https://moneywithai.net/bots/email-newsletter-daily-report/",
           "official_share_url": "https://x.ai/bot/F4GyQybzyfsBx6iXlwbHk"
         }
       ],
       "tools": [
-        "Grok"
+        "Grok",
+        "Email"
       ],
       "diagram": {
         "engine": "Grok Bot",
@@ -24115,7 +24188,8 @@
             "name": "Email Newsletter Daily Report",
             "does": "Summarizes each item and rates its uniqueness",
             "tools": [
-              "Grok"
+              "Grok",
+              "Email"
             ]
           },
           {
@@ -24802,14 +24876,16 @@
           "role": "Scans pending calendar invites each weekday and drafts accept, decline, tentative or propose-new-time replies for your yes.",
           "creator": "Mike Mosley",
           "tools": [
-            "Grok"
+            "Grok",
+            "Calendar"
           ],
           "url": "https://moneywithai.net/bots/invite-rsvp-desk/",
           "official_share_url": "https://x.ai/bot/d6V6qGTZjc2lGt2OIk_C_"
         }
       ],
       "tools": [
-        "Grok"
+        "Grok",
+        "Calendar"
       ],
       "diagram": {
         "engine": "Grok Bot",
@@ -24826,7 +24902,8 @@
             "name": "Invite RSVP Desk",
             "does": "Drafts accept, decline, tentative or new-time replies each weekday",
             "tools": [
-              "Grok"
+              "Grok",
+              "Calendar"
             ]
           },
           {
@@ -26993,14 +27070,16 @@
           "role": "Builds private live web pages such as dashboards, checklists and forms, and updates them when someone taps.",
           "creator": "Yin Lai",
           "tools": [
-            "Grok"
+            "Grok",
+            "Tailscale"
           ],
           "url": "https://moneywithai.net/bots/live-pages/",
           "official_share_url": "https://x.ai/bot/ignLvLJlOxOIenZPr-tTA"
         }
       ],
       "tools": [
-        "Grok"
+        "Grok",
+        "Tailscale"
       ],
       "diagram": {
         "engine": "Grok Bot",
@@ -27021,7 +27100,8 @@
             "name": "Live Pages",
             "does": "Builds the private page and updates it when a client taps",
             "tools": [
-              "Grok"
+              "Grok",
+              "Tailscale"
             ]
           },
           {
@@ -33307,7 +33387,8 @@
           "tools": [
             "Grok",
             "Slack",
-            "Email"
+            "Email",
+            "Calendar"
           ],
           "url": "https://moneywithai.net/bots/chief-of-staff-aryaman/",
           "official_share_url": "https://x.ai/bot/XjQ-AZTMrGLmQOTeMu3LF"
@@ -33316,7 +33397,8 @@
       "tools": [
         "Grok",
         "Slack",
-        "Email"
+        "Email",
+        "Calendar"
       ],
       "diagram": {
         "engine": "Grok Bot",
@@ -33348,7 +33430,8 @@
             "tools": [
               "Grok",
               "Slack",
-              "Email"
+              "Email",
+              "Calendar"
             ]
           },
           {
@@ -34004,7 +34087,8 @@
           "tools": [
             "Grok",
             "Slack",
-            "Email"
+            "Email",
+            "Calendar"
           ],
           "url": "https://moneywithai.net/bots/chief-of-staff-aryaman/",
           "official_share_url": "https://x.ai/bot/XjQ-AZTMrGLmQOTeMu3LF"
@@ -34015,7 +34099,8 @@
         "Claude Code",
         "Codex",
         "Slack",
-        "Email"
+        "Email",
+        "Calendar"
       ],
       "diagram": {
         "engine": "Grok Bot",
@@ -34058,7 +34143,8 @@
             "tools": [
               "Grok",
               "Slack",
-              "Email"
+              "Email",
+              "Calendar"
             ]
           },
           {
@@ -39740,14 +39826,16 @@
           "role": "Keeps your own visit times in one calendar you control.",
           "creator": "@josephscottelli",
           "tools": [
-            "Grok"
+            "Grok",
+            "Calendar"
           ],
           "url": "https://moneywithai.net/bots/calendar-manager/",
           "official_share_url": "https://x.ai/bot/Awo50vxQeDKxmot5ZjphN"
         }
       ],
       "tools": [
-        "Grok"
+        "Grok",
+        "Calendar"
       ],
       "diagram": {
         "engine": "Grok Bot",
@@ -39777,7 +39865,8 @@
             "name": "Calendar Manager",
             "does": "Keeps visit times in your calendar",
             "tools": [
-              "Grok"
+              "Grok",
+              "Calendar"
             ]
           },
           {
@@ -40356,7 +40445,8 @@
           "role": "Market Researcher: Compares the change with what you already use.",
           "creator": "Josh Kim",
           "tools": [
-            "Grok"
+            "Grok",
+            "X"
           ],
           "url": "https://moneywithai.net/bots/market-researcher/",
           "official_share_url": "https://x.ai/bot/xzkXiUbdYfPd7g30OhLGf"
@@ -40391,7 +40481,8 @@
             "name": "Market Researcher",
             "does": "Adds context for your use",
             "tools": [
-              "Grok"
+              "Grok",
+              "X"
             ]
           },
           {
@@ -40828,14 +40919,16 @@
           "role": "Market Researcher: Checks the tagged claims against other sources.",
           "creator": "Josh Kim",
           "tools": [
-            "Grok"
+            "Grok",
+            "X"
           ],
           "url": "https://moneywithai.net/bots/market-researcher/",
           "official_share_url": "https://x.ai/bot/xzkXiUbdYfPd7g30OhLGf"
         }
       ],
       "tools": [
-        "Grok"
+        "Grok",
+        "X"
       ],
       "diagram": {
         "engine": "Grok Bot",
@@ -40861,7 +40954,8 @@
             "name": "Market Researcher",
             "does": "Adds context for your use",
             "tools": [
-              "Grok"
+              "Grok",
+              "X"
             ]
           },
           {
@@ -42810,7 +42904,9 @@
           "role": "Reads the business mailbox without write access and adds a row for each money movement to a Google Sheets ledger.",
           "creator": "johnboyle",
           "tools": [
-            "Grok"
+            "Grok",
+            "Email",
+            "Google Sheets"
           ],
           "url": "https://moneywithai.net/bots/finance-bot/",
           "official_share_url": "https://x.ai/bot/n-LVavRHTPJnFnBS50XTk"
@@ -42828,7 +42924,9 @@
         }
       ],
       "tools": [
-        "Grok"
+        "Grok",
+        "Email",
+        "Google Sheets"
       ],
       "diagram": {
         "engine": "Grok Bot",
@@ -42845,7 +42943,9 @@
             "name": "Finance Bot",
             "does": "Adds a ledger row for each money movement",
             "tools": [
-              "Grok"
+              "Grok",
+              "Email",
+              "Google Sheets"
             ]
           },
           {
@@ -43528,14 +43628,16 @@
           "role": "Handles scheduling once you choose a task for the agent.",
           "creator": "@josephscottelli",
           "tools": [
-            "Grok"
+            "Grok",
+            "Calendar"
           ],
           "url": "https://moneywithai.net/bots/calendar-manager/",
           "official_share_url": "https://x.ai/bot/Awo50vxQeDKxmot5ZjphN"
         }
       ],
       "tools": [
-        "Grok"
+        "Grok",
+        "Calendar"
       ],
       "diagram": {
         "engine": "Grok Bot",
@@ -43561,7 +43663,8 @@
             "name": "Calendar Manager",
             "does": "Books the trial session on your calendar",
             "tools": [
-              "Grok"
+              "Grok",
+              "Calendar"
             ]
           },
           {
@@ -43645,14 +43748,18 @@
           "role": "Keeps the money in and out tidy for the review.",
           "creator": "johnboyle",
           "tools": [
-            "Grok"
+            "Grok",
+            "Email",
+            "Google Sheets"
           ],
           "url": "https://moneywithai.net/bots/finance-bot/",
           "official_share_url": "https://x.ai/bot/n-LVavRHTPJnFnBS50XTk"
         }
       ],
       "tools": [
-        "Grok"
+        "Grok",
+        "Email",
+        "Google Sheets"
       ],
       "diagram": {
         "engine": "Grok Bot",
@@ -43678,7 +43785,9 @@
             "name": "Finance Bot",
             "does": "Keeps the ledger current",
             "tools": [
-              "Grok"
+              "Grok",
+              "Email",
+              "Google Sheets"
             ]
           },
           {

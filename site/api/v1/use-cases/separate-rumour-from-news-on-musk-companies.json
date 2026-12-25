@@ -39,14 +39,16 @@
       "role": "Market Researcher: Checks the tagged claims against other sources.",
       "creator": "Josh Kim",
       "tools": [
-        "Grok"
+        "Grok",
+        "X"
       ],
       "url": "https://moneywithai.net/bots/market-researcher/",
       "official_share_url": "https://x.ai/bot/xzkXiUbdYfPd7g30OhLGf"
     }
   ],
   "tools": [
-    "Grok"
+    "Grok",
+    "X"
   ],
   "diagram": {
     "engine": "Grok Bot",
@@ -72,7 +74,8 @@
         "name": "Market Researcher",
         "does": "Adds context for your use",
         "tools": [
-          "Grok"
+          "Grok",
+          "X"
         ]
       },
       {

@@ -7,7 +7,8 @@
     "sub_use_case": "Client confirmations",
     "summary": "Runs the calendar for a busy service business: turns quick notes into appointments with addresses, cleans old events and keeps a visit history for routes.",
     "tools": [
-      "Grok"
+      "Grok",
+      "Calendar"
     ],
     "creator": {
       "handle": "@josephscottelli",

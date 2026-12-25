@@ -7,7 +7,14 @@
     "sub_use_case": "Sales-call support",
     "summary": "Researches one account before a meeting or deal review: recent changes, key people, past contact and open questions, with sources.",
     "tools": [
-      "Grok"
+      "Grok",
+      "Salesforce",
+      "Gmail",
+      "Google Calendar",
+      "Slack",
+      "Notion",
+      "Google Sheets",
+      "Granola"
     ],
     "creator": {
       "handle": "Stefan Markarian",

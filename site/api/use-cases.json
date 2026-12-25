@@ -1,7 +1,7 @@
 {
   "name": "Money With AI: business use cases",
   "url": "https://moneywithai.net/use-cases/",
-  "generated_at": "2026-12-25T10:19:26.000Z",
+  "generated_at": "2026-12-25T14:49:42.000Z",
   "count": 299,
   "license_note": "Listings are public facts (name, creator, tools, category, source link) with credit to each creator. Summaries are written by Money With AI. Creator prompts are not included unless the creator opted in; a starter_prompt is written and tested by Money With AI, not by the creator. Quote freely with a link back to the listing and the original source. Site code: MIT License; the full notice is at https://moneywithai.net/LICENSE.txt.",
   "attribution": "Credit the bot creator (creator.handle, creator.url) and link the original source (source_url) plus our listing page (url). Summaries are ours; no prompt text is included.",
@@ -3926,7 +3926,8 @@
           "creator": "tinkerersanky",
           "creator_url": "https://x.com/tinkerersanky",
           "tools": [
-            "Grok"
+            "Grok",
+            "Reddit"
           ],
           "category": "Research and Ops",
           "source_url": "https://x.com/tinkerersanky/status/2093398451958489561",
@@ -7406,7 +7407,8 @@
           "creator": "_lovablecurves",
           "creator_url": "https://x.com/_lovablecurves",
           "tools": [
-            "Grok"
+            "Grok",
+            "Mailchimp"
           ],
           "category": "Content and Marketing",
           "source_url": "https://x.com/_lovablecurves/status/2101138021428965531",
@@ -7462,8 +7464,8 @@
       },
       "tools": [
         "Grok",
-        "Email",
-        "Mailchimp"
+        "Mailchimp",
+        "Email"
       ],
       "bots": [
         {
@@ -7473,7 +7475,8 @@
           "creator": "_lovablecurves",
           "creator_url": "https://x.com/_lovablecurves",
           "tools": [
-            "Grok"
+            "Grok",
+            "Mailchimp"
           ],
           "category": "Content and Marketing",
           "source_url": "https://x.com/_lovablecurves/status/2101138021428965531",
@@ -8674,8 +8677,8 @@
         "OpenAI",
         "Grok",
         "Email",
-        "Shopify",
-        "Mailchimp"
+        "Mailchimp",
+        "Shopify"
       ],
       "bots": [
         {
@@ -8729,7 +8732,8 @@
           "creator": "_lovablecurves",
           "creator_url": "https://x.com/_lovablecurves",
           "tools": [
-            "Grok"
+            "Grok",
+            "Mailchimp"
           ],
           "category": "Content and Marketing",
           "source_url": "https://x.com/_lovablecurves/status/2101138021428965531",
@@ -10571,7 +10575,9 @@
         "OpenRouter",
         "Grok",
         "Google Drive",
-        "Email"
+        "Email",
+        "Wise",
+        "PayPal"
       ],
       "bots": [
         {
@@ -10628,7 +10634,9 @@
           "creator": "Voxyz_ai",
           "creator_url": "https://x.com/Voxyz_ai",
           "tools": [
-            "Grok"
+            "Grok",
+            "Wise",
+            "PayPal"
           ],
           "category": "Finance",
           "source_url": "https://x.com/Voxyz_ai/status/2089355252306767990",
@@ -12410,7 +12418,8 @@
           "creator": "_lovablecurves",
           "creator_url": "https://x.com/_lovablecurves",
           "tools": [
-            "Grok"
+            "Grok",
+            "Mailchimp"
           ],
           "category": "Content and Marketing",
           "source_url": "https://x.com/_lovablecurves/status/2101138021428965531",
@@ -12679,8 +12688,15 @@
       },
       "tools": [
         "Grok",
+        "Reddit",
         "Trends.vc",
-        "Reddit"
+        "ScrapeCreators",
+        "GitHub",
+        "X",
+        "YouTube",
+        "TikTok",
+        "Hacker News",
+        "Polymarket"
       ],
       "bots": [
         {
@@ -12690,7 +12706,8 @@
           "creator": "tinkerersanky",
           "creator_url": "https://x.com/tinkerersanky",
           "tools": [
-            "Grok"
+            "Grok",
+            "Reddit"
           ],
           "category": "Research and Ops",
           "source_url": "https://x.com/tinkerersanky/status/2093398451958489561",
@@ -12746,7 +12763,15 @@
           "creator": "mvanhorn",
           "creator_url": "https://x.com/mvanhorn",
           "tools": [
-            "Grok"
+            "Grok",
+            "ScrapeCreators",
+            "GitHub",
+            "X",
+            "YouTube",
+            "Reddit",
+            "TikTok",
+            "Hacker News",
+            "Polymarket"
           ],
           "category": "Research and Ops",
           "source_url": "https://x.com/mvanhorn/status/2093466618718245198",
@@ -13358,6 +13383,7 @@
         "Grok",
         "Slack",
         "Email",
+        "Calendar",
         "Notion",
         "Gmail",
         "Google Calendar"
@@ -13372,7 +13398,8 @@
           "tools": [
             "Grok",
             "Slack",
-            "Email"
+            "Email",
+            "Calendar"
           ],
           "category": "Research and Ops",
           "source_url": "https://x.com/aryamankhawow/status/2093385343928033312",
@@ -13492,6 +13519,7 @@
       "tools": [
         "Grok",
         "Email",
+        "Calendar",
         "Notion",
         "Slack",
         "Gmail",
@@ -13508,7 +13536,8 @@
           "creator_url": "https://x.com/JyKim90832",
           "tools": [
             "Grok",
-            "Email"
+            "Email",
+            "Calendar"
           ],
           "category": "Research and Ops",
           "source_url": "https://x.com/JyKim90832/status/2101196598193635602",
@@ -13525,7 +13554,8 @@
             "Grok",
             "Email",
             "Notion",
-            "Slack"
+            "Slack",
+            "Calendar"
           ],
           "category": "Research and Ops",
           "source_url": "https://x.com/LoganARobison/status/2093380304891167113",
@@ -14085,6 +14115,12 @@
         "X",
         "YouTube",
         "Grok",
+        "ScrapeCreators",
+        "GitHub",
+        "Reddit",
+        "TikTok",
+        "Hacker News",
+        "Polymarket",
         "Gmail"
       ],
       "bots": [
@@ -14110,7 +14146,15 @@
           "creator": "mvanhorn",
           "creator_url": "https://x.com/mvanhorn",
           "tools": [
-            "Grok"
+            "Grok",
+            "ScrapeCreators",
+            "GitHub",
+            "X",
+            "YouTube",
+            "Reddit",
+            "TikTok",
+            "Hacker News",
+            "Polymarket"
           ],
           "category": "Research and Ops",
           "source_url": "https://x.com/mvanhorn/status/2093466618718245198",
@@ -15526,7 +15570,8 @@
         "claim_label": "E"
       },
       "tools": [
-        "Grok"
+        "Grok",
+        "Email"
       ],
       "bots": [
         {
@@ -15536,7 +15581,8 @@
           "creator": "Brian",
           "creator_url": "https://x.ai/bot/F4GyQybzyfsBx6iXlwbHk",
           "tools": [
-            "Grok"
+            "Grok",
+            "Email"
           ],
           "category": "Research and Ops",
           "source_url": "https://x.ai/bot/F4GyQybzyfsBx6iXlwbHk",
@@ -15796,7 +15842,8 @@
         "claim_label": "E"
       },
       "tools": [
-        "Grok"
+        "Grok",
+        "Calendar"
       ],
       "bots": [
         {
@@ -15806,7 +15853,8 @@
           "creator": "Mike Mosley",
           "creator_url": "https://x.ai/bot/d6V6qGTZjc2lGt2OIk_C_",
           "tools": [
-            "Grok"
+            "Grok",
+            "Calendar"
           ],
           "category": "Research and Ops",
           "source_url": "https://x.ai/bot/d6V6qGTZjc2lGt2OIk_C_",
@@ -16670,7 +16718,8 @@
         "claim_label": "E"
       },
       "tools": [
-        "Grok"
+        "Grok",
+        "Tailscale"
       ],
       "bots": [
         {
@@ -16680,7 +16729,8 @@
           "creator": "Yin Lai",
           "creator_url": "https://x.ai/bot/ignLvLJlOxOIenZPr-tTA",
           "tools": [
-            "Grok"
+            "Grok",
+            "Tailscale"
           ],
           "category": "Client Services",
           "source_url": "https://x.ai/bot/ignLvLJlOxOIenZPr-tTA",
@@ -19802,7 +19852,8 @@
       "tools": [
         "Grok",
         "Slack",
-        "Email"
+        "Email",
+        "Calendar"
       ],
       "bots": [
         {
@@ -19828,7 +19879,8 @@
           "tools": [
             "Grok",
             "Slack",
-            "Email"
+            "Email",
+            "Calendar"
           ],
           "category": "Research and Ops",
           "source_url": "https://x.com/aryamankhawow/status/2093385343928033312",
@@ -20200,7 +20252,8 @@
         "Claude Code",
         "Codex",
         "Slack",
-        "Email"
+        "Email",
+        "Calendar"
       ],
       "bots": [
         {
@@ -20242,7 +20295,8 @@
           "tools": [
             "Grok",
             "Slack",
-            "Email"
+            "Email",
+            "Calendar"
           ],
           "category": "Research and Ops",
           "source_url": "https://x.com/aryamankhawow/status/2093385343928033312",
@@ -23525,7 +23579,8 @@
         "claim_label": "E"
       },
       "tools": [
-        "Grok"
+        "Grok",
+        "Calendar"
       ],
       "bots": [
         {
@@ -23549,7 +23604,8 @@
           "creator": "@josephscottelli",
           "creator_url": "https://x.ai/bot/Awo50vxQeDKxmot5ZjphN",
           "tools": [
-            "Grok"
+            "Grok",
+            "Calendar"
           ],
           "category": "Client Services",
           "source_url": "https://x.ai/bot/Awo50vxQeDKxmot5ZjphN",
@@ -23896,7 +23952,8 @@
           "creator": "Josh Kim",
           "creator_url": "https://x.ai/bot/xzkXiUbdYfPd7g30OhLGf",
           "tools": [
-            "Grok"
+            "Grok",
+            "X"
           ],
           "category": "Research and Ops",
           "source_url": "https://x.ai/bot/xzkXiUbdYfPd7g30OhLGf",
@@ -24142,7 +24199,8 @@
         "claim_label": "E"
       },
       "tools": [
-        "Grok"
+        "Grok",
+        "X"
       ],
       "bots": [
         {
@@ -24166,7 +24224,8 @@
           "creator": "Josh Kim",
           "creator_url": "https://x.ai/bot/xzkXiUbdYfPd7g30OhLGf",
           "tools": [
-            "Grok"
+            "Grok",
+            "X"
           ],
           "category": "Research and Ops",
           "source_url": "https://x.ai/bot/xzkXiUbdYfPd7g30OhLGf",
@@ -25264,7 +25323,9 @@
         "claim_label": "E"
       },
       "tools": [
-        "Grok"
+        "Grok",
+        "Email",
+        "Google Sheets"
       ],
       "bots": [
         {
@@ -25274,7 +25335,9 @@
           "creator": "johnboyle",
           "creator_url": "https://x.com/johnboyle",
           "tools": [
-            "Grok"
+            "Grok",
+            "Email",
+            "Google Sheets"
           ],
           "category": "Finance",
           "source_url": "https://x.ai/bot/n-LVavRHTPJnFnBS50XTk",
@@ -25661,7 +25724,8 @@
         "claim_label": "E"
       },
       "tools": [
-        "Grok"
+        "Grok",
+        "Calendar"
       ],
       "bots": [
         {
@@ -25685,7 +25749,8 @@
           "creator": "@josephscottelli",
           "creator_url": "https://x.ai/bot/Awo50vxQeDKxmot5ZjphN",
           "tools": [
-            "Grok"
+            "Grok",
+            "Calendar"
           ],
           "category": "Client Services",
           "source_url": "https://x.ai/bot/Awo50vxQeDKxmot5ZjphN",
@@ -25726,7 +25791,9 @@
         "claim_label": "E"
       },
       "tools": [
-        "Grok"
+        "Grok",
+        "Email",
+        "Google Sheets"
       ],
       "bots": [
         {
@@ -25750,7 +25817,9 @@
           "creator": "johnboyle",
           "creator_url": "https://x.com/johnboyle",
           "tools": [
-            "Grok"
+            "Grok",
+            "Email",
+            "Google Sheets"
           ],
           "category": "Finance",
           "source_url": "https://x.ai/bot/n-LVavRHTPJnFnBS50XTk",

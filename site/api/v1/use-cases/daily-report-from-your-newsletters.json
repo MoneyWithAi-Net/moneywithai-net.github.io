@@ -30,14 +30,16 @@
       "role": "Reads the newsletters and podcasts you subscribe to its email and sends one daily report with summaries and 1 to 10 uniqueness ratings.",
       "creator": "Brian",
       "tools": [
-        "Grok"
+        "Grok",
+        "Email"
       ],
       "url": "https://moneywithai.net/bots/email-newsletter-daily-report/",
       "official_share_url": "https://x.ai/bot/F4GyQybzyfsBx6iXlwbHk"
     }
   ],
   "tools": [
-    "Grok"
+    "Grok",
+    "Email"
   ],
   "diagram": {
     "engine": "Grok Bot",
@@ -54,7 +56,8 @@
         "name": "Email Newsletter Daily Report",
         "does": "Summarizes each item and rates its uniqueness",
         "tools": [
-          "Grok"
+          "Grok",
+          "Email"
         ]
       },
       {

@@ -7,7 +7,11 @@
     "sub_use_case": "Outbound prospecting",
     "summary": "Tracks hiring activity at the companies you choose, flags meaningful changes and links them to accounts and owners for your sales research.",
     "tools": [
-      "Grok"
+      "Grok",
+      "Google Sheets",
+      "Notion",
+      "Slack",
+      "Salesforce"
     ],
     "creator": {
       "handle": "Simon Lackowski",

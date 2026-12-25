@@ -7,7 +7,8 @@
   "summary": "Scans email and calendar every weekday morning, archives junk, drafts replies it never sends and hands you a short brief.",
   "tools": [
     "Grok",
-    "Email"
+    "Email",
+    "Calendar"
   ],
   "creator": {
     "handle": "SmoresBoy Jack",

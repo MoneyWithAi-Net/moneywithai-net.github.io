@@ -40,7 +40,8 @@
       "role": "Pulls pain points from your keywords.",
       "creator": "tinkerersanky",
       "tools": [
-        "Grok"
+        "Grok",
+        "Reddit"
       ],
       "url": "https://moneywithai.net/bots/lurk-reddit-researcher/",
       "official_share_url": "https://x.ai/bot/12Gbp1lPVsfTVAHPXKd3B"
@@ -101,7 +102,8 @@
         "name": "Lurk (Reddit Researcher)",
         "does": "Pulls pain points",
         "tools": [
-          "Grok"
+          "Grok",
+          "Reddit"
         ]
       },
       {

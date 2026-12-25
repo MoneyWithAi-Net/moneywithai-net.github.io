@@ -1,7 +1,7 @@
 {
   "name": "Money With AI",
   "url": "https://moneywithai.net",
-  "generated_at": "2026-12-25T10:19:26.000Z",
+  "generated_at": "2026-12-25T14:49:42.000Z",
   "count": 878,
   "license_note": "Listings are public facts (name, creator, tools, category, source link) with credit to each creator. Summaries are written by Money With AI. Creator prompts are not included unless the creator opted in; a starter_prompt is written and tested by Money With AI, not by the creator. Quote freely with a link back to the listing and the original source. Site code: MIT License; the full notice is at https://moneywithai.net/LICENSE.txt.",
   "attribution": "Credit the bot creator (creator.handle, creator.url) and link the original source (source_url) plus our listing page (url). Summaries are ours; no prompt text is included.",
@@ -1262,7 +1262,8 @@
       "tools": [
         "Grok",
         "Email",
-        "Google Drive"
+        "Google Drive",
+        "Calendar"
       ],
       "creator": {
         "handle": "Michael Krantz",
@@ -3212,7 +3213,8 @@
       "sub_use_case": "Client confirmations",
       "summary": "Runs the calendar for a busy service business: turns quick notes into appointments with addresses, cleans old events and keeps a visit history for routes.",
       "tools": [
-        "Grok"
+        "Grok",
+        "Calendar"
       ],
       "creator": {
         "handle": "@josephscottelli",
@@ -3685,7 +3687,8 @@
       "summary": "A weekday morning brief for a non-technical CEO covering the calendar and mail that needs a decision, read aloud.",
       "tools": [
         "Grok",
-        "Email"
+        "Email",
+        "Calendar"
       ],
       "creator": {
         "handle": "JyKim90832",
@@ -3934,7 +3937,8 @@
       "summary": "Scans email and calendar every weekday morning, archives junk, drafts replies it never sends and hands you a short brief.",
       "tools": [
         "Grok",
-        "Email"
+        "Email",
+        "Calendar"
       ],
       "creator": {
         "handle": "SmoresBoy Jack",
@@ -4018,7 +4022,8 @@
       "summary": "Keeps track of open loops, drafts replies and runs a morning inbox and calendar check, leaving a written log after each job.",
       "tools": [
         "Grok",
-        "Email"
+        "Email",
+        "Calendar"
       ],
       "creator": {
         "handle": "Cameron",
@@ -4311,7 +4316,8 @@
       "tools": [
         "Grok",
         "Slack",
-        "Email"
+        "Email",
+        "Calendar"
       ],
       "creator": {
         "handle": "aryamankhawow",
@@ -4835,7 +4841,8 @@
       "sub_use_case": "Planning and projects",
       "summary": "A calendar helper that finds meeting times, protects focus time, moves flexible meetings and sends a weekly time check.",
       "tools": [
-        "Grok"
+        "Grok",
+        "Calendar"
       ],
       "creator": {
         "handle": "Naoufal El hassnaoui",
@@ -8462,7 +8469,8 @@
       "summary": "Collects every question your bots, inbox and calendar are waiting on, drafts a default answer for each and sends one short daily card.",
       "tools": [
         "Grok",
-        "Email"
+        "Email",
+        "Calendar"
       ],
       "creator": {
         "handle": "Prithvi Datla",
@@ -10084,7 +10092,8 @@
       "sub_use_case": "Product listings and creative",
       "summary": "Organizes creative work for an online store: listing files by SKU, product images, mood boards, shot lists and competitor research.",
       "tools": [
-        "Grok"
+        "Grok",
+        "Higgsfield"
       ],
       "creator": {
         "handle": "Shalom Serraf",
@@ -10332,7 +10341,8 @@
       "sub_use_case": "Market notes",
       "summary": "Reads the newsletters and podcasts you subscribe it to and sends one daily report with summaries and a uniqueness rating.",
       "tools": [
-        "Grok"
+        "Grok",
+        "Email"
       ],
       "creator": {
         "handle": "Brian",
@@ -10540,7 +10550,12 @@
       "sub_use_case": "Product and engineering",
       "summary": "A tech lead that drives your AI coding command-line tools from plan and design through build, review and pull request. Merging waits for your OK.",
       "tools": [
-        "Grok"
+        "Grok",
+        "Codex",
+        "Droid",
+        "Kiro",
+        "Devin",
+        "OpenCode"
       ],
       "creator": {
         "handle": "Igor Beleza",
@@ -10914,7 +10929,14 @@
       "sub_use_case": "Client delivery",
       "summary": "Turns event details into a run of show, guest list and day-of checklist and tracks vendors, guests and travel.",
       "tools": [
-        "Grok"
+        "Grok",
+        "Slack",
+        "Notion",
+        "Linear",
+        "Figma",
+        "Gmail",
+        "Google Calendar",
+        "Google Sheets"
       ],
       "creator": {
         "handle": "Jenna Nanpei",
@@ -11482,7 +11504,9 @@
       "sub_use_case": "Bookkeeping and reporting",
       "summary": "Reads a business mailbox without write access, logs money in and out as rows in a ledger, and builds a month-end profit and loss statement from those rows.",
       "tools": [
-        "Grok"
+        "Grok",
+        "Email",
+        "Google Sheets"
       ],
       "creator": {
         "handle": "johnboyle",
@@ -11985,7 +12009,8 @@
       "summary": "Gives a founder with several ventures a morning brief across calendars and inboxes, a weekly recap and CRM follow-ups.",
       "tools": [
         "Grok",
-        "Email"
+        "Email",
+        "Calendar"
       ],
       "creator": {
         "handle": "Mike Makar",
@@ -12104,7 +12129,8 @@
       "sub_use_case": "Brand social",
       "summary": "Learns your niche, connects Buffer or another posting tool, checks what is trending each day and drafts posts for you.",
       "tools": [
-        "Grok"
+        "Grok",
+        "Buffer"
       ],
       "creator": {
         "handle": "Parker",
@@ -12314,7 +12340,8 @@
       "sub_use_case": "Paid ads",
       "summary": "Finds long-running Meta ads in GetHookd, groups them by angle and points out gaps you could test in your own creative.",
       "tools": [
-        "Grok"
+        "Grok",
+        "GetHookd"
       ],
       "creator": {
         "handle": "Krste Kovaceski",
@@ -13219,7 +13246,14 @@
       "sub_use_case": "Sales-call support",
       "summary": "Researches one account before a meeting or deal review: recent changes, key people, past contact and open questions, with sources.",
       "tools": [
-        "Grok"
+        "Grok",
+        "Salesforce",
+        "Gmail",
+        "Google Calendar",
+        "Slack",
+        "Notion",
+        "Google Sheets",
+        "Granola"
       ],
       "creator": {
         "handle": "Stefan Markarian",
@@ -13302,7 +13336,13 @@
       "sub_use_case": "Outbound prospecting",
       "summary": "Finds warm ways into a target account through mutual contacts and past conversations, ranks them and drafts the intro request.",
       "tools": [
-        "Grok"
+        "Grok",
+        "Gmail",
+        "Google Calendar",
+        "Salesforce",
+        "Notion",
+        "Google Sheets",
+        "Slack"
       ],
       "creator": {
         "handle": "Brian Joseph",
@@ -14003,7 +14043,8 @@
       "sub_use_case": "Product and engineering",
       "summary": "Coordinates a team of coding agents through the herdr tool for long build sessions, using the models and repo rules you already have.",
       "tools": [
-        "Grok"
+        "Grok",
+        "herdr"
       ],
       "creator": {
         "handle": "Terp Network - Public Blockchain",
@@ -14164,7 +14205,11 @@
       "sub_use_case": "Outbound prospecting",
       "summary": "Tracks hiring activity at the companies you choose, flags meaningful changes and links them to accounts and owners for your sales research.",
       "tools": [
-        "Grok"
+        "Grok",
+        "Google Sheets",
+        "Notion",
+        "Slack",
+        "Salesforce"
       ],
       "creator": {
         "handle": "Simon Lackowski",
@@ -14370,7 +14415,8 @@
       "sub_use_case": "Product and engineering",
       "summary": "Finds the Hugging Face model, dataset or setup that fits your AI task, then helps you test, fine-tune, deploy or fix it.",
       "tools": [
-        "Grok"
+        "Grok",
+        "Hugging Face"
       ],
       "creator": {
         "handle": "Lalit Sonawane",
@@ -14953,7 +14999,8 @@
       "sub_use_case": "Inbox triage",
       "summary": "Gives small business owners and freelancers the few emails that need them each weekday morning, each with a short draft reply.",
       "tools": [
-        "Grok"
+        "Grok",
+        "Email"
       ],
       "creator": {
         "handle": "Cristopher Guido",
@@ -15119,7 +15166,8 @@
       "sub_use_case": "SEO and AI search",
       "summary": "An SEO and answer-engine teammate that reads your connected tools, recommends a stack and runs the program.",
       "tools": [
-        "Grok"
+        "Grok",
+        "Google Search Console"
       ],
       "creator": {
         "handle": "adamta",
@@ -15543,7 +15591,8 @@
       "sub_use_case": "Inbox triage",
       "summary": "Scans pending calendar invites each weekday and drafts accept, decline or new-time replies for your yes.",
       "tools": [
-        "Grok"
+        "Grok",
+        "Calendar"
       ],
       "creator": {
         "handle": "Mike Mosley",
@@ -15794,7 +15843,8 @@
         "Grok",
         "Email",
         "Notion",
-        "Slack"
+        "Slack",
+        "Calendar"
       ],
       "creator": {
         "handle": "LoganARobison",
@@ -15958,7 +16008,8 @@
       "sub_use_case": "Outbound prospecting",
       "summary": "Finds the person inside a target company who can move the decision and helps you get the conversation.",
       "tools": [
-        "Grok"
+        "Grok",
+        "Email"
       ],
       "creator": {
         "handle": "liam_fallen",
@@ -16379,7 +16430,15 @@
       "sub_use_case": "Market notes",
       "summary": "Researches what people actually said about any topic over the last 30 days across social and the web.",
       "tools": [
-        "Grok"
+        "Grok",
+        "ScrapeCreators",
+        "GitHub",
+        "X",
+        "YouTube",
+        "Reddit",
+        "TikTok",
+        "Hacker News",
+        "Polymarket"
       ],
       "creator": {
         "handle": "mvanhorn",
@@ -16967,7 +17026,9 @@
       "sub_use_case": "Bookkeeping and reporting",
       "summary": "Handles recurring finance admin in a self-hosted finance system: reviews, categorizing and reminders.",
       "tools": [
-        "Grok"
+        "Grok",
+        "Wise",
+        "PayPal"
       ],
       "creator": {
         "handle": "Voxyz_ai",
@@ -17174,7 +17235,9 @@
       "sub_use_case": "Product and engineering",
       "summary": "An engineering supervisor that plans work, launches cloud agents on your repo, watches pull requests and asks you only to merge.",
       "tools": [
-        "Grok"
+        "Grok",
+        "GitHub",
+        "Notion"
       ],
       "creator": {
         "handle": "Lingxi Li",
@@ -17804,7 +17867,8 @@
       "sub_use_case": "Client delivery",
       "summary": "Builds private live web pages such as dashboards, checklists and forms that you open from your phone, and updates them when you tap.",
       "tools": [
-        "Grok"
+        "Grok",
+        "Tailscale"
       ],
       "creator": {
         "handle": "Yin Lai",
@@ -17929,7 +17993,8 @@
       "sub_use_case": "Product and engineering",
       "summary": "Plans and reviews your coding jobs while your own local model writes the code.",
       "tools": [
-        "Grok"
+        "Grok",
+        "Tailscale"
       ],
       "creator": {
         "handle": "Mia AI Lab",
@@ -18135,7 +18200,8 @@
       "sub_use_case": "Opportunity scouting",
       "summary": "Mines Reddit from seed keywords for pain points, then turns them into an idea pack and an optional landing-page brief.",
       "tools": [
-        "Grok"
+        "Grok",
+        "Reddit"
       ],
       "creator": {
         "handle": "tinkerersanky",
@@ -18217,7 +18283,8 @@
       "sub_use_case": "Newsletters and email",
       "summary": "Drafts a monthly member email covering last month, this month, upcoming events and calls to action.",
       "tools": [
-        "Grok"
+        "Grok",
+        "Mailchimp"
       ],
       "creator": {
         "handle": "_lovablecurves",
@@ -18381,7 +18448,8 @@
       "sub_use_case": "Competitor intel",
       "summary": "Watches competitors' websites, ads, pricing and positioning on a schedule and flags the changes worth knowing about.",
       "tools": [
-        "Grok"
+        "Grok",
+        "X"
       ],
       "creator": {
         "handle": "Josh Kim",
@@ -24434,7 +24502,8 @@
       "sub_use_case": "Real estate leads",
       "summary": "Turns a licensed agent's leads, listings and deadlines into ranked follow-ups, calendar holds and drafts to approve.",
       "tools": [
-        "Grok"
+        "Grok",
+        "Calendar"
       ],
       "creator": {
         "handle": "JORGE GALEANO",
@@ -31641,7 +31710,8 @@
       "summary": "Triages your inbox, runs your calendar, tracks tasks and coordinates your other bots, drafting before anything goes out.",
       "tools": [
         "Grok",
-        "Email"
+        "Email",
+        "Calendar"
       ],
       "creator": {
         "handle": "Procount",
@@ -32722,7 +32792,8 @@
       "sub_use_case": "Planning and projects",
       "summary": "A work-travel desk that plans bag-inclusive flights, hotels near the venue, transfers and calendar conflicts, and stays draft-only until you approve spend.",
       "tools": [
-        "Grok"
+        "Grok",
+        "Calendar"
       ],
       "creator": {
         "handle": "ladybarrelmaker",

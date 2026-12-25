@@ -6,7 +6,8 @@
   "sub_use_case": "Product and engineering",
   "summary": "Finds the Hugging Face model, dataset or setup that fits your AI task, then helps you test, fine-tune, deploy or fix it.",
   "tools": [
-    "Grok"
+    "Grok",
+    "Hugging Face"
   ],
   "creator": {
     "handle": "Lalit Sonawane",

@@ -7,7 +7,8 @@
     "sub_use_case": "Brand social",
     "summary": "Learns your niche, connects Buffer or another posting tool, checks what is trending each day and drafts posts for you.",
     "tools": [
-      "Grok"
+      "Grok",
+      "Buffer"
     ],
     "creator": {
       "handle": "Parker",
