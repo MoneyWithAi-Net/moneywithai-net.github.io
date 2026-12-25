@@ -1,0 +1,2 @@
+const __vite__mapDeps=(i,m=__vite__mapDeps,d=(m.f||(m.f=["_astro/forms.ByTF4y13.js","_astro/rolldown-runtime.DK3Fl9T5.js"])))=>i.map(i=>d[i]);
+import{t as e}from"./preload-helper.DygEbaNj.js";addEventListener(`load`,()=>{e(()=>import(`./forms.ByTF4y13.js`).then(e=>e.t),__vite__mapDeps([0,1]))},{once:!0});

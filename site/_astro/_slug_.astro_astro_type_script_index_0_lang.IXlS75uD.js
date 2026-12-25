@@ -1,2 +1,0 @@
-const __vite__mapDeps=(i,m=__vite__mapDeps,d=(m.f||(m.f=["_astro/forms.Di4d5oje.js","_astro/rolldown-runtime.DK3Fl9T5.js"])))=>i.map(i=>d[i]);
-import{t as e}from"./preload-helper.DygEbaNj.js";document.querySelector(`form[data-quick-form]`)&&e(()=>import(`./forms.Di4d5oje.js`).then(e=>e.t),__vite__mapDeps([0,1]));
