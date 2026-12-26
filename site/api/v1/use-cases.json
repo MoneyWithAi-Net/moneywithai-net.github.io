@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T06:47:24.000Z",
+  "generated_at": "2026-12-26T09:05:59.000Z",
   "api_version": "v1",
   "schema_revision": 2,
   "status_url": "https://moneywithai.net/api/v1/status.json",
@@ -20082,7 +20082,11 @@
           "role": "Oversees dispatch and back office.",
           "creator": "HouseHackerJon",
           "tools": [
-            "Grok"
+            "Grok",
+            "ServiceTitan",
+            "Quo",
+            "Gmail",
+            "Slack"
           ],
           "url": "https://moneywithai.net/bots/grant-general-manager/",
           "official_share_url": "https://x.ai/bot/fkM4b8n4RqZTbrq5fw5L_"
@@ -20101,7 +20105,11 @@
       ],
       "tools": [
         "Grok",
-        "Email"
+        "Email",
+        "ServiceTitan",
+        "Quo",
+        "Gmail",
+        "Slack"
       ],
       "diagram": {
         "engine": "Grok Bot",
@@ -20150,7 +20158,11 @@
             "name": "Grant (General Manager)",
             "does": "Oversees office",
             "tools": [
-              "Grok"
+              "Grok",
+              "ServiceTitan",
+              "Quo",
+              "Gmail",
+              "Slack"
             ]
           },
           {
@@ -32212,8 +32224,7 @@
         "note": "Value tiers are our rough estimates (labeled Estimate) of relative value to the business, each with its assumption. They are not promises, income claims or advice. Results depend on your market, offer and effort."
       },
       "how_it_makes_money": [
-        "Less bookkeeper time each month, by the owner's own account.",
-        "A first pass at categories before your bookkeeper or accountant sees the list."
+        "A first pass at categories, checked by you before your bookkeeper or accountant sees the list (our suggestion)."
       ],
       "who_its_for": [
         "One-person businesses that pay someone to sort expenses each month.",
@@ -32223,7 +32234,7 @@
         {
           "bot": "expense-manager",
           "name": "Expense Manager",
-          "role": "Our suggestion: matches receipts in Gmail to payments and builds a weekly expense report in Google Sheets. Not the tool the owner in the article used.",
+          "role": "Our suggestion: matches bills in Gmail to your payments and makes one table for the month, with unmatched items listed. You hand the report in yourself. Not the tool the owner in the article used.",
           "creator": "Community submission",
           "tools": [
             "Gmail",
@@ -32257,7 +32268,7 @@
             "order": 2,
             "by": "expense-manager",
             "name": "Expense Manager",
-            "does": "Our suggestion: matches receipts to payments and builds an expense report",
+            "does": "Our suggestion: matches bills to payments and makes one table for the month",
             "tools": [
               "Gmail",
               "Google Sheets"
@@ -32288,34 +32299,22 @@
       ],
       "claims": [
         {
-          "text": "WPTV reports that Alex Jandick owns 131 Cash Home Buyers in St. Petersburg, Florida, a one-person business, and that Claude now handles his marketing and bookkeeping for $100 a month.",
+          "text": "WPTV reports that Alex Jandick owns 131 Cash Home Buyers in St. Petersburg, Florida, a one-person business, and that Claude now handles his marketing and bookkeeping.",
           "label": "V",
           "source": "https://www.wptv.com/news/state/florida-investor-saves-41k-a-year-by-replacing-contractors-with-ai",
-          "checked": "2026-12-25"
-        },
-        {
-          "text": "Jandick says he paid $2,500 a month for marketing and nearly $1,000 a month for a bookkeeper before the switch, and that the savings are more than $41,000 a year.",
-          "label": "A",
-          "source": "https://www.wptv.com/news/state/florida-investor-saves-41k-a-year-by-replacing-contractors-with-ai",
-          "checked": "2026-12-25"
-        },
-        {
-          "text": "Our arithmetic: $2,500 plus nearly $1,000 a month, less $100, is about $40,800 a year. The article says more than $41,000.",
-          "label": "E",
-          "source": "https://www.wptv.com/news/state/florida-investor-saves-41k-a-year-by-replacing-contractors-with-ai",
-          "checked": "2026-12-25"
+          "checked": "2026-12-26"
         },
         {
           "text": "WPTV quotes Jandick saying that a human still has to verify the information and input the correct prompts.",
           "label": "A",
           "source": "https://www.wptv.com/news/state/florida-investor-saves-41k-a-year-by-replacing-contractors-with-ai",
-          "checked": "2026-12-25"
+          "checked": "2026-12-26"
         },
         {
-          "text": "The Claude pricing page lists a Free plan at €0 and a Pro plan at €21.42 a month billed monthly (€17.85 a month on annual billing), with prices including 19% VAT.",
+          "text": "The Claude pricing page lists a Free plan and a Pro plan.",
           "label": "V",
           "source": "https://claude.com/pricing",
-          "checked": "2026-12-25"
+          "checked": "2026-12-26"
         }
       ],
       "latest_bot_added_at": "2026-10-25T06:00:00.000Z",
@@ -32361,7 +32360,7 @@
         {
           "bot": "case-skeleton",
           "name": "Case Skeleton",
-          "role": "Our suggestion: builds the problem, solution and result outline of an automation case study for you to fill in. Not the tool the owner in the article used.",
+          "role": "Our suggestion: writes a case study outline with three parts, problem, solution and result, of at most 60 words each, from the facts you give. Not the tool the owner in the article used.",
           "creator": "paulopierrondi",
           "tools": [
             "Grok"
@@ -32393,7 +32392,7 @@
             "order": 2,
             "by": "case-skeleton",
             "name": "Case Skeleton",
-            "does": "Our suggestion: lays out the case study outline for you to fill in",
+            "does": "Our suggestion: writes the three-part outline from your facts only",
             "tools": [
               "Grok"
             ]
@@ -32418,7 +32417,7 @@
         "Show the case study to a client only after your own check."
       ],
       "guardrails": [
-        "Use only numbers you have checked. The prompt stops at a missing number, but it cannot check your figures for you (our suggestion).",
+        "Use only numbers you have checked (our suggestion).",
         "A case study is a comparison, not a promise of savings. The article describes one owner's account (our note)."
       ],
       "claims": [
@@ -32426,31 +32425,31 @@
           "text": "Fortune (Nick Lichtenberg, 28 Mar 2026) reports that Rick Chorney co-founded Echo Janitorial Services in Abbotsford, British Columbia, in 2023.",
           "label": "V",
           "source": "https://fortune.com/2026/03/28/ai-small-business-entrepreneur-1-million-blue-collar/",
-          "checked": "2026-12-25"
+          "checked": "2026-12-26"
         },
         {
-          "text": "Chorney says he had Claude write a case study comparing what it would cost a client to pay him $1,000 a month more with what it would cost to hire their in-house cleaners, and the risks of each. Fortune quotes him.",
+          "text": "Chorney says he had Claude write a case study comparing what it would cost a client to pay him a higher monthly price with what it would cost to hire their in-house cleaners, and the risks of each. Fortune quotes him.",
           "label": "A",
           "source": "https://fortune.com/2026/03/28/ai-small-business-entrepreneur-1-million-blue-collar/",
-          "checked": "2026-12-25"
+          "checked": "2026-12-26"
         },
         {
           "text": "\"Claude sealed the deal,\" Chorney says, by his own account. The article does not name the client or say what the client decided later.",
           "label": "A",
           "source": "https://fortune.com/2026/03/28/ai-small-business-entrepreneur-1-million-blue-collar/",
-          "checked": "2026-12-25"
+          "checked": "2026-12-26"
         },
         {
           "text": "Fortune says it reviewed Chorney's business records to verify his revenue growth. The article does not link that growth to this one case study.",
           "label": "V",
           "source": "https://fortune.com/2026/03/28/ai-small-business-entrepreneur-1-million-blue-collar/",
-          "checked": "2026-12-25"
+          "checked": "2026-12-26"
         },
         {
-          "text": "The Claude pricing page lists a Free plan at €0.",
+          "text": "The Claude pricing page lists a Free plan.",
           "label": "V",
           "source": "https://claude.com/pricing",
-          "checked": "2026-12-25"
+          "checked": "2026-12-26"
         }
       ],
       "latest_bot_added_at": "2026-10-25T06:00:00.000Z",
@@ -32486,7 +32485,7 @@
       },
       "how_it_makes_money": [
         "Fewer calls rolling to voicemail after hours, by the owner's own account.",
-        "About 10 office hours a week freed up, by the owner's own estimate."
+        "10-plus hours a week freed up for three staff, by the owner's own estimate."
       ],
       "who_its_for": [
         "Plumbing and home-service companies that miss calls after hours.",
@@ -32496,7 +32495,7 @@
         {
           "bot": "virtual-front-desk-booker",
           "name": "Virtual Front Desk Booker",
-          "role": "Our suggestion: a virtual receptionist that answers inquiries and books slots on Google Calendar with a Sheets log. Not the tool the company in the article used.",
+          "role": "Our suggestion: answers as a front desk, offers up to two free times from your calendar, and says booked only after the calendar saves it. Not the tool the company in the article used.",
           "creator": "Risper",
           "tools": [
             "n8n",
@@ -32509,7 +32508,7 @@
         {
           "bot": "phone-receptionist",
           "name": "Phone Receptionist",
-          "role": "Our suggestion: answers a business phone line and books meetings on Google Calendar. Not the tool the company in the article used.",
+          "role": "Our suggestion: answers the phone for your business, says it is an AI assistant, asks one thing at a time and offers only free times in your calendar. Not the tool the company in the article used.",
           "creator": "SimplyColeB",
           "tools": [
             "Google Calendar",
@@ -32546,7 +32545,7 @@
             "order": 2,
             "by": "virtual-front-desk-booker",
             "name": "Virtual Front Desk Booker",
-            "does": "Our suggestion: answers inquiries and books slots on Google Calendar",
+            "does": "Our suggestion: offers up to two free times and says booked only after the calendar saves it",
             "tools": [
               "n8n",
               "Google Sheets",
@@ -32557,7 +32556,7 @@
             "order": 3,
             "by": "phone-receptionist",
             "name": "Phone Receptionist",
-            "does": "Our suggestion: answers the business line and books meetings",
+            "does": "Our suggestion: asks one thing at a time and offers only free times",
             "tools": [
               "Google Calendar",
               "Bland"
@@ -32590,25 +32589,25 @@
           "text": "Contractor Magazine (Steve Spaulding, 12 Sep 2025) reports that Good Guy Plumbing in Torrance, California, uses Housecall Pro, and quotes its owner, Rob Castelao, saying an AI voice agent answers the phone 24/7, triages the issue and books the job onto the calendar.",
           "label": "V",
           "source": "https://www.contractormag.com/technology/article/55316255/innovative-plumbing-solutions-how-good-guy-plumbing-uses-ai-to-enhance-customer-care",
-          "checked": "2026-12-25"
+          "checked": "2026-12-26"
         },
         {
           "text": "Castelao says the voice agent \"stopped the bleed of missed calls that used to roll to voicemail after 5:00 p.m.\" This is the owner's own account.",
           "label": "A",
           "source": "https://www.contractormag.com/technology/article/55316255/innovative-plumbing-solutions-how-good-guy-plumbing-uses-ai-to-enhance-customer-care",
-          "checked": "2026-12-25"
+          "checked": "2026-12-26"
         },
         {
           "text": "Castelao says the three office staff free up roughly 10-plus hours a week, or about 500 hours a year. The article says the impact \"is still a bit tough to measure directly\".",
           "label": "A",
           "source": "https://www.contractormag.com/technology/article/55316255/innovative-plumbing-solutions-how-good-guy-plumbing-uses-ai-to-enhance-customer-care",
-          "checked": "2026-12-25"
+          "checked": "2026-12-26"
         },
         {
-          "text": "The Housecall Pro pricing page offers a 14-day free trial with no credit card and points to a demo for tailored pricing. It shows no public plan price for a plumbing company.",
+          "text": "The Housecall Pro pricing page offers a 14-day free trial with no credit card, and lists a paid Basic plan.",
           "label": "V",
           "source": "https://www.housecallpro.com/pricing/",
-          "checked": "2026-12-25"
+          "checked": "2026-12-26"
         }
       ],
       "latest_bot_added_at": "2026-10-25T06:00:00.000Z",
@@ -32643,8 +32642,7 @@
         "note": "Value tiers are our rough estimates (labeled Estimate) of relative value to the business, each with its assumption. They are not promises, income claims or advice. Results depend on your market, offer and effort."
       },
       "how_it_makes_money": [
-        "A first draft of a product page from facts you already have (our suggestion).",
-        "The same three parts for every product, so nothing is forgotten (our suggestion)."
+        "A first draft of a product page from facts you already have (our suggestion)."
       ],
       "who_its_for": [
         "Owners of small online stores with many products.",
@@ -32654,7 +32652,7 @@
         {
           "bot": "product-marketer",
           "name": "Product Marketer",
-          "role": "Our suggestion: drafts marketing copy, after it learns your product, brand and positioning. Not the tool the seller in the article used.",
+          "role": "Our suggestion: learns how you talk about your product, then drafts one main line, three short lines and a line for doubters, each claim marked with its proof. Not the tool the seller in the article used.",
           "creator": "Josh Kim",
           "tools": [
             "Grok"
@@ -32686,7 +32684,7 @@
             "order": 2,
             "by": "product-marketer",
             "name": "Product Marketer",
-            "does": "Our suggestion: drafts marketing copy",
+            "does": "Our suggestion: drafts one main line and three short lines, each marked with its proof",
             "tools": [
               "Grok"
             ]
@@ -32717,31 +32715,31 @@
           "text": "TechTimes (Harold Hisona, 9 Nov 2026) reports that Alex Willen runs 12 online retail brands without employees, using ChatGPT and Claude.",
           "label": "V",
           "source": "https://www.techtimes.co.uk/entrepreneur-runs-online-brands-chatgpt-claude-1809806",
-          "checked": "2026-12-25"
+          "checked": "2026-12-26"
         },
         {
-          "text": "Willen says one brand's Shopify store went from about 1% of sales to about 30% of that brand's sales in a recent 30-day period, after he rebuilt the store with AI tools. TechTimes says this is the website's share of sales, not a verified 30% increase in overall revenue.",
-          "label": "A",
+          "text": "TechTimes reports that one brand's Shopify website initially generated about 1% of sales, and that in a recent 30-day period Shopify accounted for about 30% of the brand's revenue. TechTimes says this is the website's share of sales, not a verified 30% increase in overall revenue.",
+          "label": "V",
           "source": "https://www.techtimes.co.uk/entrepreneur-runs-online-brands-chatgpt-claude-1809806",
-          "checked": "2026-12-25"
+          "checked": "2026-12-26"
         },
         {
           "text": "Willen used ChatGPT and Claude to rebuild one brand's storefront, and AI tools to help manage its Meta advertising, according to TechTimes.",
           "label": "V",
           "source": "https://www.techtimes.co.uk/entrepreneur-runs-online-brands-chatgpt-claude-1809806",
-          "checked": "2026-12-25"
+          "checked": "2026-12-26"
         },
         {
           "text": "Willen uses Claude for bookkeeping, customer service, advertising and inventory management.",
           "label": "V",
           "source": "https://www.techtimes.co.uk/entrepreneur-runs-online-brands-chatgpt-claude-1809806",
-          "checked": "2026-12-25"
+          "checked": "2026-12-26"
         },
         {
-          "text": "The Claude pricing page lists a Free plan at €0.",
+          "text": "The Claude pricing page lists a Free plan.",
           "label": "V",
           "source": "https://claude.com/pricing",
-          "checked": "2026-12-25"
+          "checked": "2026-12-26"
         }
       ],
       "latest_bot_added_at": "2026-10-31T16:00:00.000Z",

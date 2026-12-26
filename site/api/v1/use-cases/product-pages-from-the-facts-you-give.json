@@ -16,8 +16,7 @@
     "note": "Value tiers are our rough estimates (labeled Estimate) of relative value to the business, each with its assumption. They are not promises, income claims or advice. Results depend on your market, offer and effort."
   },
   "how_it_makes_money": [
-    "A first draft of a product page from facts you already have (our suggestion).",
-    "The same three parts for every product, so nothing is forgotten (our suggestion)."
+    "A first draft of a product page from facts you already have (our suggestion)."
   ],
   "who_its_for": [
     "Owners of small online stores with many products.",
@@ -27,7 +26,7 @@
     {
       "bot": "product-marketer",
       "name": "Product Marketer",
-      "role": "Our suggestion: drafts marketing copy, after it learns your product, brand and positioning. Not the tool the seller in the article used.",
+      "role": "Our suggestion: learns how you talk about your product, then drafts one main line, three short lines and a line for doubters, each claim marked with its proof. Not the tool the seller in the article used.",
       "creator": "Josh Kim",
       "tools": [
         "Grok"
@@ -59,7 +58,7 @@
         "order": 2,
         "by": "product-marketer",
         "name": "Product Marketer",
-        "does": "Our suggestion: drafts marketing copy",
+        "does": "Our suggestion: drafts one main line and three short lines, each marked with its proof",
         "tools": [
           "Grok"
         ]
@@ -90,31 +89,31 @@
       "text": "TechTimes (Harold Hisona, 9 Nov 2026) reports that Alex Willen runs 12 online retail brands without employees, using ChatGPT and Claude.",
       "label": "V",
       "source": "https://www.techtimes.co.uk/entrepreneur-runs-online-brands-chatgpt-claude-1809806",
-      "checked": "2026-12-25"
+      "checked": "2026-12-26"
     },
     {
-      "text": "Willen says one brand's Shopify store went from about 1% of sales to about 30% of that brand's sales in a recent 30-day period, after he rebuilt the store with AI tools. TechTimes says this is the website's share of sales, not a verified 30% increase in overall revenue.",
-      "label": "A",
+      "text": "TechTimes reports that one brand's Shopify website initially generated about 1% of sales, and that in a recent 30-day period Shopify accounted for about 30% of the brand's revenue. TechTimes says this is the website's share of sales, not a verified 30% increase in overall revenue.",
+      "label": "V",
       "source": "https://www.techtimes.co.uk/entrepreneur-runs-online-brands-chatgpt-claude-1809806",
-      "checked": "2026-12-25"
+      "checked": "2026-12-26"
     },
     {
       "text": "Willen used ChatGPT and Claude to rebuild one brand's storefront, and AI tools to help manage its Meta advertising, according to TechTimes.",
       "label": "V",
       "source": "https://www.techtimes.co.uk/entrepreneur-runs-online-brands-chatgpt-claude-1809806",
-      "checked": "2026-12-25"
+      "checked": "2026-12-26"
     },
     {
       "text": "Willen uses Claude for bookkeeping, customer service, advertising and inventory management.",
       "label": "V",
       "source": "https://www.techtimes.co.uk/entrepreneur-runs-online-brands-chatgpt-claude-1809806",
-      "checked": "2026-12-25"
+      "checked": "2026-12-26"
     },
     {
-      "text": "The Claude pricing page lists a Free plan at €0.",
+      "text": "The Claude pricing page lists a Free plan.",
       "label": "V",
       "source": "https://claude.com/pricing",
-      "checked": "2026-12-25"
+      "checked": "2026-12-26"
     }
   ],
   "latest_bot_added_at": "2026-10-31T16:00:00.000Z",

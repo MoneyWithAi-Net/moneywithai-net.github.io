@@ -63,7 +63,11 @@
       "role": "Oversees dispatch and back office.",
       "creator": "HouseHackerJon",
       "tools": [
-        "Grok"
+        "Grok",
+        "ServiceTitan",
+        "Quo",
+        "Gmail",
+        "Slack"
       ],
       "url": "https://moneywithai.net/bots/grant-general-manager/",
       "official_share_url": "https://x.ai/bot/fkM4b8n4RqZTbrq5fw5L_"
@@ -82,7 +86,11 @@
   ],
   "tools": [
     "Grok",
-    "Email"
+    "Email",
+    "ServiceTitan",
+    "Quo",
+    "Gmail",
+    "Slack"
   ],
   "diagram": {
     "engine": "Grok Bot",
@@ -131,7 +139,11 @@
         "name": "Grant (General Manager)",
         "does": "Oversees office",
         "tools": [
-          "Grok"
+          "Grok",
+          "ServiceTitan",
+          "Quo",
+          "Gmail",
+          "Slack"
         ]
       },
       {

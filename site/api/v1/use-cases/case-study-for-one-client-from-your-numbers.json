@@ -27,7 +27,7 @@
     {
       "bot": "case-skeleton",
       "name": "Case Skeleton",
-      "role": "Our suggestion: builds the problem, solution and result outline of an automation case study for you to fill in. Not the tool the owner in the article used.",
+      "role": "Our suggestion: writes a case study outline with three parts, problem, solution and result, of at most 60 words each, from the facts you give. Not the tool the owner in the article used.",
       "creator": "paulopierrondi",
       "tools": [
         "Grok"
@@ -59,7 +59,7 @@
         "order": 2,
         "by": "case-skeleton",
         "name": "Case Skeleton",
-        "does": "Our suggestion: lays out the case study outline for you to fill in",
+        "does": "Our suggestion: writes the three-part outline from your facts only",
         "tools": [
           "Grok"
         ]
@@ -84,7 +84,7 @@
     "Show the case study to a client only after your own check."
   ],
   "guardrails": [
-    "Use only numbers you have checked. The prompt stops at a missing number, but it cannot check your figures for you (our suggestion).",
+    "Use only numbers you have checked (our suggestion).",
     "A case study is a comparison, not a promise of savings. The article describes one owner's account (our note)."
   ],
   "claims": [
@@ -92,31 +92,31 @@
       "text": "Fortune (Nick Lichtenberg, 28 Mar 2026) reports that Rick Chorney co-founded Echo Janitorial Services in Abbotsford, British Columbia, in 2023.",
       "label": "V",
       "source": "https://fortune.com/2026/03/28/ai-small-business-entrepreneur-1-million-blue-collar/",
-      "checked": "2026-12-25"
+      "checked": "2026-12-26"
     },
     {
-      "text": "Chorney says he had Claude write a case study comparing what it would cost a client to pay him $1,000 a month more with what it would cost to hire their in-house cleaners, and the risks of each. Fortune quotes him.",
+      "text": "Chorney says he had Claude write a case study comparing what it would cost a client to pay him a higher monthly price with what it would cost to hire their in-house cleaners, and the risks of each. Fortune quotes him.",
       "label": "A",
       "source": "https://fortune.com/2026/03/28/ai-small-business-entrepreneur-1-million-blue-collar/",
-      "checked": "2026-12-25"
+      "checked": "2026-12-26"
     },
     {
       "text": "\"Claude sealed the deal,\" Chorney says, by his own account. The article does not name the client or say what the client decided later.",
       "label": "A",
       "source": "https://fortune.com/2026/03/28/ai-small-business-entrepreneur-1-million-blue-collar/",
-      "checked": "2026-12-25"
+      "checked": "2026-12-26"
     },
     {
       "text": "Fortune says it reviewed Chorney's business records to verify his revenue growth. The article does not link that growth to this one case study.",
       "label": "V",
       "source": "https://fortune.com/2026/03/28/ai-small-business-entrepreneur-1-million-blue-collar/",
-      "checked": "2026-12-25"
+      "checked": "2026-12-26"
     },
     {
-      "text": "The Claude pricing page lists a Free plan at €0.",
+      "text": "The Claude pricing page lists a Free plan.",
       "label": "V",
       "source": "https://claude.com/pricing",
-      "checked": "2026-12-25"
+      "checked": "2026-12-26"
     }
   ],
   "latest_bot_added_at": "2026-10-25T06:00:00.000Z",

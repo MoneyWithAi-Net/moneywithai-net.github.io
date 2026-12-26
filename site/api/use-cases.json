@@ -1,7 +1,7 @@
 {
   "name": "Money With AI: business use cases",
   "url": "https://moneywithai.net/use-cases/",
-  "generated_at": "2026-12-26T06:47:24.000Z",
+  "generated_at": "2026-12-26T09:05:59.000Z",
   "count": 312,
   "license_note": "Listings are public facts (name, creator, tools, category, source link) with credit to each creator. Summaries are written by Money With AI. Creator prompts are not included unless the creator opted in; a starter_prompt is written and tested by Money With AI, not by the creator. Quote freely with a link back to the listing and the original source. Site code: MIT License; the full notice is at https://moneywithai.net/LICENSE.txt.",
   "attribution": "Credit the bot creator (creator.handle, creator.url) and link the original source (source_url) plus our listing page (url). Summaries are ours; no prompt text is included.",
@@ -13142,7 +13142,11 @@
       },
       "tools": [
         "Grok",
-        "Email"
+        "Email",
+        "ServiceTitan",
+        "Quo",
+        "Gmail",
+        "Slack"
       ],
       "bots": [
         {
@@ -13195,7 +13199,11 @@
           "creator": "HouseHackerJon",
           "creator_url": "https://x.com/HouseHackerJon",
           "tools": [
-            "Grok"
+            "Grok",
+            "ServiceTitan",
+            "Quo",
+            "Gmail",
+            "Slack"
           ],
           "category": "Research and Ops",
           "source_url": "https://x.com/HouseHackerJon/status/2093435306255220830",
@@ -19208,7 +19216,7 @@
         {
           "slug": "expense-manager",
           "name": "Expense Manager",
-          "role": "Our suggestion: matches receipts in Gmail to payments and builds a weekly expense report in Google Sheets. Not the tool the owner in the article used.",
+          "role": "Our suggestion: matches bills in Gmail to your payments and makes one table for the month, with unmatched items listed. You hand the report in yourself. Not the tool the owner in the article used.",
           "creator": "Community submission",
           "creator_url": null,
           "tools": [
@@ -19253,7 +19261,7 @@
         {
           "slug": "case-skeleton",
           "name": "Case Skeleton",
-          "role": "Our suggestion: builds the problem, solution and result outline of an automation case study for you to fill in. Not the tool the owner in the article used.",
+          "role": "Our suggestion: writes a case study outline with three parts, problem, solution and result, of at most 60 words each, from the facts you give. Not the tool the owner in the article used.",
           "creator": "paulopierrondi",
           "creator_url": "https://x.com/paulopierrondi",
           "tools": [
@@ -19301,7 +19309,7 @@
         {
           "slug": "virtual-front-desk-booker",
           "name": "Virtual Front Desk Booker",
-          "role": "Our suggestion: a virtual receptionist that answers inquiries and books slots on Google Calendar with a Sheets log. Not the tool the company in the article used.",
+          "role": "Our suggestion: answers as a front desk, offers up to two free times from your calendar, and says booked only after the calendar saves it. Not the tool the company in the article used.",
           "creator": "Risper",
           "creator_url": "https://n8n.io/creators/risper254/",
           "tools": [
@@ -19317,7 +19325,7 @@
         {
           "slug": "phone-receptionist",
           "name": "Phone Receptionist",
-          "role": "Our suggestion: answers a business phone line and books meetings on Google Calendar. Not the tool the company in the article used.",
+          "role": "Our suggestion: answers the phone for your business, says it is an AI assistant, asks one thing at a time and offers only free times in your calendar. Not the tool the company in the article used.",
           "creator": "SimplyColeB",
           "creator_url": "https://x.com/SimplyColeB",
           "tools": [
@@ -19369,7 +19377,7 @@
         {
           "slug": "product-marketer",
           "name": "Product Marketer",
-          "role": "Our suggestion: drafts marketing copy, after it learns your product, brand and positioning. Not the tool the seller in the article used.",
+          "role": "Our suggestion: learns how you talk about your product, then drafts one main line, three short lines and a line for doubters, each claim marked with its proof. Not the tool the seller in the article used.",
           "creator": "Josh Kim",
           "creator_url": "https://x.ai/bot/nXp4Rp2trKV8AK-RC1Ohf",
           "tools": [

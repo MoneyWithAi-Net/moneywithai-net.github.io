@@ -6,7 +6,11 @@
   "sub_use_case": "Construction office",
   "summary": "Oversees a team of agents running dispatch and back-office work for a construction company.",
   "tools": [
-    "Grok"
+    "Grok",
+    "ServiceTitan",
+    "Quo",
+    "Gmail",
+    "Slack"
   ],
   "creator": {
     "handle": "HouseHackerJon",
