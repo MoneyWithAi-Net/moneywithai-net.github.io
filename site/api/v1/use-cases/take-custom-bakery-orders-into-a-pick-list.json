@@ -1,0 +1,130 @@
+{
+  "type": "use-case",
+  "slug": "take-custom-bakery-orders-into-a-pick-list",
+  "title": "Take Custom Bakery Orders into a Pick List",
+  "category": "E-Commerce",
+  "category_slug": "e-commerce",
+  "money_model": "Save time",
+  "difficulty": "Beginner",
+  "summary": "Customers describe a custom bakery order in a chat, and each order you confirm becomes one line on the kitchen pick list.",
+  "money_potential": {
+    "tier": 1,
+    "symbol": "$",
+    "label": "Low",
+    "basis": "Relative value only (our estimate). Assumes a bakery that takes custom orders by message.",
+    "claim_label": "E",
+    "note": "Value tiers are our rough estimates (labeled Estimate) of relative value to the business, each with its assumption. They are not promises, income claims or advice. Results depend on your market, offer and effort."
+  },
+  "how_it_makes_money": [
+    "Fewer order messages to answer by hand.",
+    "Custom orders written down the same way every time."
+  ],
+  "who_its_for": [
+    "Bakeries that take custom cakes and bulk orders by message.",
+    "Home bakers who take orders one message at a time."
+  ],
+  "stack": [
+    {
+      "bot": "custom-bakery-order-ai-agent",
+      "name": "Custom Bakery Order AI Agent",
+      "role": "Takes the custom order in a chat: products, customizations and delivery method.",
+      "creator": "Jotform",
+      "tools": [
+        "Jotform"
+      ],
+      "url": "https://moneywithai.net/bots/custom-bakery-order-ai-agent/",
+      "official_share_url": null
+    },
+    {
+      "bot": "order-desk",
+      "name": "Order Desk",
+      "role": "Our suggestion: keeps the pick list for the orders you confirm.",
+      "creator": "ColinMcDermott",
+      "tools": [
+        "Grok"
+      ],
+      "url": "https://moneywithai.net/bots/order-desk/",
+      "official_share_url": "https://x.ai/bot/w6Hlfs7lkauhmLzHSRmX0"
+    }
+  ],
+  "tools": [
+    "Jotform",
+    "Grok"
+  ],
+  "diagram": {
+    "engine": "Grok Bot",
+    "inputs": [
+      {
+        "label": "Customer messages about custom orders",
+        "tool": null
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "by": "custom-bakery-order-ai-agent",
+        "name": "Custom Bakery Order AI Agent",
+        "does": "Takes each custom order in a chat",
+        "tools": [
+          "Jotform"
+        ]
+      },
+      {
+        "order": 2,
+        "by": "order-desk",
+        "name": "Order Desk",
+        "does": "Our suggestion: keeps the pick list",
+        "tools": [
+          "Grok"
+        ]
+      },
+      {
+        "order": 3,
+        "by": "you",
+        "name": "You",
+        "does": "Confirms each order before it goes on the list",
+        "tools": []
+      }
+    ],
+    "outputs": [
+      "A pick list of confirmed orders"
+    ]
+  },
+  "steps": [
+    "List your products, flavors and delivery options in the agent.",
+    "Test three orders yourself: a simple one, a custom one and a delivery.",
+    "Confirm each order yourself before it goes on the pick list.",
+    "Build the kitchen list from confirmed orders only."
+  ],
+  "guardrails": [
+    "A person confirms every custom order before baking (our suggestion).",
+    "Nothing is sent to a customer as a confirmation until you approve the wording (our suggestion)."
+  ],
+  "claims": [
+    {
+      "text": "The page says the agent lets customers place orders, specify customizations and ask about products.",
+      "label": "V",
+      "source": "https://www.jotform.com/agent-templates/custom-bakery-order-ai-agent",
+      "checked": "2026-12-26"
+    },
+    {
+      "text": "The page lists sample questions on delivery method, special instructions, customizing flavors and payment methods.",
+      "label": "V",
+      "source": "https://www.jotform.com/agent-templates/custom-bakery-order-ai-agent",
+      "checked": "2026-12-26"
+    }
+  ],
+  "latest_bot_added_at": "2026-12-26T05:00:00.000Z",
+  "featured": {
+    "rank": 222,
+    "score": 73,
+    "money": 13,
+    "profile": 30,
+    "visuals": 20,
+    "difficulty": 10,
+    "override": null,
+    "rules": "https://moneywithai.net/llms.txt"
+  },
+  "url": "https://moneywithai.net/use-cases/take-custom-bakery-orders-into-a-pick-list/",
+  "json_url": "https://moneywithai.net/api/v1/use-cases/take-custom-bakery-orders-into-a-pick-list.json"
+}

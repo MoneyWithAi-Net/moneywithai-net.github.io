@@ -1,0 +1,133 @@
+{
+  "type": "use-case",
+  "slug": "book-editing-slots-and-reschedules",
+  "title": "Book Manuscript Editing Slots and Reschedules",
+  "category": "Client Services",
+  "category_slug": "client-services",
+  "money_model": "Save time",
+  "difficulty": "Beginner",
+  "summary": "An author books an editing slot in a chat, can attach the manuscript, and asks to reschedule without a back-and-forth by email.",
+  "money_potential": {
+    "tier": 1,
+    "symbol": "$",
+    "label": "Low",
+    "basis": "Relative value only (our estimate). Assumes an editor who books slots for several authors.",
+    "claim_label": "E",
+    "note": "Value tiers are our rough estimates (labeled Estimate) of relative value to the business, each with its assumption. They are not promises, income claims or advice. Results depend on your market, offer and effort."
+  },
+  "how_it_makes_money": [
+    "Editing slots booked without an email thread.",
+    "Reschedules handled in one place."
+  ],
+  "who_its_for": [
+    "Freelance editors who book slots for authors.",
+    "Small editing studios with a shared calendar."
+  ],
+  "stack": [
+    {
+      "bot": "book-editing-scheduling-ai-agent",
+      "name": "Book Editing Scheduling AI Agent",
+      "role": "Takes the booking in a chat, including a manuscript attached for the editor.",
+      "creator": "Jotform",
+      "tools": [
+        "Jotform"
+      ],
+      "url": "https://moneywithai.net/bots/book-editing-scheduling-ai-agent/",
+      "official_share_url": null
+    },
+    {
+      "bot": "calendar-manager",
+      "name": "Calendar Manager",
+      "role": "Our suggestion: keeps the editor's calendar and the reschedules in one place.",
+      "creator": "@josephscottelli",
+      "tools": [
+        "Grok",
+        "Calendar"
+      ],
+      "url": "https://moneywithai.net/bots/calendar-manager/",
+      "official_share_url": "https://x.ai/bot/Awo50vxQeDKxmot5ZjphN"
+    }
+  ],
+  "tools": [
+    "Jotform",
+    "Grok",
+    "Calendar"
+  ],
+  "diagram": {
+    "engine": "Grok Bot",
+    "inputs": [
+      {
+        "label": "An author who wants an editing slot",
+        "tool": null
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "by": "book-editing-scheduling-ai-agent",
+        "name": "Book Editing Scheduling AI Agent",
+        "does": "Takes the booking and any manuscript in a chat",
+        "tools": [
+          "Jotform"
+        ]
+      },
+      {
+        "order": 2,
+        "by": "calendar-manager",
+        "name": "Calendar Manager",
+        "does": "Our suggestion: keeps the editor's calendar",
+        "tools": [
+          "Grok",
+          "Calendar"
+        ]
+      },
+      {
+        "order": 3,
+        "by": "you",
+        "name": "You",
+        "does": "Confirms the slot",
+        "tools": []
+      }
+    ],
+    "outputs": [
+      "A confirmed editing slot"
+    ]
+  },
+  "steps": [
+    "Set the editing slots you offer.",
+    "The author books a slot in the chat and attaches the manuscript if needed.",
+    "The editor checks the calendar and confirms.",
+    "Reschedules go through the same chat."
+  ],
+  "guardrails": [
+    "The editor confirms every slot (our suggestion).",
+    "Manuscripts are shared only with the editor who will work on them (our suggestion)."
+  ],
+  "claims": [
+    {
+      "text": "The page says the agent helps authors and editors set up editing appointments through a conversation.",
+      "label": "V",
+      "source": "https://www.jotform.com/agent-templates/book-editing-scheduling-ai-agent",
+      "checked": "2026-12-26"
+    },
+    {
+      "text": "The page lists sample questions on attaching a manuscript when booking and on rescheduling an appointment.",
+      "label": "V",
+      "source": "https://www.jotform.com/agent-templates/book-editing-scheduling-ai-agent",
+      "checked": "2026-12-26"
+    }
+  ],
+  "latest_bot_added_at": "2026-12-20T05:00:00.000Z",
+  "featured": {
+    "rank": 215,
+    "score": 73,
+    "money": 13,
+    "profile": 30,
+    "visuals": 20,
+    "difficulty": 10,
+    "override": null,
+    "rules": "https://moneywithai.net/llms.txt"
+  },
+  "url": "https://moneywithai.net/use-cases/book-editing-slots-and-reschedules/",
+  "json_url": "https://moneywithai.net/api/v1/use-cases/book-editing-slots-and-reschedules.json"
+}

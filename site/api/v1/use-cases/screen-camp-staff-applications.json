@@ -1,0 +1,139 @@
+{
+  "type": "use-case",
+  "slug": "screen-camp-staff-applications",
+  "title": "Screen Camp Staff Applications",
+  "category": "Research and Ops",
+  "category_slug": "research-and-ops",
+  "money_model": "Save time",
+  "difficulty": "Beginner",
+  "summary": "Camp staff candidates answer the application questions in a chat, and the team shortlists the applications that meet the qualifications.",
+  "money_potential": {
+    "tier": 1,
+    "symbol": "$",
+    "label": "Low",
+    "basis": "Relative value only (our estimate). Assumes a camp that screens applications each year.",
+    "claim_label": "E",
+    "note": "Value tiers are our rough estimates (labeled Estimate) of relative value to the business, each with its assumption. They are not promises, income claims or advice. Results depend on your market, offer and effort."
+  },
+  "how_it_makes_money": [
+    "Applications gathered the same way for every candidate.",
+    "A shortlist ready before interviews start."
+  ],
+  "who_its_for": [
+    "Summer camps that hire staff each year.",
+    "Camp directors who screen many applications."
+  ],
+  "stack": [
+    {
+      "bot": "camp-staff-application-ai-agent",
+      "name": "Camp Staff Application AI Agent",
+      "role": "Gathers the applicant's details through a conversation.",
+      "creator": "Jotform",
+      "tools": [
+        "Jotform"
+      ],
+      "url": "https://moneywithai.net/bots/camp-staff-application-ai-agent/",
+      "official_share_url": null
+    },
+    {
+      "bot": "job-to-shortlist-recruiter",
+      "name": "Job to Shortlist Recruiter",
+      "role": "Our suggestion: turns the applications into a shortlist against the role.",
+      "creator": "Fabian Herhold",
+      "tools": [
+        "n8n",
+        "Airtable",
+        "Claude",
+        "OpenAI"
+      ],
+      "url": "https://moneywithai.net/bots/job-to-shortlist-recruiter/",
+      "official_share_url": null
+    }
+  ],
+  "tools": [
+    "Jotform",
+    "n8n",
+    "Airtable",
+    "Claude",
+    "OpenAI"
+  ],
+  "diagram": {
+    "engine": "Grok Bot",
+    "inputs": [
+      {
+        "label": "A candidate applying for a position",
+        "tool": null
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "by": "camp-staff-application-ai-agent",
+        "name": "Camp Staff Application AI Agent",
+        "does": "Gathers the applicant's details through a conversation",
+        "tools": [
+          "Jotform"
+        ]
+      },
+      {
+        "order": 2,
+        "by": "job-to-shortlist-recruiter",
+        "name": "Job to Shortlist Recruiter",
+        "does": "Our suggestion: turns applications into a shortlist",
+        "tools": [
+          "n8n",
+          "Airtable",
+          "Claude",
+          "OpenAI"
+        ]
+      },
+      {
+        "order": 3,
+        "by": "you",
+        "name": "You",
+        "does": "Makes the hiring decisions",
+        "tools": []
+      }
+    ],
+    "outputs": [
+      "A shortlist for interviews"
+    ]
+  },
+  "steps": [
+    "List the positions and qualifications for the camp.",
+    "Candidates apply through the chat.",
+    "Check each application against the qualifications.",
+    "Shortlist the candidates and book the interviews yourself."
+  ],
+  "guardrails": [
+    "The team makes every hiring decision (our suggestion).",
+    "Background checks follow your own process, not the chat (our note)."
+  ],
+  "claims": [
+    {
+      "text": "The page says the agent streamlines the application process for camp staff candidates through a conversation.",
+      "label": "V",
+      "source": "https://www.jotform.com/agent-templates/camp-staff-application-ai-agent",
+      "checked": "2026-12-26"
+    },
+    {
+      "text": "The page lists sample questions on qualifications, positions, the background check process and interview preparation.",
+      "label": "V",
+      "source": "https://www.jotform.com/agent-templates/camp-staff-application-ai-agent",
+      "checked": "2026-12-26"
+    }
+  ],
+  "latest_bot_added_at": "2026-12-16T05:00:00.000Z",
+  "featured": {
+    "rank": 221,
+    "score": 73,
+    "money": 13,
+    "profile": 30,
+    "visuals": 20,
+    "difficulty": 10,
+    "override": null,
+    "rules": "https://moneywithai.net/llms.txt"
+  },
+  "url": "https://moneywithai.net/use-cases/screen-camp-staff-applications/",
+  "json_url": "https://moneywithai.net/api/v1/use-cases/screen-camp-staff-applications.json"
+}

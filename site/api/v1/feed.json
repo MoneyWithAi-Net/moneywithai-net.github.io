@@ -1,10 +1,75 @@
 {
-  "generated_at": "2026-12-25T18:05:38.000Z",
+  "generated_at": "2026-12-26T06:47:24.000Z",
   "api_version": "v1",
   "schema_revision": 2,
   "status_url": "https://moneywithai.net/api/v1/status.json",
-  "count": 1181,
+  "count": 1194,
   "items": [
+    {
+      "type": "bot",
+      "slug": "boat-inspection-checklist-ai-agent",
+      "title": "Boat Inspection Checklist AI Agent",
+      "category": "Research and Ops",
+      "sub_use_case": "Compliance and admin",
+      "summary": "A Jotform AI agent template that takes marine professionals and boat owners through an inspection checklist covering the exterior, the inside and operating gear.",
+      "creator": "Jotform",
+      "url": "https://moneywithai.net/bots/boat-inspection-checklist-ai-agent/",
+      "detail_url": "https://moneywithai.net/api/v1/bots/boat-inspection-checklist-ai-agent.json",
+      "official_share_url": null,
+      "added_at": "2026-12-26T05:00:00.000Z"
+    },
+    {
+      "type": "bot",
+      "slug": "custom-bakery-order-ai-agent",
+      "title": "Custom Bakery Order AI Agent",
+      "category": "E-Commerce",
+      "sub_use_case": "Store operations",
+      "summary": "A Jotform AI agent template that takes custom bakery orders in a chat, covering customizations, product questions and delivery method.",
+      "creator": "Jotform",
+      "url": "https://moneywithai.net/bots/custom-bakery-order-ai-agent/",
+      "detail_url": "https://moneywithai.net/api/v1/bots/custom-bakery-order-ai-agent.json",
+      "official_share_url": null,
+      "added_at": "2026-12-26T05:00:00.000Z"
+    },
+    {
+      "type": "bot",
+      "slug": "design-approval-ai-agent",
+      "title": "Design Approval AI Agent",
+      "category": "Client Services",
+      "sub_use_case": "Client delivery",
+      "summary": "A Jotform AI agent template that guides designers through submitting a design, collecting stakeholder feedback and getting approval before a project is final.",
+      "creator": "Jotform",
+      "url": "https://moneywithai.net/bots/design-approval-ai-agent/",
+      "detail_url": "https://moneywithai.net/api/v1/bots/design-approval-ai-agent.json",
+      "official_share_url": null,
+      "added_at": "2026-12-26T05:00:00.000Z"
+    },
+    {
+      "type": "bot",
+      "slug": "iso-container-inspection-ai-agent",
+      "title": "ISO Container Inspection AI Agent",
+      "category": "Research and Ops",
+      "sub_use_case": "Compliance and admin",
+      "summary": "A Jotform AI agent template that guides an inspector through an ISO container inspection and collects the inspection data as the checks go.",
+      "creator": "Jotform",
+      "url": "https://moneywithai.net/bots/iso-container-inspection-ai-agent/",
+      "detail_url": "https://moneywithai.net/api/v1/bots/iso-container-inspection-ai-agent.json",
+      "official_share_url": null,
+      "added_at": "2026-12-26T05:00:00.000Z"
+    },
+    {
+      "type": "bot",
+      "slug": "worker-timesheet-and-tracking-ai-agent",
+      "title": "Worker Timesheet and Tracking AI Agent",
+      "category": "Research and Ops",
+      "sub_use_case": "Compliance and admin",
+      "summary": "A Jotform AI agent template that collects employees' work hours and attendance through a chat, to help keep weekly timesheets accurate.",
+      "creator": "Jotform",
+      "url": "https://moneywithai.net/bots/worker-timesheet-and-tracking-ai-agent/",
+      "detail_url": "https://moneywithai.net/api/v1/bots/worker-timesheet-and-tracking-ai-agent.json",
+      "official_share_url": null,
+      "added_at": "2026-12-26T05:00:00.000Z"
+    },
     {
       "type": "bot",
       "slug": "contractor-progress-claim-reconciler",
@@ -2317,19 +2382,6 @@
       "url": "https://moneywithai.net/bots/paste-ready/",
       "detail_url": "https://moneywithai.net/api/v1/bots/paste-ready.json",
       "official_share_url": "https://x.ai/bot/LrW8NQ19WViRSie4gj9hb",
-      "added_at": "2026-12-02T14:30:00.000Z"
-    },
-    {
-      "type": "bot",
-      "slug": "remote-job-hunt-and-x-creator",
-      "title": "Remote Job Hunt & X Creator",
-      "category": "Research and Ops",
-      "sub_use_case": "Opportunity scouting",
-      "summary": "Finds remote jobs that match your must-haves every morning, writes tailored proposals, and drafts X posts, including crypto news drafts and daily clip ideas.",
-      "creator": "nico",
-      "url": "https://moneywithai.net/bots/remote-job-hunt-and-x-creator/",
-      "detail_url": "https://moneywithai.net/api/v1/bots/remote-job-hunt-and-x-creator.json",
-      "official_share_url": "https://x.ai/bot/pdtnGmxq4thYIhqWeZylE",
       "added_at": "2026-12-02T14:30:00.000Z"
     },
     {
@@ -11734,6 +11786,20 @@
     },
     {
       "type": "use-case",
+      "slug": "answer-rental-enquiries-and-shortlist-vehicles",
+      "title": "Answer Rental Enquiries and Shortlist Vehicles",
+      "category": "Leads and Sales",
+      "summary": "A renter asks about a car in a chat, the agent collects pickup place, dates and vehicle preference, and your team follows up with a shortlist.",
+      "bots": [
+        "car-rental-chatbot-template",
+        "rental-desk"
+      ],
+      "url": "https://moneywithai.net/use-cases/answer-rental-enquiries-and-shortlist-vehicles/",
+      "detail_url": "https://moneywithai.net/api/v1/use-cases/answer-rental-enquiries-and-shortlist-vehicles.json",
+      "added_at": "2026-10-24T00:00:00.000Z"
+    },
+    {
+      "type": "use-case",
       "slug": "answer-repeat-product-questions-faster",
       "title": "Answer Repeat Product Questions Faster",
       "category": "Customer Support",
@@ -11858,6 +11924,20 @@
       ],
       "url": "https://moneywithai.net/use-cases/book-and-prep-escort-visits/",
       "detail_url": "https://moneywithai.net/api/v1/use-cases/book-and-prep-escort-visits.json",
+      "added_at": "2026-10-24T00:00:00.000Z"
+    },
+    {
+      "type": "use-case",
+      "slug": "book-editing-slots-and-reschedules",
+      "title": "Book Manuscript Editing Slots and Reschedules",
+      "category": "Client Services",
+      "summary": "An author books an editing slot in a chat, can attach the manuscript, and asks to reschedule without a back-and-forth by email.",
+      "bots": [
+        "book-editing-scheduling-ai-agent",
+        "calendar-manager"
+      ],
+      "url": "https://moneywithai.net/use-cases/book-editing-slots-and-reschedules/",
+      "detail_url": "https://moneywithai.net/api/v1/use-cases/book-editing-slots-and-reschedules.json",
       "added_at": "2026-10-24T00:00:00.000Z"
     },
     {
@@ -12266,6 +12346,20 @@
       ],
       "url": "https://moneywithai.net/use-cases/collect-and-compare-supplier-quotes-for-one-parts-list/",
       "detail_url": "https://moneywithai.net/api/v1/use-cases/collect-and-compare-supplier-quotes-for-one-parts-list.json",
+      "added_at": "2026-10-24T00:00:00.000Z"
+    },
+    {
+      "type": "use-case",
+      "slug": "collect-weekly-hours-from-staff-in-a-chat",
+      "title": "Collect Weekly Hours from Staff in a Chat",
+      "category": "Research and Ops",
+      "summary": "Each employee reports their hours in a short chat, and you check the week for gaps before you run payroll.",
+      "bots": [
+        "worker-timesheet-and-tracking-ai-agent",
+        "time-off-request-ai-agent"
+      ],
+      "url": "https://moneywithai.net/use-cases/collect-weekly-hours-from-staff-in-a-chat/",
+      "detail_url": "https://moneywithai.net/api/v1/use-cases/collect-weekly-hours-from-staff-in-a-chat.json",
       "added_at": "2026-10-24T00:00:00.000Z"
     },
     {
@@ -12799,19 +12893,6 @@
     },
     {
       "type": "use-case",
-      "slug": "find-remote-work-that-fits-your-must-haves-with-proposals-you-approve",
-      "title": "Find Remote Work That Fits Your Must-Haves, with Proposals You Approve",
-      "category": "Research and Ops",
-      "summary": "Each morning, find remote jobs that match your must-haves, draft a tailored proposal for each one you pick, and send nothing until you approve it.",
-      "bots": [
-        "remote-job-hunt-and-x-creator"
-      ],
-      "url": "https://moneywithai.net/use-cases/find-remote-work-that-fits-your-must-haves-with-proposals-you-approve/",
-      "detail_url": "https://moneywithai.net/api/v1/use-cases/find-remote-work-that-fits-your-must-haves-with-proposals-you-approve.json",
-      "added_at": "2026-10-24T00:00:00.000Z"
-    },
-    {
-      "type": "use-case",
       "slug": "find-short-video-hooks-that-already-win",
       "title": "Find Short-Video Hooks That Already Win",
       "category": "Content and Marketing",
@@ -12977,6 +13058,20 @@
       ],
       "url": "https://moneywithai.net/use-cases/get-paid-faster/",
       "detail_url": "https://moneywithai.net/api/v1/use-cases/get-paid-faster.json",
+      "added_at": "2026-10-24T00:00:00.000Z"
+    },
+    {
+      "type": "use-case",
+      "slug": "get-stakeholder-sign-off-on-designs",
+      "title": "Get Stakeholder Sign-Off on Designs",
+      "category": "Client Services",
+      "summary": "A designer submits each design in a guided chat, collects feedback from the people who sign off, and records the approval before the project closes.",
+      "bots": [
+        "design-approval-ai-agent",
+        "graphic-design-assistant"
+      ],
+      "url": "https://moneywithai.net/use-cases/get-stakeholder-sign-off-on-designs/",
+      "detail_url": "https://moneywithai.net/api/v1/use-cases/get-stakeholder-sign-off-on-designs.json",
       "added_at": "2026-10-24T00:00:00.000Z"
     },
     {
@@ -13292,6 +13387,20 @@
       ],
       "url": "https://moneywithai.net/use-cases/learn-which-launch-posts-take-off/",
       "detail_url": "https://moneywithai.net/api/v1/use-cases/learn-which-launch-posts-take-off.json",
+      "added_at": "2026-10-24T00:00:00.000Z"
+    },
+    {
+      "type": "use-case",
+      "slug": "let-barbershop-clients-book-their-own-chair",
+      "title": "Let Barbershop Clients Book Their Own Chair",
+      "category": "Client Services",
+      "summary": "A client books a cut in a chat, picks the services and a stylist, and asks for any special request, while you keep the diary.",
+      "bots": [
+        "barbershop-appointment-ai-agent",
+        "virtual-front-desk-booker"
+      ],
+      "url": "https://moneywithai.net/use-cases/let-barbershop-clients-book-their-own-chair/",
+      "detail_url": "https://moneywithai.net/api/v1/use-cases/let-barbershop-clients-book-their-own-chair.json",
       "added_at": "2026-10-24T00:00:00.000Z"
     },
     {
@@ -14293,6 +14402,20 @@
     },
     {
       "type": "use-case",
+      "slug": "record-each-container-inspection",
+      "title": "Record Each Container Inspection as You Go",
+      "category": "Research and Ops",
+      "summary": "An inspector works through a container check in a chat, and the data is recorded as each check is done, with the inspector's name and date on the record.",
+      "bots": [
+        "iso-container-inspection-ai-agent",
+        "quality-control-inspection-ai-agent"
+      ],
+      "url": "https://moneywithai.net/use-cases/record-each-container-inspection/",
+      "detail_url": "https://moneywithai.net/api/v1/use-cases/record-each-container-inspection.json",
+      "added_at": "2026-10-24T00:00:00.000Z"
+    },
+    {
+      "type": "use-case",
       "slug": "recover-delivery-refunds",
       "title": "Catch Delivery App Refund Errors",
       "category": "Finance",
@@ -14524,6 +14647,20 @@
     },
     {
       "type": "use-case",
+      "slug": "run-the-bar-opening-checklist-before-service",
+      "title": "Run the Bar Opening Checklist Before Service",
+      "category": "Research and Ops",
+      "summary": "The bartender works through the pre-shift checks in a chat, from the garnishes to the service wells, so the bar opens ready.",
+      "bots": [
+        "bartender-opening-checklist-ai-agent",
+        "restaurant-prep-list-planner"
+      ],
+      "url": "https://moneywithai.net/use-cases/run-the-bar-opening-checklist-before-service/",
+      "detail_url": "https://moneywithai.net/api/v1/use-cases/run-the-bar-opening-checklist-before-service.json",
+      "added_at": "2026-10-24T00:00:00.000Z"
+    },
+    {
+      "type": "use-case",
       "slug": "run-the-holiday-rush-order-desk",
       "title": "Run the Holiday Rush Order Desk",
       "category": "E-Commerce",
@@ -14629,6 +14766,20 @@
       ],
       "url": "https://moneywithai.net/use-cases/screen-applicants-for-one-role/",
       "detail_url": "https://moneywithai.net/api/v1/use-cases/screen-applicants-for-one-role.json",
+      "added_at": "2026-10-24T00:00:00.000Z"
+    },
+    {
+      "type": "use-case",
+      "slug": "screen-camp-staff-applications",
+      "title": "Screen Camp Staff Applications",
+      "category": "Research and Ops",
+      "summary": "Camp staff candidates answer the application questions in a chat, and the team shortlists the applications that meet the qualifications.",
+      "bots": [
+        "camp-staff-application-ai-agent",
+        "job-to-shortlist-recruiter"
+      ],
+      "url": "https://moneywithai.net/use-cases/screen-camp-staff-applications/",
+      "detail_url": "https://moneywithai.net/api/v1/use-cases/screen-camp-staff-applications.json",
       "added_at": "2026-10-24T00:00:00.000Z"
     },
     {
@@ -15233,6 +15384,20 @@
     },
     {
       "type": "use-case",
+      "slug": "take-custom-bakery-orders-into-a-pick-list",
+      "title": "Take Custom Bakery Orders into a Pick List",
+      "category": "E-Commerce",
+      "summary": "Customers describe a custom bakery order in a chat, and each order you confirm becomes one line on the kitchen pick list.",
+      "bots": [
+        "custom-bakery-order-ai-agent",
+        "order-desk"
+      ],
+      "url": "https://moneywithai.net/use-cases/take-custom-bakery-orders-into-a-pick-list/",
+      "detail_url": "https://moneywithai.net/api/v1/use-cases/take-custom-bakery-orders-into-a-pick-list.json",
+      "added_at": "2026-10-24T00:00:00.000Z"
+    },
+    {
+      "type": "use-case",
       "slug": "take-on-new-bookkeeping-clients-with-complete-details",
       "title": "Take on New Bookkeeping Clients with Complete Details",
       "category": "Finance",
@@ -15681,6 +15846,20 @@
       ],
       "url": "https://moneywithai.net/use-cases/voice-of-customer-to-roadmap/",
       "detail_url": "https://moneywithai.net/api/v1/use-cases/voice-of-customer-to-roadmap.json",
+      "added_at": "2026-10-24T00:00:00.000Z"
+    },
+    {
+      "type": "use-case",
+      "slug": "walk-a-boat-inspection-checklist",
+      "title": "Walk a Boat Inspection Checklist Before You Buy",
+      "category": "Research and Ops",
+      "summary": "A buyer or surveyor works through one boat's checklist in a chat, covering the exterior, the inside and the operating gear, so no item is skipped.",
+      "bots": [
+        "boat-inspection-checklist-ai-agent",
+        "van-safety-checklist-assistant"
+      ],
+      "url": "https://moneywithai.net/use-cases/walk-a-boat-inspection-checklist/",
+      "detail_url": "https://moneywithai.net/api/v1/use-cases/walk-a-boat-inspection-checklist.json",
       "added_at": "2026-10-24T00:00:00.000Z"
     },
     {

@@ -1,0 +1,133 @@
+{
+  "type": "use-case",
+  "slug": "get-stakeholder-sign-off-on-designs",
+  "title": "Get Stakeholder Sign-Off on Designs",
+  "category": "Client Services",
+  "category_slug": "client-services",
+  "money_model": "Save time",
+  "difficulty": "Beginner",
+  "summary": "A designer submits each design in a guided chat, collects feedback from the people who sign off, and records the approval before the project closes.",
+  "money_potential": {
+    "tier": 1,
+    "symbol": "$",
+    "label": "Low",
+    "basis": "Relative value only (our estimate). Assumes a team that signs off several designs a month.",
+    "claim_label": "E",
+    "note": "Value tiers are our rough estimates (labeled Estimate) of relative value to the business, each with its assumption. They are not promises, income claims or advice. Results depend on your market, offer and effort."
+  },
+  "how_it_makes_money": [
+    "Fewer approval emails to chase.",
+    "A record of who approved what, and when."
+  ],
+  "who_its_for": [
+    "Creative teams that need sign-off on each design.",
+    "Agencies that deliver designs to clients for approval."
+  ],
+  "stack": [
+    {
+      "bot": "design-approval-ai-agent",
+      "name": "Design Approval AI Agent",
+      "role": "Guides the designer through submitting a design, collecting feedback and alignment before the project is final.",
+      "creator": "Jotform",
+      "tools": [
+        "Jotform"
+      ],
+      "url": "https://moneywithai.net/bots/design-approval-ai-agent/",
+      "official_share_url": null
+    },
+    {
+      "bot": "graphic-design-assistant",
+      "name": "Graphic Design Assistant",
+      "role": "Our suggestion: helps the designer prepare the design files before they are submitted.",
+      "creator": "shubgaur",
+      "tools": [
+        "Canva",
+        "Google Drive"
+      ],
+      "url": "https://moneywithai.net/bots/graphic-design-assistant/",
+      "official_share_url": null
+    }
+  ],
+  "tools": [
+    "Jotform",
+    "Canva",
+    "Google Drive"
+  ],
+  "diagram": {
+    "engine": "Grok Bot",
+    "inputs": [
+      {
+        "label": "A design from the designer",
+        "tool": null
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "by": "design-approval-ai-agent",
+        "name": "Design Approval AI Agent",
+        "does": "Guides the submission and collects feedback",
+        "tools": [
+          "Jotform"
+        ]
+      },
+      {
+        "order": 2,
+        "by": "graphic-design-assistant",
+        "name": "Graphic Design Assistant",
+        "does": "Our suggestion: helps prepare the files",
+        "tools": [
+          "Canva",
+          "Google Drive"
+        ]
+      },
+      {
+        "order": 3,
+        "by": "you",
+        "name": "You",
+        "does": "Names the final decision and records it",
+        "tools": []
+      }
+    ],
+    "outputs": [
+      "A recorded approval"
+    ]
+  },
+  "steps": [
+    "Name the person who makes the final call on each project.",
+    "Submit each design through the approval agent.",
+    "Collect feedback from the people who sign off.",
+    "Record the approval before the project is marked final."
+  ],
+  "guardrails": [
+    "A named person makes the final call (our suggestion).",
+    "Approvals are recorded, not assumed from silence (our suggestion)."
+  ],
+  "claims": [
+    {
+      "text": "The page says the agent helps creative teams with the design approval process, ensuring efficient collaboration and feedback collection.",
+      "label": "V",
+      "source": "https://www.jotform.com/agent-templates/design-approval-ai-agent",
+      "checked": "2026-12-26"
+    },
+    {
+      "text": "The page lists a sample question about submitting multiple projects for approval at once.",
+      "label": "V",
+      "source": "https://www.jotform.com/agent-templates/design-approval-ai-agent",
+      "checked": "2026-12-26"
+    }
+  ],
+  "latest_bot_added_at": "2026-12-26T05:00:00.000Z",
+  "featured": {
+    "rank": 217,
+    "score": 73,
+    "money": 13,
+    "profile": 30,
+    "visuals": 20,
+    "difficulty": 10,
+    "override": null,
+    "rules": "https://moneywithai.net/llms.txt"
+  },
+  "url": "https://moneywithai.net/use-cases/get-stakeholder-sign-off-on-designs/",
+  "json_url": "https://moneywithai.net/api/v1/use-cases/get-stakeholder-sign-off-on-designs.json"
+}

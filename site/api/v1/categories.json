@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T18:05:38.000Z",
+  "generated_at": "2026-12-26T06:47:24.000Z",
   "api_version": "v1",
   "schema_revision": 2,
   "status_url": "https://moneywithai.net/api/v1/status.json",
@@ -9,7 +9,7 @@
       "slug": "leads-and-sales",
       "label": "Leads and Sales",
       "bots": 147,
-      "use_cases": 51,
+      "use_cases": 52,
       "sub_use_cases": [
         {
           "slug": "local-seo-prospect-lists",
@@ -166,13 +166,13 @@
     {
       "slug": "e-commerce",
       "label": "E-Commerce",
-      "bots": 53,
-      "use_cases": 36,
+      "bots": 54,
+      "use_cases": 37,
       "sub_use_cases": [
         {
           "slug": "store-operations",
           "label": "Store operations",
-          "bots": 35
+          "bots": 36
         },
         {
           "slug": "store-chief-of-staff",
@@ -200,8 +200,8 @@
     {
       "slug": "client-services",
       "label": "Client Services",
-      "bots": 85,
-      "use_cases": 39,
+      "bots": 86,
+      "use_cases": 42,
       "sub_use_cases": [
         {
           "slug": "client-confirmations",
@@ -216,7 +216,7 @@
         {
           "slug": "client-delivery",
           "label": "Client delivery",
-          "bots": 27
+          "bots": 28
         },
         {
           "slug": "grant-packs",
@@ -322,8 +322,8 @@
     {
       "slug": "research-and-ops",
       "label": "Research and Ops",
-      "bots": 282,
-      "use_cases": 64,
+      "bots": 284,
+      "use_cases": 68,
       "sub_use_cases": [
         {
           "slug": "competitor-intel",
@@ -338,7 +338,7 @@
         {
           "slug": "opportunity-scouting",
           "label": "Opportunity scouting",
-          "bots": 14
+          "bots": 13
         },
         {
           "slug": "inbox-triage",
@@ -383,7 +383,7 @@
         {
           "slug": "compliance-and-admin",
           "label": "Compliance and admin",
-          "bots": 31
+          "bots": 34
         },
         {
           "slug": "real-estate-analysis",

@@ -31,15 +31,17 @@
   "last_checked": "2026-12-19",
   "url": "https://moneywithai.net/bots/barbershop-appointment-ai-agent/",
   "json_url": "https://moneywithai.net/api/v1/bots/barbershop-appointment-ai-agent.json",
-  "use_cases": [],
+  "use_cases": [
+    "https://moneywithai.net/use-cases/let-barbershop-clients-book-their-own-chair/"
+  ],
   "added_at": "2026-12-19T05:00:00.000Z",
   "featured": {
-    "rank": 773,
-    "score": 36,
-    "money": 0,
+    "rank": 426,
+    "score": 69,
+    "money": 13,
     "profile": 26,
-    "visuals": 10,
-    "difficulty": 0,
+    "visuals": 20,
+    "difficulty": 10,
     "override": null,
     "rules": "https://moneywithai.net/llms.txt"
   }

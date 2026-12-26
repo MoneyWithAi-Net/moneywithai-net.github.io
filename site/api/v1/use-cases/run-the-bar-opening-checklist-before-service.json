@@ -1,0 +1,142 @@
+{
+  "type": "use-case",
+  "slug": "run-the-bar-opening-checklist-before-service",
+  "title": "Run the Bar Opening Checklist Before Service",
+  "category": "Research and Ops",
+  "category_slug": "research-and-ops",
+  "money_model": "Save time",
+  "difficulty": "Beginner",
+  "summary": "The bartender works through the pre-shift checks in a chat, from the garnishes to the service wells, so the bar opens ready.",
+  "money_potential": {
+    "tier": 1,
+    "symbol": "$",
+    "label": "Low",
+    "basis": "Relative value only (our estimate). Assumes a bar that opens each shift with the same routine.",
+    "claim_label": "E",
+    "note": "Value tiers are our rough estimates (labeled Estimate) of relative value to the business, each with its assumption. They are not promises, income claims or advice. Results depend on your market, offer and effort."
+  },
+  "how_it_makes_money": [
+    "A checked opening routine each shift.",
+    "Fewer items missed at the start of service."
+  ],
+  "who_its_for": [
+    "Bartenders who open a bar each shift.",
+    "Bar managers who want the same opening routine each day."
+  ],
+  "stack": [
+    {
+      "bot": "bartender-opening-checklist-ai-agent",
+      "name": "Bartender Opening Checklist AI Agent",
+      "role": "Guides the bartender through the pre-shift tasks in a conversation.",
+      "creator": "Jotform",
+      "tools": [
+        "Jotform"
+      ],
+      "url": "https://moneywithai.net/bots/bartender-opening-checklist-ai-agent/",
+      "official_share_url": null
+    },
+    {
+      "bot": "restaurant-prep-list-planner",
+      "name": "Restaurant Prep List Planner",
+      "role": "Our suggestion: builds the prep list the kitchen works from; use it for the same routine.",
+      "creator": "Khairul Muhtadin",
+      "tools": [
+        "n8n",
+        "Google Sheets",
+        "DeepSeek",
+        "Telegram",
+        "Gmail"
+      ],
+      "url": "https://moneywithai.net/bots/restaurant-prep-list-planner/",
+      "official_share_url": null
+    }
+  ],
+  "tools": [
+    "Jotform",
+    "n8n",
+    "Google Sheets",
+    "DeepSeek",
+    "Telegram",
+    "Gmail"
+  ],
+  "diagram": {
+    "engine": "Grok Bot",
+    "inputs": [
+      {
+        "label": "Pre-shift tasks",
+        "tool": null
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "by": "bartender-opening-checklist-ai-agent",
+        "name": "Bartender Opening Checklist AI Agent",
+        "does": "Walks the bartender through the opening checks",
+        "tools": [
+          "Jotform"
+        ]
+      },
+      {
+        "order": 2,
+        "by": "restaurant-prep-list-planner",
+        "name": "Restaurant Prep List Planner",
+        "does": "Our suggestion: builds the prep list",
+        "tools": [
+          "n8n",
+          "Google Sheets",
+          "DeepSeek",
+          "Telegram",
+          "Gmail"
+        ]
+      },
+      {
+        "order": 3,
+        "by": "you",
+        "name": "You",
+        "does": "Reviews the open items",
+        "tools": []
+      }
+    ],
+    "outputs": [
+      "A bar ready for service"
+    ]
+  },
+  "steps": [
+    "Set the opening checks for your bar.",
+    "The bartender works through the checklist before the first guest.",
+    "Note any item that is not ready.",
+    "The manager reviews the notes at the end of the week."
+  ],
+  "guardrails": [
+    "A person checks the bar setup in person (our suggestion).",
+    "Stock counts are checked by hand, not by the chat (our suggestion)."
+  ],
+  "claims": [
+    {
+      "text": "The page says the agent guides bartenders through essential pre-shift tasks in a conversation, so they are ready for service.",
+      "label": "V",
+      "source": "https://www.jotform.com/agent-templates/bartender-opening-checklist-ai-agent",
+      "checked": "2026-12-26"
+    },
+    {
+      "text": "The page lists sample questions on garnish prep, the 86 list and setting up the service wells.",
+      "label": "V",
+      "source": "https://www.jotform.com/agent-templates/bartender-opening-checklist-ai-agent",
+      "checked": "2026-12-26"
+    }
+  ],
+  "latest_bot_added_at": "2026-12-24T05:00:00.000Z",
+  "featured": {
+    "rank": 220,
+    "score": 73,
+    "money": 13,
+    "profile": 30,
+    "visuals": 20,
+    "difficulty": 10,
+    "override": null,
+    "rules": "https://moneywithai.net/llms.txt"
+  },
+  "url": "https://moneywithai.net/use-cases/run-the-bar-opening-checklist-before-service/",
+  "json_url": "https://moneywithai.net/api/v1/use-cases/run-the-bar-opening-checklist-before-service.json"
+}

@@ -1,0 +1,129 @@
+{
+  "type": "use-case",
+  "slug": "collect-weekly-hours-from-staff-in-a-chat",
+  "title": "Collect Weekly Hours from Staff in a Chat",
+  "category": "Research and Ops",
+  "category_slug": "research-and-ops",
+  "money_model": "Save time",
+  "difficulty": "Beginner",
+  "summary": "Each employee reports their hours in a short chat, and you check the week for gaps before you run payroll.",
+  "money_potential": {
+    "tier": 1,
+    "symbol": "$",
+    "label": "Low",
+    "basis": "Relative value only (our estimate). Assumes a small team that logs hours each week.",
+    "claim_label": "E",
+    "note": "Value tiers are our rough estimates (labeled Estimate) of relative value to the business, each with its assumption. They are not promises, income claims or advice. Results depend on your market, offer and effort."
+  },
+  "how_it_makes_money": [
+    "Fewer weekly reminders to chase hours.",
+    "Hours checked before payroll, not after."
+  ],
+  "who_its_for": [
+    "Small teams that log hours by message.",
+    "Managers who collect timesheets every week."
+  ],
+  "stack": [
+    {
+      "bot": "worker-timesheet-and-tracking-ai-agent",
+      "name": "Worker Timesheet and Tracking AI Agent",
+      "role": "Collects work hours, attendance and project details through a conversation.",
+      "creator": "Jotform",
+      "tools": [
+        "Jotform"
+      ],
+      "url": "https://moneywithai.net/bots/worker-timesheet-and-tracking-ai-agent/",
+      "official_share_url": null
+    },
+    {
+      "bot": "time-off-request-ai-agent",
+      "name": "Time Off Request AI Agent",
+      "role": "Our suggestion: handles time-off requests so leave and worked hours stay separate.",
+      "creator": "Jotform",
+      "tools": [
+        "Jotform"
+      ],
+      "url": "https://moneywithai.net/bots/time-off-request-ai-agent/",
+      "official_share_url": null
+    }
+  ],
+  "tools": [
+    "Jotform"
+  ],
+  "diagram": {
+    "engine": "Grok Bot",
+    "inputs": [
+      {
+        "label": "Staff reporting hours in a chat",
+        "tool": null
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "by": "worker-timesheet-and-tracking-ai-agent",
+        "name": "Worker Timesheet and Tracking AI Agent",
+        "does": "Collects the hours and attendance",
+        "tools": [
+          "Jotform"
+        ]
+      },
+      {
+        "order": 2,
+        "by": "time-off-request-ai-agent",
+        "name": "Time Off Request AI Agent",
+        "does": "Our suggestion: keeps leave apart from worked hours",
+        "tools": [
+          "Jotform"
+        ]
+      },
+      {
+        "order": 3,
+        "by": "you",
+        "name": "You",
+        "does": "Checks the week before payroll",
+        "tools": []
+      }
+    ],
+    "outputs": [
+      "A checked weekly hours record"
+    ]
+  },
+  "steps": [
+    "Set your pay week and the project names staff pick.",
+    "Tell staff to report hours in the chat at the end of each shift or day.",
+    "Check the week for missing days.",
+    "Send the checked hours to payroll."
+  ],
+  "guardrails": [
+    "You check the hours before anyone is paid (our suggestion).",
+    "The template does not pay staff; payroll stays with you (our note)."
+  ],
+  "claims": [
+    {
+      "text": "The page says the agent streamlines employee time tracking through conversations, collecting work hours and attendance.",
+      "label": "V",
+      "source": "https://www.jotform.com/agent-templates/worker-timesheet-and-tracking-ai-agent",
+      "checked": "2026-12-26"
+    },
+    {
+      "text": "The page lists sample questions on forgetting to log hours and on how to submit a timesheet.",
+      "label": "V",
+      "source": "https://www.jotform.com/agent-templates/worker-timesheet-and-tracking-ai-agent",
+      "checked": "2026-12-26"
+    }
+  ],
+  "latest_bot_added_at": "2026-12-26T05:00:00.000Z",
+  "featured": {
+    "rank": 216,
+    "score": 73,
+    "money": 13,
+    "profile": 30,
+    "visuals": 20,
+    "difficulty": 10,
+    "override": null,
+    "rules": "https://moneywithai.net/llms.txt"
+  },
+  "url": "https://moneywithai.net/use-cases/collect-weekly-hours-from-staff-in-a-chat/",
+  "json_url": "https://moneywithai.net/api/v1/use-cases/collect-weekly-hours-from-staff-in-a-chat.json"
+}

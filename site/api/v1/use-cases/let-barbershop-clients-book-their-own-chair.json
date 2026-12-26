@@ -1,0 +1,136 @@
+{
+  "type": "use-case",
+  "slug": "let-barbershop-clients-book-their-own-chair",
+  "title": "Let Barbershop Clients Book Their Own Chair",
+  "category": "Client Services",
+  "category_slug": "client-services",
+  "money_model": "Save time",
+  "difficulty": "Beginner",
+  "summary": "A client books a cut in a chat, picks the services and a stylist, and asks for any special request, while you keep the diary.",
+  "money_potential": {
+    "tier": 1,
+    "symbol": "$",
+    "label": "Low",
+    "basis": "Relative value only (our estimate). Assumes a barbershop that takes bookings by phone.",
+    "claim_label": "E",
+    "note": "Value tiers are our rough estimates (labeled Estimate) of relative value to the business, each with its assumption. They are not promises, income claims or advice. Results depend on your market, offer and effort."
+  },
+  "how_it_makes_money": [
+    "Bookings taken without a phone call.",
+    "Fewer calls during a cut."
+  ],
+  "who_its_for": [
+    "Barbershops with a chair diary.",
+    "Solo barbers who book their own clients."
+  ],
+  "stack": [
+    {
+      "bot": "barbershop-appointment-ai-agent",
+      "name": "Barbershop Appointment AI Agent",
+      "role": "Takes the booking in a chat: services, stylist, special requests and client details.",
+      "creator": "Jotform",
+      "tools": [
+        "Jotform"
+      ],
+      "url": "https://moneywithai.net/bots/barbershop-appointment-ai-agent/",
+      "official_share_url": null
+    },
+    {
+      "bot": "virtual-front-desk-booker",
+      "name": "Virtual Front Desk Booker",
+      "role": "Our suggestion: books the slots on Google Calendar for the chosen time.",
+      "creator": "Risper",
+      "tools": [
+        "n8n",
+        "Google Sheets",
+        "OpenAI"
+      ],
+      "url": "https://moneywithai.net/bots/virtual-front-desk-booker/",
+      "official_share_url": null
+    }
+  ],
+  "tools": [
+    "Jotform",
+    "n8n",
+    "Google Sheets",
+    "OpenAI"
+  ],
+  "diagram": {
+    "engine": "Grok Bot",
+    "inputs": [
+      {
+        "label": "A client who wants a cut",
+        "tool": null
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "by": "barbershop-appointment-ai-agent",
+        "name": "Barbershop Appointment AI Agent",
+        "does": "Takes the booking in a chat",
+        "tools": [
+          "Jotform"
+        ]
+      },
+      {
+        "order": 2,
+        "by": "virtual-front-desk-booker",
+        "name": "Virtual Front Desk Booker",
+        "does": "Our suggestion: books the chosen slot on the calendar",
+        "tools": [
+          "n8n",
+          "Google Sheets",
+          "OpenAI"
+        ]
+      },
+      {
+        "order": 3,
+        "by": "you",
+        "name": "You",
+        "does": "Checks the diary and confirms",
+        "tools": []
+      }
+    ],
+    "outputs": [
+      "A confirmed appointment"
+    ]
+  },
+  "steps": [
+    "List your services and stylists in the agent.",
+    "Set your opening hours and walk-in rule.",
+    "Test three bookings yourself.",
+    "Confirm each booking in your diary before the client arrives."
+  ],
+  "guardrails": [
+    "The stylist confirms the time before it is final (our suggestion).",
+    "Client details are kept only as long as you need them (our suggestion)."
+  ],
+  "claims": [
+    {
+      "text": "The page says the agent helps clients book appointments, select services and make special requests.",
+      "label": "V",
+      "source": "https://www.jotform.com/agent-templates/barbershop-appointment-ai-agent",
+      "checked": "2026-12-26"
+    },
+    {
+      "text": "The page lists a sample question on whether walk-ins are accepted or appointments are necessary.",
+      "label": "V",
+      "source": "https://www.jotform.com/agent-templates/barbershop-appointment-ai-agent",
+      "checked": "2026-12-26"
+    }
+  ],
+  "latest_bot_added_at": "2026-12-19T05:00:00.000Z",
+  "featured": {
+    "rank": 218,
+    "score": 73,
+    "money": 13,
+    "profile": 30,
+    "visuals": 20,
+    "difficulty": 10,
+    "override": null,
+    "rules": "https://moneywithai.net/llms.txt"
+  },
+  "url": "https://moneywithai.net/use-cases/let-barbershop-clients-book-their-own-chair/",
+  "json_url": "https://moneywithai.net/api/v1/use-cases/let-barbershop-clients-book-their-own-chair.json"
+}

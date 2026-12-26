@@ -1,0 +1,42 @@
+{
+  "type": "bot",
+  "slug": "iso-container-inspection-ai-agent",
+  "name": "ISO Container Inspection AI Agent",
+  "category": "Research and Ops",
+  "sub_use_case": "Compliance and admin",
+  "summary": "A Jotform AI agent template that guides an inspector through an ISO container inspection and collects the inspection data as the checks go.",
+  "tools": [
+    "Jotform"
+  ],
+  "creator": {
+    "handle": "Jotform",
+    "url": "https://www.jotform.com/"
+  },
+  "scouted_by": null,
+  "source": {
+    "kind": "web",
+    "url": "https://www.jotform.com/agent-templates/iso-container-inspection-ai-agent",
+    "published": null
+  },
+  "official_share_url": null,
+  "found_via": "https://www.jotform.com/agent-templates/iso-container-inspection-ai-agent",
+  "prompt_included": false,
+  "proof_level": "source_verified",
+  "last_checked": "2026-12-26",
+  "url": "https://moneywithai.net/bots/iso-container-inspection-ai-agent/",
+  "json_url": "https://moneywithai.net/api/v1/bots/iso-container-inspection-ai-agent.json",
+  "use_cases": [
+    "https://moneywithai.net/use-cases/record-each-container-inspection/"
+  ],
+  "added_at": "2026-12-26T05:00:00.000Z",
+  "featured": {
+    "rank": 439,
+    "score": 69,
+    "money": 13,
+    "profile": 26,
+    "visuals": 20,
+    "difficulty": 10,
+    "override": null,
+    "rules": "https://moneywithai.net/llms.txt"
+  }
+}
