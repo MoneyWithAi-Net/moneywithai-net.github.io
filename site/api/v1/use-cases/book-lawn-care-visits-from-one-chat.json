@@ -1,0 +1,102 @@
+{
+  "type": "use-case",
+  "slug": "book-lawn-care-visits-from-one-chat",
+  "title": "Book Lawn Care Visits from One Chat",
+  "category": "Client Services",
+  "category_slug": "client-services",
+  "money_model": "Save time",
+  "difficulty": "Beginner",
+  "summary": "Clients pick a lawn service and a preferred date in a chat, so the booking request arrives in one place.",
+  "money_potential": {
+    "tier": 1,
+    "symbol": "$",
+    "label": "Low",
+    "basis": "Assumes a lawn care company that confirms each visit by hand.",
+    "claim_label": "E",
+    "note": "Value tiers are our rough estimates (labeled Estimate) of relative value to the business, each with its assumption. They are not promises, income claims or advice. Results depend on your market, offer and effort."
+  },
+  "how_it_makes_money": [
+    "Booking requests arrive in one list instead of scattered calls and texts.",
+    "Special instructions reach the crew before the visit."
+  ],
+  "who_its_for": [
+    "Lawn care and garden maintenance companies.",
+    "Owners who take bookings by phone and text."
+  ],
+  "stack": [
+    {
+      "bot": "lawn-maintenance-booking-ai-agent",
+      "name": "Lawn Maintenance Booking AI Agent",
+      "role": "Collects the service type, preferred dates and special instructions in a chat.",
+      "creator": "Jotform",
+      "tools": [
+        "Jotform"
+      ],
+      "url": "https://moneywithai.net/bots/lawn-maintenance-booking-ai-agent/",
+      "official_share_url": null
+    }
+  ],
+  "tools": [
+    "Jotform"
+  ],
+  "diagram": {
+    "engine": "Grok Bot",
+    "inputs": [
+      {
+        "label": "A client who wants a lawn visit",
+        "tool": null
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "by": "lawn-maintenance-booking-ai-agent",
+        "name": "Lawn Maintenance Booking AI Agent",
+        "does": "Collects the service type, dates and instructions",
+        "tools": [
+          "Jotform"
+        ]
+      },
+      {
+        "order": 2,
+        "by": "you",
+        "name": "You",
+        "does": "Checks the day and confirms the visit",
+        "tools": []
+      }
+    ],
+    "outputs": [
+      "A confirmed visit in your calendar"
+    ]
+  },
+  "steps": [
+    "Start from the Lawn Maintenance Booking template on Jotform and list your services.",
+    "Set the dates you can take and check the first few requests by hand.",
+    "Confirm each booking yourself, then put it in your calendar."
+  ],
+  "guardrails": [
+    "A person confirms every booking before it goes in the calendar (our suggestion).",
+    "The agent does not promise a date you have not checked (our suggestion)."
+  ],
+  "claims": [
+    {
+      "text": "The page says the agent collects service types, preferred dates and special instructions so the business can prepare and respond.",
+      "label": "V",
+      "source": "https://www.jotform.com/agent-templates/lawn-maintenance-booking-ai-agent",
+      "checked": "2026-12-27"
+    }
+  ],
+  "latest_bot_added_at": "2026-12-19T05:00:00.000Z",
+  "featured": {
+    "rank": 283,
+    "score": 67,
+    "money": 13,
+    "profile": 24,
+    "visuals": 20,
+    "difficulty": 10,
+    "override": null,
+    "rules": "https://moneywithai.net/llms.txt"
+  },
+  "url": "https://moneywithai.net/use-cases/book-lawn-care-visits-from-one-chat/",
+  "json_url": "https://moneywithai.net/api/v1/use-cases/book-lawn-care-visits-from-one-chat.json"
+}

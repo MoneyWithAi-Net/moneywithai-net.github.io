@@ -31,15 +31,17 @@
   "last_checked": "2026-12-15",
   "url": "https://moneywithai.net/bots/welder-estimate-ai-agent/",
   "json_url": "https://moneywithai.net/api/v1/bots/welder-estimate-ai-agent.json",
-  "use_cases": [],
+  "use_cases": [
+    "https://moneywithai.net/use-cases/get-welding-estimates-from-one-chat/"
+  ],
   "added_at": "2026-12-15T05:00:00.000Z",
   "featured": {
-    "rank": 872,
-    "score": 36,
-    "money": 0,
+    "rank": 455,
+    "score": 69,
+    "money": 13,
     "profile": 26,
-    "visuals": 10,
-    "difficulty": 0,
+    "visuals": 20,
+    "difficulty": 10,
     "override": null,
     "rules": "https://moneywithai.net/llms.txt"
   }

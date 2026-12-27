@@ -24,17 +24,6 @@
   ],
   "stack": [
     {
-      "bot": "photo-credit-watch",
-      "name": "Photo Credit Watch",
-      "role": "Finds uncredited use of your photos.",
-      "creator": "gzikry",
-      "tools": [
-        "Grok"
-      ],
-      "url": "https://moneywithai.net/bots/photo-credit-watch/",
-      "official_share_url": "https://x.ai/bot/fXV8CXfn8_l4Q1ktMrrF2"
-    },
-    {
       "bot": "commission-leak-auditor",
       "name": "Commission Leak Auditor",
       "role": "Finds missing commissions.",
@@ -70,8 +59,8 @@
     }
   ],
   "tools": [
-    "Grok",
     "Refgrow",
+    "Grok",
     "Gmail"
   ],
   "diagram": {
@@ -93,15 +82,6 @@
     "steps": [
       {
         "order": 1,
-        "by": "photo-credit-watch",
-        "name": "Photo Credit Watch",
-        "does": "Finds photo misuse",
-        "tools": [
-          "Grok"
-        ]
-      },
-      {
-        "order": 2,
         "by": "commission-leak-auditor",
         "name": "Commission Leak Auditor",
         "does": "Finds missing commissions",
@@ -110,7 +90,7 @@
         ]
       },
       {
-        "order": 3,
+        "order": 2,
         "by": "cross-border-money-desk",
         "name": "Cross-Border Money Desk",
         "does": "Explains fees",
@@ -119,7 +99,7 @@
         ]
       },
       {
-        "order": 4,
+        "order": 3,
         "by": "invoice-hunter",
         "name": "Invoice Hunter",
         "does": "Chases invoices",
@@ -129,7 +109,7 @@
         ]
       },
       {
-        "order": 5,
+        "order": 4,
         "by": "you",
         "name": "You",
         "does": "Send requests",
@@ -154,7 +134,7 @@
   "claims": [],
   "latest_bot_added_at": "2026-10-25T06:00:00.000Z",
   "featured": {
-    "rank": 270,
+    "rank": 271,
     "score": 69,
     "money": 13,
     "profile": 26,

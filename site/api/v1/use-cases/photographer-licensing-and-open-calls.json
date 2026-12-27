@@ -35,17 +35,6 @@
       "official_share_url": "https://x.ai/bot/BONR6QrctxFQWXdHzT1Ro"
     },
     {
-      "bot": "photo-credit-watch",
-      "name": "Photo Credit Watch",
-      "role": "Finds uncredited use of your photos.",
-      "creator": "gzikry",
-      "tools": [
-        "Grok"
-      ],
-      "url": "https://moneywithai.net/bots/photo-credit-watch/",
-      "official_share_url": "https://x.ai/bot/fXV8CXfn8_l4Q1ktMrrF2"
-    },
-    {
       "bot": "photofix",
       "name": "PhotoFix",
       "role": "Cleans up images.",
@@ -100,15 +89,6 @@
       },
       {
         "order": 2,
-        "by": "photo-credit-watch",
-        "name": "Photo Credit Watch",
-        "does": "Finds uncredited use",
-        "tools": [
-          "Grok"
-        ]
-      },
-      {
-        "order": 3,
         "by": "photofix",
         "name": "PhotoFix",
         "does": "Cleans images",
@@ -118,7 +98,7 @@
         ]
       },
       {
-        "order": 4,
+        "order": 3,
         "by": "invoice-hunter",
         "name": "Invoice Hunter",
         "does": "Chases invoices",
@@ -128,7 +108,7 @@
         ]
       },
       {
-        "order": 5,
+        "order": 4,
         "by": "you",
         "name": "You",
         "does": "Approve submissions and requests",
@@ -154,7 +134,7 @@
   "claims": [],
   "latest_bot_added_at": "2026-10-25T06:00:00.000Z",
   "featured": {
-    "rank": 244,
+    "rank": 245,
     "score": 69,
     "money": 13,
     "profile": 26,

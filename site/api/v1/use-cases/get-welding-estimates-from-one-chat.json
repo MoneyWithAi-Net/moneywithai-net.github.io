@@ -1,0 +1,102 @@
+{
+  "type": "use-case",
+  "slug": "get-welding-estimates-from-one-chat",
+  "title": "Get Welding Estimate Requests in One Chat",
+  "category": "Client Services",
+  "category_slug": "client-services",
+  "money_model": "Grow sales",
+  "difficulty": "Beginner",
+  "summary": "Clients describe a welding job in a chat, and you get the details you need to write the estimate yourself.",
+  "money_potential": {
+    "tier": 1,
+    "symbol": "$",
+    "label": "Low",
+    "basis": "Assumes a welding business that writes its own estimates.",
+    "claim_label": "E",
+    "note": "Value tiers are our rough estimates (labeled Estimate) of relative value to the business, each with its assumption. They are not promises, income claims or advice. Results depend on your market, offer and effort."
+  },
+  "how_it_makes_money": [
+    "Fewer calls to get the basic details before you can quote.",
+    "Every enquiry arrives with the same details, so quotes are easier to compare."
+  ],
+  "who_its_for": [
+    "Welders and metal fabricators who quote jobs.",
+    "Small fabrication shops that take jobs by phone or web form."
+  ],
+  "stack": [
+    {
+      "bot": "welder-estimate-ai-agent",
+      "name": "Welder Estimate AI Agent",
+      "role": "Collects client details, the project description and the service type in a chat.",
+      "creator": "Jotform",
+      "tools": [
+        "Jotform"
+      ],
+      "url": "https://moneywithai.net/bots/welder-estimate-ai-agent/",
+      "official_share_url": null
+    }
+  ],
+  "tools": [
+    "Jotform"
+  ],
+  "diagram": {
+    "engine": "Grok Bot",
+    "inputs": [
+      {
+        "label": "A client enquiry",
+        "tool": null
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "by": "welder-estimate-ai-agent",
+        "name": "Welder Estimate AI Agent",
+        "does": "Collects client details, the project and the service type",
+        "tools": [
+          "Jotform"
+        ]
+      },
+      {
+        "order": 2,
+        "by": "you",
+        "name": "You",
+        "does": "Writes and sends the estimate",
+        "tools": []
+      }
+    ],
+    "outputs": [
+      "A quote for the client"
+    ]
+  },
+  "steps": [
+    "Start from the Welder Estimate template on Jotform and list the services you offer.",
+    "Run three test chats yourself and check the details it collects.",
+    "Read each finished chat and write the estimate yourself."
+  ],
+  "guardrails": [
+    "The agent collects details only. You write and send every price (our suggestion).",
+    "Keep the list of services current so clients do not ask for work you do not do (our suggestion)."
+  ],
+  "claims": [
+    {
+      "text": "The page says the agent captures client details, project descriptions and service types through a conversational interface.",
+      "label": "V",
+      "source": "https://www.jotform.com/agent-templates/welder-estimate-ai-agent",
+      "checked": "2026-12-27"
+    }
+  ],
+  "latest_bot_added_at": "2026-12-15T05:00:00.000Z",
+  "featured": {
+    "rank": 290,
+    "score": 67,
+    "money": 13,
+    "profile": 24,
+    "visuals": 20,
+    "difficulty": 10,
+    "override": null,
+    "rules": "https://moneywithai.net/llms.txt"
+  },
+  "url": "https://moneywithai.net/use-cases/get-welding-estimates-from-one-chat/",
+  "json_url": "https://moneywithai.net/api/v1/use-cases/get-welding-estimates-from-one-chat.json"
+}

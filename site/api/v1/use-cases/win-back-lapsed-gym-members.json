@@ -1,0 +1,103 @@
+{
+  "type": "use-case",
+  "slug": "win-back-lapsed-gym-members",
+  "title": "Win Back Lapsed Gym Members with One WhatsApp Message",
+  "category": "Leads and Sales",
+  "category_slug": "leads-and-sales",
+  "money_model": "Recover money",
+  "difficulty": "Beginner",
+  "summary": "Former members get one message asking what stopped them, with practical answers and a way back in.",
+  "money_potential": {
+    "tier": 1,
+    "symbol": "$",
+    "label": "Low",
+    "basis": "Assumes a gym or studio that already has members to contact.",
+    "claim_label": "E",
+    "note": "Value tiers are our rough estimates (labeled Estimate) of relative value to the business, each with its assumption. They are not promises, income claims or advice. Results depend on your market, offer and effort."
+  },
+  "how_it_makes_money": [
+    "Members who left over schedule or price may come back.",
+    "One polite message is sent, not a campaign."
+  ],
+  "who_its_for": [
+    "Gyms and studios with members who stopped coming.",
+    "Studio managers who want a gentle way back."
+  ],
+  "stack": [
+    {
+      "bot": "lapsed-member-win-back",
+      "name": "Lapsed Member Win-Back",
+      "role": "Messages lapsed members once, asks what got in the way and answers practical blockers.",
+      "creator": "Chatfuel team",
+      "tools": [
+        "Chatfuel"
+      ],
+      "url": "https://moneywithai.net/bots/lapsed-member-win-back/",
+      "official_share_url": null
+    }
+  ],
+  "tools": [
+    "Chatfuel"
+  ],
+  "diagram": {
+    "engine": "Grok Bot",
+    "inputs": [
+      {
+        "label": "Members who stopped coming",
+        "tool": null
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "by": "lapsed-member-win-back",
+        "name": "Lapsed Member Win-Back",
+        "does": "Sends one message and answers the replies",
+        "tools": [
+          "Chatfuel"
+        ]
+      },
+      {
+        "order": 2,
+        "by": "you",
+        "name": "You",
+        "does": "Calls or books the member in",
+        "tools": []
+      }
+    ],
+    "outputs": [
+      "Replies about why they stopped",
+      "A rejoined member"
+    ]
+  },
+  "steps": [
+    "Start from the gym win-back template on Chatfuel and add your class times and prices.",
+    "Test the message with a staff number.",
+    "Read the replies each week and follow up by hand."
+  ],
+  "guardrails": [
+    "Send only to members who agreed to hear from you (our suggestion).",
+    "Check the prices in the replies before the first send (our suggestion)."
+  ],
+  "claims": [
+    {
+      "text": "The page says the template asks what got in the way, answers practical blockers such as a changed schedule or a class that moved, and offers a way back in.",
+      "label": "V",
+      "source": "https://chatfuel.com/templates/gym-lapsed-member-winback-whatsapp",
+      "checked": "2026-12-27"
+    }
+  ],
+  "latest_bot_added_at": "2026-12-20T05:00:00.000Z",
+  "featured": {
+    "rank": 305,
+    "score": 67,
+    "money": 13,
+    "profile": 24,
+    "visuals": 20,
+    "difficulty": 10,
+    "override": null,
+    "rules": "https://moneywithai.net/llms.txt"
+  },
+  "url": "https://moneywithai.net/use-cases/win-back-lapsed-gym-members/",
+  "json_url": "https://moneywithai.net/api/v1/use-cases/win-back-lapsed-gym-members.json"
+}

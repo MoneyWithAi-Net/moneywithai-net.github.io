@@ -1,0 +1,112 @@
+{
+  "type": "use-case",
+  "slug": "log-it-support-tickets-with-sla-priority",
+  "title": "Log IT Support Tickets with the Right Priority",
+  "category": "Customer Support",
+  "category_slug": "customer-support",
+  "money_model": "Save time",
+  "difficulty": "Intermediate",
+  "summary": "Clients describe an IT issue in a chat, and the ticket is logged with the severity and the SLA tier for your engineers.",
+  "money_potential": {
+    "tier": 2,
+    "symbol": "$$",
+    "label": "Medium",
+    "basis": "Assumes an IT service provider with its own SLA tiers and engineers.",
+    "claim_label": "E",
+    "note": "Value tiers are our rough estimates (labeled Estimate) of relative value to the business, each with its assumption. They are not promises, income claims or advice. Results depend on your market, offer and effort."
+  },
+  "how_it_makes_money": [
+    "Tickets reach engineers with the severity and the system already written down.",
+    "Clients see their expected response time before they wait."
+  ],
+  "who_its_for": [
+    "IT service providers and managed service teams.",
+    "Helpdesks that log client issues by hand."
+  ],
+  "stack": [
+    {
+      "bot": "it-services-chatbot-template",
+      "name": "IT Services Chatbot Template",
+      "role": "Captures the issue details, the affected system and the severity, then shares the client’s SLA tier.",
+      "creator": "BotPenguin",
+      "tools": [
+        "BotPenguin",
+        "WhatsApp"
+      ],
+      "url": "https://moneywithai.net/bots/it-services-chatbot-template/",
+      "official_share_url": null
+    }
+  ],
+  "tools": [
+    "BotPenguin",
+    "WhatsApp"
+  ],
+  "diagram": {
+    "engine": "Grok Bot",
+    "inputs": [
+      {
+        "label": "A client with an IT issue",
+        "tool": null
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "by": "it-services-chatbot-template",
+        "name": "IT Services Chatbot Template",
+        "does": "Captures the issue, the system and the severity, and shares the SLA tier",
+        "tools": [
+          "BotPenguin",
+          "WhatsApp"
+        ]
+      },
+      {
+        "order": 2,
+        "by": "you",
+        "name": "You",
+        "does": "Assigns the engineer and checks the priority",
+        "tools": []
+      }
+    ],
+    "outputs": [
+      "A logged ticket with a priority",
+      "An assigned ticket"
+    ]
+  },
+  "steps": [
+    "Start from the IT services template on BotPenguin and add your SLA tiers.",
+    "Log three test tickets at different severities.",
+    "Check the priority each ticket gets before you open it to clients."
+  ],
+  "guardrails": [
+    "Set SLA times yourself. The chat should not promise a time you do not keep (our suggestion).",
+    "Engineers still triage every ticket (our suggestion)."
+  ],
+  "claims": [
+    {
+      "text": "The page says the chatbot captures issue details, the affected system, severity and client contact before logging the ticket.",
+      "label": "V",
+      "source": "https://botpenguin.com/chatbot-templates/it-services",
+      "checked": "2026-12-27"
+    },
+    {
+      "text": "The page says it shares the client’s SLA tier and the expected response time for the issue priority.",
+      "label": "V",
+      "source": "https://botpenguin.com/chatbot-templates/it-services",
+      "checked": "2026-12-27"
+    }
+  ],
+  "latest_bot_added_at": "2026-12-18T05:00:00.000Z",
+  "featured": {
+    "rank": 192,
+    "score": 77,
+    "money": 27,
+    "profile": 24,
+    "visuals": 20,
+    "difficulty": 6,
+    "override": null,
+    "rules": "https://moneywithai.net/llms.txt"
+  },
+  "url": "https://moneywithai.net/use-cases/log-it-support-tickets-with-sla-priority/",
+  "json_url": "https://moneywithai.net/api/v1/use-cases/log-it-support-tickets-with-sla-priority.json"
+}

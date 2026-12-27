@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-26T14:00:16.000Z",
+  "generated_at": "2026-12-27T05:37:10.000Z",
   "api_version": "v1",
   "schema_revision": 2,
   "status_url": "https://moneywithai.net/api/v1/status.json",
-  "count": 1194,
+  "count": 1202,
   "items": [
     {
       "type": "bot",
@@ -8652,19 +8652,6 @@
     },
     {
       "type": "bot",
-      "slug": "harper-executive-assistant",
-      "title": "Harper Executive Assistant",
-      "category": "Research and Ops",
-      "sub_use_case": "Planning and projects",
-      "summary": "Triages your inbox, calendar invites and texts each morning and drafts replies, so a busy owner starts the day clear.",
-      "creator": "Community submission",
-      "url": "https://moneywithai.net/bots/harper-executive-assistant/",
-      "detail_url": "https://moneywithai.net/api/v1/bots/harper-executive-assistant.json",
-      "official_share_url": "https://x.ai/bot/A6er8L662aOk-vYUrRY9_",
-      "added_at": "2026-10-25T06:00:00.000Z"
-    },
-    {
-      "type": "bot",
       "slug": "harvey-specter",
       "title": "Harvey Specter",
       "category": "Finance",
@@ -9337,19 +9324,6 @@
       "url": "https://moneywithai.net/bots/pg/",
       "detail_url": "https://moneywithai.net/api/v1/bots/pg.json",
       "official_share_url": "https://x.ai/bot/fcJJMM58AdXSTBdW3xWyW",
-      "added_at": "2026-10-25T06:00:00.000Z"
-    },
-    {
-      "type": "bot",
-      "slug": "photo-credit-watch",
-      "title": "Photo Credit Watch",
-      "category": "Finance",
-      "sub_use_case": "Revenue recovery",
-      "summary": "Runs weekly reverse-image searches on your portfolio and drafts credit or licensing requests for uncredited use.",
-      "creator": "gzikry",
-      "url": "https://moneywithai.net/bots/photo-credit-watch/",
-      "detail_url": "https://moneywithai.net/api/v1/bots/photo-credit-watch.json",
-      "official_share_url": "https://x.ai/bot/fXV8CXfn8_l4Q1ktMrrF2",
       "added_at": "2026-10-25T06:00:00.000Z"
     },
     {
@@ -11868,6 +11842,19 @@
     },
     {
       "type": "use-case",
+      "slug": "ask-happy-clients-for-a-testimonial",
+      "title": "Ask Happy Clients for a Testimonial After the Job",
+      "category": "Customer Support",
+      "summary": "After a job, clients are asked in a friendly chat to share their experience, so testimonials come in without chasing.",
+      "bots": [
+        "testimonial-request-ai-agent"
+      ],
+      "url": "https://moneywithai.net/use-cases/ask-happy-clients-for-a-testimonial/",
+      "detail_url": "https://moneywithai.net/api/v1/use-cases/ask-happy-clients-for-a-testimonial.json",
+      "added_at": "2026-10-24T00:00:00.000Z"
+    },
+    {
+      "type": "use-case",
       "slug": "audit-google-ads-before-you-change",
       "title": "Audit Google Ads Before You Change Anything",
       "category": "Content and Marketing",
@@ -11938,6 +11925,19 @@
       ],
       "url": "https://moneywithai.net/use-cases/book-editing-slots-and-reschedules/",
       "detail_url": "https://moneywithai.net/api/v1/use-cases/book-editing-slots-and-reschedules.json",
+      "added_at": "2026-10-24T00:00:00.000Z"
+    },
+    {
+      "type": "use-case",
+      "slug": "book-lawn-care-visits-from-one-chat",
+      "title": "Book Lawn Care Visits from One Chat",
+      "category": "Client Services",
+      "summary": "Clients pick a lawn service and a preferred date in a chat, so the booking request arrives in one place.",
+      "bots": [
+        "lawn-maintenance-booking-ai-agent"
+      ],
+      "url": "https://moneywithai.net/use-cases/book-lawn-care-visits-from-one-chat/",
+      "detail_url": "https://moneywithai.net/api/v1/use-cases/book-lawn-care-visits-from-one-chat.json",
       "added_at": "2026-10-24T00:00:00.000Z"
     },
     {
@@ -12350,6 +12350,19 @@
     },
     {
       "type": "use-case",
+      "slug": "collect-painting-requests-with-photos",
+      "title": "Collect Painting Requests with the Details a Painter Needs",
+      "category": "Client Services",
+      "summary": "Homeowners describe the painting job in a chat, so you can see the scope before you visit.",
+      "bots": [
+        "painting-request-ai-agent"
+      ],
+      "url": "https://moneywithai.net/use-cases/collect-painting-requests-with-photos/",
+      "detail_url": "https://moneywithai.net/api/v1/use-cases/collect-painting-requests-with-photos.json",
+      "added_at": "2026-10-24T00:00:00.000Z"
+    },
+    {
+      "type": "use-case",
       "slug": "collect-weekly-hours-from-staff-in-a-chat",
       "title": "Collect Weekly Hours from Staff in a Chat",
       "category": "Research and Ops",
@@ -12543,7 +12556,6 @@
       "category": "Finance",
       "summary": "Catch uncredited photo use, missing affiliate commissions, unclear payout fees and unpaid invoices.",
       "bots": [
-        "photo-credit-watch",
         "commission-leak-auditor",
         "cross-border-money-desk",
         "invoice-hunter"
@@ -13076,6 +13088,19 @@
     },
     {
       "type": "use-case",
+      "slug": "get-welding-estimates-from-one-chat",
+      "title": "Get Welding Estimate Requests in One Chat",
+      "category": "Client Services",
+      "summary": "Clients describe a welding job in a chat, and you get the details you need to write the estimate yourself.",
+      "bots": [
+        "welder-estimate-ai-agent"
+      ],
+      "url": "https://moneywithai.net/use-cases/get-welding-estimates-from-one-chat/",
+      "detail_url": "https://moneywithai.net/api/v1/use-cases/get-welding-estimates-from-one-chat.json",
+      "added_at": "2026-10-24T00:00:00.000Z"
+    },
+    {
+      "type": "use-case",
       "slug": "give-each-client-a-live-checklist-or-dashboard-on-their-phone",
       "title": "Give Each Client a Live Checklist or Dashboard on Their Phone",
       "category": "Client Services",
@@ -13574,6 +13599,19 @@
     },
     {
       "type": "use-case",
+      "slug": "log-it-support-tickets-with-sla-priority",
+      "title": "Log IT Support Tickets with the Right Priority",
+      "category": "Customer Support",
+      "summary": "Clients describe an IT issue in a chat, and the ticket is logged with the severity and the SLA tier for your engineers.",
+      "bots": [
+        "it-services-chatbot-template"
+      ],
+      "url": "https://moneywithai.net/use-cases/log-it-support-tickets-with-sla-priority/",
+      "detail_url": "https://moneywithai.net/api/v1/use-cases/log-it-support-tickets-with-sla-priority.json",
+      "added_at": "2026-10-24T00:00:00.000Z"
+    },
+    {
+      "type": "use-case",
       "slug": "lookalike-accounts-to-pipeline",
       "title": "Turn Your Best Customer into a Pipeline of Lookalikes",
       "category": "Leads and Sales",
@@ -13928,7 +13966,6 @@
       "summary": "Find open calls, prepare submissions, catch uncredited use and invoice licensing fees.",
       "bots": [
         "open-call-producer",
-        "photo-credit-watch",
         "photofix",
         "invoice-hunter"
       ],
@@ -14458,6 +14495,19 @@
       ],
       "url": "https://moneywithai.net/use-cases/reddit-to-revenue/",
       "detail_url": "https://moneywithai.net/api/v1/use-cases/reddit-to-revenue.json",
+      "added_at": "2026-10-24T00:00:00.000Z"
+    },
+    {
+      "type": "use-case",
+      "slug": "register-webinar-attendees-and-send-reminders",
+      "title": "Register Webinar Attendees and Send Reminders",
+      "category": "Leads and Sales",
+      "summary": "Visitors sign up for a webinar in a chat, answer their questions, and get reminders before the session.",
+      "bots": [
+        "webinar-registration-chatbot-template"
+      ],
+      "url": "https://moneywithai.net/use-cases/register-webinar-attendees-and-send-reminders/",
+      "detail_url": "https://moneywithai.net/api/v1/use-cases/register-webinar-attendees-and-send-reminders.json",
       "added_at": "2026-10-24T00:00:00.000Z"
     },
     {
@@ -15384,6 +15434,19 @@
     },
     {
       "type": "use-case",
+      "slug": "take-a-customer-complaint-with-the-order-details",
+      "title": "Take a Customer Complaint with the Order Details",
+      "category": "Customer Support",
+      "summary": "Customers describe a complaint in a chat and give the order details, so your team can act on the first message.",
+      "bots": [
+        "customer-complaint-ai-agent"
+      ],
+      "url": "https://moneywithai.net/use-cases/take-a-customer-complaint-with-the-order-details/",
+      "detail_url": "https://moneywithai.net/api/v1/use-cases/take-a-customer-complaint-with-the-order-details.json",
+      "added_at": "2026-10-24T00:00:00.000Z"
+    },
+    {
+      "type": "use-case",
       "slug": "take-custom-bakery-orders-into-a-pick-list",
       "title": "Take Custom Bakery Orders into a Pick List",
       "category": "E-Commerce",
@@ -15398,6 +15461,19 @@
     },
     {
       "type": "use-case",
+      "slug": "take-flower-orders-and-book-delivery-slots",
+      "title": "Take Flower Orders and Book Delivery Slots from One Chat",
+      "category": "E-Commerce",
+      "summary": "Customers pick a bouquet and a delivery slot in a chat, so the florist gets the order and the date in one message.",
+      "bots": [
+        "flower-shop-chatbot-template"
+      ],
+      "url": "https://moneywithai.net/use-cases/take-flower-orders-and-book-delivery-slots/",
+      "detail_url": "https://moneywithai.net/api/v1/use-cases/take-flower-orders-and-book-delivery-slots.json",
+      "added_at": "2026-10-24T00:00:00.000Z"
+    },
+    {
+      "type": "use-case",
       "slug": "take-on-new-bookkeeping-clients-with-complete-details",
       "title": "Take on New Bookkeeping Clients with Complete Details",
       "category": "Finance",
@@ -15408,6 +15484,19 @@
       ],
       "url": "https://moneywithai.net/use-cases/take-on-new-bookkeeping-clients-with-complete-details/",
       "detail_url": "https://moneywithai.net/api/v1/use-cases/take-on-new-bookkeeping-clients-with-complete-details.json",
+      "added_at": "2026-10-24T00:00:00.000Z"
+    },
+    {
+      "type": "use-case",
+      "slug": "take-phone-repair-bookings-from-one-chat",
+      "title": "Take Phone Repair Bookings from One Chat",
+      "category": "Client Services",
+      "summary": "Customers report the phone problem and pick a repair time in a chat, so the bench gets the details first.",
+      "bots": [
+        "phone-repair-ai-agent"
+      ],
+      "url": "https://moneywithai.net/use-cases/take-phone-repair-bookings-from-one-chat/",
+      "detail_url": "https://moneywithai.net/api/v1/use-cases/take-phone-repair-bookings-from-one-chat.json",
       "added_at": "2026-10-24T00:00:00.000Z"
     },
     {
@@ -15822,7 +15911,6 @@
       "category": "Client Services",
       "summary": "Handle client inboxes, calendars, meeting notes and follow-ups with bots doing the first pass.",
       "bots": [
-        "harper-executive-assistant",
         "inbox-triage-desk",
         "meeting-notes-assistant",
         "dispatch",
@@ -15919,6 +16007,19 @@
       ],
       "url": "https://moneywithai.net/use-cases/win-back-declined-auto-repair-work/",
       "detail_url": "https://moneywithai.net/api/v1/use-cases/win-back-declined-auto-repair-work.json",
+      "added_at": "2026-10-24T00:00:00.000Z"
+    },
+    {
+      "type": "use-case",
+      "slug": "win-back-lapsed-gym-members",
+      "title": "Win Back Lapsed Gym Members with One WhatsApp Message",
+      "category": "Leads and Sales",
+      "summary": "Former members get one message asking what stopped them, with practical answers and a way back in.",
+      "bots": [
+        "lapsed-member-win-back"
+      ],
+      "url": "https://moneywithai.net/use-cases/win-back-lapsed-gym-members/",
+      "detail_url": "https://moneywithai.net/api/v1/use-cases/win-back-lapsed-gym-members.json",
       "added_at": "2026-10-24T00:00:00.000Z"
     },
     {

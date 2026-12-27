@@ -24,18 +24,6 @@
   ],
   "stack": [
     {
-      "bot": "harper-executive-assistant",
-      "name": "Harper Executive Assistant",
-      "role": "Triages inbox, invites and texts.",
-      "creator": "Community submission",
-      "tools": [
-        "Email",
-        "SMS"
-      ],
-      "url": "https://moneywithai.net/bots/harper-executive-assistant/",
-      "official_share_url": "https://x.ai/bot/A6er8L662aOk-vYUrRY9_"
-    },
-    {
       "bot": "inbox-triage-desk",
       "name": "Inbox Triage Desk",
       "role": "Sorts mail into lanes with drafts.",
@@ -88,11 +76,10 @@
     }
   ],
   "tools": [
-    "Email",
-    "SMS",
     "Grok",
     "Google Calendar",
     "Google Docs",
+    "Email",
     "Slack",
     "LinkedIn",
     "X",
@@ -113,16 +100,6 @@
     "steps": [
       {
         "order": 1,
-        "by": "harper-executive-assistant",
-        "name": "Harper Executive Assistant",
-        "does": "Triages inbox",
-        "tools": [
-          "Email",
-          "SMS"
-        ]
-      },
-      {
-        "order": 2,
         "by": "inbox-triage-desk",
         "name": "Inbox Triage Desk",
         "does": "Sorts mail",
@@ -131,7 +108,7 @@
         ]
       },
       {
-        "order": 3,
+        "order": 2,
         "by": "meeting-notes-assistant",
         "name": "Meeting Notes Assistant",
         "does": "Writes notes",
@@ -141,7 +118,7 @@
         ]
       },
       {
-        "order": 4,
+        "order": 3,
         "by": "dispatch",
         "name": "Dispatch",
         "does": "Books agreed calls",
@@ -155,7 +132,7 @@
         ]
       },
       {
-        "order": 5,
+        "order": 4,
         "by": "invoice-hunter",
         "name": "Invoice Hunter",
         "does": "Chases invoices",
@@ -165,7 +142,7 @@
         ]
       },
       {
-        "order": 6,
+        "order": 5,
         "by": "you",
         "name": "You",
         "does": "Approve sends",

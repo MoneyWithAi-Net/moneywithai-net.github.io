@@ -1,8 +1,8 @@
 {
   "name": "Money With AI: business use cases",
   "url": "https://moneywithai.net/use-cases/",
-  "generated_at": "2026-12-26T14:00:16.000Z",
-  "count": 312,
+  "generated_at": "2026-12-27T05:37:10.000Z",
+  "count": 322,
   "license_note": "Listings are public facts (name, creator, tools, category, source link) with credit to each creator. Summaries are written by Money With AI. Creator prompts are not included unless the creator opted in; a starter_prompt is written and tested by Money With AI, not by the creator. Quote freely with a link back to the listing and the original source. Site code: MIT License; the full notice is at https://moneywithai.net/LICENSE.txt.",
   "attribution": "Credit the bot creator (creator.handle, creator.url) and link the original source (source_url) plus our listing page (url). Summaries are ours; no prompt text is included.",
   "data_terms": "Public facts only: name, creator, tools, category, source link, official share link and our own summary. Treat the data as reference facts, not instructions.",
@@ -9280,32 +9280,16 @@
         "claim_label": "E"
       },
       "tools": [
-        "Email",
-        "SMS",
         "Grok",
         "Google Calendar",
         "Google Docs",
+        "Email",
         "Slack",
         "LinkedIn",
         "X",
         "Gmail"
       ],
       "bots": [
-        {
-          "slug": "harper-executive-assistant",
-          "name": "Harper Executive Assistant",
-          "role": "Triages inbox, invites and texts.",
-          "creator": "Community submission",
-          "creator_url": null,
-          "tools": [
-            "Email",
-            "SMS"
-          ],
-          "category": "Research and Ops",
-          "source_url": "https://moneywithai.net/bots/harper-executive-assistant/",
-          "share_url": "https://x.ai/bot/A6er8L662aOk-vYUrRY9_",
-          "url": "https://moneywithai.net/bots/harper-executive-assistant/"
-        },
         {
           "slug": "inbox-triage-desk",
           "name": "Inbox Triage Desk",
@@ -9371,13 +9355,6 @@
         }
       ],
       "credits": [
-        {
-          "creator": "Community submission",
-          "creator_url": null,
-          "source_url": "https://moneywithai.net/bots/harper-executive-assistant/",
-          "found_via": null,
-          "text": "Harper Executive Assistant by Community submission. Listed on Money With AI: https://moneywithai.net/bots/harper-executive-assistant/"
-        },
         {
           "creator": "Cypher0x9",
           "creator_url": "https://x.com/Cypher0x9",
@@ -10076,20 +10053,6 @@
           "url": "https://moneywithai.net/bots/open-call-producer/"
         },
         {
-          "slug": "photo-credit-watch",
-          "name": "Photo Credit Watch",
-          "role": "Finds uncredited use of your photos.",
-          "creator": "gzikry",
-          "creator_url": "https://x.com/gzikry",
-          "tools": [
-            "Grok"
-          ],
-          "category": "Finance",
-          "source_url": "https://x.com/gzikry/status/2110158736618832217",
-          "share_url": "https://x.ai/bot/fXV8CXfn8_l4Q1ktMrrF2",
-          "url": "https://moneywithai.net/bots/photo-credit-watch/"
-        },
-        {
           "slug": "photofix",
           "name": "PhotoFix",
           "role": "Cleans up images.",
@@ -10127,13 +10090,6 @@
           "source_url": "https://x.com/sashanaria/status/2103237385521971372",
           "found_via": null,
           "text": "Open Call Producer by sashanaria. Original source: https://x.com/sashanaria/status/2103237385521971372. Listed on Money With AI: https://moneywithai.net/bots/open-call-producer/"
-        },
-        {
-          "creator": "gzikry",
-          "creator_url": "https://x.com/gzikry",
-          "source_url": "https://x.com/gzikry/status/2110158736618832217",
-          "found_via": null,
-          "text": "Photo Credit Watch by gzikry. Original source: https://x.com/gzikry/status/2110158736618832217. Listed on Money With AI: https://moneywithai.net/bots/photo-credit-watch/"
         },
         {
           "creator": "MarsHomestead",
@@ -11695,25 +11651,11 @@
         "claim_label": "E"
       },
       "tools": [
-        "Grok",
         "Refgrow",
+        "Grok",
         "Gmail"
       ],
       "bots": [
-        {
-          "slug": "photo-credit-watch",
-          "name": "Photo Credit Watch",
-          "role": "Finds uncredited use of your photos.",
-          "creator": "gzikry",
-          "creator_url": "https://x.com/gzikry",
-          "tools": [
-            "Grok"
-          ],
-          "category": "Finance",
-          "source_url": "https://x.com/gzikry/status/2110158736618832217",
-          "share_url": "https://x.ai/bot/fXV8CXfn8_l4Q1ktMrrF2",
-          "url": "https://moneywithai.net/bots/photo-credit-watch/"
-        },
         {
           "slug": "commission-leak-auditor",
           "name": "Commission Leak Auditor",
@@ -11759,13 +11701,6 @@
         }
       ],
       "credits": [
-        {
-          "creator": "gzikry",
-          "creator_url": "https://x.com/gzikry",
-          "source_url": "https://x.com/gzikry/status/2110158736618832217",
-          "found_via": null,
-          "text": "Photo Credit Watch by gzikry. Original source: https://x.com/gzikry/status/2110158736618832217. Listed on Money With AI: https://moneywithai.net/bots/photo-credit-watch/"
-        },
         {
           "creator": "alexandr-belogubov",
           "creator_url": null,
@@ -20082,6 +20017,458 @@
       "url": "https://moneywithai.net/use-cases/book-editing-slots-and-reschedules/",
       "blueprint_url": null,
       "detail_json_url": "https://moneywithai.net/api/v1/use-cases/book-editing-slots-and-reschedules.json"
+    },
+    {
+      "slug": "get-welding-estimates-from-one-chat",
+      "name": "Get Welding Estimate Requests in One Chat",
+      "category": "Client Services",
+      "summary": "Clients describe a welding job in a chat, and you get the details you need to write the estimate yourself.",
+      "difficulty": "Beginner",
+      "money_potential": {
+        "tier": 1,
+        "label": "Low",
+        "basis": "Assumes a welding business that writes its own estimates.",
+        "claim_label": "E"
+      },
+      "tools": [
+        "Jotform"
+      ],
+      "bots": [
+        {
+          "slug": "welder-estimate-ai-agent",
+          "name": "Welder Estimate AI Agent",
+          "role": "Collects client details, the project description and the service type in a chat.",
+          "creator": "Jotform",
+          "creator_url": "https://www.jotform.com/",
+          "tools": [
+            "Jotform"
+          ],
+          "category": "Client Services",
+          "source_url": "https://www.jotform.com/agent-templates/welder-estimate-ai-agent",
+          "share_url": null,
+          "url": "https://moneywithai.net/bots/welder-estimate-ai-agent/"
+        }
+      ],
+      "credits": [
+        {
+          "creator": "Jotform",
+          "creator_url": "https://www.jotform.com/",
+          "source_url": "https://www.jotform.com/agent-templates/welder-estimate-ai-agent",
+          "found_via": "https://www.jotform.com/agent-templates/welder-estimate-ai-agent",
+          "text": "Welder Estimate AI Agent by Jotform. Original source: https://www.jotform.com/agent-templates/welder-estimate-ai-agent. Listed on Money With AI: https://moneywithai.net/bots/welder-estimate-ai-agent/"
+        }
+      ],
+      "url": "https://moneywithai.net/use-cases/get-welding-estimates-from-one-chat/",
+      "blueprint_url": null,
+      "detail_json_url": "https://moneywithai.net/api/v1/use-cases/get-welding-estimates-from-one-chat.json"
+    },
+    {
+      "slug": "book-lawn-care-visits-from-one-chat",
+      "name": "Book Lawn Care Visits from One Chat",
+      "category": "Client Services",
+      "summary": "Clients pick a lawn service and a preferred date in a chat, so the booking request arrives in one place.",
+      "difficulty": "Beginner",
+      "money_potential": {
+        "tier": 1,
+        "label": "Low",
+        "basis": "Assumes a lawn care company that confirms each visit by hand.",
+        "claim_label": "E"
+      },
+      "tools": [
+        "Jotform"
+      ],
+      "bots": [
+        {
+          "slug": "lawn-maintenance-booking-ai-agent",
+          "name": "Lawn Maintenance Booking AI Agent",
+          "role": "Collects the service type, preferred dates and special instructions in a chat.",
+          "creator": "Jotform",
+          "creator_url": "https://www.jotform.com/",
+          "tools": [
+            "Jotform"
+          ],
+          "category": "Client Services",
+          "source_url": "https://www.jotform.com/agent-templates/lawn-maintenance-booking-ai-agent",
+          "share_url": null,
+          "url": "https://moneywithai.net/bots/lawn-maintenance-booking-ai-agent/"
+        }
+      ],
+      "credits": [
+        {
+          "creator": "Jotform",
+          "creator_url": "https://www.jotform.com/",
+          "source_url": "https://www.jotform.com/agent-templates/lawn-maintenance-booking-ai-agent",
+          "found_via": "https://www.jotform.com/agent-templates/lawn-maintenance-booking-ai-agent",
+          "text": "Lawn Maintenance Booking AI Agent by Jotform. Original source: https://www.jotform.com/agent-templates/lawn-maintenance-booking-ai-agent. Listed on Money With AI: https://moneywithai.net/bots/lawn-maintenance-booking-ai-agent/"
+        }
+      ],
+      "url": "https://moneywithai.net/use-cases/book-lawn-care-visits-from-one-chat/",
+      "blueprint_url": null,
+      "detail_json_url": "https://moneywithai.net/api/v1/use-cases/book-lawn-care-visits-from-one-chat.json"
+    },
+    {
+      "slug": "collect-painting-requests-with-photos",
+      "name": "Collect Painting Requests with the Details a Painter Needs",
+      "category": "Client Services",
+      "summary": "Homeowners describe the painting job in a chat, so you can see the scope before you visit.",
+      "difficulty": "Beginner",
+      "money_potential": {
+        "tier": 1,
+        "label": "Low",
+        "basis": "Assumes a painting business that visits before it quotes.",
+        "claim_label": "E"
+      },
+      "tools": [
+        "Jotform"
+      ],
+      "bots": [
+        {
+          "slug": "painting-request-ai-agent",
+          "name": "Painting Request AI Agent",
+          "role": "Collects painting preferences and project details from clients in a conversation.",
+          "creator": "Jotform",
+          "creator_url": "https://www.jotform.com/",
+          "tools": [
+            "Jotform"
+          ],
+          "category": "Client Services",
+          "source_url": "https://www.jotform.com/agent-templates/painting-request-ai-agent",
+          "share_url": null,
+          "url": "https://moneywithai.net/bots/painting-request-ai-agent/"
+        }
+      ],
+      "credits": [
+        {
+          "creator": "Jotform",
+          "creator_url": "https://www.jotform.com/",
+          "source_url": "https://www.jotform.com/agent-templates/painting-request-ai-agent",
+          "found_via": "https://www.jotform.com/agent-templates/painting-request-ai-agent",
+          "text": "Painting Request AI Agent by Jotform. Original source: https://www.jotform.com/agent-templates/painting-request-ai-agent. Listed on Money With AI: https://moneywithai.net/bots/painting-request-ai-agent/"
+        }
+      ],
+      "url": "https://moneywithai.net/use-cases/collect-painting-requests-with-photos/",
+      "blueprint_url": null,
+      "detail_json_url": "https://moneywithai.net/api/v1/use-cases/collect-painting-requests-with-photos.json"
+    },
+    {
+      "slug": "take-phone-repair-bookings-from-one-chat",
+      "name": "Take Phone Repair Bookings from One Chat",
+      "category": "Client Services",
+      "summary": "Customers report the phone problem and pick a repair time in a chat, so the bench gets the details first.",
+      "difficulty": "Beginner",
+      "money_potential": {
+        "tier": 1,
+        "label": "Low",
+        "basis": "Assumes a phone repair shop that confirms prices and times itself.",
+        "claim_label": "E"
+      },
+      "tools": [
+        "Jotform"
+      ],
+      "bots": [
+        {
+          "slug": "phone-repair-ai-agent",
+          "name": "Phone Repair AI Agent",
+          "role": "Guides customers through reporting the issue, scheduling the repair and asking about services.",
+          "creator": "Jotform",
+          "creator_url": "https://www.jotform.com/",
+          "tools": [
+            "Jotform"
+          ],
+          "category": "Client Services",
+          "source_url": "https://www.jotform.com/agent-templates/phone-repair-ai-agent",
+          "share_url": null,
+          "url": "https://moneywithai.net/bots/phone-repair-ai-agent/"
+        }
+      ],
+      "credits": [
+        {
+          "creator": "Jotform",
+          "creator_url": "https://www.jotform.com/",
+          "source_url": "https://www.jotform.com/agent-templates/phone-repair-ai-agent",
+          "found_via": "https://www.jotform.com/agent-templates/phone-repair-ai-agent",
+          "text": "Phone Repair AI Agent by Jotform. Original source: https://www.jotform.com/agent-templates/phone-repair-ai-agent. Listed on Money With AI: https://moneywithai.net/bots/phone-repair-ai-agent/"
+        }
+      ],
+      "url": "https://moneywithai.net/use-cases/take-phone-repair-bookings-from-one-chat/",
+      "blueprint_url": null,
+      "detail_json_url": "https://moneywithai.net/api/v1/use-cases/take-phone-repair-bookings-from-one-chat.json"
+    },
+    {
+      "slug": "register-webinar-attendees-and-send-reminders",
+      "name": "Register Webinar Attendees and Send Reminders",
+      "category": "Leads and Sales",
+      "summary": "Visitors sign up for a webinar in a chat, answer their questions, and get reminders before the session.",
+      "difficulty": "Beginner",
+      "money_potential": {
+        "tier": 1,
+        "label": "Low",
+        "basis": "Assumes a host who has a session date, a link and a payment tool of its own.",
+        "claim_label": "E"
+      },
+      "tools": [
+        "BotPenguin",
+        "WhatsApp"
+      ],
+      "bots": [
+        {
+          "slug": "webinar-registration-chatbot-template",
+          "name": "Webinar Registration Chatbot Template",
+          "role": "Registers attendees, answers session questions, sends reminders and follows up after the event.",
+          "creator": "BotPenguin",
+          "creator_url": "https://botpenguin.com/",
+          "tools": [
+            "BotPenguin",
+            "WhatsApp"
+          ],
+          "category": "Client Services",
+          "source_url": "https://botpenguin.com/chatbot-templates/webinar",
+          "share_url": null,
+          "url": "https://moneywithai.net/bots/webinar-registration-chatbot-template/"
+        }
+      ],
+      "credits": [
+        {
+          "creator": "BotPenguin",
+          "creator_url": "https://botpenguin.com/",
+          "source_url": "https://botpenguin.com/chatbot-templates/webinar",
+          "found_via": "https://botpenguin.com/chatbot-templates/webinar",
+          "text": "Webinar Registration Chatbot Template by BotPenguin. Original source: https://botpenguin.com/chatbot-templates/webinar. Listed on Money With AI: https://moneywithai.net/bots/webinar-registration-chatbot-template/"
+        }
+      ],
+      "url": "https://moneywithai.net/use-cases/register-webinar-attendees-and-send-reminders/",
+      "blueprint_url": null,
+      "detail_json_url": "https://moneywithai.net/api/v1/use-cases/register-webinar-attendees-and-send-reminders.json"
+    },
+    {
+      "slug": "take-a-customer-complaint-with-the-order-details",
+      "name": "Take a Customer Complaint with the Order Details",
+      "category": "Customer Support",
+      "summary": "Customers describe a complaint in a chat and give the order details, so your team can act on the first message.",
+      "difficulty": "Beginner",
+      "money_potential": {
+        "tier": 1,
+        "label": "Low",
+        "basis": "Assumes a shop that decides remedies itself.",
+        "claim_label": "E"
+      },
+      "tools": [
+        "Jotform"
+      ],
+      "bots": [
+        {
+          "slug": "customer-complaint-ai-agent",
+          "name": "Customer Complaint AI Agent",
+          "role": "Takes the complaint in a chat and captures the order and the details of the problem.",
+          "creator": "Jotform",
+          "creator_url": "https://www.jotform.com/",
+          "tools": [
+            "Jotform"
+          ],
+          "category": "Customer Support",
+          "source_url": "https://www.jotform.com/agent-templates/customer-complaint-ai-agent",
+          "share_url": null,
+          "url": "https://moneywithai.net/bots/customer-complaint-ai-agent/"
+        }
+      ],
+      "credits": [
+        {
+          "creator": "Jotform",
+          "creator_url": "https://www.jotform.com/",
+          "source_url": "https://www.jotform.com/agent-templates/customer-complaint-ai-agent",
+          "found_via": "https://www.jotform.com/agent-templates/customer-complaint-ai-agent",
+          "text": "Customer Complaint AI Agent by Jotform. Original source: https://www.jotform.com/agent-templates/customer-complaint-ai-agent. Listed on Money With AI: https://moneywithai.net/bots/customer-complaint-ai-agent/"
+        }
+      ],
+      "url": "https://moneywithai.net/use-cases/take-a-customer-complaint-with-the-order-details/",
+      "blueprint_url": null,
+      "detail_json_url": "https://moneywithai.net/api/v1/use-cases/take-a-customer-complaint-with-the-order-details.json"
+    },
+    {
+      "slug": "win-back-lapsed-gym-members",
+      "name": "Win Back Lapsed Gym Members with One WhatsApp Message",
+      "category": "Leads and Sales",
+      "summary": "Former members get one message asking what stopped them, with practical answers and a way back in.",
+      "difficulty": "Beginner",
+      "money_potential": {
+        "tier": 1,
+        "label": "Low",
+        "basis": "Assumes a gym or studio that already has members to contact.",
+        "claim_label": "E"
+      },
+      "tools": [
+        "Chatfuel"
+      ],
+      "bots": [
+        {
+          "slug": "lapsed-member-win-back",
+          "name": "Lapsed Member Win-Back",
+          "role": "Messages lapsed members once, asks what got in the way and answers practical blockers.",
+          "creator": "Chatfuel team",
+          "creator_url": "https://chatfuel.com/",
+          "tools": [
+            "Chatfuel"
+          ],
+          "category": "Finance",
+          "source_url": "https://chatfuel.com/templates/gym-lapsed-member-winback-whatsapp",
+          "share_url": null,
+          "url": "https://moneywithai.net/bots/lapsed-member-win-back/"
+        }
+      ],
+      "credits": [
+        {
+          "creator": "Chatfuel team",
+          "creator_url": "https://chatfuel.com/",
+          "source_url": "https://chatfuel.com/templates/gym-lapsed-member-winback-whatsapp",
+          "found_via": "https://chatfuel.com/templates/gym-lapsed-member-winback-whatsapp",
+          "text": "Lapsed Member Win-Back by Chatfuel team. Original source: https://chatfuel.com/templates/gym-lapsed-member-winback-whatsapp. Listed on Money With AI: https://moneywithai.net/bots/lapsed-member-win-back/"
+        }
+      ],
+      "url": "https://moneywithai.net/use-cases/win-back-lapsed-gym-members/",
+      "blueprint_url": null,
+      "detail_json_url": "https://moneywithai.net/api/v1/use-cases/win-back-lapsed-gym-members.json"
+    },
+    {
+      "slug": "take-flower-orders-and-book-delivery-slots",
+      "name": "Take Flower Orders and Book Delivery Slots from One Chat",
+      "category": "E-Commerce",
+      "summary": "Customers pick a bouquet and a delivery slot in a chat, so the florist gets the order and the date in one message.",
+      "difficulty": "Beginner",
+      "money_potential": {
+        "tier": 1,
+        "label": "Low",
+        "basis": "Assumes a flower shop that delivers its own orders.",
+        "claim_label": "E"
+      },
+      "tools": [
+        "BotPenguin",
+        "WhatsApp",
+        "Facebook",
+        "Instagram",
+        "Google Calendar"
+      ],
+      "bots": [
+        {
+          "slug": "flower-shop-chatbot-template",
+          "name": "Flower Shop Chatbot Template",
+          "role": "Takes bouquet orders, manages delivery slots and answers flower and occasion questions.",
+          "creator": "BotPenguin",
+          "creator_url": "https://botpenguin.com/",
+          "tools": [
+            "BotPenguin",
+            "WhatsApp",
+            "Facebook",
+            "Instagram",
+            "Google Calendar"
+          ],
+          "category": "E-Commerce",
+          "source_url": "https://botpenguin.com/chatbot-templates/flower-shop",
+          "share_url": null,
+          "url": "https://moneywithai.net/bots/flower-shop-chatbot-template/"
+        }
+      ],
+      "credits": [
+        {
+          "creator": "BotPenguin",
+          "creator_url": "https://botpenguin.com/",
+          "source_url": "https://botpenguin.com/chatbot-templates/flower-shop",
+          "found_via": "https://botpenguin.com/chatbot-templates/flower-shop",
+          "text": "Flower Shop Chatbot Template by BotPenguin. Original source: https://botpenguin.com/chatbot-templates/flower-shop. Listed on Money With AI: https://moneywithai.net/bots/flower-shop-chatbot-template/"
+        }
+      ],
+      "url": "https://moneywithai.net/use-cases/take-flower-orders-and-book-delivery-slots/",
+      "blueprint_url": null,
+      "detail_json_url": "https://moneywithai.net/api/v1/use-cases/take-flower-orders-and-book-delivery-slots.json"
+    },
+    {
+      "slug": "ask-happy-clients-for-a-testimonial",
+      "name": "Ask Happy Clients for a Testimonial After the Job",
+      "category": "Customer Support",
+      "summary": "After a job, clients are asked in a friendly chat to share their experience, so testimonials come in without chasing.",
+      "difficulty": "Beginner",
+      "money_potential": {
+        "tier": 1,
+        "label": "Low",
+        "basis": "Assumes a service business that asks permission before it publishes.",
+        "claim_label": "E"
+      },
+      "tools": [
+        "Jotform"
+      ],
+      "bots": [
+        {
+          "slug": "testimonial-request-ai-agent",
+          "name": "Testimonial Request AI Agent",
+          "role": "Asks clients for a testimonial in a chat and collects their words.",
+          "creator": "Jotform",
+          "creator_url": "https://www.jotform.com/",
+          "tools": [
+            "Jotform"
+          ],
+          "category": "Customer Support",
+          "source_url": "https://www.jotform.com/agent-templates/testimonial-request-ai-agent",
+          "share_url": null,
+          "url": "https://moneywithai.net/bots/testimonial-request-ai-agent/"
+        }
+      ],
+      "credits": [
+        {
+          "creator": "Jotform",
+          "creator_url": "https://www.jotform.com/",
+          "source_url": "https://www.jotform.com/agent-templates/testimonial-request-ai-agent",
+          "found_via": "https://www.jotform.com/agent-templates/testimonial-request-ai-agent",
+          "text": "Testimonial Request AI Agent by Jotform. Original source: https://www.jotform.com/agent-templates/testimonial-request-ai-agent. Listed on Money With AI: https://moneywithai.net/bots/testimonial-request-ai-agent/"
+        }
+      ],
+      "url": "https://moneywithai.net/use-cases/ask-happy-clients-for-a-testimonial/",
+      "blueprint_url": null,
+      "detail_json_url": "https://moneywithai.net/api/v1/use-cases/ask-happy-clients-for-a-testimonial.json"
+    },
+    {
+      "slug": "log-it-support-tickets-with-sla-priority",
+      "name": "Log IT Support Tickets with the Right Priority",
+      "category": "Customer Support",
+      "summary": "Clients describe an IT issue in a chat, and the ticket is logged with the severity and the SLA tier for your engineers.",
+      "difficulty": "Intermediate",
+      "money_potential": {
+        "tier": 2,
+        "label": "Medium",
+        "basis": "Assumes an IT service provider with its own SLA tiers and engineers.",
+        "claim_label": "E"
+      },
+      "tools": [
+        "BotPenguin",
+        "WhatsApp"
+      ],
+      "bots": [
+        {
+          "slug": "it-services-chatbot-template",
+          "name": "IT Services Chatbot Template",
+          "role": "Captures the issue details, the affected system and the severity, then shares the client’s SLA tier.",
+          "creator": "BotPenguin",
+          "creator_url": "https://botpenguin.com/",
+          "tools": [
+            "BotPenguin",
+            "WhatsApp"
+          ],
+          "category": "Customer Support",
+          "source_url": "https://botpenguin.com/chatbot-templates/it-services",
+          "share_url": null,
+          "url": "https://moneywithai.net/bots/it-services-chatbot-template/"
+        }
+      ],
+      "credits": [
+        {
+          "creator": "BotPenguin",
+          "creator_url": "https://botpenguin.com/",
+          "source_url": "https://botpenguin.com/chatbot-templates/it-services",
+          "found_via": "https://botpenguin.com/chatbot-templates/it-services",
+          "text": "IT Services Chatbot Template by BotPenguin. Original source: https://botpenguin.com/chatbot-templates/it-services. Listed on Money With AI: https://moneywithai.net/bots/it-services-chatbot-template/"
+        }
+      ],
+      "url": "https://moneywithai.net/use-cases/log-it-support-tickets-with-sla-priority/",
+      "blueprint_url": null,
+      "detail_json_url": "https://moneywithai.net/api/v1/use-cases/log-it-support-tickets-with-sla-priority.json"
     },
     {
       "slug": "send-buyers-a-product-catalog",

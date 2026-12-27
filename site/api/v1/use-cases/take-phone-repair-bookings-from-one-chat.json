@@ -1,0 +1,102 @@
+{
+  "type": "use-case",
+  "slug": "take-phone-repair-bookings-from-one-chat",
+  "title": "Take Phone Repair Bookings from One Chat",
+  "category": "Client Services",
+  "category_slug": "client-services",
+  "money_model": "Grow sales",
+  "difficulty": "Beginner",
+  "summary": "Customers report the phone problem and pick a repair time in a chat, so the bench gets the details first.",
+  "money_potential": {
+    "tier": 1,
+    "symbol": "$",
+    "label": "Low",
+    "basis": "Assumes a phone repair shop that confirms prices and times itself.",
+    "claim_label": "E",
+    "note": "Value tiers are our rough estimates (labeled Estimate) of relative value to the business, each with its assumption. They are not promises, income claims or advice. Results depend on your market, offer and effort."
+  },
+  "how_it_makes_money": [
+    "Repair bookings are captured without a phone call.",
+    "The device and fault are written down before the customer arrives."
+  ],
+  "who_its_for": [
+    "Phone repair shops.",
+    "Repair counters that take walk-ins and bookings."
+  ],
+  "stack": [
+    {
+      "bot": "phone-repair-ai-agent",
+      "name": "Phone Repair AI Agent",
+      "role": "Guides customers through reporting the issue, scheduling the repair and asking about services.",
+      "creator": "Jotform",
+      "tools": [
+        "Jotform"
+      ],
+      "url": "https://moneywithai.net/bots/phone-repair-ai-agent/",
+      "official_share_url": null
+    }
+  ],
+  "tools": [
+    "Jotform"
+  ],
+  "diagram": {
+    "engine": "Grok Bot",
+    "inputs": [
+      {
+        "label": "A customer with a broken phone",
+        "tool": null
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "by": "phone-repair-ai-agent",
+        "name": "Phone Repair AI Agent",
+        "does": "Collects the problem and helps pick a time",
+        "tools": [
+          "Jotform"
+        ]
+      },
+      {
+        "order": 2,
+        "by": "you",
+        "name": "You",
+        "does": "Confirms the time and the price",
+        "tools": []
+      }
+    ],
+    "outputs": [
+      "A confirmed repair"
+    ]
+  },
+  "steps": [
+    "Start from the Phone Repair template on Jotform and list the repairs you offer.",
+    "Test three bookings yourself, including one with a cracked screen and one with a battery fault.",
+    "Read each request and confirm the time before the customer comes in."
+  ],
+  "guardrails": [
+    "Confirm prices and turnaround times yourself. The agent should not promise them (our suggestion).",
+    "Check the first week of requests before you switch it on fully (our suggestion)."
+  ],
+  "claims": [
+    {
+      "text": "The page says the agent guides customers through reporting issues, scheduling repairs and asking about available services.",
+      "label": "V",
+      "source": "https://www.jotform.com/agent-templates/phone-repair-ai-agent",
+      "checked": "2026-12-27"
+    }
+  ],
+  "latest_bot_added_at": "2026-12-18T05:00:00.000Z",
+  "featured": {
+    "rank": 301,
+    "score": 67,
+    "money": 13,
+    "profile": 24,
+    "visuals": 20,
+    "difficulty": 10,
+    "override": null,
+    "rules": "https://moneywithai.net/llms.txt"
+  },
+  "url": "https://moneywithai.net/use-cases/take-phone-repair-bookings-from-one-chat/",
+  "json_url": "https://moneywithai.net/api/v1/use-cases/take-phone-repair-bookings-from-one-chat.json"
+}
