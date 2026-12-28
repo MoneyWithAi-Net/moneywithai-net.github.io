@@ -1,10 +1,62 @@
 {
-  "generated_at": "2026-12-27T17:53:25.000Z",
+  "generated_at": "2026-12-28T10:05:46.000Z",
   "api_version": "v1",
   "schema_revision": 2,
   "status_url": "https://moneywithai.net/api/v1/status.json",
-  "count": 1202,
+  "count": 1221,
   "items": [
+    {
+      "type": "bot",
+      "slug": "hermes-agent",
+      "title": "Hermes Agent",
+      "category": "Research and Ops",
+      "sub_use_case": "Market notes",
+      "summary": "An open-source AI agent that runs from a terminal or chat apps, saves reusable skills from past work and can run web research tasks.",
+      "creator": "Nous Research",
+      "url": "https://moneywithai.net/bots/hermes-agent/",
+      "detail_url": "https://moneywithai.net/api/v1/bots/hermes-agent.json",
+      "official_share_url": null,
+      "added_at": "2026-12-28T05:00:00.000Z"
+    },
+    {
+      "type": "bot",
+      "slug": "meta-muse",
+      "title": "Meta Muse",
+      "category": "Research and Ops",
+      "sub_use_case": "Compliance and admin",
+      "summary": "Meta's personal AI agent that works on your goals, such as booking travel or lowering a bill, and asks before it sends an email or makes a purchase.",
+      "creator": "Meta",
+      "url": "https://moneywithai.net/bots/meta-muse/",
+      "detail_url": "https://moneywithai.net/api/v1/bots/meta-muse.json",
+      "official_share_url": null,
+      "added_at": "2026-12-28T05:00:00.000Z"
+    },
+    {
+      "type": "bot",
+      "slug": "restaurant-virtual-waiter-chatbot-for-whatsapp-and-website",
+      "title": "Restaurant Virtual Waiter Chatbot for WhatsApp and Website",
+      "category": "Customer Support",
+      "sub_use_case": "Chat and messaging support",
+      "summary": "An n8n template for a restaurant: a WhatsApp chat that sends the menu, answers questions, stores customer details in Google Sheets and asks for a review after the visit.",
+      "creator": "Davide Boizza",
+      "url": "https://moneywithai.net/bots/restaurant-virtual-waiter-chatbot-for-whatsapp-and-website/",
+      "detail_url": "https://moneywithai.net/api/v1/bots/restaurant-virtual-waiter-chatbot-for-whatsapp-and-website.json",
+      "official_share_url": null,
+      "added_at": "2026-12-28T05:00:00.000Z"
+    },
+    {
+      "type": "bot",
+      "slug": "website-chat-lead-capture-and-scoring",
+      "title": "Website Chat Lead Capture and Scoring",
+      "category": "Leads and Sales",
+      "sub_use_case": "Inbound qualification",
+      "summary": "An n8n template for a website chat: visitors give a name and email before the AI answers from your knowledge base, then the lead is saved, scored and sent to Slack.",
+      "creator": "Dean Pike",
+      "url": "https://moneywithai.net/bots/website-chat-lead-capture-and-scoring/",
+      "detail_url": "https://moneywithai.net/api/v1/bots/website-chat-lead-capture-and-scoring.json",
+      "official_share_url": null,
+      "added_at": "2026-12-28T05:00:00.000Z"
+    },
     {
       "type": "bot",
       "slug": "boat-inspection-checklist-ai-agent",
@@ -11855,6 +11907,19 @@
     },
     {
       "type": "use-case",
+      "slug": "ask-your-internet-provider-for-a-lower-price",
+      "title": "Ask Your Internet Provider for a Lower Price",
+      "category": "Finance",
+      "summary": "Write one polite message to your provider asking for a lower price, with a reply ready if they say no and a list of what to get in writing.",
+      "bots": [
+        "meta-muse"
+      ],
+      "url": "https://moneywithai.net/use-cases/ask-your-internet-provider-for-a-lower-price/",
+      "detail_url": "https://moneywithai.net/api/v1/use-cases/ask-your-internet-provider-for-a-lower-price.json",
+      "added_at": "2026-10-24T00:00:00.000Z"
+    },
+    {
+      "type": "use-case",
       "slug": "audit-google-ads-before-you-change",
       "title": "Audit Google Ads Before You Change Anything",
       "category": "Content and Marketing",
@@ -11915,6 +11980,19 @@
     },
     {
       "type": "use-case",
+      "slug": "book-dog-grooming-visits-from-one-chat",
+      "title": "Book Dog Grooming Visits from One Chat",
+      "category": "Client Services",
+      "summary": "Owners book a grooming visit in a chat and give the pet details the groomer needs before the appointment.",
+      "bots": [
+        "dog-grooming-ai-agent"
+      ],
+      "url": "https://moneywithai.net/use-cases/book-dog-grooming-visits-from-one-chat/",
+      "detail_url": "https://moneywithai.net/api/v1/use-cases/book-dog-grooming-visits-from-one-chat.json",
+      "added_at": "2026-10-24T00:00:00.000Z"
+    },
+    {
+      "type": "use-case",
       "slug": "book-editing-slots-and-reschedules",
       "title": "Book Manuscript Editing Slots and Reschedules",
       "category": "Client Services",
@@ -11929,6 +12007,19 @@
     },
     {
       "type": "use-case",
+      "slug": "book-hair-color-consultations-with-photos",
+      "title": "Book Hair Color Consultations with Photos",
+      "category": "Client Services",
+      "summary": "Clients share their current hair and the look they want in a chat, then book the consultation.",
+      "bots": [
+        "hair-color-consultation-ai-agent"
+      ],
+      "url": "https://moneywithai.net/use-cases/book-hair-color-consultations-with-photos/",
+      "detail_url": "https://moneywithai.net/api/v1/use-cases/book-hair-color-consultations-with-photos.json",
+      "added_at": "2026-10-24T00:00:00.000Z"
+    },
+    {
+      "type": "use-case",
       "slug": "book-lawn-care-visits-from-one-chat",
       "title": "Book Lawn Care Visits from One Chat",
       "category": "Client Services",
@@ -11938,6 +12029,19 @@
       ],
       "url": "https://moneywithai.net/use-cases/book-lawn-care-visits-from-one-chat/",
       "detail_url": "https://moneywithai.net/api/v1/use-cases/book-lawn-care-visits-from-one-chat.json",
+      "added_at": "2026-10-24T00:00:00.000Z"
+    },
+    {
+      "type": "use-case",
+      "slug": "book-lesson-trials-over-whatsapp",
+      "title": "Book Lesson Trials Over WhatsApp",
+      "category": "Leads and Sales",
+      "summary": "A WhatsApp booking assistant asks for a name, a service and one of your listed times, then waits for you to confirm.",
+      "bots": [
+        "language-learning-chatbot-template"
+      ],
+      "url": "https://moneywithai.net/use-cases/book-lesson-trials-over-whatsapp/",
+      "detail_url": "https://moneywithai.net/api/v1/use-cases/book-lesson-trials-over-whatsapp.json",
       "added_at": "2026-10-24T00:00:00.000Z"
     },
     {
@@ -12028,6 +12132,19 @@
       ],
       "url": "https://moneywithai.net/use-cases/build-simple-internal-tools-without-a-developer/",
       "detail_url": "https://moneywithai.net/api/v1/use-cases/build-simple-internal-tools-without-a-developer.json",
+      "added_at": "2026-10-24T00:00:00.000Z"
+    },
+    {
+      "type": "use-case",
+      "slug": "capture-venue-booking-requests-with-needs",
+      "title": "Capture Venue Booking Requests with Every Need",
+      "category": "Client Services",
+      "summary": "Event organizers describe the event, the guest count and their needs in a chat, so you can check the venue.",
+      "bots": [
+        "venue-booking-ai-agent"
+      ],
+      "url": "https://moneywithai.net/use-cases/capture-venue-booking-requests-with-needs/",
+      "detail_url": "https://moneywithai.net/api/v1/use-cases/capture-venue-booking-requests-with-needs.json",
       "added_at": "2026-10-24T00:00:00.000Z"
     },
     {
@@ -12350,6 +12467,32 @@
     },
     {
       "type": "use-case",
+      "slug": "collect-cleaning-quote-details-in-one-chat",
+      "title": "Collect Cleaning Quote Details in One Chat",
+      "category": "Client Services",
+      "summary": "Clients describe the property and the cleaning they want in a chat, so you have what you need to send a quote.",
+      "bots": [
+        "house-cleaning-estimate-ai-agent"
+      ],
+      "url": "https://moneywithai.net/use-cases/collect-cleaning-quote-details-in-one-chat/",
+      "detail_url": "https://moneywithai.net/api/v1/use-cases/collect-cleaning-quote-details-in-one-chat.json",
+      "added_at": "2026-10-24T00:00:00.000Z"
+    },
+    {
+      "type": "use-case",
+      "slug": "collect-landscaping-project-briefs-in-one-chat",
+      "title": "Collect Landscaping Project Briefs in One Chat",
+      "category": "Client Services",
+      "summary": "Clients describe a garden project, budget and timeline in a chat, so you can quote with the brief in hand.",
+      "bots": [
+        "landscaping-quotation-ai-agent"
+      ],
+      "url": "https://moneywithai.net/use-cases/collect-landscaping-project-briefs-in-one-chat/",
+      "detail_url": "https://moneywithai.net/api/v1/use-cases/collect-landscaping-project-briefs-in-one-chat.json",
+      "added_at": "2026-10-24T00:00:00.000Z"
+    },
+    {
+      "type": "use-case",
       "slug": "collect-painting-requests-with-photos",
       "title": "Collect Painting Requests with the Details a Painter Needs",
       "category": "Client Services",
@@ -12359,6 +12502,19 @@
       ],
       "url": "https://moneywithai.net/use-cases/collect-painting-requests-with-photos/",
       "detail_url": "https://moneywithai.net/api/v1/use-cases/collect-painting-requests-with-photos.json",
+      "added_at": "2026-10-24T00:00:00.000Z"
+    },
+    {
+      "type": "use-case",
+      "slug": "collect-print-job-specs-for-quotes",
+      "title": "Collect Print Job Specs for Quotes",
+      "category": "Client Services",
+      "summary": "Clients describe a print job in a chat: the item, the quantity, the size and the materials.",
+      "bots": [
+        "printing-quotation-ai-agent"
+      ],
+      "url": "https://moneywithai.net/use-cases/collect-print-job-specs-for-quotes/",
+      "detail_url": "https://moneywithai.net/api/v1/use-cases/collect-print-job-specs-for-quotes.json",
       "added_at": "2026-10-24T00:00:00.000Z"
     },
     {
@@ -13054,6 +13210,32 @@
       ],
       "url": "https://moneywithai.net/use-cases/freelance-gig-to-proposal/",
       "detail_url": "https://moneywithai.net/api/v1/use-cases/freelance-gig-to-proposal.json",
+      "added_at": "2026-10-24T00:00:00.000Z"
+    },
+    {
+      "type": "use-case",
+      "slug": "get-a-sourced-research-briefing-from-one-chat",
+      "title": "Get a Sourced Research Briefing from One Chat",
+      "category": "Research and Ops",
+      "summary": "Paste your sources and get a one-sentence claim, a one-line method and one limit for each, with any citation you cannot check marked UNCHECKED.",
+      "bots": [
+        "hermes-agent"
+      ],
+      "url": "https://moneywithai.net/use-cases/get-a-sourced-research-briefing-from-one-chat/",
+      "detail_url": "https://moneywithai.net/api/v1/use-cases/get-a-sourced-research-briefing-from-one-chat.json",
+      "added_at": "2026-10-24T00:00:00.000Z"
+    },
+    {
+      "type": "use-case",
+      "slug": "get-handyman-quote-requests-with-photos",
+      "title": "Get Handyman Quote Requests with Photos",
+      "category": "Client Services",
+      "summary": "Homeowners describe a repair in a chat and send photos, so you get the job details before you quote.",
+      "bots": [
+        "handyman-quote-request-ai-agent"
+      ],
+      "url": "https://moneywithai.net/use-cases/get-handyman-quote-requests-with-photos/",
+      "detail_url": "https://moneywithai.net/api/v1/use-cases/get-handyman-quote-requests-with-photos.json",
       "added_at": "2026-10-24T00:00:00.000Z"
     },
     {
@@ -14396,6 +14578,19 @@
     },
     {
       "type": "use-case",
+      "slug": "quote-party-rentals-from-one-enquiry",
+      "title": "Take Party Rental Enquiries with Dates and Headcount",
+      "category": "Client Services",
+      "summary": "Clients give the event name, place, dates and expected attendance in a chat, so you can check stock and reply.",
+      "bots": [
+        "party-rental-ai-agent"
+      ],
+      "url": "https://moneywithai.net/use-cases/quote-party-rentals-from-one-enquiry/",
+      "detail_url": "https://moneywithai.net/api/v1/use-cases/quote-party-rentals-from-one-enquiry.json",
+      "added_at": "2026-10-24T00:00:00.000Z"
+    },
+    {
+      "type": "use-case",
       "slug": "raise-a-round-from-investors-in-your-own-network",
       "title": "Raise a Round from Investors in Your Own LinkedIn Network",
       "category": "Leads and Sales",
@@ -14679,6 +14874,19 @@
       ],
       "url": "https://moneywithai.net/use-cases/run-a-whop-business-one-approved-next-action-at-a-time/",
       "detail_url": "https://moneywithai.net/api/v1/use-cases/run-a-whop-business-one-approved-next-action-at-a-time.json",
+      "added_at": "2026-10-24T00:00:00.000Z"
+    },
+    {
+      "type": "use-case",
+      "slug": "run-client-admin-with-a-morning-briefing",
+      "title": "Run Client Admin with a Morning Briefing",
+      "category": "Client Services",
+      "summary": "Paste your client notes each morning and get one briefing, most urgent first, with draft replies you check before anything goes out.",
+      "bots": [
+        "executive-assistant"
+      ],
+      "url": "https://moneywithai.net/use-cases/run-client-admin-with-a-morning-briefing/",
+      "detail_url": "https://moneywithai.net/api/v1/use-cases/run-client-admin-with-a-morning-briefing.json",
       "added_at": "2026-10-24T00:00:00.000Z"
     },
     {
@@ -15488,6 +15696,19 @@
     },
     {
       "type": "use-case",
+      "slug": "take-pest-control-requests-with-a-set-time",
+      "title": "Take Pest Control Requests with a Set Time",
+      "category": "Leads and Sales",
+      "summary": "Clients describe the pest problem and the location in a chat and pick a preferred appointment time.",
+      "bots": [
+        "pest-control-service-request-ai-agent"
+      ],
+      "url": "https://moneywithai.net/use-cases/take-pest-control-requests-with-a-set-time/",
+      "detail_url": "https://moneywithai.net/api/v1/use-cases/take-pest-control-requests-with-a-set-time.json",
+      "added_at": "2026-10-24T00:00:00.000Z"
+    },
+    {
+      "type": "use-case",
       "slug": "take-phone-repair-bookings-from-one-chat",
       "title": "Take Phone Repair Bookings from One Chat",
       "category": "Client Services",
@@ -15720,6 +15941,19 @@
     },
     {
       "type": "use-case",
+      "slug": "turn-a-newsletter-into-linkedin-slides",
+      "title": "Turn a Newsletter into LinkedIn Slides",
+      "category": "Content and Marketing",
+      "summary": "Paste one newsletter section and get six LinkedIn slides: a title, four ideas from your text and one question for readers.",
+      "bots": [
+        "carousel-publisher"
+      ],
+      "url": "https://moneywithai.net/use-cases/turn-a-newsletter-into-linkedin-slides/",
+      "detail_url": "https://moneywithai.net/api/v1/use-cases/turn-a-newsletter-into-linkedin-slides.json",
+      "added_at": "2026-10-24T00:00:00.000Z"
+    },
+    {
+      "type": "use-case",
       "slug": "turn-accepted-quotes-into-scheduled-jobs",
       "title": "Turn Accepted Quotes into Scheduled Jobs",
       "category": "Client Services",
@@ -15785,6 +16019,19 @@
       ],
       "url": "https://moneywithai.net/use-cases/turn-each-blog-post-into-a-voice-memo-your-readers-can-hear/",
       "detail_url": "https://moneywithai.net/api/v1/use-cases/turn-each-blog-post-into-a-voice-memo-your-readers-can-hear.json",
+      "added_at": "2026-10-24T00:00:00.000Z"
+    },
+    {
+      "type": "use-case",
+      "slug": "turn-electrical-service-requests-into-work-orders",
+      "title": "Turn Electrical Service Requests into Work Orders",
+      "category": "Client Services",
+      "summary": "Customers describe an electrical job in a chat, attach files, and pick an appointment time, so a work order is ready.",
+      "bots": [
+        "electrical-service-work-order-ai-agent"
+      ],
+      "url": "https://moneywithai.net/use-cases/turn-electrical-service-requests-into-work-orders/",
+      "detail_url": "https://moneywithai.net/api/v1/use-cases/turn-electrical-service-requests-into-work-orders.json",
       "added_at": "2026-10-24T00:00:00.000Z"
     },
     {

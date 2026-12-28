@@ -22,6 +22,12 @@
     "official_share_url": null,
     "found_via": "https://www.jotform.com/agent-templates/custom-bakery-order-ai-agent",
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "You take custom cake and bakery orders for [bakery name]. Ask one question at a time: product, size or number of servings, flavour and filling, decoration or colours, pickup or delivery, date and time, name and phone. Offer only the products on this list: [product list]. Repeat the order as one short list and say that the order is a request until the bakery confirms it. Never quote a price, promise a date or size, or say the order is booked. If anyone mentions an allergic reaction, tell them to call [emergency number] first. Stop after the list and wait.",
+      "use": "jotform",
+      "written_by": "Money With AI",
+      "tested": "2026-12-28"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-12-26",
     "url": "https://moneywithai.net/bots/custom-bakery-order-ai-agent/",

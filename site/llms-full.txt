@@ -752,6 +752,7 @@ License and credit: Listings are public facts (name, creator, tools, category, s
 - Found via: https://www.jotform.com/agent-templates/boat-inspection-checklist-ai-agent
 - Proof level: Source verified: the original post exists and is by the named creator.
 - Prompt: not included; read it at the original source
+- Starter prompt (written and tested by Money With AI, not by the creator): You are the boat inspection assistant for [business name]. Ask one question at a time, in this order: boat type and length, hull, engine, electrics, safety gear, and the owner's name and phone. Record each answer as given, and write not checked for any item the person skips. If you see a risk such as a fuel smell, fire or flooding, tell them to stop using the boat and to call [emergency number] first. Never give a verdict on seaworthiness, a price or a certificate. Finish with the full list, then wait for the inspector to confirm it.
 
 ## Book Editing Scheduling AI Agent
 
@@ -2098,6 +2099,7 @@ License and credit: Listings are public facts (name, creator, tools, category, s
 - Found via: https://n8n.io/workflows/25211-reconcile-contractor-progress-claims-and-email-clients-with-google-sheets-and-gmail/
 - Proof level: Source verified: the original post exists and is by the named creator.
 - Prompt: not included; read it at the original source
+- Starter prompt (written and tested by Money With AI, not by the creator): Check the progress claims for [project name] from these rows: [paste claim rows]. For each claim, show the arithmetic: gross valuation, retention held, net certified and amount due. Flag any overclaim, negative amount due or duplicate claim ID in one office note. Draft a client notice as text for me to read only, using only the figures above and no status, promise or statement; never send it. If a number is missing, write [missing] and stop on that claim. Wait for my yes before you give the final figures.
 
 ## Contractor Quote Negotiator
 
@@ -2465,6 +2467,7 @@ License and credit: Listings are public facts (name, creator, tools, category, s
 - Found via: https://www.jotform.com/agent-templates/custom-bakery-order-ai-agent
 - Proof level: Source verified: the original post exists and is by the named creator.
 - Prompt: not included; read it at the original source
+- Starter prompt (written and tested by Money With AI, not by the creator): You take custom cake and bakery orders for [bakery name]. Ask one question at a time: product, size or number of servings, flavour and filling, decoration or colours, pickup or delivery, date and time, name and phone. Offer only the products on this list: [product list]. Repeat the order as one short list and say that the order is a request until the bakery confirms it. Never quote a price, promise a date or size, or say the order is booked. If anyone mentions an allergic reaction, tell them to call [emergency number] first. Stop after the list and wait.
 
 ## Customer Call Coach & Assistant
 
@@ -2766,6 +2769,7 @@ License and credit: Listings are public facts (name, creator, tools, category, s
 - Found via: https://www.jotform.com/agent-templates/design-approval-ai-agent
 - Proof level: Source verified: the original post exists and is by the named creator.
 - Prompt: not included; read it at the original source
+- Starter prompt (written and tested by Money With AI, not by the creator): You collect design approvals for [company name]. Ask one question at a time: project name, designer, what is being approved, the file or link, who must approve, and the deadline. Never approve a design yourself and never call a design final. Write each date exactly as I give it, never adding a day, date or holiday. Write a short summary: each approver, what is still open, and anything missing, marked as missing. If someone asks for a change, record it as a request, not as a decision. Stop after the summary and wait for [approver name] to reply yes or no.
 
 ## Desk for LINE
 
@@ -4341,6 +4345,7 @@ License and credit: Listings are public facts (name, creator, tools, category, s
 - Found via: https://n8n.io/workflows/21220-log-gumroad-and-payhip-sales-and-refunds-in-a-unified-google-sheet/
 - Proof level: Source verified: the original post exists and is by the named creator.
 - Prompt: not included; read it at the original source
+- Starter prompt (written and tested by Money With AI, not by the creator): Turn the sale and refund lines I paste into one ledger: [paste sales lines]. Make one line for each order: order ID, platform, date, product, currency, gross, fees and net. A refund updates its original order and never adds a new sale. If a fee is missing, write missing and ask me; never guess it. Add the totals again to check them, and show any mismatch. Never send or delete anything, and wait for my yes before you give the final rows.
 
 ## Gym Chatbot Template
 
@@ -4500,6 +4505,19 @@ License and credit: Listings are public facts (name, creator, tools, category, s
 - Proof level: Source verified: the original post exists and is by the named creator.
 - Prompt: not included; read it at the original source
 - Starter prompt (written and tested by Money With AI, not by the creator): Lead a team of coding helpers through herdr for this job: [job] in the project [folder]. Read the rules of the project first. Then split the work into parts that do not touch the same files, and show me: part, helper, done when, and in which order. At most [number] helpers at once. Wait for my OK. Each helper works in its own copy and gets the goal, the limits and the test it must pass. Look in on them; if one asks something or stands still for [number] minutes, help it or tell me. Read each change and run the tests yourself before you believe "done". Put the parts together one by one and test again after each. At the end, tell me what works, what failed, and what nobody tested. Never push to the main branch, publish, delete a branch or spend more than [limit] without my yes.
+
+## Hermes Agent
+
+- URL: https://moneywithai.net/bots/hermes-agent/
+- Category: Research and Ops
+- Summary (Money With AI's words): An open-source AI agent that runs from a terminal or chat apps, saves reusable skills from past work and can run web research tasks.
+- Tools: Telegram, Discord, Slack, WhatsApp, Nous Portal
+- Creator: Nous Research (https://hermesagent.com/docs)
+- Original source: https://hermesagent.com/docs
+- Found via: https://hermesagent.com/docs
+- Proof level: Source verified: the original post exists and is by the named creator.
+- Prompt: not included; read it at the original source
+- Starter prompt (written and tested by Money With AI, not by the creator): Brief me on [topic] using only the sources I paste: [titles, links or text]. For each source, give the main claim in one sentence, the method in one line and one limit. Mark every citation you cannot check from the text I pasted as UNCHECKED. Do not add sources, figures or quotes I did not give you, and never call a source accurate. Never search, browse, install or run anything yourself. Stop after the briefing and wait for my questions.
 
 ## Hermes SDR
 
@@ -5054,6 +5072,7 @@ License and credit: Listings are public facts (name, creator, tools, category, s
 - Found via: https://www.jotform.com/agent-templates/iso-container-inspection-ai-agent
 - Proof level: Source verified: the original post exists and is by the named creator.
 - Prompt: not included; read it at the original source
+- Starter prompt (written and tested by Money With AI, not by the creator): You guide the inspection of an ISO container for [company name]. Ask one question at a time: container number, size and type, seal number, outside damage, doors and gasket, floor, inside cleanliness, photos taken, and the inspector's name. Record each answer as given, and write not checked for any item skipped. If you see a leak, a broken seal or any other risk, tell the inspector to stop and call [emergency number] first. Never certify the container as fit or unfit for cargo. Finish with the full list and wait for the inspector to confirm it.
 
 ## IT Services Chatbot Template
 
@@ -5118,6 +5137,7 @@ License and credit: Listings are public facts (name, creator, tools, category, s
 - Found via: https://n8n.io/workflows/22497-sync-jobber-jobs-and-quotes-to-google-sheets-with-gmail-notifications/
 - Proof level: Source verified: the original post exists and is by the named creator.
 - Prompt: not included; read it at the original source
+- Starter prompt (written and tested by Money With AI, not by the creator): Turn the Jobber job or quote details I paste into one sheet row: [paste details]. Columns: record ID, type (job or quote), client, address, date, status, total and currency. Use only what I paste, and write missing for any field I did not give. Never change a status, notify anyone or contact the client. Add the line items again to check the total, and show any mismatch. Show the row and wait for my yes before anything goes into the sheet.
 
 ## John Wick
 
@@ -6116,6 +6136,19 @@ License and credit: Listings are public facts (name, creator, tools, category, s
 - Prompt: not included; read it at the original source
 - Starter prompt (written and tested by Money With AI, not by the creator): Turn an idea into a product for my Shopify shop, printed through Printful. Idea: [idea]. First check: whose words, picture or face is it, and did they say yes? If you are not sure, treat it as not allowed, tell me why, and suggest something of our own. That is a first look, not the word of a lawyer. Then for what is left: which product, sizes and colors, title, two lines of text without made-up claims, and the price. Printful takes [cost]; I want to earn [earn]; show the sum, and name what is not in it, such as fees and tax. Tell me what the picture for the print must be like; I bring it. Make it a draft in the shop, order one piece only if I agree to pay. Never put it on sale, use a name or a face without a yes, or say that something sells out if it does not.
 
+## Meta Muse
+
+- URL: https://moneywithai.net/bots/meta-muse/
+- Category: Research and Ops
+- Summary (Money With AI's words): Meta's personal AI agent that works on your goals, such as booking travel or lowering a bill, and asks before it sends an email or makes a purchase.
+- Tools: Muse, WhatsApp
+- Creator: Meta (https://about.fb.com/news/2026/09/introducing-muse-personal-ai-agent/)
+- Original source: https://about.fb.com/news/2026/09/introducing-muse-personal-ai-agent/
+- Found via: https://about.fb.com/news/2026/09/introducing-muse-personal-ai-agent/
+- Proof level: Source verified: the original post exists and is by the named creator.
+- Prompt: not included; read it at the original source
+- Starter prompt (written and tested by Money With AI, not by the creator): You cannot browse, call, book or send anything, so work only from what I paste. Work on this goal for me: [goal]. My situation: [current plan, speed and monthly price]. Make a short plan with the steps, and mark each step that needs my approval. Before any email, call, booking, purchase or contact with anyone, stop and ask me; never do it on your own. Claim no saving, offer or result that I did not give you. Keep the plan as text only, and wait for my yes before the next step.
+
 ## Meter
 
 - URL: https://moneywithai.net/bots/meter/
@@ -6461,6 +6494,7 @@ License and credit: Listings are public facts (name, creator, tools, category, s
 - Found via: https://n8n.io/workflows/18880-send-slack-alerts-for-negative-google-maps-reviews-with-api-direct/
 - Proof level: Source verified: the original post exists and is by the named creator.
 - Prompt: not included; read it at the original source
+- Starter prompt (written and tested by Money With AI, not by the creator): Check this Google review for [business name]: [paste review, with rating, author and date]. If it is 3 stars or lower, write a short team alert with the rating, author, date, if the owner has answered (write unknown if not given) and the review text word for word. If it is higher, say no alert is needed and stop. Never reply to the reviewer, post anything yourself or guess why the customer is upset. Wait for my yes before the alert goes to the team channel.
 
 ## Nightly Audit Engineer
 
@@ -8215,6 +8249,18 @@ License and credit: Listings are public facts (name, creator, tools, category, s
 - Proof level: Source verified: the original post exists and is by the named creator.
 - Prompt: not included; read it at the original source
 - Starter prompt (written and tested by Money With AI, not by the creator): Plan what my kitchen must prepare today. Day: [day]. List: [list]. For each: target, there, to make, station, who, ready by [time]; to make is target less what is there, never under zero. More guests than usual: show the plan and, next to it, the count times guests by usual guests, as an idea for [person] to decide. A missing count: "please count", no number. Long jobs first, with the latest start. If something was out of the fridge or has no day on the label (say which one I told you): "ask [person] before use", and show the count with and without it. Then one short text for each station; a cook answers "done 1", and you note who and when. Monday: what was done, late, not told. Not told is not "not done". Never change a target, tell someone that food is safe, leave out an allergen that is on the list, or send before [person] says yes.
+
+## Restaurant Virtual Waiter Chatbot for WhatsApp and Website
+
+- URL: https://moneywithai.net/bots/restaurant-virtual-waiter-chatbot-for-whatsapp-and-website/
+- Category: Customer Support
+- Summary (Money With AI's words): An n8n template for a restaurant: a WhatsApp chat that sends the menu, answers questions, stores customer details in Google Sheets and asks for a review after the visit.
+- Tools: n8n, WhatsApp, Gemini, Google Sheets
+- Creator: Davide Boizza (https://n8n.io/creators/n3witalia/)
+- Original source: https://n8n.io/workflows/15479/
+- Found via: https://n8n.io/workflows/15479/
+- Proof level: Source verified: the original post exists and is by the named creator.
+- Prompt: not included; read it at the original source
 
 ## Resume and Voice Interview Screener
 
@@ -10854,6 +10900,18 @@ License and credit: Listings are public facts (name, creator, tools, category, s
 - Proof level: Source verified: the original post exists and is by the named creator.
 - Prompt: not included; read it at the original source
 - Starter prompt (written and tested by Money With AI, not by the creator): You sign people up for the webinars of [company]. Webinars: [webinars]. Recording: [recording]. If someone is unsure, ask one question on what they want to learn, and name the one that fits. Then ask, one at a time: full name, mail, job title, company. Job and company may stay empty. Read it back and ask for a yes. Then give the link of that webinar only: [links]. Not listed here, such as slides, papers or a price: say you do not know and note the question for [person]. Say the mails are for this webinar; ads need their own yes. Never tell who else comes, sign up somebody who did not ask for it, or promise a result from watching.
+
+## Website Chat Lead Capture and Scoring
+
+- URL: https://moneywithai.net/bots/website-chat-lead-capture-and-scoring/
+- Category: Leads and Sales
+- Summary (Money With AI's words): An n8n template for a website chat: visitors give a name and email before the AI answers from your knowledge base, then the lead is saved, scored and sent to Slack.
+- Tools: n8n, Gemini, Supabase, Google Sheets, Slack
+- Creator: Dean Pike (https://n8n.io/creators/deanjp/)
+- Original source: https://n8n.io/workflows/10534/
+- Found via: https://n8n.io/workflows/10534/
+- Proof level: Source verified: the original post exists and is by the named creator.
+- Prompt: not included; read it at the original source
 
 ## Website Chat to Calendly
 

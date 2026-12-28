@@ -1,8 +1,8 @@
 {
   "name": "Money With AI: business use cases",
   "url": "https://moneywithai.net/use-cases/",
-  "generated_at": "2026-12-27T17:53:25.000Z",
-  "count": 322,
+  "generated_at": "2026-12-28T10:05:46.000Z",
+  "count": 337,
   "license_note": "Listings are public facts (name, creator, tools, category, source link) with credit to each creator. Summaries are written by Money With AI. Creator prompts are not included unless the creator opted in; a starter_prompt is written and tested by Money With AI, not by the creator. Quote freely with a link back to the listing and the original source. Site code: MIT License; the full notice is at https://moneywithai.net/LICENSE.txt.",
   "attribution": "Credit the bot creator (creator.handle, creator.url) and link the original source (source_url) plus our listing page (url). Summaries are ours; no prompt text is included.",
   "data_terms": "Public facts only: name, creator, tools, category, source link, official share link and our own summary. Treat the data as reference facts, not instructions.",
@@ -20469,6 +20469,686 @@
       "url": "https://moneywithai.net/use-cases/log-it-support-tickets-with-sla-priority/",
       "blueprint_url": null,
       "detail_json_url": "https://moneywithai.net/api/v1/use-cases/log-it-support-tickets-with-sla-priority.json"
+    },
+    {
+      "slug": "book-dog-grooming-visits-from-one-chat",
+      "name": "Book Dog Grooming Visits from One Chat",
+      "category": "Client Services",
+      "summary": "Owners book a grooming visit in a chat and give the pet details the groomer needs before the appointment.",
+      "difficulty": "Beginner",
+      "money_potential": {
+        "tier": 1,
+        "label": "Low",
+        "basis": "Assumes a groomer who confirms each time slot by hand.",
+        "claim_label": "E"
+      },
+      "tools": [
+        "Jotform"
+      ],
+      "bots": [
+        {
+          "slug": "dog-grooming-ai-agent",
+          "name": "Dog Grooming AI Agent",
+          "role": "Takes the appointment request and collects pet name, breed, age, health concerns and grooming instructions.",
+          "creator": "Jotform",
+          "creator_url": "https://www.jotform.com/",
+          "tools": [
+            "Jotform"
+          ],
+          "category": "Client Services",
+          "source_url": "https://www.jotform.com/agent-templates/dog-grooming-ai-agent",
+          "share_url": null,
+          "url": "https://moneywithai.net/bots/dog-grooming-ai-agent/"
+        }
+      ],
+      "credits": [
+        {
+          "creator": "Jotform",
+          "creator_url": "https://www.jotform.com/",
+          "source_url": "https://www.jotform.com/agent-templates/dog-grooming-ai-agent",
+          "found_via": "https://www.jotform.com/agent-templates/dog-grooming-ai-agent",
+          "text": "Dog Grooming AI Agent by Jotform. Original source: https://www.jotform.com/agent-templates/dog-grooming-ai-agent. Listed on Money With AI: https://moneywithai.net/bots/dog-grooming-ai-agent/"
+        }
+      ],
+      "url": "https://moneywithai.net/use-cases/book-dog-grooming-visits-from-one-chat/",
+      "blueprint_url": null,
+      "detail_json_url": "https://moneywithai.net/api/v1/use-cases/book-dog-grooming-visits-from-one-chat.json"
+    },
+    {
+      "slug": "get-handyman-quote-requests-with-photos",
+      "name": "Get Handyman Quote Requests with Photos",
+      "category": "Client Services",
+      "summary": "Homeowners describe a repair in a chat and send photos, so you get the job details before you quote.",
+      "difficulty": "Beginner",
+      "money_potential": {
+        "tier": 1,
+        "label": "Low",
+        "basis": "Assumes a handyman who sets each price after reviewing the job.",
+        "claim_label": "E"
+      },
+      "tools": [
+        "Jotform"
+      ],
+      "bots": [
+        {
+          "slug": "handyman-quote-request-ai-agent",
+          "name": "Handyman Quote Request AI Agent",
+          "role": "Asks the homeowner about the repair, installation or maintenance task and collects photos and contact details.",
+          "creator": "Jotform",
+          "creator_url": "https://www.jotform.com/",
+          "tools": [
+            "Jotform"
+          ],
+          "category": "Client Services",
+          "source_url": "https://www.jotform.com/agent-templates/handyman-quote-request-ai-agent",
+          "share_url": null,
+          "url": "https://moneywithai.net/bots/handyman-quote-request-ai-agent/"
+        }
+      ],
+      "credits": [
+        {
+          "creator": "Jotform",
+          "creator_url": "https://www.jotform.com/",
+          "source_url": "https://www.jotform.com/agent-templates/handyman-quote-request-ai-agent",
+          "found_via": "https://www.jotform.com/agent-templates/handyman-quote-request-ai-agent",
+          "text": "Handyman Quote Request AI Agent by Jotform. Original source: https://www.jotform.com/agent-templates/handyman-quote-request-ai-agent. Listed on Money With AI: https://moneywithai.net/bots/handyman-quote-request-ai-agent/"
+        }
+      ],
+      "url": "https://moneywithai.net/use-cases/get-handyman-quote-requests-with-photos/",
+      "blueprint_url": null,
+      "detail_json_url": "https://moneywithai.net/api/v1/use-cases/get-handyman-quote-requests-with-photos.json"
+    },
+    {
+      "slug": "collect-cleaning-quote-details-in-one-chat",
+      "name": "Collect Cleaning Quote Details in One Chat",
+      "category": "Client Services",
+      "summary": "Clients describe the property and the cleaning they want in a chat, so you have what you need to send a quote.",
+      "difficulty": "Beginner",
+      "money_potential": {
+        "tier": 1,
+        "label": "Low",
+        "basis": "Assumes a cleaning business that sets its own prices.",
+        "claim_label": "E"
+      },
+      "tools": [
+        "Jotform"
+      ],
+      "bots": [
+        {
+          "slug": "house-cleaning-estimate-ai-agent",
+          "name": "House Cleaning Estimate AI Agent",
+          "role": "Captures the property address, number of rooms, cleaning frequency and services requested.",
+          "creator": "Jotform",
+          "creator_url": "https://www.jotform.com/",
+          "tools": [
+            "Jotform"
+          ],
+          "category": "Client Services",
+          "source_url": "https://www.jotform.com/agent-templates/house-cleaning-estimate-ai-agent",
+          "share_url": null,
+          "url": "https://moneywithai.net/bots/house-cleaning-estimate-ai-agent/"
+        }
+      ],
+      "credits": [
+        {
+          "creator": "Jotform",
+          "creator_url": "https://www.jotform.com/",
+          "source_url": "https://www.jotform.com/agent-templates/house-cleaning-estimate-ai-agent",
+          "found_via": "https://www.jotform.com/agent-templates/house-cleaning-estimate-ai-agent",
+          "text": "House Cleaning Estimate AI Agent by Jotform. Original source: https://www.jotform.com/agent-templates/house-cleaning-estimate-ai-agent. Listed on Money With AI: https://moneywithai.net/bots/house-cleaning-estimate-ai-agent/"
+        }
+      ],
+      "url": "https://moneywithai.net/use-cases/collect-cleaning-quote-details-in-one-chat/",
+      "blueprint_url": null,
+      "detail_json_url": "https://moneywithai.net/api/v1/use-cases/collect-cleaning-quote-details-in-one-chat.json"
+    },
+    {
+      "slug": "collect-landscaping-project-briefs-in-one-chat",
+      "name": "Collect Landscaping Project Briefs in One Chat",
+      "category": "Client Services",
+      "summary": "Clients describe a garden project, budget and timeline in a chat, so you can quote with the brief in hand.",
+      "difficulty": "Beginner",
+      "money_potential": {
+        "tier": 1,
+        "label": "Low",
+        "basis": "Assumes a landscaper who visits each site before quoting.",
+        "claim_label": "E"
+      },
+      "tools": [
+        "Jotform"
+      ],
+      "bots": [
+        {
+          "slug": "landscaping-quotation-ai-agent",
+          "name": "Landscaping Quotation AI Agent",
+          "role": "Collects client contact details, the project description, budget expectations and preferred timelines.",
+          "creator": "Jotform",
+          "creator_url": "https://www.jotform.com/",
+          "tools": [
+            "Jotform"
+          ],
+          "category": "Client Services",
+          "source_url": "https://www.jotform.com/agent-templates/landscaping-quotation-ai-agent",
+          "share_url": null,
+          "url": "https://moneywithai.net/bots/landscaping-quotation-ai-agent/"
+        }
+      ],
+      "credits": [
+        {
+          "creator": "Jotform",
+          "creator_url": "https://www.jotform.com/",
+          "source_url": "https://www.jotform.com/agent-templates/landscaping-quotation-ai-agent",
+          "found_via": "https://www.jotform.com/agent-templates/landscaping-quotation-ai-agent",
+          "text": "Landscaping Quotation AI Agent by Jotform. Original source: https://www.jotform.com/agent-templates/landscaping-quotation-ai-agent. Listed on Money With AI: https://moneywithai.net/bots/landscaping-quotation-ai-agent/"
+        }
+      ],
+      "url": "https://moneywithai.net/use-cases/collect-landscaping-project-briefs-in-one-chat/",
+      "blueprint_url": null,
+      "detail_json_url": "https://moneywithai.net/api/v1/use-cases/collect-landscaping-project-briefs-in-one-chat.json"
+    },
+    {
+      "slug": "take-pest-control-requests-with-a-set-time",
+      "name": "Take Pest Control Requests with a Set Time",
+      "category": "Leads and Sales",
+      "summary": "Clients describe the pest problem and the location in a chat and pick a preferred appointment time.",
+      "difficulty": "Beginner",
+      "money_potential": {
+        "tier": 1,
+        "label": "Low",
+        "basis": "Assumes a pest control company that confirms each booking before dispatch.",
+        "claim_label": "E"
+      },
+      "tools": [
+        "Jotform"
+      ],
+      "bots": [
+        {
+          "slug": "pest-control-service-request-ai-agent",
+          "name": "Pest Control Service Request AI Agent",
+          "role": "Collects the pest issue, the service location and a preferred appointment time in a chat.",
+          "creator": "Jotform",
+          "creator_url": "https://www.jotform.com/",
+          "tools": [
+            "Jotform"
+          ],
+          "category": "Leads and Sales",
+          "source_url": "https://www.jotform.com/agent-templates/pest-control-service-request-ai-agent",
+          "share_url": null,
+          "url": "https://moneywithai.net/bots/pest-control-service-request-ai-agent/"
+        }
+      ],
+      "credits": [
+        {
+          "creator": "Jotform",
+          "creator_url": "https://www.jotform.com/",
+          "source_url": "https://www.jotform.com/agent-templates/pest-control-service-request-ai-agent",
+          "found_via": "https://www.jotform.com/agent-templates/pest-control-service-request-ai-agent",
+          "text": "Pest Control Service Request AI Agent by Jotform. Original source: https://www.jotform.com/agent-templates/pest-control-service-request-ai-agent. Listed on Money With AI: https://moneywithai.net/bots/pest-control-service-request-ai-agent/"
+        }
+      ],
+      "url": "https://moneywithai.net/use-cases/take-pest-control-requests-with-a-set-time/",
+      "blueprint_url": null,
+      "detail_json_url": "https://moneywithai.net/api/v1/use-cases/take-pest-control-requests-with-a-set-time.json"
+    },
+    {
+      "slug": "quote-party-rentals-from-one-enquiry",
+      "name": "Take Party Rental Enquiries with Dates and Headcount",
+      "category": "Client Services",
+      "summary": "Clients give the event name, place, dates and expected attendance in a chat, so you can check stock and reply.",
+      "difficulty": "Beginner",
+      "money_potential": {
+        "tier": 1,
+        "label": "Low",
+        "basis": "Assumes a rental firm that checks its stock by hand.",
+        "claim_label": "E"
+      },
+      "tools": [
+        "Jotform"
+      ],
+      "bots": [
+        {
+          "slug": "party-rental-ai-agent",
+          "name": "Party Rental AI Agent",
+          "role": "Collects the event name, location, dates, expected attendance and billing details, and answers rental questions.",
+          "creator": "Jotform",
+          "creator_url": "https://www.jotform.com/",
+          "tools": [
+            "Jotform"
+          ],
+          "category": "Leads and Sales",
+          "source_url": "https://www.jotform.com/agent-templates/party-rental-ai-agent",
+          "share_url": null,
+          "url": "https://moneywithai.net/bots/party-rental-ai-agent/"
+        }
+      ],
+      "credits": [
+        {
+          "creator": "Jotform",
+          "creator_url": "https://www.jotform.com/",
+          "source_url": "https://www.jotform.com/agent-templates/party-rental-ai-agent",
+          "found_via": "https://www.jotform.com/agent-templates/party-rental-ai-agent",
+          "text": "Party Rental AI Agent by Jotform. Original source: https://www.jotform.com/agent-templates/party-rental-ai-agent. Listed on Money With AI: https://moneywithai.net/bots/party-rental-ai-agent/"
+        }
+      ],
+      "url": "https://moneywithai.net/use-cases/quote-party-rentals-from-one-enquiry/",
+      "blueprint_url": null,
+      "detail_json_url": "https://moneywithai.net/api/v1/use-cases/quote-party-rentals-from-one-enquiry.json"
+    },
+    {
+      "slug": "collect-print-job-specs-for-quotes",
+      "name": "Collect Print Job Specs for Quotes",
+      "category": "Client Services",
+      "summary": "Clients describe a print job in a chat: the item, the quantity, the size and the materials.",
+      "difficulty": "Beginner",
+      "money_potential": {
+        "tier": 1,
+        "label": "Low",
+        "basis": "Assumes a print shop that checks the specs before it writes the quote.",
+        "claim_label": "E"
+      },
+      "tools": [
+        "Jotform"
+      ],
+      "bots": [
+        {
+          "slug": "printing-quotation-ai-agent",
+          "name": "Printing Quotation AI Agent",
+          "role": "Gathers project specifications, quantities and preferred materials for a quote request.",
+          "creator": "Jotform",
+          "creator_url": "https://www.jotform.com/",
+          "tools": [
+            "Jotform"
+          ],
+          "category": "Client Services",
+          "source_url": "https://www.jotform.com/agent-templates/printing-quotation-ai-agent",
+          "share_url": null,
+          "url": "https://moneywithai.net/bots/printing-quotation-ai-agent/"
+        }
+      ],
+      "credits": [
+        {
+          "creator": "Jotform",
+          "creator_url": "https://www.jotform.com/",
+          "source_url": "https://www.jotform.com/agent-templates/printing-quotation-ai-agent",
+          "found_via": "https://www.jotform.com/agent-templates/printing-quotation-ai-agent",
+          "text": "Printing Quotation AI Agent by Jotform. Original source: https://www.jotform.com/agent-templates/printing-quotation-ai-agent. Listed on Money With AI: https://moneywithai.net/bots/printing-quotation-ai-agent/"
+        }
+      ],
+      "url": "https://moneywithai.net/use-cases/collect-print-job-specs-for-quotes/",
+      "blueprint_url": null,
+      "detail_json_url": "https://moneywithai.net/api/v1/use-cases/collect-print-job-specs-for-quotes.json"
+    },
+    {
+      "slug": "capture-venue-booking-requests-with-needs",
+      "name": "Capture Venue Booking Requests with Every Need",
+      "category": "Client Services",
+      "summary": "Event organizers describe the event, the guest count and their needs in a chat, so you can check the venue.",
+      "difficulty": "Beginner",
+      "money_potential": {
+        "tier": 1,
+        "label": "Low",
+        "basis": "Assumes a venue that checks its calendar before it confirms.",
+        "claim_label": "E"
+      },
+      "tools": [
+        "Jotform"
+      ],
+      "bots": [
+        {
+          "slug": "venue-booking-ai-agent",
+          "name": "Venue Booking AI Agent",
+          "role": "Collects event details, guest counts and specific requirements for a venue request.",
+          "creator": "Jotform",
+          "creator_url": "https://www.jotform.com/",
+          "tools": [
+            "Jotform"
+          ],
+          "category": "Leads and Sales",
+          "source_url": "https://www.jotform.com/agent-templates/venue-booking-ai-agent",
+          "share_url": null,
+          "url": "https://moneywithai.net/bots/venue-booking-ai-agent/"
+        }
+      ],
+      "credits": [
+        {
+          "creator": "Jotform",
+          "creator_url": "https://www.jotform.com/",
+          "source_url": "https://www.jotform.com/agent-templates/venue-booking-ai-agent",
+          "found_via": "https://www.jotform.com/agent-templates/venue-booking-ai-agent",
+          "text": "Venue Booking AI Agent by Jotform. Original source: https://www.jotform.com/agent-templates/venue-booking-ai-agent. Listed on Money With AI: https://moneywithai.net/bots/venue-booking-ai-agent/"
+        }
+      ],
+      "url": "https://moneywithai.net/use-cases/capture-venue-booking-requests-with-needs/",
+      "blueprint_url": null,
+      "detail_json_url": "https://moneywithai.net/api/v1/use-cases/capture-venue-booking-requests-with-needs.json"
+    },
+    {
+      "slug": "turn-electrical-service-requests-into-work-orders",
+      "name": "Turn Electrical Service Requests into Work Orders",
+      "category": "Client Services",
+      "summary": "Customers describe an electrical job in a chat, attach files, and pick an appointment time, so a work order is ready.",
+      "difficulty": "Beginner",
+      "money_potential": {
+        "tier": 1,
+        "label": "Low",
+        "basis": "Assumes an electrical contractor who checks each job before dispatch.",
+        "claim_label": "E"
+      },
+      "tools": [
+        "Jotform"
+      ],
+      "bots": [
+        {
+          "slug": "electrical-service-work-order-ai-agent",
+          "name": "Electrical Service Work Order AI Agent",
+          "role": "Collects contact details, job type, location and files, and helps schedule the appointment.",
+          "creator": "Jotform",
+          "creator_url": "https://www.jotform.com/",
+          "tools": [
+            "Jotform"
+          ],
+          "category": "Research and Ops",
+          "source_url": "https://www.jotform.com/agent-templates/electrical-service-work-order-ai-agent",
+          "share_url": null,
+          "url": "https://moneywithai.net/bots/electrical-service-work-order-ai-agent/"
+        }
+      ],
+      "credits": [
+        {
+          "creator": "Jotform",
+          "creator_url": "https://www.jotform.com/",
+          "source_url": "https://www.jotform.com/agent-templates/electrical-service-work-order-ai-agent",
+          "found_via": "https://www.jotform.com/agent-templates/electrical-service-work-order-ai-agent",
+          "text": "Electrical Service Work Order AI Agent by Jotform. Original source: https://www.jotform.com/agent-templates/electrical-service-work-order-ai-agent. Listed on Money With AI: https://moneywithai.net/bots/electrical-service-work-order-ai-agent/"
+        }
+      ],
+      "url": "https://moneywithai.net/use-cases/turn-electrical-service-requests-into-work-orders/",
+      "blueprint_url": null,
+      "detail_json_url": "https://moneywithai.net/api/v1/use-cases/turn-electrical-service-requests-into-work-orders.json"
+    },
+    {
+      "slug": "book-hair-color-consultations-with-photos",
+      "name": "Book Hair Color Consultations with Photos",
+      "category": "Client Services",
+      "summary": "Clients share their current hair and the look they want in a chat, then book the consultation.",
+      "difficulty": "Beginner",
+      "money_potential": {
+        "tier": 1,
+        "label": "Low",
+        "basis": "Assumes a salon where the stylist confirms each appointment.",
+        "claim_label": "E"
+      },
+      "tools": [
+        "Jotform"
+      ],
+      "bots": [
+        {
+          "slug": "hair-color-consultation-ai-agent",
+          "name": "Hair Color Consultation AI Agent",
+          "role": "Runs the consultation in a chat, collects contact details and hair condition, takes photos, and helps book the appointment.",
+          "creator": "Jotform",
+          "creator_url": "https://www.jotform.com/",
+          "tools": [
+            "Jotform"
+          ],
+          "category": "Client Services",
+          "source_url": "https://www.jotform.com/agent-templates/hair-color-consultation-ai-agent",
+          "share_url": null,
+          "url": "https://moneywithai.net/bots/hair-color-consultation-ai-agent/"
+        }
+      ],
+      "credits": [
+        {
+          "creator": "Jotform",
+          "creator_url": "https://www.jotform.com/",
+          "source_url": "https://www.jotform.com/agent-templates/hair-color-consultation-ai-agent",
+          "found_via": "https://www.jotform.com/agent-templates/hair-color-consultation-ai-agent",
+          "text": "Hair Color Consultation AI Agent by Jotform. Original source: https://www.jotform.com/agent-templates/hair-color-consultation-ai-agent. Listed on Money With AI: https://moneywithai.net/bots/hair-color-consultation-ai-agent/"
+        }
+      ],
+      "url": "https://moneywithai.net/use-cases/book-hair-color-consultations-with-photos/",
+      "blueprint_url": null,
+      "detail_json_url": "https://moneywithai.net/api/v1/use-cases/book-hair-color-consultations-with-photos.json"
+    },
+    {
+      "slug": "run-client-admin-with-a-morning-briefing",
+      "name": "Run Client Admin with a Morning Briefing",
+      "category": "Client Services",
+      "summary": "Paste your client notes each morning and get one briefing, most urgent first, with draft replies you check before anything goes out.",
+      "difficulty": "Beginner",
+      "money_potential": {
+        "tier": 1,
+        "label": "Low",
+        "basis": "Assumes a freelancer or small consultancy that answers clients by message and email.",
+        "claim_label": "E"
+      },
+      "tools": [
+        "Grok"
+      ],
+      "bots": [
+        {
+          "slug": "executive-assistant",
+          "name": "Executive Assistant",
+          "role": "Another option for the morning briefing: sends a briefing and catch-up summaries across your team chat rooms. The source did not use it.",
+          "creator": "SpaceX",
+          "creator_url": "https://x.ai/bot/sf813cbd3aadad1cfda46",
+          "tools": [
+            "Grok"
+          ],
+          "category": "Research and Ops",
+          "source_url": "https://x.ai/bot/sf813cbd3aadad1cfda46",
+          "share_url": "https://x.ai/bot/sf813cbd3aadad1cfda46",
+          "url": "https://moneywithai.net/bots/executive-assistant/"
+        }
+      ],
+      "credits": [
+        {
+          "creator": "SpaceX",
+          "creator_url": "https://x.ai/bot/sf813cbd3aadad1cfda46",
+          "source_url": "https://x.ai/bot/sf813cbd3aadad1cfda46",
+          "found_via": "https://x.ai/bot/sf813cbd3aadad1cfda46",
+          "text": "Executive Assistant by SpaceX. Original source: https://x.ai/bot/sf813cbd3aadad1cfda46. Listed on Money With AI: https://moneywithai.net/bots/executive-assistant/"
+        }
+      ],
+      "url": "https://moneywithai.net/use-cases/run-client-admin-with-a-morning-briefing/",
+      "blueprint_url": null,
+      "detail_json_url": "https://moneywithai.net/api/v1/use-cases/run-client-admin-with-a-morning-briefing.json"
+    },
+    {
+      "slug": "ask-your-internet-provider-for-a-lower-price",
+      "name": "Ask Your Internet Provider for a Lower Price",
+      "category": "Finance",
+      "summary": "Write one polite message to your provider asking for a lower price, with a reply ready if they say no and a list of what to get in writing.",
+      "difficulty": "Beginner",
+      "money_potential": {
+        "tier": 1,
+        "label": "Low",
+        "basis": "Assumes a household or small business with a monthly internet bill that the provider can lower.",
+        "claim_label": "E"
+      },
+      "tools": [
+        "Muse",
+        "WhatsApp"
+      ],
+      "bots": [
+        {
+          "slug": "meta-muse",
+          "name": "Meta Muse",
+          "role": "Listed for this prompt. Meta describes Muse as able to help with tasks such as lowering a bill; it does not name any internet provider.",
+          "creator": "Meta",
+          "creator_url": "https://about.fb.com/news/2026/09/introducing-muse-personal-ai-agent/",
+          "tools": [
+            "Muse",
+            "WhatsApp"
+          ],
+          "category": "Research and Ops",
+          "source_url": "https://about.fb.com/news/2026/09/introducing-muse-personal-ai-agent/",
+          "share_url": null,
+          "url": "https://moneywithai.net/bots/meta-muse/"
+        }
+      ],
+      "credits": [
+        {
+          "creator": "Meta",
+          "creator_url": "https://about.fb.com/news/2026/09/introducing-muse-personal-ai-agent/",
+          "source_url": "https://about.fb.com/news/2026/09/introducing-muse-personal-ai-agent/",
+          "found_via": "https://about.fb.com/news/2026/09/introducing-muse-personal-ai-agent/",
+          "text": "Meta Muse by Meta. Original source: https://about.fb.com/news/2026/09/introducing-muse-personal-ai-agent/. Listed on Money With AI: https://moneywithai.net/bots/meta-muse/"
+        }
+      ],
+      "url": "https://moneywithai.net/use-cases/ask-your-internet-provider-for-a-lower-price/",
+      "blueprint_url": null,
+      "detail_json_url": "https://moneywithai.net/api/v1/use-cases/ask-your-internet-provider-for-a-lower-price.json"
+    },
+    {
+      "slug": "book-lesson-trials-over-whatsapp",
+      "name": "Book Lesson Trials Over WhatsApp",
+      "category": "Leads and Sales",
+      "summary": "A WhatsApp booking assistant asks for a name, a service and one of your listed times, then waits for you to confirm.",
+      "difficulty": "Intermediate",
+      "money_potential": {
+        "tier": 2,
+        "label": "Medium",
+        "basis": "Assumes a lesson business that books trial classes and has a paid WhatsApp plan.",
+        "claim_label": "E"
+      },
+      "tools": [
+        "BotPenguin",
+        "WhatsApp"
+      ],
+      "bots": [
+        {
+          "slug": "language-learning-chatbot-template",
+          "name": "Language Learning Chatbot Template",
+          "role": "A BotPenguin template for language schools that books a trial class in chat. On BotPenguin, WhatsApp needs a paid plan.",
+          "creator": "BotPenguin",
+          "creator_url": "https://botpenguin.com/",
+          "tools": [
+            "BotPenguin",
+            "WhatsApp"
+          ],
+          "category": "Leads and Sales",
+          "source_url": "https://botpenguin.com/chatbot-templates/language-learning",
+          "share_url": null,
+          "url": "https://moneywithai.net/bots/language-learning-chatbot-template/"
+        }
+      ],
+      "credits": [
+        {
+          "creator": "BotPenguin",
+          "creator_url": "https://botpenguin.com/",
+          "source_url": "https://botpenguin.com/chatbot-templates/language-learning",
+          "found_via": "https://botpenguin.com/chatbot-templates/language-learning",
+          "text": "Language Learning Chatbot Template by BotPenguin. Original source: https://botpenguin.com/chatbot-templates/language-learning. Listed on Money With AI: https://moneywithai.net/bots/language-learning-chatbot-template/"
+        }
+      ],
+      "url": "https://moneywithai.net/use-cases/book-lesson-trials-over-whatsapp/",
+      "blueprint_url": null,
+      "detail_json_url": "https://moneywithai.net/api/v1/use-cases/book-lesson-trials-over-whatsapp.json"
+    },
+    {
+      "slug": "turn-a-newsletter-into-linkedin-slides",
+      "name": "Turn a Newsletter into LinkedIn Slides",
+      "category": "Content and Marketing",
+      "summary": "Paste one newsletter section and get six LinkedIn slides: a title, four ideas from your text and one question for readers.",
+      "difficulty": "Beginner",
+      "money_potential": {
+        "tier": 1,
+        "label": "Low",
+        "basis": "Assumes a newsletter writer or small business that posts carousels on LinkedIn.",
+        "claim_label": "E"
+      },
+      "tools": [
+        "PostNitro",
+        "LinkedIn",
+        "Instagram",
+        "Threads",
+        "TikTok"
+      ],
+      "bots": [
+        {
+          "slug": "carousel-publisher",
+          "name": "Carousel Publisher",
+          "role": "Another option for turning writing into carousels. The source used Claude, not this bot.",
+          "creator": "postnitro",
+          "creator_url": null,
+          "tools": [
+            "PostNitro",
+            "LinkedIn",
+            "Instagram",
+            "Threads",
+            "TikTok"
+          ],
+          "category": "Content and Marketing",
+          "source_url": "https://moneywithai.net/bots/carousel-publisher/",
+          "share_url": null,
+          "url": "https://moneywithai.net/bots/carousel-publisher/"
+        }
+      ],
+      "credits": [
+        {
+          "creator": "postnitro",
+          "creator_url": null,
+          "source_url": "https://moneywithai.net/bots/carousel-publisher/",
+          "found_via": null,
+          "text": "Carousel Publisher by postnitro. Listed on Money With AI: https://moneywithai.net/bots/carousel-publisher/"
+        }
+      ],
+      "url": "https://moneywithai.net/use-cases/turn-a-newsletter-into-linkedin-slides/",
+      "blueprint_url": null,
+      "detail_json_url": "https://moneywithai.net/api/v1/use-cases/turn-a-newsletter-into-linkedin-slides.json"
+    },
+    {
+      "slug": "get-a-sourced-research-briefing-from-one-chat",
+      "name": "Get a Sourced Research Briefing from One Chat",
+      "category": "Research and Ops",
+      "summary": "Paste your sources and get a one-sentence claim, a one-line method and one limit for each, with any citation you cannot check marked UNCHECKED.",
+      "difficulty": "Intermediate",
+      "money_potential": {
+        "tier": 1,
+        "label": "Low",
+        "basis": "Assumes an owner or analyst who reads a few sources before deciding.",
+        "claim_label": "E"
+      },
+      "tools": [
+        "Telegram",
+        "Discord",
+        "Slack",
+        "WhatsApp",
+        "Nous Portal"
+      ],
+      "bots": [
+        {
+          "slug": "hermes-agent",
+          "name": "Hermes Agent",
+          "role": "The bot the source used. It runs research tasks from a terminal or chat apps and can save a skill for a repeat task.",
+          "creator": "Nous Research",
+          "creator_url": "https://hermesagent.com/docs",
+          "tools": [
+            "Telegram",
+            "Discord",
+            "Slack",
+            "WhatsApp",
+            "Nous Portal"
+          ],
+          "category": "Research and Ops",
+          "source_url": "https://hermesagent.com/docs",
+          "share_url": null,
+          "url": "https://moneywithai.net/bots/hermes-agent/"
+        }
+      ],
+      "credits": [
+        {
+          "creator": "Nous Research",
+          "creator_url": "https://hermesagent.com/docs",
+          "source_url": "https://hermesagent.com/docs",
+          "found_via": "https://hermesagent.com/docs",
+          "text": "Hermes Agent by Nous Research. Original source: https://hermesagent.com/docs. Listed on Money With AI: https://moneywithai.net/bots/hermes-agent/"
+        }
+      ],
+      "url": "https://moneywithai.net/use-cases/get-a-sourced-research-briefing-from-one-chat/",
+      "blueprint_url": null,
+      "detail_json_url": "https://moneywithai.net/api/v1/use-cases/get-a-sourced-research-briefing-from-one-chat.json"
     },
     {
       "slug": "send-buyers-a-product-catalog",

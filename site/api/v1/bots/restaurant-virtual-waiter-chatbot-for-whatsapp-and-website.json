@@ -1,0 +1,43 @@
+{
+  "type": "bot",
+  "slug": "restaurant-virtual-waiter-chatbot-for-whatsapp-and-website",
+  "name": "Restaurant Virtual Waiter Chatbot for WhatsApp and Website",
+  "category": "Customer Support",
+  "sub_use_case": "Chat and messaging support",
+  "summary": "An n8n template for a restaurant: a WhatsApp chat that sends the menu, answers questions, stores customer details in Google Sheets and asks for a review after the visit.",
+  "tools": [
+    "n8n",
+    "WhatsApp",
+    "Gemini",
+    "Google Sheets"
+  ],
+  "creator": {
+    "handle": "Davide Boizza",
+    "url": "https://n8n.io/creators/n3witalia/"
+  },
+  "scouted_by": null,
+  "source": {
+    "kind": "web",
+    "url": "https://n8n.io/workflows/15479/",
+    "published": "2026-05-04"
+  },
+  "official_share_url": null,
+  "found_via": "https://n8n.io/workflows/15479/",
+  "prompt_included": false,
+  "proof_level": "source_verified",
+  "last_checked": "2026-12-28",
+  "url": "https://moneywithai.net/bots/restaurant-virtual-waiter-chatbot-for-whatsapp-and-website/",
+  "json_url": "https://moneywithai.net/api/v1/bots/restaurant-virtual-waiter-chatbot-for-whatsapp-and-website.json",
+  "use_cases": [],
+  "added_at": "2026-12-28T05:00:00.000Z",
+  "featured": {
+    "rank": 853,
+    "score": 36,
+    "money": 0,
+    "profile": 26,
+    "visuals": 10,
+    "difficulty": 0,
+    "override": null,
+    "rules": "https://moneywithai.net/llms.txt"
+  }
+}

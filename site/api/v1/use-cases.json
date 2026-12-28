@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-27T17:53:25.000Z",
+  "generated_at": "2026-12-28T10:05:46.000Z",
   "api_version": "v1",
   "schema_revision": 2,
   "status_url": "https://moneywithai.net/api/v1/status.json",
-  "count": 322,
+  "count": 337,
   "items": [
     {
       "type": "use-case",
@@ -484,7 +484,7 @@
       "claims": [],
       "latest_bot_added_at": "2026-10-24T09:30:00.000Z",
       "featured": {
-        "rank": 235,
+        "rank": 236,
         "score": 69,
         "money": 13,
         "profile": 26,
@@ -1058,7 +1058,7 @@
       "claims": [],
       "latest_bot_added_at": "2026-10-24T08:00:00.000Z",
       "featured": {
-        "rank": 214,
+        "rank": 215,
         "score": 76,
         "money": 27,
         "profile": 26,
@@ -1319,7 +1319,7 @@
       "claims": [],
       "latest_bot_added_at": "2026-10-24T09:30:00.000Z",
       "featured": {
-        "rank": 240,
+        "rank": 241,
         "score": 69,
         "money": 13,
         "profile": 26,
@@ -1661,7 +1661,7 @@
       "claims": [],
       "latest_bot_added_at": "2026-10-24T09:30:00.000Z",
       "featured": {
-        "rank": 317,
+        "rank": 331,
         "score": 63,
         "money": 13,
         "profile": 20,
@@ -1783,7 +1783,7 @@
       "claims": [],
       "latest_bot_added_at": "2026-10-24T09:30:00.000Z",
       "featured": {
-        "rank": 278,
+        "rank": 279,
         "score": 69,
         "money": 13,
         "profile": 26,
@@ -1925,7 +1925,7 @@
       "claims": [],
       "latest_bot_added_at": "2026-10-24T09:30:00.000Z",
       "featured": {
-        "rank": 256,
+        "rank": 257,
         "score": 69,
         "money": 13,
         "profile": 26,
@@ -2532,7 +2532,7 @@
       "claims": [],
       "latest_bot_added_at": "2026-10-24T09:30:00.000Z",
       "featured": {
-        "rank": 204,
+        "rank": 205,
         "score": 76,
         "money": 27,
         "profile": 26,
@@ -2655,7 +2655,7 @@
       "claims": [],
       "latest_bot_added_at": "2026-10-24T09:30:00.000Z",
       "featured": {
-        "rank": 242,
+        "rank": 243,
         "score": 69,
         "money": 13,
         "profile": 26,
@@ -2753,7 +2753,7 @@
       "claims": [],
       "latest_bot_added_at": "2026-10-24T09:30:00.000Z",
       "featured": {
-        "rank": 315,
+        "rank": 329,
         "score": 63,
         "money": 13,
         "profile": 20,
@@ -2881,7 +2881,7 @@
       "claims": [],
       "latest_bot_added_at": "2026-10-24T08:00:00.000Z",
       "featured": {
-        "rank": 314,
+        "rank": 328,
         "score": 65,
         "money": 13,
         "profile": 26,
@@ -3172,7 +3172,7 @@
       "claims": [],
       "latest_bot_added_at": "2026-10-24T08:00:00.000Z",
       "featured": {
-        "rank": 213,
+        "rank": 214,
         "score": 76,
         "money": 27,
         "profile": 26,
@@ -3420,7 +3420,7 @@
       "claims": [],
       "latest_bot_added_at": "2026-10-24T09:30:00.000Z",
       "featured": {
-        "rank": 270,
+        "rank": 271,
         "score": 69,
         "money": 13,
         "profile": 26,
@@ -3519,7 +3519,7 @@
       "claims": [],
       "latest_bot_added_at": "2026-10-24T08:00:00.000Z",
       "featured": {
-        "rank": 318,
+        "rank": 332,
         "score": 63,
         "money": 13,
         "profile": 20,
@@ -3639,7 +3639,7 @@
       "claims": [],
       "latest_bot_added_at": "2026-10-24T09:30:00.000Z",
       "featured": {
-        "rank": 209,
+        "rank": 210,
         "score": 76,
         "money": 27,
         "profile": 26,
@@ -4552,7 +4552,7 @@
         "Email"
       ],
       "diagram": {
-        "engine": "Grok Bot",
+        "engine": "The bot",
         "inputs": [
           {
             "label": "Prospect activity",
@@ -4728,7 +4728,7 @@
         "HubSpot"
       ],
       "diagram": {
-        "engine": "Grok Bot",
+        "engine": "The bot",
         "inputs": [
           {
             "label": "One best customer",
@@ -5093,7 +5093,7 @@
         "OpenAI"
       ],
       "diagram": {
-        "engine": "Grok Bot",
+        "engine": "The bot",
         "inputs": [
           {
             "label": "Gig feed",
@@ -5286,7 +5286,7 @@
         "StayingAPI"
       ],
       "diagram": {
-        "engine": "Grok Bot",
+        "engine": "The bot",
         "inputs": [
           {
             "label": "Property data",
@@ -5469,7 +5469,7 @@
         "Bland"
       ],
       "diagram": {
-        "engine": "Grok Bot",
+        "engine": "The bot",
         "inputs": [
           {
             "label": "Listing messages",
@@ -5650,7 +5650,7 @@
         "Email"
       ],
       "diagram": {
-        "engine": "Grok Bot",
+        "engine": "The bot",
         "inputs": [
           {
             "label": "Phone calls",
@@ -5920,7 +5920,7 @@
       "claims": [],
       "latest_bot_added_at": "2026-10-25T06:00:00.000Z",
       "featured": {
-        "rank": 205,
+        "rank": 206,
         "score": 76,
         "money": 27,
         "profile": 26,
@@ -6189,7 +6189,7 @@
         "Email"
       ],
       "diagram": {
-        "engine": "Grok Bot",
+        "engine": "The bot",
         "inputs": [
           {
             "label": "Old lead list",
@@ -6365,7 +6365,7 @@
         "TikTok"
       ],
       "diagram": {
-        "engine": "Grok Bot",
+        "engine": "The bot",
         "inputs": [
           {
             "label": "A niche",
@@ -6610,7 +6610,7 @@
       "claims": [],
       "latest_bot_added_at": "2026-10-25T06:00:00.000Z",
       "featured": {
-        "rank": 261,
+        "rank": 262,
         "score": 69,
         "money": 13,
         "profile": 26,
@@ -6784,7 +6784,7 @@
       "claims": [],
       "latest_bot_added_at": "2026-10-25T06:00:00.000Z",
       "featured": {
-        "rank": 203,
+        "rank": 204,
         "score": 76,
         "money": 27,
         "profile": 26,
@@ -6885,7 +6885,7 @@
         "Calendar"
       ],
       "diagram": {
-        "engine": "Grok Bot",
+        "engine": "The bot",
         "inputs": [
           {
             "label": "Chat messages",
@@ -7253,7 +7253,7 @@
         "Notion"
       ],
       "diagram": {
-        "engine": "Grok Bot",
+        "engine": "The bot",
         "inputs": [
           {
             "label": "Your posts",
@@ -7425,7 +7425,7 @@
         "Email"
       ],
       "diagram": {
-        "engine": "Grok Bot",
+        "engine": "The bot",
         "inputs": [
           {
             "label": "Public listings",
@@ -7671,7 +7671,7 @@
       "claims": [],
       "latest_bot_added_at": "2026-10-25T06:00:00.000Z",
       "featured": {
-        "rank": 262,
+        "rank": 263,
         "score": 69,
         "money": 13,
         "profile": 26,
@@ -7889,7 +7889,7 @@
       "claims": [],
       "latest_bot_added_at": "2026-10-25T06:00:00.000Z",
       "featured": {
-        "rank": 206,
+        "rank": 207,
         "score": 76,
         "money": 27,
         "profile": 26,
@@ -9143,7 +9143,7 @@
         "X"
       ],
       "diagram": {
-        "engine": "Grok Bot",
+        "engine": "The bot",
         "inputs": [
           {
             "label": "Subscriber list",
@@ -9819,7 +9819,7 @@
       "claims": [],
       "latest_bot_added_at": "2026-10-25T06:00:00.000Z",
       "featured": {
-        "rank": 310,
+        "rank": 324,
         "score": 65,
         "money": 13,
         "profile": 26,
@@ -10309,7 +10309,7 @@
         "Grok"
       ],
       "diagram": {
-        "engine": "Grok Bot",
+        "engine": "The bot",
         "inputs": [
           {
             "label": "Past posts",
@@ -10395,7 +10395,7 @@
       "claims": [],
       "latest_bot_added_at": "2026-10-25T06:00:00.000Z",
       "featured": {
-        "rank": 253,
+        "rank": 254,
         "score": 69,
         "money": 13,
         "profile": 26,
@@ -10571,7 +10571,7 @@
       "claims": [],
       "latest_bot_added_at": "2026-10-25T06:00:00.000Z",
       "featured": {
-        "rank": 232,
+        "rank": 233,
         "score": 69,
         "money": 13,
         "profile": 26,
@@ -10837,7 +10837,7 @@
         "Gemini"
       ],
       "diagram": {
-        "engine": "Grok Bot",
+        "engine": "The bot",
         "inputs": [
           {
             "label": "Niche accounts",
@@ -11021,7 +11021,7 @@
         "Claude Code"
       ],
       "diagram": {
-        "engine": "Grok Bot",
+        "engine": "The bot",
         "inputs": [
           {
             "label": "Your profile",
@@ -11655,7 +11655,7 @@
       "claims": [],
       "latest_bot_added_at": "2026-10-25T06:00:00.000Z",
       "featured": {
-        "rank": 211,
+        "rank": 212,
         "score": 76,
         "money": 27,
         "profile": 26,
@@ -11822,7 +11822,7 @@
       "claims": [],
       "latest_bot_added_at": "2026-10-25T06:00:00.000Z",
       "featured": {
-        "rank": 255,
+        "rank": 256,
         "score": 69,
         "money": 13,
         "profile": 26,
@@ -11930,7 +11930,7 @@
         "Google Sheets"
       ],
       "diagram": {
-        "engine": "Grok Bot",
+        "engine": "The bot",
         "inputs": [
           {
             "label": "Store",
@@ -12136,7 +12136,7 @@
         "MaxFusion"
       ],
       "diagram": {
-        "engine": "Grok Bot",
+        "engine": "The bot",
         "inputs": [
           {
             "label": "Store",
@@ -12228,7 +12228,7 @@
       "claims": [],
       "latest_bot_added_at": "2026-10-25T06:00:00.000Z",
       "featured": {
-        "rank": 227,
+        "rank": 228,
         "score": 69,
         "money": 13,
         "profile": 26,
@@ -12486,7 +12486,7 @@
         "Shopify"
       ],
       "diagram": {
-        "engine": "Grok Bot",
+        "engine": "The bot",
         "inputs": [
           {
             "label": "Competitor pages",
@@ -12669,7 +12669,7 @@
         "Google Search Console"
       ],
       "diagram": {
-        "engine": "Grok Bot",
+        "engine": "The bot",
         "inputs": [
           {
             "label": "Product listings",
@@ -12927,7 +12927,7 @@
       "claims": [],
       "latest_bot_added_at": "2026-10-25T06:00:00.000Z",
       "featured": {
-        "rank": 254,
+        "rank": 255,
         "score": 69,
         "money": 13,
         "profile": 26,
@@ -13032,7 +13032,7 @@
         "Tally"
       ],
       "diagram": {
-        "engine": "Grok Bot",
+        "engine": "The bot",
         "inputs": [
           {
             "label": "Quote form",
@@ -13198,7 +13198,7 @@
         "Email"
       ],
       "diagram": {
-        "engine": "Grok Bot",
+        "engine": "The bot",
         "inputs": [
           {
             "label": "Merchant portals",
@@ -13446,7 +13446,7 @@
       "claims": [],
       "latest_bot_added_at": "2026-10-25T06:00:00.000Z",
       "featured": {
-        "rank": 322,
+        "rank": 337,
         "score": 62,
         "money": 13,
         "profile": 26,
@@ -13540,7 +13540,7 @@
         "Shopify"
       ],
       "diagram": {
-        "engine": "Grok Bot",
+        "engine": "The bot",
         "inputs": [
           {
             "label": "Store",
@@ -13711,7 +13711,7 @@
         "Grok"
       ],
       "diagram": {
-        "engine": "Grok Bot",
+        "engine": "The bot",
         "inputs": [
           {
             "label": "Store",
@@ -13788,7 +13788,7 @@
       "claims": [],
       "latest_bot_added_at": "2026-10-25T06:00:00.000Z",
       "featured": {
-        "rank": 258,
+        "rank": 259,
         "score": 69,
         "money": 13,
         "profile": 26,
@@ -13894,7 +13894,7 @@
         "TikTok"
       ],
       "diagram": {
-        "engine": "Grok Bot",
+        "engine": "The bot",
         "inputs": [
           {
             "label": "Product photos",
@@ -14087,7 +14087,7 @@
         "Cal.com"
       ],
       "diagram": {
-        "engine": "Grok Bot",
+        "engine": "The bot",
         "inputs": [
           {
             "label": "Client phone line",
@@ -14260,7 +14260,7 @@
         "Gmail"
       ],
       "diagram": {
-        "engine": "Grok Bot",
+        "engine": "The bot",
         "inputs": [
           {
             "label": "Client documents",
@@ -14628,7 +14628,7 @@
         "Google Calendar"
       ],
       "diagram": {
-        "engine": "Grok Bot",
+        "engine": "The bot",
         "inputs": [
           {
             "label": "Call notes",
@@ -15264,7 +15264,7 @@
       "claims": [],
       "latest_bot_added_at": "2026-10-25T06:00:00.000Z",
       "featured": {
-        "rank": 207,
+        "rank": 208,
         "score": 76,
         "money": 27,
         "profile": 26,
@@ -15583,7 +15583,7 @@
       "claims": [],
       "latest_bot_added_at": "2026-10-25T06:00:00.000Z",
       "featured": {
-        "rank": 245,
+        "rank": 246,
         "score": 69,
         "money": 13,
         "profile": 26,
@@ -16292,7 +16292,7 @@
         "PayPal"
       ],
       "diagram": {
-        "engine": "Grok Bot",
+        "engine": "The bot",
         "inputs": [
           {
             "label": "Bank and card records",
@@ -16484,7 +16484,7 @@
         "OpenRouter"
       ],
       "diagram": {
-        "engine": "Grok Bot",
+        "engine": "The bot",
         "inputs": [
           {
             "label": "Invoice inbox",
@@ -16663,7 +16663,7 @@
         "Nuvio"
       ],
       "diagram": {
-        "engine": "Grok Bot",
+        "engine": "The bot",
         "inputs": [
           {
             "label": "Open invoices",
@@ -16857,7 +16857,7 @@
         "QuickBooks"
       ],
       "diagram": {
-        "engine": "Grok Bot",
+        "engine": "The bot",
         "inputs": [
           {
             "label": "Email receipts",
@@ -17293,7 +17293,7 @@
       "claims": [],
       "latest_bot_added_at": "2026-10-25T06:00:00.000Z",
       "featured": {
-        "rank": 210,
+        "rank": 211,
         "score": 76,
         "money": 27,
         "profile": 26,
@@ -17469,7 +17469,7 @@
       "claims": [],
       "latest_bot_added_at": "2026-10-25T06:00:00.000Z",
       "featured": {
-        "rank": 239,
+        "rank": 240,
         "score": 69,
         "money": 13,
         "profile": 26,
@@ -17738,7 +17738,7 @@
         "OpenAI"
       ],
       "diagram": {
-        "engine": "Grok Bot",
+        "engine": "The bot",
         "inputs": [
           {
             "label": "Receipts",
@@ -17820,7 +17820,7 @@
       "claims": [],
       "latest_bot_added_at": "2026-10-25T06:00:00.000Z",
       "featured": {
-        "rank": 252,
+        "rank": 253,
         "score": 69,
         "money": 13,
         "profile": 26,
@@ -17968,7 +17968,7 @@
       "claims": [],
       "latest_bot_added_at": "2026-10-25T06:00:00.000Z",
       "featured": {
-        "rank": 271,
+        "rank": 272,
         "score": 69,
         "money": 13,
         "profile": 26,
@@ -18232,7 +18232,7 @@
         "Mintlify"
       ],
       "diagram": {
-        "engine": "Grok Bot",
+        "engine": "The bot",
         "inputs": [
           {
             "label": "Tickets",
@@ -18485,7 +18485,7 @@
       "claims": [],
       "latest_bot_added_at": "2026-10-25T06:00:00.000Z",
       "featured": {
-        "rank": 201,
+        "rank": 202,
         "score": 76,
         "money": 27,
         "profile": 26,
@@ -18758,7 +18758,7 @@
         "Plain"
       ],
       "diagram": {
-        "engine": "Grok Bot",
+        "engine": "The bot",
         "inputs": [
           {
             "label": "Messages",
@@ -19089,7 +19089,7 @@
         "Slack"
       ],
       "diagram": {
-        "engine": "Grok Bot",
+        "engine": "The bot",
         "inputs": [
           {
             "label": "Phone line",
@@ -19260,7 +19260,7 @@
         "Google Docs"
       ],
       "diagram": {
-        "engine": "Grok Bot",
+        "engine": "The bot",
         "inputs": [
           {
             "label": "Docs",
@@ -19339,7 +19339,7 @@
       "claims": [],
       "latest_bot_added_at": "2026-10-25T06:00:00.000Z",
       "featured": {
-        "rank": 257,
+        "rank": 258,
         "score": 69,
         "money": 13,
         "profile": 26,
@@ -19546,7 +19546,7 @@
       "claims": [],
       "latest_bot_added_at": "2026-10-25T06:00:00.000Z",
       "featured": {
-        "rank": 277,
+        "rank": 278,
         "score": 69,
         "money": 13,
         "profile": 26,
@@ -19847,7 +19847,7 @@
         "Email"
       ],
       "diagram": {
-        "engine": "Grok Bot",
+        "engine": "The bot",
         "inputs": [
           {
             "label": "Job description",
@@ -20243,7 +20243,7 @@
         "Grok"
       ],
       "diagram": {
-        "engine": "Grok Bot",
+        "engine": "The bot",
         "inputs": [
           {
             "label": "Listings",
@@ -20330,7 +20330,7 @@
       "claims": [],
       "latest_bot_added_at": "2026-10-25T06:00:00.000Z",
       "featured": {
-        "rank": 200,
+        "rank": 201,
         "score": 76,
         "money": 27,
         "profile": 26,
@@ -20712,7 +20712,7 @@
       "claims": [],
       "latest_bot_added_at": "2026-10-25T06:00:00.000Z",
       "featured": {
-        "rank": 266,
+        "rank": 267,
         "score": 69,
         "money": 13,
         "profile": 26,
@@ -20880,7 +20880,7 @@
       "claims": [],
       "latest_bot_added_at": "2026-10-25T06:00:00.000Z",
       "featured": {
-        "rank": 231,
+        "rank": 232,
         "score": 69,
         "money": 13,
         "profile": 26,
@@ -21042,7 +21042,7 @@
       "claims": [],
       "latest_bot_added_at": "2026-10-25T06:00:00.000Z",
       "featured": {
-        "rank": 313,
+        "rank": 327,
         "score": 65,
         "money": 13,
         "profile": 26,
@@ -21240,7 +21240,7 @@
       "claims": [],
       "latest_bot_added_at": "2026-10-25T06:00:00.000Z",
       "featured": {
-        "rank": 212,
+        "rank": 213,
         "score": 76,
         "money": 27,
         "profile": 26,
@@ -21405,7 +21405,7 @@
       "claims": [],
       "latest_bot_added_at": "2026-10-25T06:00:00.000Z",
       "featured": {
-        "rank": 202,
+        "rank": 203,
         "score": 76,
         "money": 27,
         "profile": 26,
@@ -21614,7 +21614,7 @@
       "claims": [],
       "latest_bot_added_at": "2026-10-25T06:00:00.000Z",
       "featured": {
-        "rank": 311,
+        "rank": 325,
         "score": 65,
         "money": 13,
         "profile": 26,
@@ -21795,7 +21795,7 @@
       "claims": [],
       "latest_bot_added_at": "2026-10-25T06:00:00.000Z",
       "featured": {
-        "rank": 274,
+        "rank": 275,
         "score": 69,
         "money": 13,
         "profile": 26,
@@ -21906,7 +21906,7 @@
         "Twilio"
       ],
       "diagram": {
-        "engine": "Grok Bot",
+        "engine": "The bot",
         "inputs": [
           {
             "label": "Listings",
@@ -22102,7 +22102,7 @@
         "Glean"
       ],
       "diagram": {
-        "engine": "Grok Bot",
+        "engine": "The bot",
         "inputs": [
           {
             "label": "Call recordings",
@@ -22246,7 +22246,7 @@
         "OpenAI"
       ],
       "diagram": {
-        "engine": "Grok Bot",
+        "engine": "The bot",
         "inputs": [
           {
             "label": "Open invoices",
@@ -22297,7 +22297,7 @@
       "claims": [],
       "latest_bot_added_at": "2026-10-25T06:00:00.000Z",
       "featured": {
-        "rank": 225,
+        "rank": 226,
         "score": 73,
         "money": 27,
         "profile": 20,
@@ -22451,7 +22451,7 @@
       "claims": [],
       "latest_bot_added_at": "2026-10-25T06:00:00.000Z",
       "featured": {
-        "rank": 233,
+        "rank": 234,
         "score": 69,
         "money": 13,
         "profile": 26,
@@ -22528,7 +22528,7 @@
         "Trello"
       ],
       "diagram": {
-        "engine": "Grok Bot",
+        "engine": "The bot",
         "inputs": [
           {
             "label": "Applicant resumes and replies",
@@ -22650,7 +22650,7 @@
         "OpenAI"
       ],
       "diagram": {
-        "engine": "Grok Bot",
+        "engine": "The bot",
         "inputs": [
           {
             "label": "Invoices and purchase requests",
@@ -22700,7 +22700,7 @@
       "claims": [],
       "latest_bot_added_at": "2026-10-25T06:00:00.000Z",
       "featured": {
-        "rank": 319,
+        "rank": 333,
         "score": 63,
         "money": 13,
         "profile": 20,
@@ -22757,7 +22757,7 @@
         "OpenRouter"
       ],
       "diagram": {
-        "engine": "Grok Bot",
+        "engine": "The bot",
         "inputs": [
           {
             "label": "Supplier invoice PDFs",
@@ -22805,7 +22805,7 @@
       "claims": [],
       "latest_bot_added_at": "2026-10-25T06:00:00.000Z",
       "featured": {
-        "rank": 316,
+        "rank": 330,
         "score": 63,
         "money": 13,
         "profile": 20,
@@ -22925,7 +22925,7 @@
       "claims": [],
       "latest_bot_added_at": "2026-10-31T17:00:00.000Z",
       "featured": {
-        "rank": 259,
+        "rank": 260,
         "score": 69,
         "money": 13,
         "profile": 26,
@@ -23139,7 +23139,7 @@
       "claims": [],
       "latest_bot_added_at": "2026-10-31T17:00:00.000Z",
       "featured": {
-        "rank": 248,
+        "rank": 249,
         "score": 69,
         "money": 13,
         "profile": 26,
@@ -23353,7 +23353,7 @@
       "claims": [],
       "latest_bot_added_at": "2026-10-31T17:00:00.000Z",
       "featured": {
-        "rank": 226,
+        "rank": 227,
         "score": 73,
         "money": 27,
         "profile": 20,
@@ -23734,7 +23734,7 @@
       ],
       "latest_bot_added_at": "2026-10-31T16:00:00.000Z",
       "featured": {
-        "rank": 295,
+        "rank": 305,
         "score": 67,
         "money": 13,
         "profile": 24,
@@ -23857,7 +23857,7 @@
       ],
       "latest_bot_added_at": "2026-10-31T16:00:00.000Z",
       "featured": {
-        "rank": 284,
+        "rank": 289,
         "score": 67,
         "money": 13,
         "profile": 24,
@@ -23979,7 +23979,7 @@
       ],
       "latest_bot_added_at": "2026-10-31T16:00:00.000Z",
       "featured": {
-        "rank": 195,
+        "rank": 196,
         "score": 77,
         "money": 27,
         "profile": 24,
@@ -24116,7 +24116,7 @@
       ],
       "latest_bot_added_at": "2026-10-31T16:00:00.000Z",
       "featured": {
-        "rank": 187,
+        "rank": 188,
         "score": 77,
         "money": 27,
         "profile": 24,
@@ -24235,7 +24235,7 @@
       ],
       "latest_bot_added_at": "2026-10-31T16:00:00.000Z",
       "featured": {
-        "rank": 303,
+        "rank": 317,
         "score": 67,
         "money": 13,
         "profile": 24,
@@ -24479,7 +24479,7 @@
       ],
       "latest_bot_added_at": "2026-10-31T16:00:00.000Z",
       "featured": {
-        "rank": 289,
+        "rank": 297,
         "score": 67,
         "money": 13,
         "profile": 24,
@@ -24595,7 +24595,7 @@
       ],
       "latest_bot_added_at": "2026-10-31T16:00:00.000Z",
       "featured": {
-        "rank": 288,
+        "rank": 296,
         "score": 67,
         "money": 13,
         "profile": 24,
@@ -24830,7 +24830,7 @@
       ],
       "latest_bot_added_at": "2026-10-31T16:00:00.000Z",
       "featured": {
-        "rank": 198,
+        "rank": 199,
         "score": 77,
         "money": 27,
         "profile": 24,
@@ -24949,7 +24949,7 @@
       ],
       "latest_bot_added_at": "2026-10-31T17:00:00.000Z",
       "featured": {
-        "rank": 280,
+        "rank": 281,
         "score": 67,
         "money": 13,
         "profile": 24,
@@ -25184,7 +25184,7 @@
       ],
       "latest_bot_added_at": "2026-12-02T14:30:00.000Z",
       "featured": {
-        "rank": 293,
+        "rank": 302,
         "score": 67,
         "money": 13,
         "profile": 24,
@@ -25425,7 +25425,7 @@
       ],
       "latest_bot_added_at": "2026-12-02T14:30:00.000Z",
       "featured": {
-        "rank": 292,
+        "rank": 301,
         "score": 67,
         "money": 13,
         "profile": 24,
@@ -25535,7 +25535,7 @@
       ],
       "latest_bot_added_at": "2026-12-02T14:30:00.000Z",
       "featured": {
-        "rank": 304,
+        "rank": 318,
         "score": 67,
         "money": 13,
         "profile": 24,
@@ -25651,7 +25651,7 @@
       ],
       "latest_bot_added_at": "2026-12-02T14:30:00.000Z",
       "featured": {
-        "rank": 285,
+        "rank": 290,
         "score": 67,
         "money": 13,
         "profile": 24,
@@ -25767,7 +25767,7 @@
       ],
       "latest_bot_added_at": "2026-12-02T12:30:00.000Z",
       "featured": {
-        "rank": 302,
+        "rank": 315,
         "score": 67,
         "money": 13,
         "profile": 24,
@@ -25878,7 +25878,7 @@
       ],
       "latest_bot_added_at": "2026-10-31T16:00:00.000Z",
       "featured": {
-        "rank": 286,
+        "rank": 291,
         "score": 67,
         "money": 13,
         "profile": 24,
@@ -25992,7 +25992,7 @@
       ],
       "latest_bot_added_at": "2026-10-31T16:00:00.000Z",
       "featured": {
-        "rank": 320,
+        "rank": 335,
         "score": 63,
         "money": 13,
         "profile": 24,
@@ -26115,7 +26115,7 @@
       ],
       "latest_bot_added_at": "2026-10-31T16:00:00.000Z",
       "featured": {
-        "rank": 281,
+        "rank": 282,
         "score": 67,
         "money": 13,
         "profile": 24,
@@ -26416,7 +26416,7 @@
       ],
       "latest_bot_added_at": "2026-10-31T16:00:00.000Z",
       "featured": {
-        "rank": 298,
+        "rank": 308,
         "score": 67,
         "money": 13,
         "profile": 24,
@@ -26530,7 +26530,7 @@
       ],
       "latest_bot_added_at": "2026-10-31T16:00:00.000Z",
       "featured": {
-        "rank": 199,
+        "rank": 200,
         "score": 77,
         "money": 27,
         "profile": 24,
@@ -26644,7 +26644,7 @@
       ],
       "latest_bot_added_at": "2026-10-31T16:00:00.000Z",
       "featured": {
-        "rank": 188,
+        "rank": 189,
         "score": 77,
         "money": 27,
         "profile": 24,
@@ -26908,7 +26908,7 @@
       ],
       "latest_bot_added_at": "2026-10-31T16:00:00.000Z",
       "featured": {
-        "rank": 291,
+        "rank": 300,
         "score": 67,
         "money": 13,
         "profile": 24,
@@ -27032,7 +27032,7 @@
       ],
       "latest_bot_added_at": "2026-10-31T17:00:00.000Z",
       "featured": {
-        "rank": 191,
+        "rank": 192,
         "score": 77,
         "money": 27,
         "profile": 24,
@@ -27152,7 +27152,7 @@
       ],
       "latest_bot_added_at": "2026-10-31T16:00:00.000Z",
       "featured": {
-        "rank": 197,
+        "rank": 198,
         "score": 77,
         "money": 27,
         "profile": 24,
@@ -27537,7 +27537,7 @@
       ],
       "latest_bot_added_at": "2026-11-12T00:00:00.000Z",
       "featured": {
-        "rank": 193,
+        "rank": 194,
         "score": 77,
         "money": 27,
         "profile": 24,
@@ -27657,7 +27657,7 @@
       ],
       "latest_bot_added_at": "2026-12-04T00:00:00.000Z",
       "featured": {
-        "rank": 189,
+        "rank": 190,
         "score": 77,
         "money": 27,
         "profile": 24,
@@ -27784,7 +27784,7 @@
       ],
       "latest_bot_added_at": "2026-12-05T08:55:00.000Z",
       "featured": {
-        "rank": 296,
+        "rank": 306,
         "score": 67,
         "money": 13,
         "profile": 24,
@@ -27848,7 +27848,7 @@
         "Google Drive"
       ],
       "diagram": {
-        "engine": "Grok Bot",
+        "engine": "The bot",
         "inputs": [
           {
             "label": "Photos texted by the customer",
@@ -27913,7 +27913,7 @@
       ],
       "latest_bot_added_at": "2026-12-24T05:00:00.000Z",
       "featured": {
-        "rank": 196,
+        "rank": 197,
         "score": 77,
         "money": 27,
         "profile": 24,
@@ -27993,7 +27993,7 @@
         "Facebook"
       ],
       "diagram": {
-        "engine": "Grok Bot",
+        "engine": "The bot",
         "inputs": [
           {
             "label": "The customer message on WhatsApp",
@@ -28129,7 +28129,7 @@
         "Gemini"
       ],
       "diagram": {
-        "engine": "Grok Bot",
+        "engine": "The bot",
         "inputs": [
           {
             "label": "Etsy statement and Order Items files",
@@ -28192,7 +28192,7 @@
       ],
       "latest_bot_added_at": "2026-12-24T05:00:00.000Z",
       "featured": {
-        "rank": 190,
+        "rank": 191,
         "score": 77,
         "money": 27,
         "profile": 24,
@@ -28260,7 +28260,7 @@
         "Claude"
       ],
       "diagram": {
-        "engine": "Grok Bot",
+        "engine": "The bot",
         "inputs": [
           {
             "label": "Supplier details",
@@ -28402,7 +28402,7 @@
         "Jotform"
       ],
       "diagram": {
-        "engine": "Grok Bot",
+        "engine": "The bot",
         "inputs": [
           {
             "label": "Your list of locations",
@@ -28550,7 +28550,7 @@
         "Telegram"
       ],
       "diagram": {
-        "engine": "Grok Bot",
+        "engine": "The bot",
         "inputs": [
           {
             "label": "Crew availability",
@@ -28700,7 +28700,7 @@
         "Google Calendar"
       ],
       "diagram": {
-        "engine": "Grok Bot",
+        "engine": "The bot",
         "inputs": [
           {
             "label": "Declined items and the quoted total",
@@ -28836,7 +28836,7 @@
         "Gmail"
       ],
       "diagram": {
-        "engine": "Grok Bot",
+        "engine": "The bot",
         "inputs": [
           {
             "label": "Your prep items and target quantities",
@@ -28900,7 +28900,7 @@
       ],
       "latest_bot_added_at": "2026-12-24T05:00:00.000Z",
       "featured": {
-        "rank": 194,
+        "rank": 195,
         "score": 77,
         "money": 27,
         "profile": 24,
@@ -28968,7 +28968,7 @@
         "Email"
       ],
       "diagram": {
-        "engine": "Grok Bot",
+        "engine": "The bot",
         "inputs": [
           {
             "label": "Your list of services",
@@ -29100,7 +29100,7 @@
         "Gmail"
       ],
       "diagram": {
-        "engine": "Grok Bot",
+        "engine": "The bot",
         "inputs": [
           {
             "label": "A project request",
@@ -29238,7 +29238,7 @@
         "Grok"
       ],
       "diagram": {
-        "engine": "Grok Bot",
+        "engine": "The bot",
         "inputs": [
           {
             "label": "Calls that nobody answered",
@@ -29384,7 +29384,7 @@
         "Google Calendar"
       ],
       "diagram": {
-        "engine": "Grok Bot",
+        "engine": "The bot",
         "inputs": [
           {
             "label": "Open quotes in Google Sheets",
@@ -29528,7 +29528,7 @@
         "Email"
       ],
       "diagram": {
-        "engine": "Grok Bot",
+        "engine": "The bot",
         "inputs": [
           {
             "label": "Finished projects in Google Sheets",
@@ -29675,7 +29675,7 @@
         "WhatsApp"
       ],
       "diagram": {
-        "engine": "Grok Bot",
+        "engine": "The bot",
         "inputs": [
           {
             "label": "Checkouts with an email address",
@@ -29828,7 +29828,7 @@
         "Grok"
       ],
       "diagram": {
-        "engine": "Grok Bot",
+        "engine": "The bot",
         "inputs": [
           {
             "label": "Return requests and order data",
@@ -29976,7 +29976,7 @@
         "Claude"
       ],
       "diagram": {
-        "engine": "Grok Bot",
+        "engine": "The bot",
         "inputs": [
           {
             "label": "Open purchase order lines and supplier replies",
@@ -30120,7 +30120,7 @@
         "Google Docs"
       ],
       "diagram": {
-        "engine": "Grok Bot",
+        "engine": "The bot",
         "inputs": [
           {
             "label": "New emails and your show profile",
@@ -30270,7 +30270,7 @@
         "Gemini"
       ],
       "diagram": {
-        "engine": "Grok Bot",
+        "engine": "The bot",
         "inputs": [
           {
             "label": "Order exports from each store",
@@ -30422,7 +30422,7 @@
         "Grok"
       ],
       "diagram": {
-        "engine": "Grok Bot",
+        "engine": "The bot",
         "inputs": [
           {
             "label": "New cash-on-delivery orders",
@@ -30569,7 +30569,7 @@
         "Slack"
       ],
       "diagram": {
-        "engine": "Grok Bot",
+        "engine": "The bot",
         "inputs": [
           {
             "label": "Website visitors",
@@ -30730,7 +30730,7 @@
         "Google Calendar"
       ],
       "diagram": {
-        "engine": "Grok Bot",
+        "engine": "The bot",
         "inputs": [
           {
             "label": "New Jobber jobs and quotes",
@@ -30881,7 +30881,7 @@
         "Email"
       ],
       "diagram": {
-        "engine": "Grok Bot",
+        "engine": "The bot",
         "inputs": [
           {
             "label": "New Google reviews rated 1 to 3 stars",
@@ -31024,7 +31024,7 @@
         "OpenAI"
       ],
       "diagram": {
-        "engine": "Grok Bot",
+        "engine": "The bot",
         "inputs": [
           {
             "label": "Claim rows in Google Sheets",
@@ -31172,7 +31172,7 @@
         "Claude"
       ],
       "diagram": {
-        "engine": "Grok Bot",
+        "engine": "The bot",
         "inputs": [
           {
             "label": "Supplier confirmations in Gmail",
@@ -31319,7 +31319,7 @@
         "Google Sheets"
       ],
       "diagram": {
-        "engine": "Grok Bot",
+        "engine": "The bot",
         "inputs": [
           {
             "label": "A parts list",
@@ -31469,7 +31469,7 @@
         "Gmail"
       ],
       "diagram": {
-        "engine": "Grok Bot",
+        "engine": "The bot",
         "inputs": [
           {
             "label": "Gumroad and Payhip sale and refund events",
@@ -31613,7 +31613,7 @@
         "Grok"
       ],
       "diagram": {
-        "engine": "Grok Bot",
+        "engine": "The bot",
         "inputs": [
           {
             "label": "Orders marked Shipped",
@@ -31760,7 +31760,7 @@
         "Grok"
       ],
       "diagram": {
-        "engine": "Grok Bot",
+        "engine": "The bot",
         "inputs": [
           {
             "label": "Orders from Shopify, Etsy and Square",
@@ -31911,7 +31911,7 @@
         "Grok"
       ],
       "diagram": {
-        "engine": "Grok Bot",
+        "engine": "The bot",
         "inputs": [
           {
             "label": "Recently delivered Shopify orders",
@@ -32059,7 +32059,7 @@
         "Grok"
       ],
       "diagram": {
-        "engine": "Grok Bot",
+        "engine": "The bot",
         "inputs": [
           {
             "label": "WooCommerce orders",
@@ -32256,7 +32256,7 @@
       ],
       "latest_bot_added_at": "2026-10-25T06:00:00.000Z",
       "featured": {
-        "rank": 297,
+        "rank": 307,
         "score": 67,
         "money": 13,
         "profile": 24,
@@ -32391,7 +32391,7 @@
       ],
       "latest_bot_added_at": "2026-10-25T06:00:00.000Z",
       "featured": {
-        "rank": 321,
+        "rank": 336,
         "score": 63,
         "money": 13,
         "profile": 24,
@@ -32463,7 +32463,7 @@
         "Bland"
       ],
       "diagram": {
-        "engine": "Grok Bot",
+        "engine": "The bot",
         "inputs": [
           {
             "label": "Three test chats",
@@ -32549,7 +32549,7 @@
       ],
       "latest_bot_added_at": "2026-10-25T06:00:00.000Z",
       "featured": {
-        "rank": 279,
+        "rank": 280,
         "score": 69,
         "money": 13,
         "profile": 30,
@@ -32681,7 +32681,7 @@
       ],
       "latest_bot_added_at": "2026-10-31T16:00:00.000Z",
       "featured": {
-        "rank": 306,
+        "rank": 320,
         "score": 67,
         "money": 13,
         "profile": 24,
@@ -32747,7 +32747,7 @@
         "Grok"
       ],
       "diagram": {
-        "engine": "Grok Bot",
+        "engine": "The bot",
         "inputs": [
           {
             "label": "Customer messages about custom orders",
@@ -32811,7 +32811,7 @@
       ],
       "latest_bot_added_at": "2026-12-26T05:00:00.000Z",
       "featured": {
-        "rank": 223,
+        "rank": 224,
         "score": 73,
         "money": 13,
         "profile": 30,
@@ -32876,7 +32876,7 @@
         "Jotform"
       ],
       "diagram": {
-        "engine": "Grok Bot",
+        "engine": "The bot",
         "inputs": [
           {
             "label": "Staff reporting hours in a chat",
@@ -32940,7 +32940,7 @@
       ],
       "latest_bot_added_at": "2026-12-26T05:00:00.000Z",
       "featured": {
-        "rank": 217,
+        "rank": 218,
         "score": 73,
         "money": 13,
         "profile": 30,
@@ -33008,7 +33008,7 @@
         "Google Drive"
       ],
       "diagram": {
-        "engine": "Grok Bot",
+        "engine": "The bot",
         "inputs": [
           {
             "label": "A design from the designer",
@@ -33073,7 +33073,7 @@
       ],
       "latest_bot_added_at": "2026-12-26T05:00:00.000Z",
       "featured": {
-        "rank": 218,
+        "rank": 219,
         "score": 73,
         "money": 13,
         "profile": 30,
@@ -33138,7 +33138,7 @@
         "Jotform"
       ],
       "diagram": {
-        "engine": "Grok Bot",
+        "engine": "The bot",
         "inputs": [
           {
             "label": "One boat to inspect",
@@ -33202,7 +33202,7 @@
       ],
       "latest_bot_added_at": "2026-12-26T05:00:00.000Z",
       "featured": {
-        "rank": 224,
+        "rank": 225,
         "score": 73,
         "money": 13,
         "profile": 30,
@@ -33267,7 +33267,7 @@
         "Jotform"
       ],
       "diagram": {
-        "engine": "Grok Bot",
+        "engine": "The bot",
         "inputs": [
           {
             "label": "One container to inspect",
@@ -33331,7 +33331,7 @@
       ],
       "latest_bot_added_at": "2026-12-26T05:00:00.000Z",
       "featured": {
-        "rank": 220,
+        "rank": 221,
         "score": 73,
         "money": 13,
         "profile": 30,
@@ -33401,7 +33401,7 @@
         "OpenAI"
       ],
       "diagram": {
-        "engine": "Grok Bot",
+        "engine": "The bot",
         "inputs": [
           {
             "label": "A client who wants a cut",
@@ -33467,7 +33467,7 @@
       ],
       "latest_bot_added_at": "2026-12-19T05:00:00.000Z",
       "featured": {
-        "rank": 219,
+        "rank": 220,
         "score": 73,
         "money": 13,
         "profile": 30,
@@ -33535,7 +33535,7 @@
         "Grok"
       ],
       "diagram": {
-        "engine": "Grok Bot",
+        "engine": "The bot",
         "inputs": [
           {
             "label": "A renter asks about a car",
@@ -33606,7 +33606,7 @@
       ],
       "latest_bot_added_at": "2026-12-17T05:00:00.000Z",
       "featured": {
-        "rank": 215,
+        "rank": 216,
         "score": 73,
         "money": 13,
         "profile": 30,
@@ -33680,7 +33680,7 @@
         "Gmail"
       ],
       "diagram": {
-        "engine": "Grok Bot",
+        "engine": "The bot",
         "inputs": [
           {
             "label": "Pre-shift tasks",
@@ -33748,7 +33748,7 @@
       ],
       "latest_bot_added_at": "2026-12-24T05:00:00.000Z",
       "featured": {
-        "rank": 221,
+        "rank": 222,
         "score": 73,
         "money": 13,
         "profile": 30,
@@ -33820,7 +33820,7 @@
         "OpenAI"
       ],
       "diagram": {
-        "engine": "Grok Bot",
+        "engine": "The bot",
         "inputs": [
           {
             "label": "A candidate applying for a position",
@@ -33887,7 +33887,7 @@
       ],
       "latest_bot_added_at": "2026-12-16T05:00:00.000Z",
       "featured": {
-        "rank": 222,
+        "rank": 223,
         "score": 73,
         "money": 13,
         "profile": 30,
@@ -33955,7 +33955,7 @@
         "Calendar"
       ],
       "diagram": {
-        "engine": "Grok Bot",
+        "engine": "The bot",
         "inputs": [
           {
             "label": "An author who wants an editing slot",
@@ -34020,7 +34020,7 @@
       ],
       "latest_bot_added_at": "2026-12-20T05:00:00.000Z",
       "featured": {
-        "rank": 216,
+        "rank": 217,
         "score": 73,
         "money": 13,
         "profile": 30,
@@ -34074,7 +34074,7 @@
         "Jotform"
       ],
       "diagram": {
-        "engine": "Grok Bot",
+        "engine": "The bot",
         "inputs": [
           {
             "label": "A client enquiry",
@@ -34122,7 +34122,7 @@
       ],
       "latest_bot_added_at": "2026-12-15T05:00:00.000Z",
       "featured": {
-        "rank": 290,
+        "rank": 299,
         "score": 67,
         "money": 13,
         "profile": 24,
@@ -34176,7 +34176,7 @@
         "Jotform"
       ],
       "diagram": {
-        "engine": "Grok Bot",
+        "engine": "The bot",
         "inputs": [
           {
             "label": "A client who wants a lawn visit",
@@ -34224,7 +34224,7 @@
       ],
       "latest_bot_added_at": "2026-12-19T05:00:00.000Z",
       "featured": {
-        "rank": 283,
+        "rank": 287,
         "score": 67,
         "money": 13,
         "profile": 24,
@@ -34278,7 +34278,7 @@
         "Jotform"
       ],
       "diagram": {
-        "engine": "Grok Bot",
+        "engine": "The bot",
         "inputs": [
           {
             "label": "A homeowner with a painting job",
@@ -34326,7 +34326,7 @@
       ],
       "latest_bot_added_at": "2026-12-19T05:00:00.000Z",
       "featured": {
-        "rank": 287,
+        "rank": 294,
         "score": 67,
         "money": 13,
         "profile": 24,
@@ -34380,7 +34380,7 @@
         "Jotform"
       ],
       "diagram": {
-        "engine": "Grok Bot",
+        "engine": "The bot",
         "inputs": [
           {
             "label": "A customer with a broken phone",
@@ -34428,7 +34428,7 @@
       ],
       "latest_bot_added_at": "2026-12-18T05:00:00.000Z",
       "featured": {
-        "rank": 301,
+        "rank": 313,
         "score": 67,
         "money": 13,
         "profile": 24,
@@ -34484,7 +34484,7 @@
         "WhatsApp"
       ],
       "diagram": {
-        "engine": "Grok Bot",
+        "engine": "The bot",
         "inputs": [
           {
             "label": "A visitor who wants to attend",
@@ -34534,7 +34534,7 @@
       ],
       "latest_bot_added_at": "2026-12-16T05:00:00.000Z",
       "featured": {
-        "rank": 294,
+        "rank": 303,
         "score": 67,
         "money": 13,
         "profile": 24,
@@ -34588,7 +34588,7 @@
         "Jotform"
       ],
       "diagram": {
-        "engine": "Grok Bot",
+        "engine": "The bot",
         "inputs": [
           {
             "label": "A customer with a complaint",
@@ -34637,7 +34637,7 @@
       ],
       "latest_bot_added_at": "2026-12-23T05:00:00.000Z",
       "featured": {
-        "rank": 299,
+        "rank": 309,
         "score": 67,
         "money": 13,
         "profile": 24,
@@ -34691,7 +34691,7 @@
         "Chatfuel"
       ],
       "diagram": {
-        "engine": "Grok Bot",
+        "engine": "The bot",
         "inputs": [
           {
             "label": "Members who stopped coming",
@@ -34740,7 +34740,7 @@
       ],
       "latest_bot_added_at": "2026-12-20T05:00:00.000Z",
       "featured": {
-        "rank": 305,
+        "rank": 319,
         "score": 67,
         "money": 13,
         "profile": 24,
@@ -34802,7 +34802,7 @@
         "Google Calendar"
       ],
       "diagram": {
-        "engine": "Grok Bot",
+        "engine": "The bot",
         "inputs": [
           {
             "label": "A customer who wants flowers",
@@ -34861,7 +34861,7 @@
       ],
       "latest_bot_added_at": "2026-12-14T05:00:00.000Z",
       "featured": {
-        "rank": 300,
+        "rank": 310,
         "score": 67,
         "money": 13,
         "profile": 24,
@@ -34915,7 +34915,7 @@
         "Jotform"
       ],
       "diagram": {
-        "engine": "Grok Bot",
+        "engine": "The bot",
         "inputs": [
           {
             "label": "A client who finished a job",
@@ -34964,7 +34964,7 @@
       ],
       "latest_bot_added_at": "2026-12-20T05:00:00.000Z",
       "featured": {
-        "rank": 282,
+        "rank": 283,
         "score": 67,
         "money": 13,
         "profile": 24,
@@ -35020,7 +35020,7 @@
         "WhatsApp"
       ],
       "diagram": {
-        "engine": "Grok Bot",
+        "engine": "The bot",
         "inputs": [
           {
             "label": "A client with an IT issue",
@@ -35076,7 +35076,7 @@
       ],
       "latest_bot_added_at": "2026-12-18T05:00:00.000Z",
       "featured": {
-        "rank": 192,
+        "rank": 193,
         "score": 77,
         "money": 27,
         "profile": 24,
@@ -35087,6 +35087,1610 @@
       },
       "url": "https://moneywithai.net/use-cases/log-it-support-tickets-with-sla-priority/",
       "json_url": "https://moneywithai.net/api/v1/use-cases/log-it-support-tickets-with-sla-priority.json"
+    },
+    {
+      "type": "use-case",
+      "slug": "book-dog-grooming-visits-from-one-chat",
+      "title": "Book Dog Grooming Visits from One Chat",
+      "category": "Client Services",
+      "category_slug": "client-services",
+      "money_model": "Save time",
+      "difficulty": "Beginner",
+      "summary": "Owners book a grooming visit in a chat and give the pet details the groomer needs before the appointment.",
+      "money_potential": {
+        "tier": 1,
+        "symbol": "$",
+        "label": "Low",
+        "basis": "Assumes a groomer who confirms each time slot by hand.",
+        "claim_label": "E",
+        "note": "Value tiers are our rough estimates (labeled Estimate) of relative value to the business, each with its assumption. They are not promises, income claims or advice. Results depend on your market, offer and effort."
+      },
+      "how_it_makes_money": [
+        "Pet details and special instructions reach the groomer before the visit.",
+        "Fewer calls to ask for a pet name, breed or handling need."
+      ],
+      "who_its_for": [
+        "Dog groomers and small salons.",
+        "Pet service providers who take bookings by phone or message."
+      ],
+      "stack": [
+        {
+          "bot": "dog-grooming-ai-agent",
+          "name": "Dog Grooming AI Agent",
+          "role": "Takes the appointment request and collects pet name, breed, age, health concerns and grooming instructions.",
+          "creator": "Jotform",
+          "tools": [
+            "Jotform"
+          ],
+          "url": "https://moneywithai.net/bots/dog-grooming-ai-agent/",
+          "official_share_url": null
+        }
+      ],
+      "tools": [
+        "Jotform"
+      ],
+      "diagram": {
+        "engine": "The bot",
+        "inputs": [
+          {
+            "label": "An owner who wants a grooming visit",
+            "tool": null
+          }
+        ],
+        "steps": [
+          {
+            "order": 1,
+            "by": "dog-grooming-ai-agent",
+            "name": "Dog Grooming AI Agent",
+            "does": "Collects the pet details and grooming instructions",
+            "tools": [
+              "Jotform"
+            ]
+          },
+          {
+            "order": 2,
+            "by": "you",
+            "name": "You",
+            "does": "Confirms the time slot",
+            "tools": []
+          }
+        ],
+        "outputs": [
+          "A confirmed grooming visit"
+        ]
+      },
+      "steps": [
+        "Start from the Dog Grooming template on Jotform and add your services and opening hours.",
+        "Run three test conversations yourself and check the details it collects.",
+        "Confirm each time slot yourself, then add it to your diary."
+      ],
+      "guardrails": [
+        "A person confirms every time slot before the visit (our suggestion).",
+        "Health concerns are notes for the groomer. The agent gives no veterinary advice (our suggestion)."
+      ],
+      "claims": [
+        {
+          "text": "The page says the agent collects pet names, breeds, health concerns and grooming instructions, so groomers can prepare for each appointment.",
+          "label": "V",
+          "source": "https://www.jotform.com/agent-templates/dog-grooming-ai-agent",
+          "checked": "2026-12-28"
+        }
+      ],
+      "latest_bot_added_at": "2026-12-17T05:00:00.000Z",
+      "featured": {
+        "rank": 285,
+        "score": 67,
+        "money": 13,
+        "profile": 24,
+        "visuals": 20,
+        "difficulty": 10,
+        "override": null,
+        "rules": "https://moneywithai.net/llms.txt"
+      },
+      "url": "https://moneywithai.net/use-cases/book-dog-grooming-visits-from-one-chat/",
+      "json_url": "https://moneywithai.net/api/v1/use-cases/book-dog-grooming-visits-from-one-chat.json"
+    },
+    {
+      "type": "use-case",
+      "slug": "get-handyman-quote-requests-with-photos",
+      "title": "Get Handyman Quote Requests with Photos",
+      "category": "Client Services",
+      "category_slug": "client-services",
+      "money_model": "Grow sales",
+      "difficulty": "Beginner",
+      "summary": "Homeowners describe a repair in a chat and send photos, so you get the job details before you quote.",
+      "money_potential": {
+        "tier": 1,
+        "symbol": "$",
+        "label": "Low",
+        "basis": "Assumes a handyman who sets each price after reviewing the job.",
+        "claim_label": "E",
+        "note": "Value tiers are our rough estimates (labeled Estimate) of relative value to the business, each with its assumption. They are not promises, income claims or advice. Results depend on your market, offer and effort."
+      },
+      "how_it_makes_money": [
+        "Quote requests arrive with a clear description of the job.",
+        "Fewer back-and-forth messages before you can write the quote."
+      ],
+      "who_its_for": [
+        "Handymen and small repair firms.",
+        "Property managers who send maintenance requests to contractors."
+      ],
+      "stack": [
+        {
+          "bot": "handyman-quote-request-ai-agent",
+          "name": "Handyman Quote Request AI Agent",
+          "role": "Asks the homeowner about the repair, installation or maintenance task and collects photos and contact details.",
+          "creator": "Jotform",
+          "tools": [
+            "Jotform"
+          ],
+          "url": "https://moneywithai.net/bots/handyman-quote-request-ai-agent/",
+          "official_share_url": null
+        }
+      ],
+      "tools": [
+        "Jotform"
+      ],
+      "diagram": {
+        "engine": "The bot",
+        "inputs": [
+          {
+            "label": "A homeowner with a repair",
+            "tool": null
+          }
+        ],
+        "steps": [
+          {
+            "order": 1,
+            "by": "handyman-quote-request-ai-agent",
+            "name": "Handyman Quote Request AI Agent",
+            "does": "Collects the task description, photos and contact details",
+            "tools": [
+              "Jotform"
+            ]
+          },
+          {
+            "order": 2,
+            "by": "you",
+            "name": "You",
+            "does": "Reviews the job and sets the price",
+            "tools": []
+          }
+        ],
+        "outputs": [
+          "A quote for the homeowner"
+        ]
+      },
+      "steps": [
+        "Start from the Handyman Quote Request template on Jotform and list the jobs you take.",
+        "Send a test request with a photo and check it has what you need to quote.",
+        "Write and send each quote yourself after you review the job."
+      ],
+      "guardrails": [
+        "You set the final price after you review the job (our suggestion).",
+        "List only the jobs you take, so clients do not request work you cannot do (our suggestion)."
+      ],
+      "claims": [
+        {
+          "text": "The page says the agent collects information about repairs, installations or maintenance tasks, so service providers can generate precise quotes.",
+          "label": "V",
+          "source": "https://www.jotform.com/agent-templates/handyman-quote-request-ai-agent",
+          "checked": "2026-12-28"
+        }
+      ],
+      "latest_bot_added_at": "2026-12-22T05:00:00.000Z",
+      "featured": {
+        "rank": 298,
+        "score": 67,
+        "money": 13,
+        "profile": 24,
+        "visuals": 20,
+        "difficulty": 10,
+        "override": null,
+        "rules": "https://moneywithai.net/llms.txt"
+      },
+      "url": "https://moneywithai.net/use-cases/get-handyman-quote-requests-with-photos/",
+      "json_url": "https://moneywithai.net/api/v1/use-cases/get-handyman-quote-requests-with-photos.json"
+    },
+    {
+      "type": "use-case",
+      "slug": "collect-cleaning-quote-details-in-one-chat",
+      "title": "Collect Cleaning Quote Details in One Chat",
+      "category": "Client Services",
+      "category_slug": "client-services",
+      "money_model": "Save time",
+      "difficulty": "Beginner",
+      "summary": "Clients describe the property and the cleaning they want in a chat, so you have what you need to send a quote.",
+      "money_potential": {
+        "tier": 1,
+        "symbol": "$",
+        "label": "Low",
+        "basis": "Assumes a cleaning business that sets its own prices.",
+        "claim_label": "E",
+        "note": "Value tiers are our rough estimates (labeled Estimate) of relative value to the business, each with its assumption. They are not promises, income claims or advice. Results depend on your market, offer and effort."
+      },
+      "how_it_makes_money": [
+        "Every estimate request has the same details: address, rooms, frequency and services.",
+        "Less time spent asking the same questions by phone."
+      ],
+      "who_its_for": [
+        "House cleaning businesses.",
+        "Home service companies that quote recurring cleaning."
+      ],
+      "stack": [
+        {
+          "bot": "house-cleaning-estimate-ai-agent",
+          "name": "House Cleaning Estimate AI Agent",
+          "role": "Captures the property address, number of rooms, cleaning frequency and services requested.",
+          "creator": "Jotform",
+          "tools": [
+            "Jotform"
+          ],
+          "url": "https://moneywithai.net/bots/house-cleaning-estimate-ai-agent/",
+          "official_share_url": null
+        }
+      ],
+      "tools": [
+        "Jotform"
+      ],
+      "diagram": {
+        "engine": "The bot",
+        "inputs": [
+          {
+            "label": "A client who wants a cleaning quote",
+            "tool": null
+          }
+        ],
+        "steps": [
+          {
+            "order": 1,
+            "by": "house-cleaning-estimate-ai-agent",
+            "name": "House Cleaning Estimate AI Agent",
+            "does": "Captures the address, rooms, frequency and services",
+            "tools": [
+              "Jotform"
+            ]
+          },
+          {
+            "order": 2,
+            "by": "you",
+            "name": "You",
+            "does": "Sets the price and sends the quote",
+            "tools": []
+          }
+        ],
+        "outputs": [
+          "A quote for the client"
+        ]
+      },
+      "steps": [
+        "Start from the House Cleaning Estimate template on Jotform and edit the questions to match your services.",
+        "Run a few test conversations and check the details.",
+        "Decide who reviews each request and send the quote yourself."
+      ],
+      "guardrails": [
+        "You set the price. The agent collects details only (our suggestion).",
+        "Reply to every request on the same day (our suggestion)."
+      ],
+      "claims": [
+        {
+          "text": "The page says the agent captures the property address, the number of rooms, the cleaning frequency and the services requested.",
+          "label": "V",
+          "source": "https://www.jotform.com/agent-templates/house-cleaning-estimate-ai-agent",
+          "checked": "2026-12-28"
+        }
+      ],
+      "latest_bot_added_at": "2026-12-14T05:00:00.000Z",
+      "featured": {
+        "rank": 292,
+        "score": 67,
+        "money": 13,
+        "profile": 24,
+        "visuals": 20,
+        "difficulty": 10,
+        "override": null,
+        "rules": "https://moneywithai.net/llms.txt"
+      },
+      "url": "https://moneywithai.net/use-cases/collect-cleaning-quote-details-in-one-chat/",
+      "json_url": "https://moneywithai.net/api/v1/use-cases/collect-cleaning-quote-details-in-one-chat.json"
+    },
+    {
+      "type": "use-case",
+      "slug": "collect-landscaping-project-briefs-in-one-chat",
+      "title": "Collect Landscaping Project Briefs in One Chat",
+      "category": "Client Services",
+      "category_slug": "client-services",
+      "money_model": "Grow sales",
+      "difficulty": "Beginner",
+      "summary": "Clients describe a garden project, budget and timeline in a chat, so you can quote with the brief in hand.",
+      "money_potential": {
+        "tier": 1,
+        "symbol": "$",
+        "label": "Low",
+        "basis": "Assumes a landscaper who visits each site before quoting.",
+        "claim_label": "E",
+        "note": "Value tiers are our rough estimates (labeled Estimate) of relative value to the business, each with its assumption. They are not promises, income claims or advice. Results depend on your market, offer and effort."
+      },
+      "how_it_makes_money": [
+        "Project briefs arrive with budget and timeline, so you can judge fit before the visit.",
+        "Site visits can be booked from the same conversation."
+      ],
+      "who_its_for": [
+        "Landscaping companies that quote new projects.",
+        "Garden designers who write client proposals."
+      ],
+      "stack": [
+        {
+          "bot": "landscaping-quotation-ai-agent",
+          "name": "Landscaping Quotation AI Agent",
+          "role": "Collects client contact details, the project description, budget expectations and preferred timelines.",
+          "creator": "Jotform",
+          "tools": [
+            "Jotform"
+          ],
+          "url": "https://moneywithai.net/bots/landscaping-quotation-ai-agent/",
+          "official_share_url": null
+        }
+      ],
+      "tools": [
+        "Jotform"
+      ],
+      "diagram": {
+        "engine": "The bot",
+        "inputs": [
+          {
+            "label": "A client with a garden project",
+            "tool": null
+          }
+        ],
+        "steps": [
+          {
+            "order": 1,
+            "by": "landscaping-quotation-ai-agent",
+            "name": "Landscaping Quotation AI Agent",
+            "does": "Collects the project description, budget and timeline",
+            "tools": [
+              "Jotform"
+            ]
+          },
+          {
+            "order": 2,
+            "by": "you",
+            "name": "You",
+            "does": "Visits the site and writes the quote",
+            "tools": []
+          }
+        ],
+        "outputs": [
+          "A quote for the client"
+        ]
+      },
+      "steps": [
+        "Start from the Landscaping Quotation template on Jotform and add your services and materials.",
+        "Send a test request and check it has what you need to quote.",
+        "Visit the site, then write the quote yourself."
+      ],
+      "guardrails": [
+        "You write the quote. The template does not price jobs (our suggestion).",
+        "Follow up on requests without a booked site visit within two days (our suggestion)."
+      ],
+      "claims": [
+        {
+          "text": "The page says the agent collects client contact information, project descriptions, budget expectations and preferred timelines.",
+          "label": "V",
+          "source": "https://www.jotform.com/agent-templates/landscaping-quotation-ai-agent",
+          "checked": "2026-12-28"
+        }
+      ],
+      "latest_bot_added_at": "2026-12-21T05:00:00.000Z",
+      "featured": {
+        "rank": 293,
+        "score": 67,
+        "money": 13,
+        "profile": 24,
+        "visuals": 20,
+        "difficulty": 10,
+        "override": null,
+        "rules": "https://moneywithai.net/llms.txt"
+      },
+      "url": "https://moneywithai.net/use-cases/collect-landscaping-project-briefs-in-one-chat/",
+      "json_url": "https://moneywithai.net/api/v1/use-cases/collect-landscaping-project-briefs-in-one-chat.json"
+    },
+    {
+      "type": "use-case",
+      "slug": "take-pest-control-requests-with-a-set-time",
+      "title": "Take Pest Control Requests with a Set Time",
+      "category": "Leads and Sales",
+      "category_slug": "leads-and-sales",
+      "money_model": "Save time",
+      "difficulty": "Beginner",
+      "summary": "Clients describe the pest problem and the location in a chat and pick a preferred appointment time.",
+      "money_potential": {
+        "tier": 1,
+        "symbol": "$",
+        "label": "Low",
+        "basis": "Assumes a pest control company that confirms each booking before dispatch.",
+        "claim_label": "E",
+        "note": "Value tiers are our rough estimates (labeled Estimate) of relative value to the business, each with its assumption. They are not promises, income claims or advice. Results depend on your market, offer and effort."
+      },
+      "how_it_makes_money": [
+        "Each request names the pest issue, the location and a preferred time.",
+        "Fewer calls back to ask where the problem is."
+      ],
+      "who_its_for": [
+        "Pest control companies that take bookings by phone or web.",
+        "Office staff who handle first contact for technicians."
+      ],
+      "stack": [
+        {
+          "bot": "pest-control-service-request-ai-agent",
+          "name": "Pest Control Service Request AI Agent",
+          "role": "Collects the pest issue, the service location and a preferred appointment time in a chat.",
+          "creator": "Jotform",
+          "tools": [
+            "Jotform"
+          ],
+          "url": "https://moneywithai.net/bots/pest-control-service-request-ai-agent/",
+          "official_share_url": null
+        }
+      ],
+      "tools": [
+        "Jotform"
+      ],
+      "diagram": {
+        "engine": "The bot",
+        "inputs": [
+          {
+            "label": "A client with a pest problem",
+            "tool": null
+          }
+        ],
+        "steps": [
+          {
+            "order": 1,
+            "by": "pest-control-service-request-ai-agent",
+            "name": "Pest Control Service Request AI Agent",
+            "does": "Collects the issue, the location and a preferred time",
+            "tools": [
+              "Jotform"
+            ]
+          },
+          {
+            "order": 2,
+            "by": "you",
+            "name": "You",
+            "does": "Confirms the booking and sends a technician",
+            "tools": []
+          }
+        ],
+        "outputs": [
+          "A confirmed visit"
+        ]
+      },
+      "steps": [
+        "Start from the Pest Control Service Request template on Jotform and match its form to what technicians need.",
+        "Run a few test conversations and check the details.",
+        "Have a person confirm each booking before a technician is sent."
+      ],
+      "guardrails": [
+        "A person confirms each booking before a technician is sent (our suggestion).",
+        "Chemical and safety advice comes from a technician, not the agent (our suggestion)."
+      ],
+      "claims": [
+        {
+          "text": "The page says the agent collects pest issues, service locations and preferred appointment times.",
+          "label": "V",
+          "source": "https://www.jotform.com/agent-templates/pest-control-service-request-ai-agent",
+          "checked": "2026-12-28"
+        }
+      ],
+      "latest_bot_added_at": "2026-12-18T05:00:00.000Z",
+      "featured": {
+        "rank": 312,
+        "score": 67,
+        "money": 13,
+        "profile": 24,
+        "visuals": 20,
+        "difficulty": 10,
+        "override": null,
+        "rules": "https://moneywithai.net/llms.txt"
+      },
+      "url": "https://moneywithai.net/use-cases/take-pest-control-requests-with-a-set-time/",
+      "json_url": "https://moneywithai.net/api/v1/use-cases/take-pest-control-requests-with-a-set-time.json"
+    },
+    {
+      "type": "use-case",
+      "slug": "quote-party-rentals-from-one-enquiry",
+      "title": "Take Party Rental Enquiries with Dates and Headcount",
+      "category": "Client Services",
+      "category_slug": "client-services",
+      "money_model": "Grow sales",
+      "difficulty": "Beginner",
+      "summary": "Clients give the event name, place, dates and expected attendance in a chat, so you can check stock and reply.",
+      "money_potential": {
+        "tier": 1,
+        "symbol": "$",
+        "label": "Low",
+        "basis": "Assumes a rental firm that checks its stock by hand.",
+        "claim_label": "E",
+        "note": "Value tiers are our rough estimates (labeled Estimate) of relative value to the business, each with its assumption. They are not promises, income claims or advice. Results depend on your market, offer and effort."
+      },
+      "how_it_makes_money": [
+        "Enquiries arrive with dates, location and attendance, so stock checks start at once.",
+        "The payment method the client prefers is recorded at the start."
+      ],
+      "who_its_for": [
+        "Party rental firms that hire tables, chairs, tents and decor.",
+        "Event suppliers who take bookings by message."
+      ],
+      "stack": [
+        {
+          "bot": "party-rental-ai-agent",
+          "name": "Party Rental AI Agent",
+          "role": "Collects the event name, location, dates, expected attendance and billing details, and answers rental questions.",
+          "creator": "Jotform",
+          "tools": [
+            "Jotform"
+          ],
+          "url": "https://moneywithai.net/bots/party-rental-ai-agent/",
+          "official_share_url": null
+        }
+      ],
+      "tools": [
+        "Jotform"
+      ],
+      "diagram": {
+        "engine": "The bot",
+        "inputs": [
+          {
+            "label": "A client planning an event",
+            "tool": null
+          }
+        ],
+        "steps": [
+          {
+            "order": 1,
+            "by": "party-rental-ai-agent",
+            "name": "Party Rental AI Agent",
+            "does": "Collects the event details, attendance and billing information",
+            "tools": [
+              "Jotform"
+            ]
+          },
+          {
+            "order": 2,
+            "by": "you",
+            "name": "You",
+            "does": "Checks stock and sends the agreement",
+            "tools": []
+          }
+        ],
+        "outputs": [
+          "A confirmed rental"
+        ]
+      },
+      "steps": [
+        "Start from the Party Rental template on Jotform and list the items you rent.",
+        "Run a few test enquiries and check the details.",
+        "Check stock for the dates yourself, then send the rental agreement."
+      ],
+      "guardrails": [
+        "You check stock for the dates before you confirm (our suggestion).",
+        "You send the agreement and the final price (our suggestion)."
+      ],
+      "claims": [
+        {
+          "text": "The page says the agent collects the event name, location, dates and estimated attendance, and can handle billing information and payment methods.",
+          "label": "V",
+          "source": "https://www.jotform.com/agent-templates/party-rental-ai-agent",
+          "checked": "2026-12-28"
+        }
+      ],
+      "latest_bot_added_at": "2026-12-17T05:00:00.000Z",
+      "featured": {
+        "rank": 311,
+        "score": 67,
+        "money": 13,
+        "profile": 24,
+        "visuals": 20,
+        "difficulty": 10,
+        "override": null,
+        "rules": "https://moneywithai.net/llms.txt"
+      },
+      "url": "https://moneywithai.net/use-cases/quote-party-rentals-from-one-enquiry/",
+      "json_url": "https://moneywithai.net/api/v1/use-cases/quote-party-rentals-from-one-enquiry.json"
+    },
+    {
+      "type": "use-case",
+      "slug": "collect-print-job-specs-for-quotes",
+      "title": "Collect Print Job Specs for Quotes",
+      "category": "Client Services",
+      "category_slug": "client-services",
+      "money_model": "Save time",
+      "difficulty": "Beginner",
+      "summary": "Clients describe a print job in a chat: the item, the quantity, the size and the materials.",
+      "money_potential": {
+        "tier": 1,
+        "symbol": "$",
+        "label": "Low",
+        "basis": "Assumes a print shop that checks the specs before it writes the quote.",
+        "claim_label": "E",
+        "note": "Value tiers are our rough estimates (labeled Estimate) of relative value to the business, each with its assumption. They are not promises, income claims or advice. Results depend on your market, offer and effort."
+      },
+      "how_it_makes_money": [
+        "Print requests arrive with the quantity, size and paper details.",
+        "Fewer rounds of questions before you can quote."
+      ],
+      "who_its_for": [
+        "Print shops that quote business cards, brochures and flyers.",
+        "Small print businesses that take custom work."
+      ],
+      "stack": [
+        {
+          "bot": "printing-quotation-ai-agent",
+          "name": "Printing Quotation AI Agent",
+          "role": "Gathers project specifications, quantities and preferred materials for a quote request.",
+          "creator": "Jotform",
+          "tools": [
+            "Jotform"
+          ],
+          "url": "https://moneywithai.net/bots/printing-quotation-ai-agent/",
+          "official_share_url": null
+        }
+      ],
+      "tools": [
+        "Jotform"
+      ],
+      "diagram": {
+        "engine": "The bot",
+        "inputs": [
+          {
+            "label": "A client with a print job",
+            "tool": null
+          }
+        ],
+        "steps": [
+          {
+            "order": 1,
+            "by": "printing-quotation-ai-agent",
+            "name": "Printing Quotation AI Agent",
+            "does": "Gathers specs, quantities and materials",
+            "tools": [
+              "Jotform"
+            ]
+          },
+          {
+            "order": 2,
+            "by": "you",
+            "name": "You",
+            "does": "Checks the specs and writes the quote",
+            "tools": []
+          }
+        ],
+        "outputs": [
+          "A quote for the client"
+        ]
+      },
+      "steps": [
+        "Start from the Printing Quotation template on Jotform and list the products you print.",
+        "Run a few test requests with a custom size and check the details.",
+        "Write each quote yourself after you check the specs."
+      ],
+      "guardrails": [
+        "You check the specs and write the price (our suggestion).",
+        "List the sizes and stocks you can really supply (our suggestion)."
+      ],
+      "claims": [
+        {
+          "text": "The page says the agent gathers project specifications, quantities and preferred materials, including paper size, orientation and whether the print is in color.",
+          "label": "V",
+          "source": "https://www.jotform.com/agent-templates/printing-quotation-ai-agent",
+          "checked": "2026-12-28"
+        }
+      ],
+      "latest_bot_added_at": "2026-12-18T05:00:00.000Z",
+      "featured": {
+        "rank": 295,
+        "score": 67,
+        "money": 13,
+        "profile": 24,
+        "visuals": 20,
+        "difficulty": 10,
+        "override": null,
+        "rules": "https://moneywithai.net/llms.txt"
+      },
+      "url": "https://moneywithai.net/use-cases/collect-print-job-specs-for-quotes/",
+      "json_url": "https://moneywithai.net/api/v1/use-cases/collect-print-job-specs-for-quotes.json"
+    },
+    {
+      "type": "use-case",
+      "slug": "capture-venue-booking-requests-with-needs",
+      "title": "Capture Venue Booking Requests with Every Need",
+      "category": "Client Services",
+      "category_slug": "client-services",
+      "money_model": "Grow sales",
+      "difficulty": "Beginner",
+      "summary": "Event organizers describe the event, the guest count and their needs in a chat, so you can check the venue.",
+      "money_potential": {
+        "tier": 1,
+        "symbol": "$",
+        "label": "Low",
+        "basis": "Assumes a venue that checks its calendar before it confirms.",
+        "claim_label": "E",
+        "note": "Value tiers are our rough estimates (labeled Estimate) of relative value to the business, each with its assumption. They are not promises, income claims or advice. Results depend on your market, offer and effort."
+      },
+      "how_it_makes_money": [
+        "Booking requests arrive with the event details and guest count.",
+        "Special requirements are recorded before you check the venue calendar."
+      ],
+      "who_its_for": [
+        "Event venues and banquet halls.",
+        "Venue managers who take bookings by message."
+      ],
+      "stack": [
+        {
+          "bot": "venue-booking-ai-agent",
+          "name": "Venue Booking AI Agent",
+          "role": "Collects event details, guest counts and specific requirements for a venue request.",
+          "creator": "Jotform",
+          "tools": [
+            "Jotform"
+          ],
+          "url": "https://moneywithai.net/bots/venue-booking-ai-agent/",
+          "official_share_url": null
+        }
+      ],
+      "tools": [
+        "Jotform"
+      ],
+      "diagram": {
+        "engine": "The bot",
+        "inputs": [
+          {
+            "label": "An organizer with an event",
+            "tool": null
+          }
+        ],
+        "steps": [
+          {
+            "order": 1,
+            "by": "venue-booking-ai-agent",
+            "name": "Venue Booking AI Agent",
+            "does": "Collects event details, guest count and requirements",
+            "tools": [
+              "Jotform"
+            ]
+          },
+          {
+            "order": 2,
+            "by": "you",
+            "name": "You",
+            "does": "Checks the calendar and confirms the date",
+            "tools": []
+          }
+        ],
+        "outputs": [
+          "A confirmed booking"
+        ]
+      },
+      "steps": [
+        "Start from the Venue Booking template on Jotform and list your spaces and services.",
+        "Run a few test requests and check the details.",
+        "Check the calendar and confirm the booking yourself."
+      ],
+      "guardrails": [
+        "You confirm the date against your calendar (our suggestion).",
+        "You set the price and the terms (our suggestion)."
+      ],
+      "claims": [
+        {
+          "text": "The page says the agent gathers event details, guest counts and specific requirements, so organizers can secure the right venue.",
+          "label": "V",
+          "source": "https://www.jotform.com/agent-templates/venue-booking-ai-agent",
+          "checked": "2026-12-28"
+        }
+      ],
+      "latest_bot_added_at": "2026-12-18T05:00:00.000Z",
+      "featured": {
+        "rank": 288,
+        "score": 67,
+        "money": 13,
+        "profile": 24,
+        "visuals": 20,
+        "difficulty": 10,
+        "override": null,
+        "rules": "https://moneywithai.net/llms.txt"
+      },
+      "url": "https://moneywithai.net/use-cases/capture-venue-booking-requests-with-needs/",
+      "json_url": "https://moneywithai.net/api/v1/use-cases/capture-venue-booking-requests-with-needs.json"
+    },
+    {
+      "type": "use-case",
+      "slug": "turn-electrical-service-requests-into-work-orders",
+      "title": "Turn Electrical Service Requests into Work Orders",
+      "category": "Client Services",
+      "category_slug": "client-services",
+      "money_model": "Save time",
+      "difficulty": "Beginner",
+      "summary": "Customers describe an electrical job in a chat, attach files, and pick an appointment time, so a work order is ready.",
+      "money_potential": {
+        "tier": 1,
+        "symbol": "$",
+        "label": "Low",
+        "basis": "Assumes an electrical contractor who checks each job before dispatch.",
+        "claim_label": "E",
+        "note": "Value tiers are our rough estimates (labeled Estimate) of relative value to the business, each with its assumption. They are not promises, income claims or advice. Results depend on your market, offer and effort."
+      },
+      "how_it_makes_money": [
+        "Each request becomes a work order with contact details, job type and location.",
+        "Photos and documents arrive with the request."
+      ],
+      "who_its_for": [
+        "Electrical contractors who take service calls.",
+        "Office staff who open work orders for technicians."
+      ],
+      "stack": [
+        {
+          "bot": "electrical-service-work-order-ai-agent",
+          "name": "Electrical Service Work Order AI Agent",
+          "role": "Collects contact details, job type, location and files, and helps schedule the appointment.",
+          "creator": "Jotform",
+          "tools": [
+            "Jotform"
+          ],
+          "url": "https://moneywithai.net/bots/electrical-service-work-order-ai-agent/",
+          "official_share_url": null
+        }
+      ],
+      "tools": [
+        "Jotform"
+      ],
+      "diagram": {
+        "engine": "The bot",
+        "inputs": [
+          {
+            "label": "A customer with an electrical job",
+            "tool": null
+          }
+        ],
+        "steps": [
+          {
+            "order": 1,
+            "by": "electrical-service-work-order-ai-agent",
+            "name": "Electrical Service Work Order AI Agent",
+            "does": "Collects contact details, job type, location and files",
+            "tools": [
+              "Jotform"
+            ]
+          },
+          {
+            "order": 2,
+            "by": "you",
+            "name": "You",
+            "does": "Checks the job and sends a technician",
+            "tools": []
+          }
+        ],
+        "outputs": [
+          "A scheduled work order"
+        ]
+      },
+      "steps": [
+        "Start from the Electrical Service Work Order template on Jotform and match its form to your work orders.",
+        "Send a test job with a photo and check the details.",
+        "Have a person check each job before a technician is sent."
+      ],
+      "guardrails": [
+        "A licensed person checks each job before work starts (our suggestion).",
+        "Safety advice comes from a qualified technician, not the agent (our suggestion)."
+      ],
+      "claims": [
+        {
+          "text": "The page says the agent collects customer contact details, job type and location, lets customers upload files, and helps schedule appointments.",
+          "label": "V",
+          "source": "https://www.jotform.com/agent-templates/electrical-service-work-order-ai-agent",
+          "checked": "2026-12-28"
+        }
+      ],
+      "latest_bot_added_at": "2026-12-19T05:00:00.000Z",
+      "featured": {
+        "rank": 316,
+        "score": 67,
+        "money": 13,
+        "profile": 24,
+        "visuals": 20,
+        "difficulty": 10,
+        "override": null,
+        "rules": "https://moneywithai.net/llms.txt"
+      },
+      "url": "https://moneywithai.net/use-cases/turn-electrical-service-requests-into-work-orders/",
+      "json_url": "https://moneywithai.net/api/v1/use-cases/turn-electrical-service-requests-into-work-orders.json"
+    },
+    {
+      "type": "use-case",
+      "slug": "book-hair-color-consultations-with-photos",
+      "title": "Book Hair Color Consultations with Photos",
+      "category": "Client Services",
+      "category_slug": "client-services",
+      "money_model": "Grow sales",
+      "difficulty": "Beginner",
+      "summary": "Clients share their current hair and the look they want in a chat, then book the consultation.",
+      "money_potential": {
+        "tier": 1,
+        "symbol": "$",
+        "label": "Low",
+        "basis": "Assumes a salon where the stylist confirms each appointment.",
+        "claim_label": "E",
+        "note": "Value tiers are our rough estimates (labeled Estimate) of relative value to the business, each with its assumption. They are not promises, income claims or advice. Results depend on your market, offer and effort."
+      },
+      "how_it_makes_money": [
+        "Consultation bookings arrive with the client details and photos.",
+        "Clients arrive knowing the color services they want."
+      ],
+      "who_its_for": [
+        "Hair salons and independent colorists.",
+        "Stylists who book consultations before a color service."
+      ],
+      "stack": [
+        {
+          "bot": "hair-color-consultation-ai-agent",
+          "name": "Hair Color Consultation AI Agent",
+          "role": "Runs the consultation in a chat, collects contact details and hair condition, takes photos, and helps book the appointment.",
+          "creator": "Jotform",
+          "tools": [
+            "Jotform"
+          ],
+          "url": "https://moneywithai.net/bots/hair-color-consultation-ai-agent/",
+          "official_share_url": null
+        }
+      ],
+      "tools": [
+        "Jotform"
+      ],
+      "diagram": {
+        "engine": "The bot",
+        "inputs": [
+          {
+            "label": "A client who wants a color consultation",
+            "tool": null
+          }
+        ],
+        "steps": [
+          {
+            "order": 1,
+            "by": "hair-color-consultation-ai-agent",
+            "name": "Hair Color Consultation AI Agent",
+            "does": "Collects details, hair condition and photos",
+            "tools": [
+              "Jotform"
+            ]
+          },
+          {
+            "order": 2,
+            "by": "you",
+            "name": "You",
+            "does": "Confirms the appointment and prepares the stylist",
+            "tools": []
+          }
+        ],
+        "outputs": [
+          "A booked consultation"
+        ]
+      },
+      "steps": [
+        "Start from the Hair Color Consultation template on Jotform and add your color services.",
+        "Run a few test consultations and check the details it collects.",
+        "Confirm each appointment yourself before the client arrives."
+      ],
+      "guardrails": [
+        "The stylist decides the color and the service (our suggestion).",
+        "The agent gives no hair or skin health advice (our suggestion)."
+      ],
+      "claims": [
+        {
+          "text": "The page describes a hair color consultation that gathers client details and color preferences before the appointment, and lets clients bring photos.",
+          "label": "V",
+          "source": "https://www.jotform.com/agent-templates/hair-color-consultation-ai-agent",
+          "checked": "2026-12-28"
+        }
+      ],
+      "latest_bot_added_at": "2026-12-20T05:00:00.000Z",
+      "featured": {
+        "rank": 286,
+        "score": 67,
+        "money": 13,
+        "profile": 24,
+        "visuals": 20,
+        "difficulty": 10,
+        "override": null,
+        "rules": "https://moneywithai.net/llms.txt"
+      },
+      "url": "https://moneywithai.net/use-cases/book-hair-color-consultations-with-photos/",
+      "json_url": "https://moneywithai.net/api/v1/use-cases/book-hair-color-consultations-with-photos.json"
+    },
+    {
+      "type": "use-case",
+      "slug": "run-client-admin-with-a-morning-briefing",
+      "title": "Run Client Admin with a Morning Briefing",
+      "category": "Client Services",
+      "category_slug": "client-services",
+      "money_model": "Save costs",
+      "difficulty": "Beginner",
+      "summary": "Paste your client notes each morning and get one briefing, most urgent first, with draft replies you check before anything goes out.",
+      "money_potential": {
+        "tier": 1,
+        "symbol": "$",
+        "label": "Low",
+        "basis": "Assumes a freelancer or small consultancy that answers clients by message and email.",
+        "claim_label": "E",
+        "note": "Value tiers are our rough estimates (labeled Estimate) of relative value to the business, each with its assumption. They are not promises, income claims or advice. Results depend on your market, offer and effort."
+      },
+      "how_it_makes_money": [
+        "Less time each morning sorting client messages and chasing follow-ups.",
+        "Drafts come from your own notes, so no reply goes out without you."
+      ],
+      "who_its_for": [
+        "Freelancers and small consultancies that answer clients by message and email."
+      ],
+      "stack": [
+        {
+          "bot": "executive-assistant",
+          "name": "Executive Assistant",
+          "role": "Another option for the morning briefing: sends a briefing and catch-up summaries across your team chat rooms. The source did not use it.",
+          "creator": "SpaceX",
+          "tools": [
+            "Grok"
+          ],
+          "url": "https://moneywithai.net/bots/executive-assistant/",
+          "official_share_url": "https://x.ai/bot/sf813cbd3aadad1cfda46"
+        }
+      ],
+      "tools": [
+        "Grok"
+      ],
+      "diagram": {
+        "engine": "Grok Bot",
+        "inputs": [
+          {
+            "label": "Your client notes each morning",
+            "tool": null
+          }
+        ],
+        "steps": [
+          {
+            "order": 1,
+            "by": "executive-assistant",
+            "name": "Executive Assistant",
+            "does": "Another option for the briefing step (the source used OpenClaw)",
+            "tools": [
+              "Grok"
+            ]
+          },
+          {
+            "order": 2,
+            "by": "you",
+            "name": "You",
+            "does": "Paste the notes, check the briefing and send each reply yourself",
+            "tools": []
+          }
+        ],
+        "outputs": [
+          "One briefing, most urgent first",
+          "Draft replies you approve"
+        ]
+      },
+      "steps": [
+        "Paste your client notes into the bot each morning: names, open tasks and unanswered messages.",
+        "Read the briefing, most urgent client first.",
+        "Check each draft reply against your notes and fill in the blanks yourself.",
+        "Send each reply yourself. The prompt does not send, sign or book anything."
+      ],
+      "guardrails": [
+        "The prompt adds no fact beyond your notes, and it stops if a client is missing from them.",
+        "You send every reply yourself.",
+        "Prompt Builder tested this prompt in a plain chat with no tools, not inside OpenClaw or Executive Assistant. Test it in your own tool before you rely on it.",
+        "Check your tool's data rules before you paste client names."
+      ],
+      "claims": [
+        {
+          "text": "The source reports its own figures: about 9 hours a week of admin before and about 20 minutes a week after, mostly status writing and follow-ups.",
+          "label": "A",
+          "source": "https://dev.to/farooqshabbir/i-built-a-247-freelance-operations-agent-with-openclaw-it-runs-my-business-while-i-sleep-4lde",
+          "checked": "2026-12-28"
+        },
+        {
+          "text": "The Executive Assistant page says it delivers a morning briefing and a catch-up summary when you join a new room.",
+          "label": "V",
+          "source": "https://x.ai/bot/sf813cbd3aadad1cfda46",
+          "checked": "2026-12-28"
+        }
+      ],
+      "latest_bot_added_at": "2026-10-31T17:00:00.000Z",
+      "featured": {
+        "rank": 304,
+        "score": 67,
+        "money": 13,
+        "profile": 24,
+        "visuals": 20,
+        "difficulty": 10,
+        "override": null,
+        "rules": "https://moneywithai.net/llms.txt"
+      },
+      "url": "https://moneywithai.net/use-cases/run-client-admin-with-a-morning-briefing/",
+      "json_url": "https://moneywithai.net/api/v1/use-cases/run-client-admin-with-a-morning-briefing.json"
+    },
+    {
+      "type": "use-case",
+      "slug": "ask-your-internet-provider-for-a-lower-price",
+      "title": "Ask Your Internet Provider for a Lower Price",
+      "category": "Finance",
+      "category_slug": "finance",
+      "money_model": "Save costs",
+      "difficulty": "Beginner",
+      "summary": "Write one polite message to your provider asking for a lower price, with a reply ready if they say no and a list of what to get in writing.",
+      "money_potential": {
+        "tier": 1,
+        "symbol": "$",
+        "label": "Low",
+        "basis": "Assumes a household or small business with a monthly internet bill that the provider can lower.",
+        "claim_label": "E",
+        "note": "Value tiers are our rough estimates (labeled Estimate) of relative value to the business, each with its assumption. They are not promises, income claims or advice. Results depend on your market, offer and effort."
+      },
+      "how_it_makes_money": [
+        "A lower monthly bill, if the provider agrees.",
+        "Your speed, discounts and contract terms are named in the message, so you do not give them up by accident."
+      ],
+      "who_its_for": [
+        "Households and small businesses that pay a monthly internet bill."
+      ],
+      "stack": [
+        {
+          "bot": "meta-muse",
+          "name": "Meta Muse",
+          "role": "Listed for this prompt. Meta describes Muse as able to help with tasks such as lowering a bill; it does not name any internet provider.",
+          "creator": "Meta",
+          "tools": [
+            "Muse",
+            "WhatsApp"
+          ],
+          "url": "https://moneywithai.net/bots/meta-muse/",
+          "official_share_url": null
+        }
+      ],
+      "tools": [
+        "Muse",
+        "WhatsApp"
+      ],
+      "diagram": {
+        "engine": "The bot",
+        "inputs": [
+          {
+            "label": "Your bill: provider, speed, monthly price and tax",
+            "tool": null
+          }
+        ],
+        "steps": [
+          {
+            "order": 1,
+            "by": "meta-muse",
+            "name": "Meta Muse",
+            "does": "Drafts the message and the polite reply, if the bot is used",
+            "tools": [
+              "Muse",
+              "WhatsApp"
+            ]
+          },
+          {
+            "order": 2,
+            "by": "you",
+            "name": "You",
+            "does": "Sends the message and decides",
+            "tools": []
+          }
+        ],
+        "outputs": [
+          "One message to your provider",
+          "A list of what to get in writing"
+        ]
+      },
+      "steps": [
+        "Fill in the prompt with your provider, speed, monthly price, tax and target price.",
+        "Send the message to support yourself, or ask Muse to draft it and approve it.",
+        "If they say no, use the polite reply the prompt writes.",
+        "Ask for the price, tax and start date in writing before you accept."
+      ],
+      "guardrails": [
+        "You send and decide. The prompt does not call, sign up or switch providers.",
+        "Claim nothing you did not give the bot, including any rival offer.",
+        "Prompt Builder tested this prompt in a plain chat with no tools, not inside Meta Muse. Test it in your own tool before you rely on it."
+      ],
+      "claims": [
+        {
+          "text": "The Meta newsroom page gives lowering a bill as an example of a task Muse can help with.",
+          "label": "V",
+          "source": "https://about.fb.com/news/2026/09/introducing-muse-personal-ai-agent/",
+          "checked": "2026-12-28"
+        },
+        {
+          "text": "The Meta newsroom page says Muse asks for your approval before it sends an email or makes a purchase.",
+          "label": "V",
+          "source": "https://about.fb.com/news/2026/09/introducing-muse-personal-ai-agent/",
+          "checked": "2026-12-28"
+        }
+      ],
+      "latest_bot_added_at": "2026-12-28T05:00:00.000Z",
+      "featured": {
+        "rank": 284,
+        "score": 67,
+        "money": 13,
+        "profile": 24,
+        "visuals": 20,
+        "difficulty": 10,
+        "override": null,
+        "rules": "https://moneywithai.net/llms.txt"
+      },
+      "url": "https://moneywithai.net/use-cases/ask-your-internet-provider-for-a-lower-price/",
+      "json_url": "https://moneywithai.net/api/v1/use-cases/ask-your-internet-provider-for-a-lower-price.json"
+    },
+    {
+      "type": "use-case",
+      "slug": "book-lesson-trials-over-whatsapp",
+      "title": "Book Lesson Trials Over WhatsApp",
+      "category": "Leads and Sales",
+      "category_slug": "leads-and-sales",
+      "money_model": "Grow sales",
+      "difficulty": "Intermediate",
+      "summary": "A WhatsApp booking assistant asks for a name, a service and one of your listed times, then waits for you to confirm.",
+      "money_potential": {
+        "tier": 2,
+        "symbol": "$$",
+        "label": "Medium",
+        "basis": "Assumes a lesson business that books trial classes and has a paid WhatsApp plan.",
+        "claim_label": "E",
+        "note": "Value tiers are our rough estimates (labeled Estimate) of relative value to the business, each with its assumption. They are not promises, income claims or advice. Results depend on your market, offer and effort."
+      },
+      "how_it_makes_money": [
+        "Fewer messages to answer by hand for trial lessons.",
+        "Only the times you list can be booked, so the calendar stays in your hands."
+      ],
+      "who_its_for": [
+        "Language schools, tutors and other lesson businesses that take bookings on WhatsApp."
+      ],
+      "stack": [
+        {
+          "bot": "language-learning-chatbot-template",
+          "name": "Language Learning Chatbot Template",
+          "role": "A BotPenguin template for language schools that books a trial class in chat. On BotPenguin, WhatsApp needs a paid plan.",
+          "creator": "BotPenguin",
+          "tools": [
+            "BotPenguin",
+            "WhatsApp"
+          ],
+          "url": "https://moneywithai.net/bots/language-learning-chatbot-template/",
+          "official_share_url": null
+        }
+      ],
+      "tools": [
+        "BotPenguin",
+        "WhatsApp"
+      ],
+      "diagram": {
+        "engine": "The bot",
+        "inputs": [
+          {
+            "label": "Your listed times and services",
+            "tool": null
+          }
+        ],
+        "steps": [
+          {
+            "order": 1,
+            "by": "language-learning-chatbot-template",
+            "name": "Language Learning Chatbot Template",
+            "does": "Asks for a name, a service and one listed time",
+            "tools": [
+              "BotPenguin",
+              "WhatsApp"
+            ]
+          },
+          {
+            "order": 2,
+            "by": "you",
+            "name": "You",
+            "does": "Confirms each booking yourself",
+            "tools": []
+          }
+        ],
+        "outputs": [
+          "Booking requests with one listed time each"
+        ]
+      },
+      "steps": [
+        "Fill in the prompt with your business name, the owner's name and the times you can offer.",
+        "Connect the bot to WhatsApp on a paid BotPenguin plan, or test it in its web chat first.",
+        "Read each booking request and confirm it yourself.",
+        "Check that the calendar matches what the bot told the student."
+      ],
+      "guardrails": [
+        "WhatsApp needs a paid BotPenguin plan. The template page says its paid plans cover WhatsApp.",
+        "The bot never quotes a price or books a time that is not on your list.",
+        "Prompt Builder tested this prompt in a plain chat with no tools, not inside WhatsApp or BotPenguin. Test it in your own tool before you rely on it."
+      ],
+      "claims": [
+        {
+          "text": "The BotPenguin template page lists the template as free on its website channel, with WhatsApp, Facebook, Instagram and CRM integrations on paid plans.",
+          "label": "V",
+          "source": "https://botpenguin.com/chatbot-templates/language-learning",
+          "checked": "2026-12-28"
+        },
+        {
+          "text": "The Hacker News post says its author built his own AI agent for a tutoring company that books calendar appointments over WhatsApp, and shipped it in two days. It gives no client results.",
+          "label": "A",
+          "source": "https://news.ycombinator.com/item?id=47763262",
+          "checked": "2026-12-28"
+        }
+      ],
+      "latest_bot_added_at": "2026-12-17T05:00:00.000Z",
+      "featured": {
+        "rank": 187,
+        "score": 77,
+        "money": 27,
+        "profile": 24,
+        "visuals": 20,
+        "difficulty": 6,
+        "override": null,
+        "rules": "https://moneywithai.net/llms.txt"
+      },
+      "url": "https://moneywithai.net/use-cases/book-lesson-trials-over-whatsapp/",
+      "json_url": "https://moneywithai.net/api/v1/use-cases/book-lesson-trials-over-whatsapp.json"
+    },
+    {
+      "type": "use-case",
+      "slug": "turn-a-newsletter-into-linkedin-slides",
+      "title": "Turn a Newsletter into LinkedIn Slides",
+      "category": "Content and Marketing",
+      "category_slug": "content-and-marketing",
+      "money_model": "Grow sales",
+      "difficulty": "Beginner",
+      "summary": "Paste one newsletter section and get six LinkedIn slides: a title, four ideas from your text and one question for readers.",
+      "money_potential": {
+        "tier": 1,
+        "symbol": "$",
+        "label": "Low",
+        "basis": "Assumes a newsletter writer or small business that posts carousels on LinkedIn.",
+        "claim_label": "E",
+        "note": "Value tiers are our rough estimates (labeled Estimate) of relative value to the business, each with its assumption. They are not promises, income claims or advice. Results depend on your market, offer and effort."
+      },
+      "how_it_makes_money": [
+        "A carousel post from a newsletter you already wrote.",
+        "Slides built only from your text, so no new claims get added."
+      ],
+      "who_its_for": [
+        "Newsletter writers and small businesses that post carousels on LinkedIn."
+      ],
+      "stack": [
+        {
+          "bot": "carousel-publisher",
+          "name": "Carousel Publisher",
+          "role": "Another option for turning writing into carousels. The source used Claude, not this bot.",
+          "creator": "postnitro",
+          "tools": [
+            "PostNitro",
+            "LinkedIn",
+            "Instagram",
+            "Threads",
+            "TikTok"
+          ],
+          "url": "https://moneywithai.net/bots/carousel-publisher/",
+          "official_share_url": null
+        }
+      ],
+      "tools": [
+        "PostNitro",
+        "LinkedIn",
+        "Instagram",
+        "Threads",
+        "TikTok"
+      ],
+      "diagram": {
+        "engine": "Grok Bot",
+        "inputs": [
+          {
+            "label": "One newsletter section",
+            "tool": null
+          }
+        ],
+        "steps": [
+          {
+            "order": 1,
+            "by": "you",
+            "name": "You",
+            "does": "Paste one section into the prompt",
+            "tools": []
+          },
+          {
+            "order": 2,
+            "by": "carousel-publisher",
+            "name": "Carousel Publisher",
+            "does": "Another option for making carousels; the source used Claude, not this bot",
+            "tools": [
+              "PostNitro",
+              "LinkedIn",
+              "Instagram",
+              "Threads",
+              "TikTok"
+            ]
+          },
+          {
+            "order": 3,
+            "by": "you",
+            "name": "You",
+            "does": "Check the six slides and post them on LinkedIn",
+            "tools": []
+          }
+        ],
+        "outputs": [
+          "Six LinkedIn slides built from your text"
+        ]
+      },
+      "steps": [
+        "Paste one section of your newsletter into the prompt.",
+        "Check that each slide uses only your text.",
+        "Read the one-line note above the slides, and check any number it flags.",
+        "Post the slides on LinkedIn yourself."
+      ],
+      "guardrails": [
+        "The prompt leaves out any number, name or statistic that is not in your text, and says so.",
+        "Prompt Builder tested this prompt in a plain chat with no tools, not inside LinkedIn or Carousel Publisher. Test it in your own tool before you rely on it."
+      ],
+      "claims": [
+        {
+          "text": "The Substack post says its author made LinkedIn carousels in under five minutes using Claude Skills.",
+          "label": "A",
+          "source": "https://aimaker.substack.com/p/linkedin-carousel-generator-claude-skills",
+          "checked": "2026-12-28"
+        },
+        {
+          "text": "The Carousel Publisher page describes turning what you publish or write into carousels.",
+          "label": "V",
+          "source": "https://botdirectory.ai/bots/carousel-publisher/",
+          "checked": "2026-12-28"
+        }
+      ],
+      "latest_bot_added_at": "2026-10-25T06:00:00.000Z",
+      "featured": {
+        "rank": 314,
+        "score": 67,
+        "money": 13,
+        "profile": 24,
+        "visuals": 20,
+        "difficulty": 10,
+        "override": null,
+        "rules": "https://moneywithai.net/llms.txt"
+      },
+      "url": "https://moneywithai.net/use-cases/turn-a-newsletter-into-linkedin-slides/",
+      "json_url": "https://moneywithai.net/api/v1/use-cases/turn-a-newsletter-into-linkedin-slides.json"
+    },
+    {
+      "type": "use-case",
+      "slug": "get-a-sourced-research-briefing-from-one-chat",
+      "title": "Get a Sourced Research Briefing from One Chat",
+      "category": "Research and Ops",
+      "category_slug": "research-and-ops",
+      "money_model": "Save costs",
+      "difficulty": "Intermediate",
+      "summary": "Paste your sources and get a one-sentence claim, a one-line method and one limit for each, with any citation you cannot check marked UNCHECKED.",
+      "money_potential": {
+        "tier": 1,
+        "symbol": "$",
+        "label": "Low",
+        "basis": "Assumes an owner or analyst who reads a few sources before deciding.",
+        "claim_label": "E",
+        "note": "Value tiers are our rough estimates (labeled Estimate) of relative value to the business, each with its assumption. They are not promises, income claims or advice. Results depend on your market, offer and effort."
+      },
+      "how_it_makes_money": [
+        "Less time reading each source to pick out what matters.",
+        "Unchecked citations are marked, so you do not pass on a claim you have not verified."
+      ],
+      "who_its_for": [
+        "Owners, analysts and consultants who read sources before they decide."
+      ],
+      "stack": [
+        {
+          "bot": "hermes-agent",
+          "name": "Hermes Agent",
+          "role": "The bot the source used. It runs research tasks from a terminal or chat apps and can save a skill for a repeat task.",
+          "creator": "Nous Research",
+          "tools": [
+            "Telegram",
+            "Discord",
+            "Slack",
+            "WhatsApp",
+            "Nous Portal"
+          ],
+          "url": "https://moneywithai.net/bots/hermes-agent/",
+          "official_share_url": null
+        }
+      ],
+      "tools": [
+        "Telegram",
+        "Discord",
+        "Slack",
+        "WhatsApp",
+        "Nous Portal"
+      ],
+      "diagram": {
+        "engine": "The bot",
+        "inputs": [
+          {
+            "label": "Titles, links or text of your sources",
+            "tool": null
+          }
+        ],
+        "steps": [
+          {
+            "order": 1,
+            "by": "hermes-agent",
+            "name": "Hermes Agent",
+            "does": "Writes one claim, one method and one limit per source",
+            "tools": [
+              "Telegram",
+              "Discord",
+              "Slack",
+              "WhatsApp",
+              "Nous Portal"
+            ]
+          },
+          {
+            "order": 2,
+            "by": "you",
+            "name": "You",
+            "does": "Checks every UNCHECKED citation",
+            "tools": []
+          }
+        ],
+        "outputs": [
+          "A briefing with UNCHECKED marks"
+        ]
+      },
+      "steps": [
+        "Paste the titles, links or text of your sources into the prompt.",
+        "Read the briefing: one claim, one method and one limit per source.",
+        "Check every UNCHECKED citation against the source yourself.",
+        "Ask follow-up questions only about the text you pasted."
+      ],
+      "guardrails": [
+        "The source's own briefing needed minor edits, and some of its citations were redundant. Check every citation yourself before you pass the briefing on.",
+        "The prompt adds no sources, figures or quotes you did not give it.",
+        "Prompt Builder tested this prompt in a plain chat with no tools, not inside Hermes Agent. Test it in your own tool before you rely on it."
+      ],
+      "claims": [
+        {
+          "text": "The dev.to post says a briefing on three papers took about 6 minutes, saved about 35 minutes, and needed minor edits, with some citations redundant.",
+          "label": "A",
+          "source": "https://dev.to/prshant01/i-let-hermes-agent-run-my-workflow-for-a-week-heres-what-actually-happened-3hk5",
+          "checked": "2026-12-28"
+        },
+        {
+          "text": "The Hermes Agent docs describe web search, extract and browse tools, which come bundled with a Nous Portal subscription.",
+          "label": "V",
+          "source": "https://hermesagent.com/docs",
+          "checked": "2026-12-28"
+        }
+      ],
+      "latest_bot_added_at": "2026-12-28T05:00:00.000Z",
+      "featured": {
+        "rank": 334,
+        "score": 63,
+        "money": 13,
+        "profile": 24,
+        "visuals": 20,
+        "difficulty": 6,
+        "override": null,
+        "rules": "https://moneywithai.net/llms.txt"
+      },
+      "url": "https://moneywithai.net/use-cases/get-a-sourced-research-briefing-from-one-chat/",
+      "json_url": "https://moneywithai.net/api/v1/use-cases/get-a-sourced-research-briefing-from-one-chat.json"
     },
     {
       "type": "use-case",
@@ -35146,7 +36750,7 @@
         "Shopify"
       ],
       "diagram": {
-        "engine": "Grok Bot",
+        "engine": "The bot",
         "inputs": [
           {
             "label": "Product photos and a price list",
@@ -35505,7 +37109,7 @@
       "claims": [],
       "latest_bot_added_at": "2026-10-29T10:00:00.000Z",
       "featured": {
-        "rank": 312,
+        "rank": 326,
         "score": 65,
         "money": 13,
         "profile": 26,
@@ -35577,7 +37181,7 @@
         "Gmail"
       ],
       "diagram": {
-        "engine": "Grok Bot",
+        "engine": "The bot",
         "inputs": [
           {
             "label": "A contract sheet",
@@ -35898,7 +37502,7 @@
       "claims": [],
       "latest_bot_added_at": "2026-10-30T10:00:00.000Z",
       "featured": {
-        "rank": 237,
+        "rank": 238,
         "score": 69,
         "money": 13,
         "profile": 26,
@@ -36296,7 +37900,7 @@
       "claims": [],
       "latest_bot_added_at": "2026-10-30T10:00:00.000Z",
       "featured": {
-        "rank": 309,
+        "rank": 323,
         "score": 65,
         "money": 13,
         "profile": 26,
@@ -36443,7 +38047,7 @@
       "claims": [],
       "latest_bot_added_at": "2026-10-30T10:00:00.000Z",
       "featured": {
-        "rank": 244,
+        "rank": 245,
         "score": 69,
         "money": 13,
         "profile": 26,
@@ -36520,7 +38124,7 @@
         "Google Translate"
       ],
       "diagram": {
-        "engine": "Grok Bot",
+        "engine": "The bot",
         "inputs": [
           {
             "label": "Your business chats",
@@ -36785,7 +38389,7 @@
         "Google Sheets"
       ],
       "diagram": {
-        "engine": "Grok Bot",
+        "engine": "The bot",
         "inputs": [
           {
             "label": "Parts and photos",
@@ -37009,7 +38613,7 @@
       "claims": [],
       "latest_bot_added_at": "2026-10-31T10:00:00.000Z",
       "featured": {
-        "rank": 308,
+        "rank": 322,
         "score": 65,
         "money": 13,
         "profile": 26,
@@ -37222,7 +38826,7 @@
         "Google Sheets"
       ],
       "diagram": {
-        "engine": "Grok Bot",
+        "engine": "The bot",
         "inputs": [
           {
             "label": "Room photos",
@@ -37350,7 +38954,7 @@
         "Google Sheets"
       ],
       "diagram": {
-        "engine": "Grok Bot",
+        "engine": "The bot",
         "inputs": [
           {
             "label": "Public storm reports",
@@ -38452,7 +40056,7 @@
       "claims": [],
       "latest_bot_added_at": "2026-11-01T10:00:00.000Z",
       "featured": {
-        "rank": 267,
+        "rank": 268,
         "score": 69,
         "money": 13,
         "profile": 26,
@@ -38589,7 +40193,7 @@
       "claims": [],
       "latest_bot_added_at": "2026-11-01T10:00:00.000Z",
       "featured": {
-        "rank": 307,
+        "rank": 321,
         "score": 65,
         "money": 13,
         "profile": 26,
@@ -38867,7 +40471,7 @@
       "claims": [],
       "latest_bot_added_at": "2026-11-01T10:00:00.000Z",
       "featured": {
-        "rank": 272,
+        "rank": 273,
         "score": 69,
         "money": 13,
         "profile": 26,
@@ -38950,7 +40554,7 @@
         "OpenAI"
       ],
       "diagram": {
-        "engine": "Grok Bot",
+        "engine": "The bot",
         "inputs": [
           {
             "label": "Services, hours and booking rules",
@@ -39250,7 +40854,7 @@
         "Google Sheets"
       ],
       "diagram": {
-        "engine": "Grok Bot",
+        "engine": "The bot",
         "inputs": [
           {
             "label": "Product brief and real costs",
@@ -39319,7 +40923,7 @@
       "claims": [],
       "latest_bot_added_at": "2026-11-07T10:00:00.000Z",
       "featured": {
-        "rank": 251,
+        "rank": 252,
         "score": 69,
         "money": 13,
         "profile": 26,
@@ -39470,7 +41074,7 @@
       "claims": [],
       "latest_bot_added_at": "2026-11-08T10:00:00.000Z",
       "featured": {
-        "rank": 238,
+        "rank": 239,
         "score": 69,
         "money": 13,
         "profile": 26,
@@ -39845,7 +41449,7 @@
         "OpenAI"
       ],
       "diagram": {
-        "engine": "Grok Bot",
+        "engine": "The bot",
         "inputs": [
           {
             "label": "Registrar account",
@@ -39914,7 +41518,7 @@
       "claims": [],
       "latest_bot_added_at": "2026-11-08T10:00:00.000Z",
       "featured": {
-        "rank": 246,
+        "rank": 247,
         "score": 69,
         "money": 13,
         "profile": 26,
@@ -40057,7 +41661,7 @@
       "claims": [],
       "latest_bot_added_at": "2026-11-08T10:00:00.000Z",
       "featured": {
-        "rank": 230,
+        "rank": 231,
         "score": 69,
         "money": 13,
         "profile": 26,
@@ -40299,7 +41903,7 @@
       "claims": [],
       "latest_bot_added_at": "2026-11-11T08:07:15.000Z",
       "featured": {
-        "rank": 236,
+        "rank": 237,
         "score": 69,
         "money": 13,
         "profile": 26,
@@ -40371,7 +41975,7 @@
         "Shopify"
       ],
       "diagram": {
-        "engine": "Grok Bot",
+        "engine": "The bot",
         "inputs": [
           {
             "label": "Brand details",
@@ -40979,7 +42583,7 @@
       "claims": [],
       "latest_bot_added_at": "2026-11-13T10:00:00.000Z",
       "featured": {
-        "rank": 268,
+        "rank": 269,
         "score": 69,
         "money": 13,
         "profile": 26,
@@ -41176,7 +42780,7 @@
         "Shopify"
       ],
       "diagram": {
-        "engine": "Grok Bot",
+        "engine": "The bot",
         "inputs": [
           {
             "label": "Competitor product pages",
@@ -41445,7 +43049,7 @@
         "SELISE Signature"
       ],
       "diagram": {
-        "engine": "Grok Bot",
+        "engine": "The bot",
         "inputs": [
           {
             "label": "Sales call notes",
@@ -41707,7 +43311,7 @@
         "SELISE Signature"
       ],
       "diagram": {
-        "engine": "Grok Bot",
+        "engine": "The bot",
         "inputs": [
           {
             "label": "Contract renewal dates and notice periods",
@@ -42211,7 +43815,7 @@
         "Shopify"
       ],
       "diagram": {
-        "engine": "Grok Bot",
+        "engine": "The bot",
         "inputs": [
           {
             "label": "Your shop data",
@@ -42331,7 +43935,7 @@
         "Shopify"
       ],
       "diagram": {
-        "engine": "Grok Bot",
+        "engine": "The bot",
         "inputs": [
           {
             "label": "Your shop data",
@@ -42382,7 +43986,7 @@
       "claims": [],
       "latest_bot_added_at": "2026-10-25T06:00:00.000Z",
       "featured": {
-        "rank": 228,
+        "rank": 229,
         "score": 69,
         "money": 13,
         "profile": 26,
@@ -42738,7 +44342,7 @@
       "claims": [],
       "latest_bot_added_at": "2026-11-23T07:00:00.000Z",
       "featured": {
-        "rank": 269,
+        "rank": 270,
         "score": 69,
         "money": 13,
         "profile": 26,
@@ -42810,7 +44414,7 @@
         "Threads"
       ],
       "diagram": {
-        "engine": "Grok Bot",
+        "engine": "The bot",
         "inputs": [
           {
             "label": "Open quotes and dates",
@@ -42865,7 +44469,7 @@
       "claims": [],
       "latest_bot_added_at": "2026-10-31T16:00:00.000Z",
       "featured": {
-        "rank": 263,
+        "rank": 264,
         "score": 69,
         "money": 13,
         "profile": 26,
@@ -42981,7 +44585,7 @@
       "claims": [],
       "latest_bot_added_at": "2026-10-31T16:00:00.000Z",
       "featured": {
-        "rank": 276,
+        "rank": 277,
         "score": 69,
         "money": 13,
         "profile": 26,
@@ -43108,7 +44712,7 @@
       "claims": [],
       "latest_bot_added_at": "2026-10-25T06:00:00.000Z",
       "featured": {
-        "rank": 265,
+        "rank": 266,
         "score": 69,
         "money": 13,
         "profile": 26,
@@ -43233,7 +44837,7 @@
       "claims": [],
       "latest_bot_added_at": "2026-10-24T08:00:00.000Z",
       "featured": {
-        "rank": 273,
+        "rank": 274,
         "score": 69,
         "money": 13,
         "profile": 26,
@@ -44640,7 +46244,7 @@
       "claims": [],
       "latest_bot_added_at": "2026-11-26T10:00:00.000Z",
       "featured": {
-        "rank": 234,
+        "rank": 235,
         "score": 69,
         "money": 13,
         "profile": 26,
@@ -44992,7 +46596,7 @@
       "claims": [],
       "latest_bot_added_at": "2026-11-26T10:00:00.000Z",
       "featured": {
-        "rank": 243,
+        "rank": 244,
         "score": 69,
         "money": 13,
         "profile": 26,
@@ -45231,7 +46835,7 @@
       "claims": [],
       "latest_bot_added_at": "2026-11-27T04:00:00.000Z",
       "featured": {
-        "rank": 229,
+        "rank": 230,
         "score": 69,
         "money": 13,
         "profile": 26,
@@ -45466,7 +47070,7 @@
       "claims": [],
       "latest_bot_added_at": "2026-11-27T04:00:00.000Z",
       "featured": {
-        "rank": 249,
+        "rank": 250,
         "score": 69,
         "money": 13,
         "profile": 26,
@@ -45586,7 +47190,7 @@
       "claims": [],
       "latest_bot_added_at": "2026-11-27T04:00:00.000Z",
       "featured": {
-        "rank": 241,
+        "rank": 242,
         "score": 69,
         "money": 13,
         "profile": 26,
@@ -45895,7 +47499,7 @@
         "Shopify"
       ],
       "diagram": {
-        "engine": "Grok Bot",
+        "engine": "The bot",
         "inputs": [
           {
             "label": "Paid orders and a stock list",
@@ -45947,7 +47551,7 @@
       "claims": [],
       "latest_bot_added_at": "2026-11-28T10:00:00.000Z",
       "featured": {
-        "rank": 264,
+        "rank": 265,
         "score": 69,
         "money": 13,
         "profile": 26,
@@ -46184,7 +47788,7 @@
       "claims": [],
       "latest_bot_added_at": "2026-11-28T10:00:00.000Z",
       "featured": {
-        "rank": 208,
+        "rank": 209,
         "score": 76,
         "money": 27,
         "profile": 26,
@@ -46301,7 +47905,7 @@
       "claims": [],
       "latest_bot_added_at": "2026-11-29T10:00:00.000Z",
       "featured": {
-        "rank": 260,
+        "rank": 261,
         "score": 69,
         "money": 13,
         "profile": 26,
@@ -46418,7 +48022,7 @@
       "claims": [],
       "latest_bot_added_at": "2026-11-29T10:00:00.000Z",
       "featured": {
-        "rank": 250,
+        "rank": 251,
         "score": 69,
         "money": 13,
         "profile": 26,
@@ -46538,7 +48142,7 @@
       "claims": [],
       "latest_bot_added_at": "2026-11-29T10:00:00.000Z",
       "featured": {
-        "rank": 247,
+        "rank": 248,
         "score": 69,
         "money": 13,
         "profile": 26,
@@ -46781,7 +48385,7 @@
       "claims": [],
       "latest_bot_added_at": "2026-11-29T10:00:00.000Z",
       "featured": {
-        "rank": 275,
+        "rank": 276,
         "score": 69,
         "money": 13,
         "profile": 26,

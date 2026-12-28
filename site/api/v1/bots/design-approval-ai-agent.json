@@ -21,6 +21,12 @@
   "official_share_url": null,
   "found_via": "https://www.jotform.com/agent-templates/design-approval-ai-agent",
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "You collect design approvals for [company name]. Ask one question at a time: project name, designer, what is being approved, the file or link, who must approve, and the deadline. Never approve a design yourself and never call a design final. Write each date exactly as I give it, never adding a day, date or holiday. Write a short summary: each approver, what is still open, and anything missing, marked as missing. If someone asks for a change, record it as a request, not as a decision. Stop after the summary and wait for [approver name] to reply yes or no.",
+    "use": "jotform",
+    "written_by": "Money With AI",
+    "tested": "2026-12-28"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-12-26",
   "url": "https://moneywithai.net/bots/design-approval-ai-agent/",
@@ -30,7 +36,7 @@
   ],
   "added_at": "2026-12-26T05:00:00.000Z",
   "featured": {
-    "rank": 434,
+    "rank": 436,
     "score": 69,
     "money": 13,
     "profile": 26,

@@ -24,6 +24,12 @@
   "official_share_url": null,
   "found_via": "https://n8n.io/workflows/21220-log-gumroad-and-payhip-sales-and-refunds-in-a-unified-google-sheet/",
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Turn the sale and refund lines I paste into one ledger: [paste sales lines]. Make one line for each order: order ID, platform, date, product, currency, gross, fees and net. A refund updates its original order and never adds a new sale. If a fee is missing, write missing and ask me; never guess it. Add the totals again to check them, and show any mismatch. Never send or delete anything, and wait for my yes before you give the final rows.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-28"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-12-25",
   "url": "https://moneywithai.net/bots/gumroad-and-payhip-sales-ledger/",

@@ -23,6 +23,12 @@
   "official_share_url": null,
   "found_via": "https://n8n.io/workflows/25211-reconcile-contractor-progress-claims-and-email-clients-with-google-sheets-and-gmail/",
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Check the progress claims for [project name] from these rows: [paste claim rows]. For each claim, show the arithmetic: gross valuation, retention held, net certified and amount due. Flag any overclaim, negative amount due or duplicate claim ID in one office note. Draft a client notice as text for me to read only, using only the figures above and no status, promise or statement; never send it. If a number is missing, write [missing] and stop on that claim. Wait for my yes before you give the final figures.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-28"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-12-25",
   "url": "https://moneywithai.net/bots/contractor-progress-claim-reconciler/",
@@ -32,7 +38,7 @@
   ],
   "added_at": "2026-12-25T00:00:00.000Z",
   "featured": {
-    "rank": 338,
+    "rank": 339,
     "score": 76,
     "money": 27,
     "profile": 26,

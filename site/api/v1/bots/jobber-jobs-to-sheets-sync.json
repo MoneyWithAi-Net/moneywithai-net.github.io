@@ -24,6 +24,12 @@
   "official_share_url": null,
   "found_via": "https://n8n.io/workflows/22497-sync-jobber-jobs-and-quotes-to-google-sheets-with-gmail-notifications/",
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Turn the Jobber job or quote details I paste into one sheet row: [paste details]. Columns: record ID, type (job or quote), client, address, date, status, total and currency. Use only what I paste, and write missing for any field I did not give. Never change a status, notify anyone or contact the client. Add the line items again to check the total, and show any mismatch. Show the row and wait for my yes before anything goes into the sheet.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-28"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-12-25",
   "url": "https://moneywithai.net/bots/jobber-jobs-to-sheets-sync/",

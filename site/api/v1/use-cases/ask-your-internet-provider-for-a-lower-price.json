@@ -1,0 +1,113 @@
+{
+  "type": "use-case",
+  "slug": "ask-your-internet-provider-for-a-lower-price",
+  "title": "Ask Your Internet Provider for a Lower Price",
+  "category": "Finance",
+  "category_slug": "finance",
+  "money_model": "Save costs",
+  "difficulty": "Beginner",
+  "summary": "Write one polite message to your provider asking for a lower price, with a reply ready if they say no and a list of what to get in writing.",
+  "money_potential": {
+    "tier": 1,
+    "symbol": "$",
+    "label": "Low",
+    "basis": "Assumes a household or small business with a monthly internet bill that the provider can lower.",
+    "claim_label": "E",
+    "note": "Value tiers are our rough estimates (labeled Estimate) of relative value to the business, each with its assumption. They are not promises, income claims or advice. Results depend on your market, offer and effort."
+  },
+  "how_it_makes_money": [
+    "A lower monthly bill, if the provider agrees.",
+    "Your speed, discounts and contract terms are named in the message, so you do not give them up by accident."
+  ],
+  "who_its_for": [
+    "Households and small businesses that pay a monthly internet bill."
+  ],
+  "stack": [
+    {
+      "bot": "meta-muse",
+      "name": "Meta Muse",
+      "role": "Listed for this prompt. Meta describes Muse as able to help with tasks such as lowering a bill; it does not name any internet provider.",
+      "creator": "Meta",
+      "tools": [
+        "Muse",
+        "WhatsApp"
+      ],
+      "url": "https://moneywithai.net/bots/meta-muse/",
+      "official_share_url": null
+    }
+  ],
+  "tools": [
+    "Muse",
+    "WhatsApp"
+  ],
+  "diagram": {
+    "engine": "The bot",
+    "inputs": [
+      {
+        "label": "Your bill: provider, speed, monthly price and tax",
+        "tool": null
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "by": "meta-muse",
+        "name": "Meta Muse",
+        "does": "Drafts the message and the polite reply, if the bot is used",
+        "tools": [
+          "Muse",
+          "WhatsApp"
+        ]
+      },
+      {
+        "order": 2,
+        "by": "you",
+        "name": "You",
+        "does": "Sends the message and decides",
+        "tools": []
+      }
+    ],
+    "outputs": [
+      "One message to your provider",
+      "A list of what to get in writing"
+    ]
+  },
+  "steps": [
+    "Fill in the prompt with your provider, speed, monthly price, tax and target price.",
+    "Send the message to support yourself, or ask Muse to draft it and approve it.",
+    "If they say no, use the polite reply the prompt writes.",
+    "Ask for the price, tax and start date in writing before you accept."
+  ],
+  "guardrails": [
+    "You send and decide. The prompt does not call, sign up or switch providers.",
+    "Claim nothing you did not give the bot, including any rival offer.",
+    "Prompt Builder tested this prompt in a plain chat with no tools, not inside Meta Muse. Test it in your own tool before you rely on it."
+  ],
+  "claims": [
+    {
+      "text": "The Meta newsroom page gives lowering a bill as an example of a task Muse can help with.",
+      "label": "V",
+      "source": "https://about.fb.com/news/2026/09/introducing-muse-personal-ai-agent/",
+      "checked": "2026-12-28"
+    },
+    {
+      "text": "The Meta newsroom page says Muse asks for your approval before it sends an email or makes a purchase.",
+      "label": "V",
+      "source": "https://about.fb.com/news/2026/09/introducing-muse-personal-ai-agent/",
+      "checked": "2026-12-28"
+    }
+  ],
+  "latest_bot_added_at": "2026-12-28T05:00:00.000Z",
+  "featured": {
+    "rank": 284,
+    "score": 67,
+    "money": 13,
+    "profile": 24,
+    "visuals": 20,
+    "difficulty": 10,
+    "override": null,
+    "rules": "https://moneywithai.net/llms.txt"
+  },
+  "url": "https://moneywithai.net/use-cases/ask-your-internet-provider-for-a-lower-price/",
+  "json_url": "https://moneywithai.net/api/v1/use-cases/ask-your-internet-provider-for-a-lower-price.json"
+}

@@ -1,0 +1,102 @@
+{
+  "type": "use-case",
+  "slug": "collect-landscaping-project-briefs-in-one-chat",
+  "title": "Collect Landscaping Project Briefs in One Chat",
+  "category": "Client Services",
+  "category_slug": "client-services",
+  "money_model": "Grow sales",
+  "difficulty": "Beginner",
+  "summary": "Clients describe a garden project, budget and timeline in a chat, so you can quote with the brief in hand.",
+  "money_potential": {
+    "tier": 1,
+    "symbol": "$",
+    "label": "Low",
+    "basis": "Assumes a landscaper who visits each site before quoting.",
+    "claim_label": "E",
+    "note": "Value tiers are our rough estimates (labeled Estimate) of relative value to the business, each with its assumption. They are not promises, income claims or advice. Results depend on your market, offer and effort."
+  },
+  "how_it_makes_money": [
+    "Project briefs arrive with budget and timeline, so you can judge fit before the visit.",
+    "Site visits can be booked from the same conversation."
+  ],
+  "who_its_for": [
+    "Landscaping companies that quote new projects.",
+    "Garden designers who write client proposals."
+  ],
+  "stack": [
+    {
+      "bot": "landscaping-quotation-ai-agent",
+      "name": "Landscaping Quotation AI Agent",
+      "role": "Collects client contact details, the project description, budget expectations and preferred timelines.",
+      "creator": "Jotform",
+      "tools": [
+        "Jotform"
+      ],
+      "url": "https://moneywithai.net/bots/landscaping-quotation-ai-agent/",
+      "official_share_url": null
+    }
+  ],
+  "tools": [
+    "Jotform"
+  ],
+  "diagram": {
+    "engine": "The bot",
+    "inputs": [
+      {
+        "label": "A client with a garden project",
+        "tool": null
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "by": "landscaping-quotation-ai-agent",
+        "name": "Landscaping Quotation AI Agent",
+        "does": "Collects the project description, budget and timeline",
+        "tools": [
+          "Jotform"
+        ]
+      },
+      {
+        "order": 2,
+        "by": "you",
+        "name": "You",
+        "does": "Visits the site and writes the quote",
+        "tools": []
+      }
+    ],
+    "outputs": [
+      "A quote for the client"
+    ]
+  },
+  "steps": [
+    "Start from the Landscaping Quotation template on Jotform and add your services and materials.",
+    "Send a test request and check it has what you need to quote.",
+    "Visit the site, then write the quote yourself."
+  ],
+  "guardrails": [
+    "You write the quote. The template does not price jobs (our suggestion).",
+    "Follow up on requests without a booked site visit within two days (our suggestion)."
+  ],
+  "claims": [
+    {
+      "text": "The page says the agent collects client contact information, project descriptions, budget expectations and preferred timelines.",
+      "label": "V",
+      "source": "https://www.jotform.com/agent-templates/landscaping-quotation-ai-agent",
+      "checked": "2026-12-28"
+    }
+  ],
+  "latest_bot_added_at": "2026-12-21T05:00:00.000Z",
+  "featured": {
+    "rank": 293,
+    "score": 67,
+    "money": 13,
+    "profile": 24,
+    "visuals": 20,
+    "difficulty": 10,
+    "override": null,
+    "rules": "https://moneywithai.net/llms.txt"
+  },
+  "url": "https://moneywithai.net/use-cases/collect-landscaping-project-briefs-in-one-chat/",
+  "json_url": "https://moneywithai.net/api/v1/use-cases/collect-landscaping-project-briefs-in-one-chat.json"
+}

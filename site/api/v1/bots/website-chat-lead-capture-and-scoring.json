@@ -1,0 +1,44 @@
+{
+  "type": "bot",
+  "slug": "website-chat-lead-capture-and-scoring",
+  "name": "Website Chat Lead Capture and Scoring",
+  "category": "Leads and Sales",
+  "sub_use_case": "Inbound qualification",
+  "summary": "An n8n template for a website chat: visitors give a name and email before the AI answers from your knowledge base, then the lead is saved, scored and sent to Slack.",
+  "tools": [
+    "n8n",
+    "Gemini",
+    "Supabase",
+    "Google Sheets",
+    "Slack"
+  ],
+  "creator": {
+    "handle": "Dean Pike",
+    "url": "https://n8n.io/creators/deanjp/"
+  },
+  "scouted_by": null,
+  "source": {
+    "kind": "web",
+    "url": "https://n8n.io/workflows/10534/",
+    "published": "2025-11-05"
+  },
+  "official_share_url": null,
+  "found_via": "https://n8n.io/workflows/10534/",
+  "prompt_included": false,
+  "proof_level": "source_verified",
+  "last_checked": "2026-12-28",
+  "url": "https://moneywithai.net/bots/website-chat-lead-capture-and-scoring/",
+  "json_url": "https://moneywithai.net/api/v1/bots/website-chat-lead-capture-and-scoring.json",
+  "use_cases": [],
+  "added_at": "2026-12-28T05:00:00.000Z",
+  "featured": {
+    "rank": 872,
+    "score": 36,
+    "money": 0,
+    "profile": 26,
+    "visuals": 10,
+    "difficulty": 0,
+    "override": null,
+    "rules": "https://moneywithai.net/llms.txt"
+  }
+}

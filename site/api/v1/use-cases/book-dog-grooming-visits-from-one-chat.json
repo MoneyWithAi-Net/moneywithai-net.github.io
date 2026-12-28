@@ -1,0 +1,102 @@
+{
+  "type": "use-case",
+  "slug": "book-dog-grooming-visits-from-one-chat",
+  "title": "Book Dog Grooming Visits from One Chat",
+  "category": "Client Services",
+  "category_slug": "client-services",
+  "money_model": "Save time",
+  "difficulty": "Beginner",
+  "summary": "Owners book a grooming visit in a chat and give the pet details the groomer needs before the appointment.",
+  "money_potential": {
+    "tier": 1,
+    "symbol": "$",
+    "label": "Low",
+    "basis": "Assumes a groomer who confirms each time slot by hand.",
+    "claim_label": "E",
+    "note": "Value tiers are our rough estimates (labeled Estimate) of relative value to the business, each with its assumption. They are not promises, income claims or advice. Results depend on your market, offer and effort."
+  },
+  "how_it_makes_money": [
+    "Pet details and special instructions reach the groomer before the visit.",
+    "Fewer calls to ask for a pet name, breed or handling need."
+  ],
+  "who_its_for": [
+    "Dog groomers and small salons.",
+    "Pet service providers who take bookings by phone or message."
+  ],
+  "stack": [
+    {
+      "bot": "dog-grooming-ai-agent",
+      "name": "Dog Grooming AI Agent",
+      "role": "Takes the appointment request and collects pet name, breed, age, health concerns and grooming instructions.",
+      "creator": "Jotform",
+      "tools": [
+        "Jotform"
+      ],
+      "url": "https://moneywithai.net/bots/dog-grooming-ai-agent/",
+      "official_share_url": null
+    }
+  ],
+  "tools": [
+    "Jotform"
+  ],
+  "diagram": {
+    "engine": "The bot",
+    "inputs": [
+      {
+        "label": "An owner who wants a grooming visit",
+        "tool": null
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "by": "dog-grooming-ai-agent",
+        "name": "Dog Grooming AI Agent",
+        "does": "Collects the pet details and grooming instructions",
+        "tools": [
+          "Jotform"
+        ]
+      },
+      {
+        "order": 2,
+        "by": "you",
+        "name": "You",
+        "does": "Confirms the time slot",
+        "tools": []
+      }
+    ],
+    "outputs": [
+      "A confirmed grooming visit"
+    ]
+  },
+  "steps": [
+    "Start from the Dog Grooming template on Jotform and add your services and opening hours.",
+    "Run three test conversations yourself and check the details it collects.",
+    "Confirm each time slot yourself, then add it to your diary."
+  ],
+  "guardrails": [
+    "A person confirms every time slot before the visit (our suggestion).",
+    "Health concerns are notes for the groomer. The agent gives no veterinary advice (our suggestion)."
+  ],
+  "claims": [
+    {
+      "text": "The page says the agent collects pet names, breeds, health concerns and grooming instructions, so groomers can prepare for each appointment.",
+      "label": "V",
+      "source": "https://www.jotform.com/agent-templates/dog-grooming-ai-agent",
+      "checked": "2026-12-28"
+    }
+  ],
+  "latest_bot_added_at": "2026-12-17T05:00:00.000Z",
+  "featured": {
+    "rank": 285,
+    "score": 67,
+    "money": 13,
+    "profile": 24,
+    "visuals": 20,
+    "difficulty": 10,
+    "override": null,
+    "rules": "https://moneywithai.net/llms.txt"
+  },
+  "url": "https://moneywithai.net/use-cases/book-dog-grooming-visits-from-one-chat/",
+  "json_url": "https://moneywithai.net/api/v1/use-cases/book-dog-grooming-visits-from-one-chat.json"
+}

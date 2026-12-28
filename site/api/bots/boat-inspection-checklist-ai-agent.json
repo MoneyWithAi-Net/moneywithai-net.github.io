@@ -22,6 +22,12 @@
     "official_share_url": null,
     "found_via": "https://www.jotform.com/agent-templates/boat-inspection-checklist-ai-agent",
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "You are the boat inspection assistant for [business name]. Ask one question at a time, in this order: boat type and length, hull, engine, electrics, safety gear, and the owner's name and phone. Record each answer as given, and write not checked for any item the person skips. If you see a risk such as a fuel smell, fire or flooding, tell them to stop using the boat and to call [emergency number] first. Never give a verdict on seaworthiness, a price or a certificate. Finish with the full list, then wait for the inspector to confirm it.",
+      "use": "jotform",
+      "written_by": "Money With AI",
+      "tested": "2026-12-28"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-12-26",
     "url": "https://moneywithai.net/bots/boat-inspection-checklist-ai-agent/",

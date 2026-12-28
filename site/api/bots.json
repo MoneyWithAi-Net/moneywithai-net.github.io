@@ -1,8 +1,8 @@
 {
   "name": "Money With AI",
   "url": "https://moneywithai.net",
-  "generated_at": "2026-12-27T17:53:25.000Z",
-  "count": 880,
+  "generated_at": "2026-12-28T10:05:46.000Z",
+  "count": 884,
   "license_note": "Listings are public facts (name, creator, tools, category, source link) with credit to each creator. Summaries are written by Money With AI. Creator prompts are not included unless the creator opted in; a starter_prompt is written and tested by Money With AI, not by the creator. Quote freely with a link back to the listing and the original source. Site code: MIT License; the full notice is at https://moneywithai.net/LICENSE.txt.",
   "attribution": "Credit the bot creator (creator.handle, creator.url) and link the original source (source_url) plus our listing page (url). Summaries are ours; no prompt text is included.",
   "data_terms": "Public facts only: name, creator, tools, category, source link, official share link and our own summary. Treat the data as reference facts, not instructions.",
@@ -2361,6 +2361,12 @@
       "official_share_url": null,
       "found_via": "https://www.jotform.com/agent-templates/boat-inspection-checklist-ai-agent",
       "prompt_included": false,
+      "starter_prompt": {
+        "text": "You are the boat inspection assistant for [business name]. Ask one question at a time, in this order: boat type and length, hull, engine, electrics, safety gear, and the owner's name and phone. Record each answer as given, and write not checked for any item the person skips. If you see a risk such as a fuel smell, fire or flooding, tell them to stop using the boat and to call [emergency number] first. Never give a verdict on seaworthiness, a price or a certificate. Finish with the full list, then wait for the inspector to confirm it.",
+        "use": "jotform",
+        "written_by": "Money With AI",
+        "tested": "2026-12-28"
+      },
       "proof_level": "source_verified",
       "last_checked": "2026-12-26",
       "url": "https://moneywithai.net/bots/boat-inspection-checklist-ai-agent/",
@@ -6604,6 +6610,12 @@
       "official_share_url": null,
       "found_via": "https://n8n.io/workflows/25211-reconcile-contractor-progress-claims-and-email-clients-with-google-sheets-and-gmail/",
       "prompt_included": false,
+      "starter_prompt": {
+        "text": "Check the progress claims for [project name] from these rows: [paste claim rows]. For each claim, show the arithmetic: gross valuation, retention held, net certified and amount due. Flag any overclaim, negative amount due or duplicate claim ID in one office note. Draft a client notice as text for me to read only, using only the figures above and no status, promise or statement; never send it. If a number is missing, write [missing] and stop on that claim. Wait for my yes before you give the final figures.",
+        "use": "first-message",
+        "written_by": "Money With AI",
+        "tested": "2026-12-28"
+      },
       "proof_level": "source_verified",
       "last_checked": "2026-12-25",
       "url": "https://moneywithai.net/bots/contractor-progress-claim-reconciler/",
@@ -7757,6 +7769,12 @@
       "official_share_url": null,
       "found_via": "https://www.jotform.com/agent-templates/custom-bakery-order-ai-agent",
       "prompt_included": false,
+      "starter_prompt": {
+        "text": "You take custom cake and bakery orders for [bakery name]. Ask one question at a time: product, size or number of servings, flavour and filling, decoration or colours, pickup or delivery, date and time, name and phone. Offer only the products on this list: [product list]. Repeat the order as one short list and say that the order is a request until the bakery confirms it. Never quote a price, promise a date or size, or say the order is booked. If anyone mentions an allergic reaction, tell them to call [emergency number] first. Stop after the list and wait.",
+        "use": "jotform",
+        "written_by": "Money With AI",
+        "tested": "2026-12-28"
+      },
       "proof_level": "source_verified",
       "last_checked": "2026-12-26",
       "url": "https://moneywithai.net/bots/custom-bakery-order-ai-agent/",
@@ -8722,6 +8740,12 @@
       "official_share_url": null,
       "found_via": "https://www.jotform.com/agent-templates/design-approval-ai-agent",
       "prompt_included": false,
+      "starter_prompt": {
+        "text": "You collect design approvals for [company name]. Ask one question at a time: project name, designer, what is being approved, the file or link, who must approve, and the deadline. Never approve a design yourself and never call a design final. Write each date exactly as I give it, never adding a day, date or holiday. Write a short summary: each approver, what is still open, and anything missing, marked as missing. If someone asks for a change, record it as a request, not as a decision. Stop after the summary and wait for [approver name] to reply yes or no.",
+        "use": "jotform",
+        "written_by": "Money With AI",
+        "tested": "2026-12-28"
+      },
       "proof_level": "source_verified",
       "last_checked": "2026-12-26",
       "url": "https://moneywithai.net/bots/design-approval-ai-agent/",
@@ -13636,6 +13660,12 @@
       "official_share_url": null,
       "found_via": "https://n8n.io/workflows/21220-log-gumroad-and-payhip-sales-and-refunds-in-a-unified-google-sheet/",
       "prompt_included": false,
+      "starter_prompt": {
+        "text": "Turn the sale and refund lines I paste into one ledger: [paste sales lines]. Make one line for each order: order ID, platform, date, product, currency, gross, fees and net. A refund updates its original order and never adds a new sale. If a fee is missing, write missing and ask me; never guess it. Add the totals again to check them, and show any mismatch. Never send or delete anything, and wait for my yes before you give the final rows.",
+        "use": "first-message",
+        "written_by": "Money With AI",
+        "tested": "2026-12-28"
+      },
       "proof_level": "source_verified",
       "last_checked": "2026-12-25",
       "url": "https://moneywithai.net/bots/gumroad-and-payhip-sales-ledger/",
@@ -14147,6 +14177,51 @@
         "source_url": "https://x.ai/bot/p3Gjgv7MbQlkl6bTdsNhM",
         "found_via": "https://x.ai/bot/p3Gjgv7MbQlkl6bTdsNhM",
         "text": "Herdr Conductor by Terp Network - Public Blockchain. Original source: https://x.ai/bot/p3Gjgv7MbQlkl6bTdsNhM. Listed on Money With AI: https://moneywithai.net/bots/herdr-conductor/"
+      }
+    },
+    {
+      "slug": "hermes-agent",
+      "name": "Hermes Agent",
+      "category": "Research and Ops",
+      "sub_use_case": "Market notes",
+      "summary": "An open-source AI agent that runs from a terminal or chat apps, saves reusable skills from past work and can run web research tasks.",
+      "tools": [
+        "Telegram",
+        "Discord",
+        "Slack",
+        "WhatsApp",
+        "Nous Portal"
+      ],
+      "creator": {
+        "handle": "Nous Research",
+        "url": "https://hermesagent.com/docs"
+      },
+      "scouted_by": null,
+      "source": {
+        "kind": "web",
+        "url": "https://hermesagent.com/docs",
+        "published": "2026-12-28"
+      },
+      "official_share_url": null,
+      "found_via": "https://hermesagent.com/docs",
+      "prompt_included": false,
+      "starter_prompt": {
+        "text": "Brief me on [topic] using only the sources I paste: [titles, links or text]. For each source, give the main claim in one sentence, the method in one line and one limit. Mark every citation you cannot check from the text I pasted as UNCHECKED. Do not add sources, figures or quotes I did not give you, and never call a source accurate. Never search, browse, install or run anything yourself. Stop after the briefing and wait for my questions.",
+        "use": "first-message",
+        "written_by": "Money With AI",
+        "tested": "2026-12-28"
+      },
+      "proof_level": "source_verified",
+      "last_checked": "2026-12-28",
+      "url": "https://moneywithai.net/bots/hermes-agent/",
+      "json_url": "https://moneywithai.net/api/bots/hermes-agent.json",
+      "share_url": null,
+      "credit": {
+        "creator": "Nous Research",
+        "creator_url": "https://hermesagent.com/docs",
+        "source_url": "https://hermesagent.com/docs",
+        "found_via": "https://hermesagent.com/docs",
+        "text": "Hermes Agent by Nous Research. Original source: https://hermesagent.com/docs. Listed on Money With AI: https://moneywithai.net/bots/hermes-agent/"
       }
     },
     {
@@ -15884,6 +15959,12 @@
       "official_share_url": null,
       "found_via": "https://www.jotform.com/agent-templates/iso-container-inspection-ai-agent",
       "prompt_included": false,
+      "starter_prompt": {
+        "text": "You guide the inspection of an ISO container for [company name]. Ask one question at a time: container number, size and type, seal number, outside damage, doors and gasket, floor, inside cleanliness, photos taken, and the inspector's name. Record each answer as given, and write not checked for any item skipped. If you see a leak, a broken seal or any other risk, tell the inspector to stop and call [emergency number] first. Never certify the container as fit or unfit for cargo. Finish with the full list and wait for the inspector to confirm it.",
+        "use": "jotform",
+        "written_by": "Money With AI",
+        "tested": "2026-12-28"
+      },
       "proof_level": "source_verified",
       "last_checked": "2026-12-26",
       "url": "https://moneywithai.net/bots/iso-container-inspection-ai-agent/",
@@ -16094,6 +16175,12 @@
       "official_share_url": null,
       "found_via": "https://n8n.io/workflows/22497-sync-jobber-jobs-and-quotes-to-google-sheets-with-gmail-notifications/",
       "prompt_included": false,
+      "starter_prompt": {
+        "text": "Turn the Jobber job or quote details I paste into one sheet row: [paste details]. Columns: record ID, type (job or quote), client, address, date, status, total and currency. Use only what I paste, and write missing for any field I did not give. Never change a status, notify anyone or contact the client. Add the line items again to check the total, and show any mismatch. Show the row and wait for my yes before anything goes into the sheet.",
+        "use": "first-message",
+        "written_by": "Money With AI",
+        "tested": "2026-12-28"
+      },
       "proof_level": "source_verified",
       "last_checked": "2026-12-25",
       "url": "https://moneywithai.net/bots/jobber-jobs-to-sheets-sync/",
@@ -19258,6 +19345,48 @@
       }
     },
     {
+      "slug": "meta-muse",
+      "name": "Meta Muse",
+      "category": "Research and Ops",
+      "sub_use_case": "Compliance and admin",
+      "summary": "Meta's personal AI agent that works on your goals, such as booking travel or lowering a bill, and asks before it sends an email or makes a purchase.",
+      "tools": [
+        "Muse",
+        "WhatsApp"
+      ],
+      "creator": {
+        "handle": "Meta",
+        "url": "https://about.fb.com/news/2026/09/introducing-muse-personal-ai-agent/"
+      },
+      "scouted_by": null,
+      "source": {
+        "kind": "web",
+        "url": "https://about.fb.com/news/2026/09/introducing-muse-personal-ai-agent/",
+        "published": "2026-09-08"
+      },
+      "official_share_url": null,
+      "found_via": "https://about.fb.com/news/2026/09/introducing-muse-personal-ai-agent/",
+      "prompt_included": false,
+      "starter_prompt": {
+        "text": "You cannot browse, call, book or send anything, so work only from what I paste. Work on this goal for me: [goal]. My situation: [current plan, speed and monthly price]. Make a short plan with the steps, and mark each step that needs my approval. Before any email, call, booking, purchase or contact with anyone, stop and ask me; never do it on your own. Claim no saving, offer or result that I did not give you. Keep the plan as text only, and wait for my yes before the next step.",
+        "use": "first-message",
+        "written_by": "Money With AI",
+        "tested": "2026-12-28"
+      },
+      "proof_level": "source_verified",
+      "last_checked": "2026-12-28",
+      "url": "https://moneywithai.net/bots/meta-muse/",
+      "json_url": "https://moneywithai.net/api/bots/meta-muse.json",
+      "share_url": null,
+      "credit": {
+        "creator": "Meta",
+        "creator_url": "https://about.fb.com/news/2026/09/introducing-muse-personal-ai-agent/",
+        "source_url": "https://about.fb.com/news/2026/09/introducing-muse-personal-ai-agent/",
+        "found_via": "https://about.fb.com/news/2026/09/introducing-muse-personal-ai-agent/",
+        "text": "Meta Muse by Meta. Original source: https://about.fb.com/news/2026/09/introducing-muse-personal-ai-agent/. Listed on Money With AI: https://moneywithai.net/bots/meta-muse/"
+      }
+    },
+    {
       "slug": "meter",
       "name": "Meter",
       "category": "Research and Ops",
@@ -20317,6 +20446,12 @@
       "official_share_url": null,
       "found_via": "https://n8n.io/workflows/18880-send-slack-alerts-for-negative-google-maps-reviews-with-api-direct/",
       "prompt_included": false,
+      "starter_prompt": {
+        "text": "Check this Google review for [business name]: [paste review, with rating, author and date]. If it is 3 stars or lower, write a short team alert with the rating, author, date, if the owner has answered (write unknown if not given) and the review text word for word. If it is higher, say no alert is needed and stop. Never reply to the reviewer, post anything yourself or guess why the customer is upset. Wait for my yes before the alert goes to the team channel.",
+        "use": "first-message",
+        "written_by": "Money With AI",
+        "tested": "2026-12-28"
+      },
       "proof_level": "source_verified",
       "last_checked": "2026-12-25",
       "url": "https://moneywithai.net/bots/negative-google-review-alerts-to-slack/",
@@ -25864,6 +25999,44 @@
         "source_url": "https://n8n.io/workflows/18357-plan-daily-restaurant-prep-lists-with-deepseek-google-sheets-telegram-and-gmail/",
         "found_via": "https://n8n.io/workflows/18357-plan-daily-restaurant-prep-lists-with-deepseek-google-sheets-telegram-and-gmail/",
         "text": "Restaurant Prep List Planner by Khairul Muhtadin. Original source: https://n8n.io/workflows/18357-plan-daily-restaurant-prep-lists-with-deepseek-google-sheets-telegram-and-gmail/. Listed on Money With AI: https://moneywithai.net/bots/restaurant-prep-list-planner/"
+      }
+    },
+    {
+      "slug": "restaurant-virtual-waiter-chatbot-for-whatsapp-and-website",
+      "name": "Restaurant Virtual Waiter Chatbot for WhatsApp and Website",
+      "category": "Customer Support",
+      "sub_use_case": "Chat and messaging support",
+      "summary": "An n8n template for a restaurant: a WhatsApp chat that sends the menu, answers questions, stores customer details in Google Sheets and asks for a review after the visit.",
+      "tools": [
+        "n8n",
+        "WhatsApp",
+        "Gemini",
+        "Google Sheets"
+      ],
+      "creator": {
+        "handle": "Davide Boizza",
+        "url": "https://n8n.io/creators/n3witalia/"
+      },
+      "scouted_by": null,
+      "source": {
+        "kind": "web",
+        "url": "https://n8n.io/workflows/15479/",
+        "published": "2026-05-04"
+      },
+      "official_share_url": null,
+      "found_via": "https://n8n.io/workflows/15479/",
+      "prompt_included": false,
+      "proof_level": "source_verified",
+      "last_checked": "2026-12-28",
+      "url": "https://moneywithai.net/bots/restaurant-virtual-waiter-chatbot-for-whatsapp-and-website/",
+      "json_url": "https://moneywithai.net/api/bots/restaurant-virtual-waiter-chatbot-for-whatsapp-and-website.json",
+      "share_url": null,
+      "credit": {
+        "creator": "Davide Boizza",
+        "creator_url": "https://n8n.io/creators/n3witalia/",
+        "source_url": "https://n8n.io/workflows/15479/",
+        "found_via": "https://n8n.io/workflows/15479/",
+        "text": "Restaurant Virtual Waiter Chatbot for WhatsApp and Website by Davide Boizza. Original source: https://n8n.io/workflows/15479/. Listed on Money With AI: https://moneywithai.net/bots/restaurant-virtual-waiter-chatbot-for-whatsapp-and-website/"
       }
     },
     {
@@ -34243,6 +34416,45 @@
         "source_url": "https://botpenguin.com/chatbot-templates/webinar",
         "found_via": "https://botpenguin.com/chatbot-templates/webinar",
         "text": "Webinar Registration Chatbot Template by BotPenguin. Original source: https://botpenguin.com/chatbot-templates/webinar. Listed on Money With AI: https://moneywithai.net/bots/webinar-registration-chatbot-template/"
+      }
+    },
+    {
+      "slug": "website-chat-lead-capture-and-scoring",
+      "name": "Website Chat Lead Capture and Scoring",
+      "category": "Leads and Sales",
+      "sub_use_case": "Inbound qualification",
+      "summary": "An n8n template for a website chat: visitors give a name and email before the AI answers from your knowledge base, then the lead is saved, scored and sent to Slack.",
+      "tools": [
+        "n8n",
+        "Gemini",
+        "Supabase",
+        "Google Sheets",
+        "Slack"
+      ],
+      "creator": {
+        "handle": "Dean Pike",
+        "url": "https://n8n.io/creators/deanjp/"
+      },
+      "scouted_by": null,
+      "source": {
+        "kind": "web",
+        "url": "https://n8n.io/workflows/10534/",
+        "published": "2025-11-05"
+      },
+      "official_share_url": null,
+      "found_via": "https://n8n.io/workflows/10534/",
+      "prompt_included": false,
+      "proof_level": "source_verified",
+      "last_checked": "2026-12-28",
+      "url": "https://moneywithai.net/bots/website-chat-lead-capture-and-scoring/",
+      "json_url": "https://moneywithai.net/api/bots/website-chat-lead-capture-and-scoring.json",
+      "share_url": null,
+      "credit": {
+        "creator": "Dean Pike",
+        "creator_url": "https://n8n.io/creators/deanjp/",
+        "source_url": "https://n8n.io/workflows/10534/",
+        "found_via": "https://n8n.io/workflows/10534/",
+        "text": "Website Chat Lead Capture and Scoring by Dean Pike. Original source: https://n8n.io/workflows/10534/. Listed on Money With AI: https://moneywithai.net/bots/website-chat-lead-capture-and-scoring/"
       }
     },
     {

@@ -1,0 +1,102 @@
+{
+  "type": "use-case",
+  "slug": "take-pest-control-requests-with-a-set-time",
+  "title": "Take Pest Control Requests with a Set Time",
+  "category": "Leads and Sales",
+  "category_slug": "leads-and-sales",
+  "money_model": "Save time",
+  "difficulty": "Beginner",
+  "summary": "Clients describe the pest problem and the location in a chat and pick a preferred appointment time.",
+  "money_potential": {
+    "tier": 1,
+    "symbol": "$",
+    "label": "Low",
+    "basis": "Assumes a pest control company that confirms each booking before dispatch.",
+    "claim_label": "E",
+    "note": "Value tiers are our rough estimates (labeled Estimate) of relative value to the business, each with its assumption. They are not promises, income claims or advice. Results depend on your market, offer and effort."
+  },
+  "how_it_makes_money": [
+    "Each request names the pest issue, the location and a preferred time.",
+    "Fewer calls back to ask where the problem is."
+  ],
+  "who_its_for": [
+    "Pest control companies that take bookings by phone or web.",
+    "Office staff who handle first contact for technicians."
+  ],
+  "stack": [
+    {
+      "bot": "pest-control-service-request-ai-agent",
+      "name": "Pest Control Service Request AI Agent",
+      "role": "Collects the pest issue, the service location and a preferred appointment time in a chat.",
+      "creator": "Jotform",
+      "tools": [
+        "Jotform"
+      ],
+      "url": "https://moneywithai.net/bots/pest-control-service-request-ai-agent/",
+      "official_share_url": null
+    }
+  ],
+  "tools": [
+    "Jotform"
+  ],
+  "diagram": {
+    "engine": "The bot",
+    "inputs": [
+      {
+        "label": "A client with a pest problem",
+        "tool": null
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "by": "pest-control-service-request-ai-agent",
+        "name": "Pest Control Service Request AI Agent",
+        "does": "Collects the issue, the location and a preferred time",
+        "tools": [
+          "Jotform"
+        ]
+      },
+      {
+        "order": 2,
+        "by": "you",
+        "name": "You",
+        "does": "Confirms the booking and sends a technician",
+        "tools": []
+      }
+    ],
+    "outputs": [
+      "A confirmed visit"
+    ]
+  },
+  "steps": [
+    "Start from the Pest Control Service Request template on Jotform and match its form to what technicians need.",
+    "Run a few test conversations and check the details.",
+    "Have a person confirm each booking before a technician is sent."
+  ],
+  "guardrails": [
+    "A person confirms each booking before a technician is sent (our suggestion).",
+    "Chemical and safety advice comes from a technician, not the agent (our suggestion)."
+  ],
+  "claims": [
+    {
+      "text": "The page says the agent collects pest issues, service locations and preferred appointment times.",
+      "label": "V",
+      "source": "https://www.jotform.com/agent-templates/pest-control-service-request-ai-agent",
+      "checked": "2026-12-28"
+    }
+  ],
+  "latest_bot_added_at": "2026-12-18T05:00:00.000Z",
+  "featured": {
+    "rank": 312,
+    "score": 67,
+    "money": 13,
+    "profile": 24,
+    "visuals": 20,
+    "difficulty": 10,
+    "override": null,
+    "rules": "https://moneywithai.net/llms.txt"
+  },
+  "url": "https://moneywithai.net/use-cases/take-pest-control-requests-with-a-set-time/",
+  "json_url": "https://moneywithai.net/api/v1/use-cases/take-pest-control-requests-with-a-set-time.json"
+}

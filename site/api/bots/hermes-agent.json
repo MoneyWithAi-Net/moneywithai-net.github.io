@@ -1,0 +1,40 @@
+{
+  "license_note": "Listings are public facts (name, creator, tools, category, source link) with credit to each creator. Summaries are written by Money With AI. Creator prompts are not included unless the creator opted in; a starter_prompt is written and tested by Money With AI, not by the creator. Quote freely with a link back to the listing and the original source. Site code: MIT License; the full notice is at https://moneywithai.net/LICENSE.txt.",
+  "bot": {
+    "slug": "hermes-agent",
+    "name": "Hermes Agent",
+    "category": "Research and Ops",
+    "sub_use_case": "Market notes",
+    "summary": "An open-source AI agent that runs from a terminal or chat apps, saves reusable skills from past work and can run web research tasks.",
+    "tools": [
+      "Telegram",
+      "Discord",
+      "Slack",
+      "WhatsApp",
+      "Nous Portal"
+    ],
+    "creator": {
+      "handle": "Nous Research",
+      "url": "https://hermesagent.com/docs"
+    },
+    "scouted_by": null,
+    "source": {
+      "kind": "web",
+      "url": "https://hermesagent.com/docs",
+      "published": "2026-12-28"
+    },
+    "official_share_url": null,
+    "found_via": "https://hermesagent.com/docs",
+    "prompt_included": false,
+    "starter_prompt": {
+      "text": "Brief me on [topic] using only the sources I paste: [titles, links or text]. For each source, give the main claim in one sentence, the method in one line and one limit. Mark every citation you cannot check from the text I pasted as UNCHECKED. Do not add sources, figures or quotes I did not give you, and never call a source accurate. Never search, browse, install or run anything yourself. Stop after the briefing and wait for my questions.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-28"
+    },
+    "proof_level": "source_verified",
+    "last_checked": "2026-12-28",
+    "url": "https://moneywithai.net/bots/hermes-agent/",
+    "json_url": "https://moneywithai.net/api/bots/hermes-agent.json"
+  }
+}

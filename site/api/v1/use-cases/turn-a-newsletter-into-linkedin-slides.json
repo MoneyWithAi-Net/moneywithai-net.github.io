@@ -1,0 +1,127 @@
+{
+  "type": "use-case",
+  "slug": "turn-a-newsletter-into-linkedin-slides",
+  "title": "Turn a Newsletter into LinkedIn Slides",
+  "category": "Content and Marketing",
+  "category_slug": "content-and-marketing",
+  "money_model": "Grow sales",
+  "difficulty": "Beginner",
+  "summary": "Paste one newsletter section and get six LinkedIn slides: a title, four ideas from your text and one question for readers.",
+  "money_potential": {
+    "tier": 1,
+    "symbol": "$",
+    "label": "Low",
+    "basis": "Assumes a newsletter writer or small business that posts carousels on LinkedIn.",
+    "claim_label": "E",
+    "note": "Value tiers are our rough estimates (labeled Estimate) of relative value to the business, each with its assumption. They are not promises, income claims or advice. Results depend on your market, offer and effort."
+  },
+  "how_it_makes_money": [
+    "A carousel post from a newsletter you already wrote.",
+    "Slides built only from your text, so no new claims get added."
+  ],
+  "who_its_for": [
+    "Newsletter writers and small businesses that post carousels on LinkedIn."
+  ],
+  "stack": [
+    {
+      "bot": "carousel-publisher",
+      "name": "Carousel Publisher",
+      "role": "Another option for turning writing into carousels. The source used Claude, not this bot.",
+      "creator": "postnitro",
+      "tools": [
+        "PostNitro",
+        "LinkedIn",
+        "Instagram",
+        "Threads",
+        "TikTok"
+      ],
+      "url": "https://moneywithai.net/bots/carousel-publisher/",
+      "official_share_url": null
+    }
+  ],
+  "tools": [
+    "PostNitro",
+    "LinkedIn",
+    "Instagram",
+    "Threads",
+    "TikTok"
+  ],
+  "diagram": {
+    "engine": "Grok Bot",
+    "inputs": [
+      {
+        "label": "One newsletter section",
+        "tool": null
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "by": "you",
+        "name": "You",
+        "does": "Paste one section into the prompt",
+        "tools": []
+      },
+      {
+        "order": 2,
+        "by": "carousel-publisher",
+        "name": "Carousel Publisher",
+        "does": "Another option for making carousels; the source used Claude, not this bot",
+        "tools": [
+          "PostNitro",
+          "LinkedIn",
+          "Instagram",
+          "Threads",
+          "TikTok"
+        ]
+      },
+      {
+        "order": 3,
+        "by": "you",
+        "name": "You",
+        "does": "Check the six slides and post them on LinkedIn",
+        "tools": []
+      }
+    ],
+    "outputs": [
+      "Six LinkedIn slides built from your text"
+    ]
+  },
+  "steps": [
+    "Paste one section of your newsletter into the prompt.",
+    "Check that each slide uses only your text.",
+    "Read the one-line note above the slides, and check any number it flags.",
+    "Post the slides on LinkedIn yourself."
+  ],
+  "guardrails": [
+    "The prompt leaves out any number, name or statistic that is not in your text, and says so.",
+    "Prompt Builder tested this prompt in a plain chat with no tools, not inside LinkedIn or Carousel Publisher. Test it in your own tool before you rely on it."
+  ],
+  "claims": [
+    {
+      "text": "The Substack post says its author made LinkedIn carousels in under five minutes using Claude Skills.",
+      "label": "A",
+      "source": "https://aimaker.substack.com/p/linkedin-carousel-generator-claude-skills",
+      "checked": "2026-12-28"
+    },
+    {
+      "text": "The Carousel Publisher page describes turning what you publish or write into carousels.",
+      "label": "V",
+      "source": "https://botdirectory.ai/bots/carousel-publisher/",
+      "checked": "2026-12-28"
+    }
+  ],
+  "latest_bot_added_at": "2026-10-25T06:00:00.000Z",
+  "featured": {
+    "rank": 314,
+    "score": 67,
+    "money": 13,
+    "profile": 24,
+    "visuals": 20,
+    "difficulty": 10,
+    "override": null,
+    "rules": "https://moneywithai.net/llms.txt"
+  },
+  "url": "https://moneywithai.net/use-cases/turn-a-newsletter-into-linkedin-slides/",
+  "json_url": "https://moneywithai.net/api/v1/use-cases/turn-a-newsletter-into-linkedin-slides.json"
+}

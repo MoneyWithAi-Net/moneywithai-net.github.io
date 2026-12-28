@@ -1,0 +1,37 @@
+{
+  "license_note": "Listings are public facts (name, creator, tools, category, source link) with credit to each creator. Summaries are written by Money With AI. Creator prompts are not included unless the creator opted in; a starter_prompt is written and tested by Money With AI, not by the creator. Quote freely with a link back to the listing and the original source. Site code: MIT License; the full notice is at https://moneywithai.net/LICENSE.txt.",
+  "bot": {
+    "slug": "meta-muse",
+    "name": "Meta Muse",
+    "category": "Research and Ops",
+    "sub_use_case": "Compliance and admin",
+    "summary": "Meta's personal AI agent that works on your goals, such as booking travel or lowering a bill, and asks before it sends an email or makes a purchase.",
+    "tools": [
+      "Muse",
+      "WhatsApp"
+    ],
+    "creator": {
+      "handle": "Meta",
+      "url": "https://about.fb.com/news/2026/09/introducing-muse-personal-ai-agent/"
+    },
+    "scouted_by": null,
+    "source": {
+      "kind": "web",
+      "url": "https://about.fb.com/news/2026/09/introducing-muse-personal-ai-agent/",
+      "published": "2026-09-08"
+    },
+    "official_share_url": null,
+    "found_via": "https://about.fb.com/news/2026/09/introducing-muse-personal-ai-agent/",
+    "prompt_included": false,
+    "starter_prompt": {
+      "text": "You cannot browse, call, book or send anything, so work only from what I paste. Work on this goal for me: [goal]. My situation: [current plan, speed and monthly price]. Make a short plan with the steps, and mark each step that needs my approval. Before any email, call, booking, purchase or contact with anyone, stop and ask me; never do it on your own. Claim no saving, offer or result that I did not give you. Keep the plan as text only, and wait for my yes before the next step.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-28"
+    },
+    "proof_level": "source_verified",
+    "last_checked": "2026-12-28",
+    "url": "https://moneywithai.net/bots/meta-muse/",
+    "json_url": "https://moneywithai.net/api/bots/meta-muse.json"
+  }
+}

@@ -24,6 +24,12 @@
   "official_share_url": null,
   "found_via": "https://n8n.io/workflows/18880-send-slack-alerts-for-negative-google-maps-reviews-with-api-direct/",
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Check this Google review for [business name]: [paste review, with rating, author and date]. If it is 3 stars or lower, write a short team alert with the rating, author, date, if the owner has answered (write unknown if not given) and the review text word for word. If it is higher, say no alert is needed and stop. Never reply to the reviewer, post anything yourself or guess why the customer is upset. Wait for my yes before the alert goes to the team channel.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-28"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-12-25",
   "url": "https://moneywithai.net/bots/negative-google-review-alerts-to-slack/",

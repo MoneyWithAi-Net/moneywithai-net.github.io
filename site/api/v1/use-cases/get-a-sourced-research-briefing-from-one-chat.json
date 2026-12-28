@@ -1,0 +1,121 @@
+{
+  "type": "use-case",
+  "slug": "get-a-sourced-research-briefing-from-one-chat",
+  "title": "Get a Sourced Research Briefing from One Chat",
+  "category": "Research and Ops",
+  "category_slug": "research-and-ops",
+  "money_model": "Save costs",
+  "difficulty": "Intermediate",
+  "summary": "Paste your sources and get a one-sentence claim, a one-line method and one limit for each, with any citation you cannot check marked UNCHECKED.",
+  "money_potential": {
+    "tier": 1,
+    "symbol": "$",
+    "label": "Low",
+    "basis": "Assumes an owner or analyst who reads a few sources before deciding.",
+    "claim_label": "E",
+    "note": "Value tiers are our rough estimates (labeled Estimate) of relative value to the business, each with its assumption. They are not promises, income claims or advice. Results depend on your market, offer and effort."
+  },
+  "how_it_makes_money": [
+    "Less time reading each source to pick out what matters.",
+    "Unchecked citations are marked, so you do not pass on a claim you have not verified."
+  ],
+  "who_its_for": [
+    "Owners, analysts and consultants who read sources before they decide."
+  ],
+  "stack": [
+    {
+      "bot": "hermes-agent",
+      "name": "Hermes Agent",
+      "role": "The bot the source used. It runs research tasks from a terminal or chat apps and can save a skill for a repeat task.",
+      "creator": "Nous Research",
+      "tools": [
+        "Telegram",
+        "Discord",
+        "Slack",
+        "WhatsApp",
+        "Nous Portal"
+      ],
+      "url": "https://moneywithai.net/bots/hermes-agent/",
+      "official_share_url": null
+    }
+  ],
+  "tools": [
+    "Telegram",
+    "Discord",
+    "Slack",
+    "WhatsApp",
+    "Nous Portal"
+  ],
+  "diagram": {
+    "engine": "The bot",
+    "inputs": [
+      {
+        "label": "Titles, links or text of your sources",
+        "tool": null
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "by": "hermes-agent",
+        "name": "Hermes Agent",
+        "does": "Writes one claim, one method and one limit per source",
+        "tools": [
+          "Telegram",
+          "Discord",
+          "Slack",
+          "WhatsApp",
+          "Nous Portal"
+        ]
+      },
+      {
+        "order": 2,
+        "by": "you",
+        "name": "You",
+        "does": "Checks every UNCHECKED citation",
+        "tools": []
+      }
+    ],
+    "outputs": [
+      "A briefing with UNCHECKED marks"
+    ]
+  },
+  "steps": [
+    "Paste the titles, links or text of your sources into the prompt.",
+    "Read the briefing: one claim, one method and one limit per source.",
+    "Check every UNCHECKED citation against the source yourself.",
+    "Ask follow-up questions only about the text you pasted."
+  ],
+  "guardrails": [
+    "The source's own briefing needed minor edits, and some of its citations were redundant. Check every citation yourself before you pass the briefing on.",
+    "The prompt adds no sources, figures or quotes you did not give it.",
+    "Prompt Builder tested this prompt in a plain chat with no tools, not inside Hermes Agent. Test it in your own tool before you rely on it."
+  ],
+  "claims": [
+    {
+      "text": "The dev.to post says a briefing on three papers took about 6 minutes, saved about 35 minutes, and needed minor edits, with some citations redundant.",
+      "label": "A",
+      "source": "https://dev.to/prshant01/i-let-hermes-agent-run-my-workflow-for-a-week-heres-what-actually-happened-3hk5",
+      "checked": "2026-12-28"
+    },
+    {
+      "text": "The Hermes Agent docs describe web search, extract and browse tools, which come bundled with a Nous Portal subscription.",
+      "label": "V",
+      "source": "https://hermesagent.com/docs",
+      "checked": "2026-12-28"
+    }
+  ],
+  "latest_bot_added_at": "2026-12-28T05:00:00.000Z",
+  "featured": {
+    "rank": 334,
+    "score": 63,
+    "money": 13,
+    "profile": 24,
+    "visuals": 20,
+    "difficulty": 6,
+    "override": null,
+    "rules": "https://moneywithai.net/llms.txt"
+  },
+  "url": "https://moneywithai.net/use-cases/get-a-sourced-research-briefing-from-one-chat/",
+  "json_url": "https://moneywithai.net/api/v1/use-cases/get-a-sourced-research-briefing-from-one-chat.json"
+}

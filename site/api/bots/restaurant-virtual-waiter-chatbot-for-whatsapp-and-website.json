@@ -1,0 +1,33 @@
+{
+  "license_note": "Listings are public facts (name, creator, tools, category, source link) with credit to each creator. Summaries are written by Money With AI. Creator prompts are not included unless the creator opted in; a starter_prompt is written and tested by Money With AI, not by the creator. Quote freely with a link back to the listing and the original source. Site code: MIT License; the full notice is at https://moneywithai.net/LICENSE.txt.",
+  "bot": {
+    "slug": "restaurant-virtual-waiter-chatbot-for-whatsapp-and-website",
+    "name": "Restaurant Virtual Waiter Chatbot for WhatsApp and Website",
+    "category": "Customer Support",
+    "sub_use_case": "Chat and messaging support",
+    "summary": "An n8n template for a restaurant: a WhatsApp chat that sends the menu, answers questions, stores customer details in Google Sheets and asks for a review after the visit.",
+    "tools": [
+      "n8n",
+      "WhatsApp",
+      "Gemini",
+      "Google Sheets"
+    ],
+    "creator": {
+      "handle": "Davide Boizza",
+      "url": "https://n8n.io/creators/n3witalia/"
+    },
+    "scouted_by": null,
+    "source": {
+      "kind": "web",
+      "url": "https://n8n.io/workflows/15479/",
+      "published": "2026-05-04"
+    },
+    "official_share_url": null,
+    "found_via": "https://n8n.io/workflows/15479/",
+    "prompt_included": false,
+    "proof_level": "source_verified",
+    "last_checked": "2026-12-28",
+    "url": "https://moneywithai.net/bots/restaurant-virtual-waiter-chatbot-for-whatsapp-and-website/",
+    "json_url": "https://moneywithai.net/api/bots/restaurant-virtual-waiter-chatbot-for-whatsapp-and-website.json"
+  }
+}

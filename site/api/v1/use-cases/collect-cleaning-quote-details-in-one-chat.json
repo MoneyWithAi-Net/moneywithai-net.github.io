@@ -1,0 +1,102 @@
+{
+  "type": "use-case",
+  "slug": "collect-cleaning-quote-details-in-one-chat",
+  "title": "Collect Cleaning Quote Details in One Chat",
+  "category": "Client Services",
+  "category_slug": "client-services",
+  "money_model": "Save time",
+  "difficulty": "Beginner",
+  "summary": "Clients describe the property and the cleaning they want in a chat, so you have what you need to send a quote.",
+  "money_potential": {
+    "tier": 1,
+    "symbol": "$",
+    "label": "Low",
+    "basis": "Assumes a cleaning business that sets its own prices.",
+    "claim_label": "E",
+    "note": "Value tiers are our rough estimates (labeled Estimate) of relative value to the business, each with its assumption. They are not promises, income claims or advice. Results depend on your market, offer and effort."
+  },
+  "how_it_makes_money": [
+    "Every estimate request has the same details: address, rooms, frequency and services.",
+    "Less time spent asking the same questions by phone."
+  ],
+  "who_its_for": [
+    "House cleaning businesses.",
+    "Home service companies that quote recurring cleaning."
+  ],
+  "stack": [
+    {
+      "bot": "house-cleaning-estimate-ai-agent",
+      "name": "House Cleaning Estimate AI Agent",
+      "role": "Captures the property address, number of rooms, cleaning frequency and services requested.",
+      "creator": "Jotform",
+      "tools": [
+        "Jotform"
+      ],
+      "url": "https://moneywithai.net/bots/house-cleaning-estimate-ai-agent/",
+      "official_share_url": null
+    }
+  ],
+  "tools": [
+    "Jotform"
+  ],
+  "diagram": {
+    "engine": "The bot",
+    "inputs": [
+      {
+        "label": "A client who wants a cleaning quote",
+        "tool": null
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "by": "house-cleaning-estimate-ai-agent",
+        "name": "House Cleaning Estimate AI Agent",
+        "does": "Captures the address, rooms, frequency and services",
+        "tools": [
+          "Jotform"
+        ]
+      },
+      {
+        "order": 2,
+        "by": "you",
+        "name": "You",
+        "does": "Sets the price and sends the quote",
+        "tools": []
+      }
+    ],
+    "outputs": [
+      "A quote for the client"
+    ]
+  },
+  "steps": [
+    "Start from the House Cleaning Estimate template on Jotform and edit the questions to match your services.",
+    "Run a few test conversations and check the details.",
+    "Decide who reviews each request and send the quote yourself."
+  ],
+  "guardrails": [
+    "You set the price. The agent collects details only (our suggestion).",
+    "Reply to every request on the same day (our suggestion)."
+  ],
+  "claims": [
+    {
+      "text": "The page says the agent captures the property address, the number of rooms, the cleaning frequency and the services requested.",
+      "label": "V",
+      "source": "https://www.jotform.com/agent-templates/house-cleaning-estimate-ai-agent",
+      "checked": "2026-12-28"
+    }
+  ],
+  "latest_bot_added_at": "2026-12-14T05:00:00.000Z",
+  "featured": {
+    "rank": 292,
+    "score": 67,
+    "money": 13,
+    "profile": 24,
+    "visuals": 20,
+    "difficulty": 10,
+    "override": null,
+    "rules": "https://moneywithai.net/llms.txt"
+  },
+  "url": "https://moneywithai.net/use-cases/collect-cleaning-quote-details-in-one-chat/",
+  "json_url": "https://moneywithai.net/api/v1/use-cases/collect-cleaning-quote-details-in-one-chat.json"
+}

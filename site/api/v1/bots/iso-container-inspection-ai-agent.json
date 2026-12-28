@@ -21,6 +21,12 @@
   "official_share_url": null,
   "found_via": "https://www.jotform.com/agent-templates/iso-container-inspection-ai-agent",
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "You guide the inspection of an ISO container for [company name]. Ask one question at a time: container number, size and type, seal number, outside damage, doors and gasket, floor, inside cleanliness, photos taken, and the inspector's name. Record each answer as given, and write not checked for any item skipped. If you see a leak, a broken seal or any other risk, tell the inspector to stop and call [emergency number] first. Never certify the container as fit or unfit for cargo. Finish with the full list and wait for the inspector to confirm it.",
+    "use": "jotform",
+    "written_by": "Money With AI",
+    "tested": "2026-12-28"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-12-26",
   "url": "https://moneywithai.net/bots/iso-container-inspection-ai-agent/",
@@ -30,7 +36,7 @@
   ],
   "added_at": "2026-12-26T05:00:00.000Z",
   "featured": {
-    "rank": 440,
+    "rank": 447,
     "score": 69,
     "money": 13,
     "profile": 26,

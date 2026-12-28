@@ -32,15 +32,17 @@
   "last_checked": "2026-12-17",
   "url": "https://moneywithai.net/bots/language-learning-chatbot-template/",
   "json_url": "https://moneywithai.net/api/v1/bots/language-learning-chatbot-template.json",
-  "use_cases": [],
+  "use_cases": [
+    "https://moneywithai.net/use-cases/book-lesson-trials-over-whatsapp/"
+  ],
   "added_at": "2026-12-17T05:00:00.000Z",
   "featured": {
-    "rank": 835,
-    "score": 36,
-    "money": 0,
+    "rank": 292,
+    "score": 79,
+    "money": 27,
     "profile": 26,
-    "visuals": 10,
-    "difficulty": 0,
+    "visuals": 20,
+    "difficulty": 6,
     "override": null,
     "rules": "https://moneywithai.net/llms.txt"
   }
