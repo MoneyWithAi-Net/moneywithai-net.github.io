@@ -25,6 +25,12 @@
     "official_share_url": null,
     "found_via": "https://n8n.io/workflows/19868-send-shipping-emails-with-tracking-from-google-sheets-via-shipstation-and-gmail/",
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Write the shipping email for one order from this sheet row for [shop name]: [paste the row: order number, customer name, email, courier, tracking code and dispatch day]. Use only the values in the row and write missing for any field it does not give. Do not invent a tracking code, a courier or a delivery date. If the tracking code is missing, do not write the email; say the order is held and why. Show the email as text with a subject line, write the dispatch day only as dispatched on that day, never as a delivery date. You cannot send email or use any app, so the owner sends it. Stop after the text and wait for my yes.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-28"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-12-25",
     "url": "https://moneywithai.net/bots/shipping-tracking-email-from-sheet/",

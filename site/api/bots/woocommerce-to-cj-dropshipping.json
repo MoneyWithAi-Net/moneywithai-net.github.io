@@ -25,6 +25,12 @@
     "official_share_url": null,
     "found_via": "https://n8n.io/workflows/22412-fulfil-woocommerce-orders-with-cj-dropshipping-and-17track-tracking/",
     "prompt_included": false,
+    "starter_prompt": {
+      "text": "Check this WooCommerce order for [store name] before it goes to CJ Dropshipping: [paste order number, items with SKU, quantity, sale price, CJ cost and currency]. Match each item only to a CJ product from this list: [paste SKU to CJ variant list]. Show the match for each item. Apply the margin rule I give you: [margin and auto-pay rule]. If an item has no match or the margin is too low, write hold and the reason. Never place, pay or cancel an order, never email anyone and never give a shipping or delivery date. Show the result as text and wait for my yes before anything is placed.",
+      "use": "first-message",
+      "written_by": "Money With AI",
+      "tested": "2026-12-28"
+    },
     "proof_level": "source_verified",
     "last_checked": "2026-12-25",
     "url": "https://moneywithai.net/bots/woocommerce-to-cj-dropshipping/",

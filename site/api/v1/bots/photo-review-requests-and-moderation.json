@@ -29,6 +29,12 @@
   "official_share_url": null,
   "found_via": "https://n8n.io/workflows/21343-collect-and-moderate-shopify-photo-reviews-with-gpt-4o-judgeme-and-whatsapp/",
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Check this photo review for [shop name] before it is published: [paste review text, rating, customer name and a description of the photo]. You cannot see photos, so judge only the text and the description I paste, and write photo not checked where a description is missing. Write a short report with the rating, the review text word for word, and one line for each issue, such as a screenshot, a stock photo, personal information, profanity or spam, marked found or none. Never publish, delete or reply to the customer yourself. For 1 to 3 stars, write a short draft reply for me to read only, using only what the customer wrote and no promise, refund or discount. Stop after the report and wait for my yes before anything is published.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-28"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-12-25",
   "url": "https://moneywithai.net/bots/photo-review-requests-and-moderation/",

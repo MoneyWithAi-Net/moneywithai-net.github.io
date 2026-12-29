@@ -24,6 +24,12 @@
   "official_share_url": null,
   "found_via": "https://n8n.io/workflows/22453-create-and-compare-supplier-rfqs-from-bom-and-quotes-using-forms-and-data-tables/",
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Build one request for quote per supplier for [company name] from this bill of materials and supplier list: [paste BOM lines and supplier list with part number, quantity, unit, need-by date, supplier name, email and categories]. Use only the lines I paste, and write each date as I give it, never adding a year or today's date. Put any line with a missing quantity, an unknown unit or no matching supplier in an exceptions list with the reason, and give such a line no table row and no draft; never guess: a line is matched to a supplier only when that supplier's categories name the part, never by elimination. Merge duplicate part numbers and show each merge. Show one table per supplier: part number, description, quantity, unit and need-by date. You cannot send email or use any app; the owner sends every email, so never offer to send one. Show each draft as text and wait for my yes.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-28"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-12-25",
   "url": "https://moneywithai.net/bots/supplier-rfq-builder-and-quote-compare/",

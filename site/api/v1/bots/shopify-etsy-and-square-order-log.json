@@ -26,6 +26,12 @@
   "official_share_url": null,
   "found_via": "https://n8n.io/workflows/19867-log-shopify-etsy-and-square-orders-to-google-sheets-and-confirm-via-gmail/",
   "prompt_included": false,
+  "starter_prompt": {
+    "text": "Turn this order from [shop name] into one sheet row: [paste the raw order from the storefront]. Columns: source, order number, date, customer name, email, SKU and quantity for each item, total and currency. Give the estimated ship window only from these lead-time rules: [SKU lead-time rules]. Never promise a ship date. Never assume a SKU from a price or a name; if the order gives none, write unknown and hold the order. Use only the dates I give you; never state today's date, a weekday or a holiday. If a Square order has no deposit, mark it rejected and say why. Add the item prices again to check the total and show any mismatch. You have no access to the sheet or any tool, so never write to it or send a confirmation; show the row as text and stop there until I say yes.",
+    "use": "first-message",
+    "written_by": "Money With AI",
+    "tested": "2026-12-28"
+  },
   "proof_level": "source_verified",
   "last_checked": "2026-12-25",
   "url": "https://moneywithai.net/bots/shopify-etsy-and-square-order-log/",
