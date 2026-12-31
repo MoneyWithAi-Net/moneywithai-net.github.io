@@ -6,7 +6,7 @@
   "category_slug": "client-services",
   "money_model": "Save time",
   "difficulty": "Beginner",
-  "summary": "A designer submits each design in a guided chat, collects feedback from the people who sign off, and records the approval before the project closes.",
+  "summary": "A designer submits each design in a guided chat, collects feedback from the people who sign off, and records the sign-off before the project closes.",
   "money_potential": {
     "tier": 1,
     "symbol": "$",
@@ -97,7 +97,7 @@
     "Name the person who makes the final call on each project.",
     "Submit each design through the approval agent.",
     "Collect feedback from the people who sign off.",
-    "Record the approval before the project is marked final."
+    "Record the sign-off before the project is marked final."
   ],
   "guardrails": [
     "A named person makes the final call (our suggestion).",

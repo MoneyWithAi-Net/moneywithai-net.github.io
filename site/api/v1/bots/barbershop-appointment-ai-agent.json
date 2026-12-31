@@ -4,7 +4,7 @@
   "name": "Barbershop Appointment AI Agent",
   "category": "Client Services",
   "sub_use_case": "Client confirmations",
-  "summary": "A Jotform AI agent template that books barbershop appointments in a chat, collecting client name, contact details, chosen services and preferred barber.",
+  "summary": "A Jotform agent template page. The tested prompt takes barbershop booking requests in a chat: service, stylist, day, time, special request, name and phone.",
   "tools": [
     "Jotform"
   ],
@@ -22,10 +22,10 @@
   "found_via": "https://www.jotform.com/agent-templates/barbershop-appointment-ai-agent",
   "prompt_included": false,
   "starter_prompt": {
-    "text": "Take booking requests for [salon name]. Services: [service, minutes, price]. Open: [days and hours]. Ask one question at a time: service, stylist, day, time, name, phone. You cannot see the calendar, so never say a time is free. Promise no discount. Only when you have the phone number, say: \"This is a request until [your name] confirms it.\"",
+    "text": "Take booking requests for [salon name]. Services: [service, minutes, price]. Open: [days and hours]. Ask one question at a time: service, stylist, day, time, any special request, name, phone. You cannot see the calendar, so never say a time is free. Promise no discount. Only when you have the phone number, say: \"This is a request until [your name] confirms it.\"",
     "use": "jotform",
     "written_by": "Money With AI",
-    "tested": "2026-12-24"
+    "tested": "2026-12-31"
   },
   "proof_level": "source_verified",
   "last_checked": "2026-12-19",
@@ -36,7 +36,7 @@
   ],
   "added_at": "2026-12-19T05:00:00.000Z",
   "featured": {
-    "rank": 427,
+    "rank": 426,
     "score": 69,
     "money": 13,
     "profile": 26,

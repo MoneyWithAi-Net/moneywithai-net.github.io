@@ -1,23 +1,23 @@
 {
   "type": "use-case",
   "slug": "send-shipping-quotes-and-delivery-updates-in-chat",
-  "title": "Send Shipping Quotes and Delivery Updates in Chat",
+  "title": "Take Parcel Quote Requests in Chat",
   "category": "Client Services",
   "category_slug": "client-services",
   "money_model": "Grow sales",
   "difficulty": "Advanced",
-  "summary": "Quote a shipment on WhatsApp with rates from several carriers, then let customers check the delivery status in chat after they book.",
+  "summary": "A customer asks for a parcel price on WhatsApp. The bot collects the shipment details and a yes, then you price the parcel and reply.",
   "money_potential": {
     "tier": 2,
     "symbol": "$$",
     "label": "Medium",
-    "basis": "Assumes a shipping agent that compares carrier rates by hand and answers status questions in chat.",
+    "basis": "Assumes a WhatsApp chat that collects parcel details, and a person who prices each parcel.",
     "claim_label": "E",
     "note": "Value tiers are our rough estimates (labeled Estimate) of relative value to the business, each with its assumption. They are not promises, income claims or advice. Results depend on your market, offer and effort."
   },
   "how_it_makes_money": [
-    "Less time spent comparing carrier rates for each request.",
-    "Fewer status questions that a person has to answer."
+    "Complete parcel details in one chat, ready for you to price.",
+    "Fewer messages to collect the same details by hand."
   ],
   "who_its_for": [
     "Small shipping agents who quote on WhatsApp.",
@@ -27,43 +27,17 @@
     {
       "bot": "whatsapp-shipping-quotes",
       "name": "WhatsApp Shipping Quotes",
-      "role": "Collects the shipment details, checks carrier rates and prepares the cheapest and fastest options.",
+      "role": "Collects the parcel details on WhatsApp and asks for a yes. It gives no price.",
       "creator": "iamvaar",
       "tools": [
-        "n8n",
-        "WhatsApp",
-        "GoHighLevel",
-        "Gemini",
-        "Redis",
-        "ShipEngine",
-        "Google Sheets"
+        "WhatsApp"
       ],
       "url": "https://moneywithai.net/bots/whatsapp-shipping-quotes/",
-      "official_share_url": null
-    },
-    {
-      "bot": "package-tracking-template",
-      "name": "Package Tracking Template",
-      "role": "Lets customers check the status of their delivery in chat.",
-      "creator": "ChatBot.com",
-      "tools": [
-        "ChatBot.com",
-        "Facebook"
-      ],
-      "url": "https://moneywithai.net/bots/package-tracking-template/",
       "official_share_url": null
     }
   ],
   "tools": [
-    "n8n",
-    "WhatsApp",
-    "GoHighLevel",
-    "Gemini",
-    "Redis",
-    "ShipEngine",
-    "Google Sheets",
-    "ChatBot.com",
-    "Facebook"
+    "WhatsApp"
   ],
   "diagram": {
     "engine": "The bot",
@@ -73,7 +47,7 @@
         "tool": null
       },
       {
-        "label": "Your carriers and markup",
+        "label": "Your price list",
         "tool": null
       }
     ],
@@ -82,70 +56,48 @@
         "order": 1,
         "by": "whatsapp-shipping-quotes",
         "name": "WhatsApp Shipping Quotes",
-        "does": "Checks carrier rates and prepares two options",
+        "does": "Collects the parcel details and asks for a yes",
         "tools": [
-          "n8n",
-          "WhatsApp",
-          "GoHighLevel",
-          "Gemini",
-          "Redis",
-          "ShipEngine",
-          "Google Sheets"
+          "WhatsApp"
         ]
       },
       {
         "order": 2,
         "by": "you",
         "name": "You",
-        "does": "Approves the price and books the shipment",
+        "does": "Prices the parcel and replies to the customer",
         "tools": []
-      },
-      {
-        "order": 3,
-        "by": "package-tracking-template",
-        "name": "Package Tracking Template",
-        "does": "Shows the delivery status in chat",
-        "tools": [
-          "ChatBot.com",
-          "Facebook"
-        ]
       }
     ],
     "outputs": [
-      "An approved quote with two options",
-      "A chat that answers status questions"
+      "A complete parcel request",
+      "A price from you to the customer"
     ]
   },
   "steps": [
-    "Set your carriers and your markup.",
-    "Add an approval step in n8n before the message is sent (our suggestion).",
-    "Approve the quote and book the shipment yourself.",
-    "Send customers to the tracking chat for status questions."
+    "Put your firm and your name in the bot prompt.",
+    "Set the goods you refuse in the bot prompt.",
+    "Test three parcels yourself, one of them a refused item.",
+    "Price each request yourself and reply to the customer."
   ],
   "guardrails": [
-    "As shared, the workflow sends quotes without a check. Add an approval step so a person sees each price first.",
-    "A person books every shipment and handles late or lost parcels."
+    "The bot gives no rate, price, day or delivery time.",
+    "You price and book every parcel by hand."
   ],
   "claims": [
     {
-      "text": "The page says the workflow gets rates from ShipEngine, applies a commission markup and picks the cheapest and fastest options.",
+      "text": "The bot prompt asks for the parcel details and a yes, then says only that the owner will price the parcel and reply.",
       "label": "V",
-      "source": "https://n8n.io/workflows/16710-send-multi-carrier-shipping-quotes-via-whatsapp-with-gemini-and-shipengine/",
-      "checked": "2026-12-24"
-    },
-    {
-      "text": "The template page says customers can check the status of their delivery whenever they wish.",
-      "label": "V",
-      "source": "https://www.chatbot.com/chatbot-templates/package-tracking-template/",
-      "checked": "2026-12-24"
+      "source": "https://moneywithai.net/bots/whatsapp-shipping-quotes/",
+      "checked": "2026-12-31"
     }
   ],
   "latest_bot_added_at": "2026-12-24T05:00:00.000Z",
   "featured": {
-    "rank": 119,
-    "score": 80,
+    "rank": 215,
+    "score": 74,
     "money": 27,
-    "profile": 30,
+    "profile": 24,
     "visuals": 20,
     "difficulty": 3,
     "override": null,

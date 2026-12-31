@@ -1,7 +1,7 @@
 {
   "name": "Money With AI: business use cases",
   "url": "https://moneywithai.net/use-cases/",
-  "generated_at": "2026-12-31T09:44:58.000Z",
+  "generated_at": "2026-12-31T14:51:38.000Z",
   "count": 337,
   "license_note": "Listings are public facts (name, creator, tools, category, source link) with credit to each creator. Summaries are written by Money With AI. Creator prompts are not included unless the creator opted in; a starter_prompt is written and tested by Money With AI, not by the creator. Quote freely with a link back to the listing and the original source. Site code: MIT License; the full notice is at https://moneywithai.net/LICENSE.txt.",
   "attribution": "Credit the bot creator (creator.handle, creator.url) and link the original source (source_url) plus our listing page (url). Summaries are ours; no prompt text is included.",
@@ -15119,7 +15119,7 @@
         {
           "slug": "customer-proof-desk",
           "name": "Customer Proof Desk",
-          "role": "Turns the transcript into a case study draft, keeps customer quotes exact, and waits for approval before anything is used.",
+          "role": "Turns the transcript into a case study draft, keeps customer quotes exact, and waits for sign-off before anything is used.",
           "creator": "Anoop Baliga",
           "creator_url": "https://x.ai/bot/AamPlGjd2lIdDv6seEMXR",
           "tools": [
@@ -17033,62 +17033,33 @@
     },
     {
       "slug": "send-shipping-quotes-and-delivery-updates-in-chat",
-      "name": "Send Shipping Quotes and Delivery Updates in Chat",
+      "name": "Take Parcel Quote Requests in Chat",
       "category": "Client Services",
-      "summary": "Quote a shipment on WhatsApp with rates from several carriers, then let customers check the delivery status in chat after they book.",
+      "summary": "A customer asks for a parcel price on WhatsApp. The bot collects the shipment details and a yes, then you price the parcel and reply.",
       "difficulty": "Advanced",
       "money_potential": {
         "tier": 2,
         "label": "Medium",
-        "basis": "Assumes a shipping agent that compares carrier rates by hand and answers status questions in chat.",
+        "basis": "Assumes a WhatsApp chat that collects parcel details, and a person who prices each parcel.",
         "claim_label": "E"
       },
       "tools": [
-        "n8n",
-        "WhatsApp",
-        "GoHighLevel",
-        "Gemini",
-        "Redis",
-        "ShipEngine",
-        "Google Sheets",
-        "ChatBot.com",
-        "Facebook"
+        "WhatsApp"
       ],
       "bots": [
         {
           "slug": "whatsapp-shipping-quotes",
           "name": "WhatsApp Shipping Quotes",
-          "role": "Collects the shipment details, checks carrier rates and prepares the cheapest and fastest options.",
+          "role": "Collects the parcel details on WhatsApp and asks for a yes. It gives no price.",
           "creator": "iamvaar",
           "creator_url": "https://n8n.io/creators/iamvaar/",
           "tools": [
-            "n8n",
-            "WhatsApp",
-            "GoHighLevel",
-            "Gemini",
-            "Redis",
-            "ShipEngine",
-            "Google Sheets"
+            "WhatsApp"
           ],
           "category": "Client Services",
           "source_url": "https://n8n.io/workflows/16710-send-multi-carrier-shipping-quotes-via-whatsapp-with-gemini-and-shipengine/",
           "share_url": null,
           "url": "https://moneywithai.net/bots/whatsapp-shipping-quotes/"
-        },
-        {
-          "slug": "package-tracking-template",
-          "name": "Package Tracking Template",
-          "role": "Lets customers check the status of their delivery in chat.",
-          "creator": "ChatBot.com",
-          "creator_url": "https://www.chatbot.com/",
-          "tools": [
-            "ChatBot.com",
-            "Facebook"
-          ],
-          "category": "Customer Support",
-          "source_url": "https://www.chatbot.com/chatbot-templates/package-tracking-template/",
-          "share_url": null,
-          "url": "https://moneywithai.net/bots/package-tracking-template/"
         }
       ],
       "credits": [
@@ -17098,13 +17069,6 @@
           "source_url": "https://n8n.io/workflows/16710-send-multi-carrier-shipping-quotes-via-whatsapp-with-gemini-and-shipengine/",
           "found_via": "https://n8n.io/workflows/16710-send-multi-carrier-shipping-quotes-via-whatsapp-with-gemini-and-shipengine/",
           "text": "WhatsApp Shipping Quotes by iamvaar. Original source: https://n8n.io/workflows/16710-send-multi-carrier-shipping-quotes-via-whatsapp-with-gemini-and-shipengine/. Listed on Money With AI: https://moneywithai.net/bots/whatsapp-shipping-quotes/"
-        },
-        {
-          "creator": "ChatBot.com",
-          "creator_url": "https://www.chatbot.com/",
-          "source_url": "https://www.chatbot.com/chatbot-templates/package-tracking-template/",
-          "found_via": "https://www.chatbot.com/chatbot-templates/package-tracking-template/",
-          "text": "Package Tracking Template by ChatBot.com. Original source: https://www.chatbot.com/chatbot-templates/package-tracking-template/. Listed on Money With AI: https://moneywithai.net/bots/package-tracking-template/"
         }
       ],
       "url": "https://moneywithai.net/use-cases/send-shipping-quotes-and-delivery-updates-in-chat/",
@@ -19476,7 +19440,7 @@
       "slug": "get-stakeholder-sign-off-on-designs",
       "name": "Get Stakeholder Sign-Off on Designs",
       "category": "Client Services",
-      "summary": "A designer submits each design in a guided chat, collects feedback from the people who sign off, and records the approval before the project closes.",
+      "summary": "A designer submits each design in a guided chat, collects feedback from the people who sign off, and records the sign-off before the project closes.",
       "difficulty": "Beginner",
       "money_potential": {
         "tier": 1,

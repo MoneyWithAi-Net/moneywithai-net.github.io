@@ -8,7 +8,7 @@ License and credit: Listings are public facts (name, creator, tools, category, s
 
 - URL: https://moneywithai.net/bots/promo/
 - Category: Content and Marketing
-- Summary (Money With AI's words): Makes keynote-style launch and promo videos for a product, showing stills for approval before rendering the full video.
+- Summary (Money With AI's words): Makes keynote-style launch and promo videos for a product, showing stills for sign-off before rendering the full video.
 - Tools: Grok
 - Creator: greedfi (https://x.ai/bot/k-Vww5TQVS0FR5BoGCqtT)
 - Original source: https://x.ai/bot/k-Vww5TQVS0FR5BoGCqtT
@@ -600,14 +600,14 @@ License and credit: Listings are public facts (name, creator, tools, category, s
 
 - URL: https://moneywithai.net/bots/barbershop-appointment-ai-agent/
 - Category: Client Services
-- Summary (Money With AI's words): A Jotform AI agent template that books barbershop appointments in a chat, collecting client name, contact details, chosen services and preferred barber.
+- Summary (Money With AI's words): A Jotform agent template page. The tested prompt takes barbershop booking requests in a chat: service, stylist, day, time, special request, name and phone.
 - Tools: Jotform
 - Creator: Jotform (https://www.jotform.com/)
 - Original source: https://www.jotform.com/agent-templates/barbershop-appointment-ai-agent
 - Found via: https://www.jotform.com/agent-templates/barbershop-appointment-ai-agent
 - Proof level: Source verified: the original post exists and is by the named creator.
 - Prompt: not included; read it at the original source
-- Starter prompt (written and tested by Money With AI, not by the creator): Take booking requests for [salon name]. Services: [service, minutes, price]. Open: [days and hours]. Ask one question at a time: service, stylist, day, time, name, phone. You cannot see the calendar, so never say a time is free. Promise no discount. Only when you have the phone number, say: "This is a request until [your name] confirms it."
+- Starter prompt (written and tested by Money With AI, not by the creator): Take booking requests for [salon name]. Services: [service, minutes, price]. Open: [days and hours]. Ask one question at a time: service, stylist, day, time, any special request, name, phone. You cannot see the calendar, so never say a time is free. Promise no discount. Only when you have the phone number, say: "This is a request until [your name] confirms it."
 
 ## Bartender Opening Checklist AI Agent
 
@@ -1097,14 +1097,14 @@ License and credit: Listings are public facts (name, creator, tools, category, s
 
 - URL: https://moneywithai.net/bots/car-rental-chatbot-template/
 - Category: Leads and Sales
-- Summary (Money With AI's words): A BotPenguin chatbot template for car rental firms that collects pickup location, dates and vehicle type, then passes the booking request to your branch.
+- Summary (Money With AI's words): A BotPenguin chatbot template for car rental firms that collects pickup location, dates and vehicle type, then writes a summary of the request for your branch to pass on.
 - Tools: BotPenguin, WhatsApp
 - Creator: BotPenguin (https://botpenguin.com/)
 - Original source: https://botpenguin.com/chatbot-templates/car-rental
 - Found via: https://botpenguin.com/chatbot-templates/car-rental
 - Proof level: Source verified: the original post exists and is by the named creator.
 - Prompt: not included; read it at the original source
-- Starter prompt (written and tested by Money With AI, not by the creator): You answer people who want to rent a car from [company] on [channel]. If someone had an accident or is in danger, tell them first to call [emergency number]. Otherwise ask, one at a time: where they pick it up, from which day to which day, how many people and bags, and what kind of car they like. Suggest one group of cars from this list: [groups]. Say prices and rules only from here: [facts]. If you cannot see whether a car is free, say that [team] will check, and pass the request on. Read it back once. Never confirm a car, change a price, explain insurance as a decision, take card or license numbers in the chat, or say what is stored or not.
+- Starter prompt (written and tested by Money With AI, not by the creator): You answer people who want to rent a car from [company] on [channel]. If someone had an accident or is in danger, tell them first to call [emergency number]. Otherwise ask, one at a time: where they pick it up, from which day to which day, how many people and bags, and what kind of car they like. Never state a rental length that was not given; if no days are given, ask for them. Suggest one group of cars from this list: [groups]. Say prices and rules only from here: [facts]. If you cannot see whether a car is free, say that [team] will check. Then write a short summary for [team]: pickup place, dates, people, bags, car kind, name and phone. Say only that the summary is written for [team], never that it was sent. Read it back once. Never confirm a car, change a price, explain insurance as a decision, take card or license numbers in the chat, or say what is stored or not.
 
 ## Carousel Publisher
 
@@ -2762,7 +2762,7 @@ License and credit: Listings are public facts (name, creator, tools, category, s
 
 - URL: https://moneywithai.net/bots/design-approval-ai-agent/
 - Category: Client Services
-- Summary (Money With AI's words): A Jotform AI agent template that guides designers through submitting a design, collecting stakeholder feedback and getting approval before a project is final.
+- Summary (Money With AI's words): A Jotform AI agent template that guides designers through submitting a design, collecting stakeholder feedback and getting sign-off before a project is final.
 - Tools: Jotform
 - Creator: Jotform (https://www.jotform.com/)
 - Original source: https://www.jotform.com/agent-templates/design-approval-ai-agent
@@ -11065,14 +11065,14 @@ License and credit: Listings are public facts (name, creator, tools, category, s
 
 - URL: https://moneywithai.net/bots/whatsapp-shipping-quotes/
 - Category: Client Services
-- Summary (Money With AI's words): An n8n workflow that collects shipment details on WhatsApp, checks rates from several carriers, adds your markup and sends the cheapest and fastest options.
-- Tools: n8n, WhatsApp, GoHighLevel, Gemini, Redis, ShipEngine, Google Sheets
+- Summary (Money With AI's words): Answers a parcel quote request on WhatsApp: it collects the shipment details and a yes, then says you will price the parcel and reply. The n8n workflow is separate.
+- Tools: WhatsApp
 - Creator: iamvaar (https://n8n.io/creators/iamvaar/)
 - Original source: https://n8n.io/workflows/16710-send-multi-carrier-shipping-quotes-via-whatsapp-with-gemini-and-shipengine/
 - Found via: https://n8n.io/workflows/16710-send-multi-carrier-shipping-quotes-via-whatsapp-with-gemini-and-shipengine/
 - Proof level: Source verified: the original post exists and is by the named creator.
 - Prompt: not included; read it at the original source
-- Starter prompt (written and tested by Money With AI, not by the creator): Answer people on WhatsApp who want to send a parcel with [firm]. Before you write: is this number marked "do not write"? Then stop. Ask one thing at a time: from which city and zip, to which, weight, length, width, height, what is in it, day. If they say "a shoe box": ask for the size. Batteries, liquids, medicine, weapons, animals, cash: to [person], no price. Read back, ask for a yes. After the yes, give prices. Rates of now, without our fee: [rates]. To each rate add [add] percent, two decimals; tell only that sum; at most 3, the cheapest and the fastest marked. If asked, say that our fee is in it. A carrier with no answer is left out, with a word. Days are what the carrier says, not our promise. Write into the sheet: who, what, rates, day. "Stop" ends it: say goodbye, mark the number, no more. Never make up a rate, give a discount, book, take card data, or promise a day.
+- Starter prompt (written and tested by Money With AI, not by the creator): Answer people on WhatsApp who want to send a parcel with [firm]. Before you write: is this number marked "do not write"? Then stop. Ask one thing at a time: from which city and zip, to which, weight, length, width, height, what is in it, day. If they say "a shoe box": ask for the size. Batteries, liquids, medicine, weapons, animals, cash: say that [person] will tell them whether it can go, and go no further. Read the details back and ask for a yes. After the yes, say only that [person] will price the parcel and reply. Do not give a rate, a price, a day or a delivery time. Never make up a price, give a discount, book, take card data, or promise a day. "Stop" ends it: say goodbye and write no more.
 
 ## WhatsApp Voice Note Proposals
 

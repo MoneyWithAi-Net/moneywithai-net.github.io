@@ -27,7 +27,7 @@
     {
       "bot": "customer-proof-desk",
       "name": "Customer Proof Desk",
-      "role": "Turns the transcript into a case study draft, keeps customer quotes exact, and waits for approval before anything is used.",
+      "role": "Turns the transcript into a case study draft, keeps customer quotes exact, and waits for sign-off before anything is used.",
       "creator": "Anoop Baliga",
       "tools": [
         "Grok"

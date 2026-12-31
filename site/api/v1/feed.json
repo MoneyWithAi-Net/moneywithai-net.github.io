@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T09:44:58.000Z",
+  "generated_at": "2026-12-31T14:51:38.000Z",
   "api_version": "v1",
   "schema_revision": 2,
   "status_url": "https://moneywithai.net/api/v1/status.json",
@@ -89,7 +89,7 @@
       "title": "Design Approval AI Agent",
       "category": "Client Services",
       "sub_use_case": "Client delivery",
-      "summary": "A Jotform AI agent template that guides designers through submitting a design, collecting stakeholder feedback and getting approval before a project is final.",
+      "summary": "A Jotform AI agent template that guides designers through submitting a design, collecting stakeholder feedback and getting sign-off before a project is final.",
       "creator": "Jotform",
       "url": "https://moneywithai.net/bots/design-approval-ai-agent/",
       "detail_url": "https://moneywithai.net/api/v1/bots/design-approval-ai-agent.json",
@@ -505,7 +505,7 @@
       "title": "WhatsApp Shipping Quotes",
       "category": "Client Services",
       "sub_use_case": "Quotes",
-      "summary": "An n8n workflow that collects shipment details on WhatsApp, checks rates from several carriers, adds your markup and sends the cheapest and fastest options.",
+      "summary": "Answers a parcel quote request on WhatsApp: it collects the shipment details and a yes, then says you will price the parcel and reply. The n8n workflow is separate.",
       "creator": "iamvaar",
       "url": "https://moneywithai.net/bots/whatsapp-shipping-quotes/",
       "detail_url": "https://moneywithai.net/api/v1/bots/whatsapp-shipping-quotes.json",
@@ -1038,7 +1038,7 @@
       "title": "Barbershop Appointment AI Agent",
       "category": "Client Services",
       "sub_use_case": "Client confirmations",
-      "summary": "A Jotform AI agent template that books barbershop appointments in a chat, collecting client name, contact details, chosen services and preferred barber.",
+      "summary": "A Jotform agent template page. The tested prompt takes barbershop booking requests in a chat: service, stylist, day, time, special request, name and phone.",
       "creator": "Jotform",
       "url": "https://moneywithai.net/bots/barbershop-appointment-ai-agent/",
       "detail_url": "https://moneywithai.net/api/v1/bots/barbershop-appointment-ai-agent.json",
@@ -1298,7 +1298,7 @@
       "title": "Car Rental Chatbot Template",
       "category": "Leads and Sales",
       "sub_use_case": "Inbound qualification",
-      "summary": "A BotPenguin chatbot template for car rental firms that collects pickup location, dates and vehicle type, then passes the booking request to your branch.",
+      "summary": "A BotPenguin chatbot template for car rental firms that collects pickup location, dates and vehicle type, then writes a summary of the request for your branch to pass on.",
       "creator": "BotPenguin",
       "url": "https://moneywithai.net/bots/car-rental-chatbot-template/",
       "detail_url": "https://moneywithai.net/api/v1/bots/car-rental-chatbot-template.json",
@@ -6693,7 +6693,7 @@
       "title": ".promo",
       "category": "Content and Marketing",
       "sub_use_case": "Video production",
-      "summary": "Makes keynote-style launch and promo videos for a product, showing stills for approval before rendering the full video.",
+      "summary": "Makes keynote-style launch and promo videos for a product, showing stills for sign-off before rendering the full video.",
       "creator": "greedfi",
       "url": "https://moneywithai.net/bots/promo/",
       "detail_url": "https://moneywithai.net/api/v1/bots/promo.json",
@@ -13259,7 +13259,7 @@
       "slug": "get-stakeholder-sign-off-on-designs",
       "title": "Get Stakeholder Sign-Off on Designs",
       "category": "Client Services",
-      "summary": "A designer submits each design in a guided chat, collects feedback from the people who sign off, and records the approval before the project closes.",
+      "summary": "A designer submits each design in a guided chat, collects feedback from the people who sign off, and records the sign-off before the project closes.",
       "bots": [
         "design-approval-ai-agent",
         "graphic-design-assistant"
@@ -15270,12 +15270,11 @@
     {
       "type": "use-case",
       "slug": "send-shipping-quotes-and-delivery-updates-in-chat",
-      "title": "Send Shipping Quotes and Delivery Updates in Chat",
+      "title": "Take Parcel Quote Requests in Chat",
       "category": "Client Services",
-      "summary": "Quote a shipment on WhatsApp with rates from several carriers, then let customers check the delivery status in chat after they book.",
+      "summary": "A customer asks for a parcel price on WhatsApp. The bot collects the shipment details and a yes, then you price the parcel and reply.",
       "bots": [
-        "whatsapp-shipping-quotes",
-        "package-tracking-template"
+        "whatsapp-shipping-quotes"
       ],
       "url": "https://moneywithai.net/use-cases/send-shipping-quotes-and-delivery-updates-in-chat/",
       "detail_url": "https://moneywithai.net/api/v1/use-cases/send-shipping-quotes-and-delivery-updates-in-chat.json",
