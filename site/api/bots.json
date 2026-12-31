@@ -1,7 +1,7 @@
 {
   "name": "Money With AI",
   "url": "https://moneywithai.net",
-  "generated_at": "2026-12-30T15:47:39.000Z",
+  "generated_at": "2026-12-31T06:52:48.000Z",
   "count": 884,
   "license_note": "Listings are public facts (name, creator, tools, category, source link) with credit to each creator. Summaries are written by Money With AI. Creator prompts are not included unless the creator opted in; a starter_prompt is written and tested by Money With AI, not by the creator. Quote freely with a link back to the listing and the original source. Site code: MIT License; the full notice is at https://moneywithai.net/LICENSE.txt.",
   "attribution": "Credit the bot creator (creator.handle, creator.url) and link the original source (source_url) plus our listing page (url). Summaries are ours; no prompt text is included.",
@@ -16115,6 +16115,7 @@
       "tools": [
         "n8n",
         "Airtable",
+        "Apollo",
         "Claude",
         "OpenAI"
       ],
@@ -16138,7 +16139,7 @@
         "tested": "2026-12-24"
       },
       "proof_level": "source_verified",
-      "last_checked": "2026-10-25",
+      "last_checked": "2026-12-31",
       "url": "https://moneywithai.net/bots/job-to-shortlist-recruiter/",
       "json_url": "https://moneywithai.net/api/bots/job-to-shortlist-recruiter.json",
       "share_url": null,

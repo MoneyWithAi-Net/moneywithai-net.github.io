@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T15:47:39.000Z",
+  "generated_at": "2026-12-31T06:52:48.000Z",
   "api_version": "v1",
   "schema_revision": 2,
   "status_url": "https://moneywithai.net/api/v1/status.json",
@@ -32602,6 +32602,7 @@
       "tools": [
         "n8n",
         "Airtable",
+        "Apollo",
         "Claude",
         "OpenAI"
       ],
@@ -32625,7 +32626,7 @@
         "tested": "2026-12-24"
       },
       "proof_level": "source_verified",
-      "last_checked": "2026-10-25",
+      "last_checked": "2026-12-31",
       "url": "https://moneywithai.net/bots/job-to-shortlist-recruiter/",
       "json_url": "https://moneywithai.net/api/v1/bots/job-to-shortlist-recruiter.json",
       "use_cases": [

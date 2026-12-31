@@ -8,6 +8,7 @@
   "tools": [
     "n8n",
     "Airtable",
+    "Apollo",
     "Claude",
     "OpenAI"
   ],
@@ -31,7 +32,7 @@
     "tested": "2026-12-24"
   },
   "proof_level": "source_verified",
-  "last_checked": "2026-10-25",
+  "last_checked": "2026-12-31",
   "url": "https://moneywithai.net/bots/job-to-shortlist-recruiter/",
   "json_url": "https://moneywithai.net/api/v1/bots/job-to-shortlist-recruiter.json",
   "use_cases": [
