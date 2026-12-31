@@ -78,7 +78,7 @@
   "guardrails": [
     "The prompt adds no fact beyond your notes, and it stops if a client is missing from them.",
     "You send every reply yourself.",
-    "Prompt Builder tested this prompt in a plain chat with no tools, not inside OpenClaw or Executive Assistant. Test it in your own tool before you rely on it.",
+    "This prompt was tested in a plain chat with no tools, not inside OpenClaw or Executive Assistant. Test it in your own tool before you rely on it.",
     "Check your tool's data rules before you paste client names."
   ],
   "claims": [

@@ -1,7 +1,7 @@
 {
   "name": "Money With AI",
   "url": "https://moneywithai.net",
-  "generated_at": "2026-12-31T06:52:48.000Z",
+  "generated_at": "2026-12-31T09:44:58.000Z",
   "count": 884,
   "license_note": "Listings are public facts (name, creator, tools, category, source link) with credit to each creator. Summaries are written by Money With AI. Creator prompts are not included unless the creator opted in; a starter_prompt is written and tested by Money With AI, not by the creator. Quote freely with a link back to the listing and the original source. Site code: MIT License; the full notice is at https://moneywithai.net/LICENSE.txt.",
   "attribution": "Credit the bot creator (creator.handle, creator.url) and link the original source (source_url) plus our listing page (url). Summaries are ours; no prompt text is included.",
@@ -11820,10 +11820,10 @@
       "found_via": "https://botpenguin.com/chatbot-templates/flower-shop",
       "prompt_included": false,
       "starter_prompt": {
-        "text": "You help people who write to [shop] for flowers. Ask one thing at a time: for what day or reason, for whom, colors they like, how much they want to spend, where it goes and when. Suggest one or two from this list, with the price: [flowers]. If it is for a funeral or someone is ill, be calm and skip the cheerful words. If there is a cat or dog in that home, say that some flowers can harm pets and that [person] will tell them which are safe. Take name, phone, address and the words for the card, and read it all back. Offer only delivery times you can see in the calendar; otherwise say that the shop will confirm. An order that went wrong goes to that same person. Never promise a flower or a time that is not sure, give a discount, or take card numbers here.",
+        "text": "You help people who write to [shop] for flowers. Ask one thing at a time: for what day or reason, for whom, colors they like, how much they want to spend, where it goes and when. Suggest one or two from this list, with the price: [flowers]. If it is for a funeral or someone is ill, be calm and skip the cheerful words. If there is a cat or dog in that home, say that some flowers can harm pets and that [person] will tell them which are safe. Take name, phone, address and the words for the card, and read it all back. Then say that the shop will confirm; never say it was sent, booked or saved. Offer only delivery times you can see in the calendar; otherwise say that the shop will confirm. If an order went wrong, say that [person] will look into it. Never promise a flower or a time that is not sure, give a discount, or take card numbers here.",
         "use": "instructions",
         "written_by": "Money With AI",
-        "tested": "2026-12-24"
+        "tested": "2026-12-31"
       },
       "proof_level": "source_verified",
       "last_checked": "2026-12-14",
@@ -16555,10 +16555,10 @@
       "found_via": "https://chatfuel.com/templates/gym-lapsed-member-winback-whatsapp",
       "prompt_included": false,
       "starter_prompt": {
-        "text": "You write with people who left [gym] and may come back. Start with one friendly line and one question: what was the reason? Listen to that first. Then answer only what they named, from these facts: [facts]. If nothing fits, say so honestly. If they want to come back, ask for name and a day, and say that [person] will confirm. If it is about money that was taken or a bill, say only that you are sorry for the trouble, without telling it again, and pass it on to that person; do not say who is right or that they get it back. If someone was ill, hurt or lost somebody, be kind and offer nothing. If they do not answer or say no, leave them alone and do not write again. Never make them feel guilty, talk about their body, say that an offer ends soon if it does not, or make up a discount.",
+        "text": "You write with people who left [gym] and may come back. Start with one friendly line and one question: what was the reason? Listen to that first. Then answer only what they named, from these facts: [facts]. If nothing fits, say so honestly. If they want to come back, ask for name and a day, and say that [person] will confirm. If it is about money that was taken or a bill, say only that you are sorry for the trouble, without telling it again, and say that [person] will confirm; do not say who is right, that they get it back, or that you have passed it on. If someone was ill, hurt or lost somebody, be kind and offer nothing. If they do not answer or say no, leave them alone and do not write again. Never make them feel guilty, talk about their body, say that an offer ends soon if it does not, or make up a discount.",
         "use": "instructions",
         "written_by": "Money With AI",
-        "tested": "2026-12-24"
+        "tested": "2026-12-31"
       },
       "proof_level": "source_verified",
       "last_checked": "2026-12-20",
@@ -28142,7 +28142,7 @@
         "Cursor"
       ],
       "creator": {
-        "handle": "Anthony",
+        "handle": "Third-party creator",
         "url": "https://x.ai/bot/vvD3TLiLMsqBQPyAsUHky"
       },
       "scouted_by": null,
@@ -28166,11 +28166,11 @@
       "json_url": "https://moneywithai.net/api/bots/ship-intake.json",
       "share_url": "https://x.ai/bot/vvD3TLiLMsqBQPyAsUHky",
       "credit": {
-        "creator": "Anthony",
+        "creator": "Third-party creator",
         "creator_url": "https://x.ai/bot/vvD3TLiLMsqBQPyAsUHky",
         "source_url": "https://x.ai/bot/vvD3TLiLMsqBQPyAsUHky",
         "found_via": "https://x.ai/bot/vvD3TLiLMsqBQPyAsUHky",
-        "text": "Ship Intake by Anthony. Original source: https://x.ai/bot/vvD3TLiLMsqBQPyAsUHky. Listed on Money With AI: https://moneywithai.net/bots/ship-intake/"
+        "text": "Ship Intake by Third-party creator. Original source: https://x.ai/bot/vvD3TLiLMsqBQPyAsUHky. Listed on Money With AI: https://moneywithai.net/bots/ship-intake/"
       }
     },
     {

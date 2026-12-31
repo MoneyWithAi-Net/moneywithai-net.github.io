@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T06:52:48.000Z",
+  "generated_at": "2026-12-31T09:44:58.000Z",
   "api_version": "v1",
   "schema_revision": 2,
   "status_url": "https://moneywithai.net/api/v1/status.json",
@@ -36197,7 +36197,7 @@
       "guardrails": [
         "The prompt adds no fact beyond your notes, and it stops if a client is missing from them.",
         "You send every reply yourself.",
-        "Prompt Builder tested this prompt in a plain chat with no tools, not inside OpenClaw or Executive Assistant. Test it in your own tool before you rely on it.",
+        "This prompt was tested in a plain chat with no tools, not inside OpenClaw or Executive Assistant. Test it in your own tool before you rely on it.",
         "Check your tool's data rules before you paste client names."
       ],
       "claims": [
@@ -36311,7 +36311,7 @@
       "guardrails": [
         "You send and decide. The prompt does not call, sign up or switch providers.",
         "Claim nothing you did not give the bot, including any rival offer.",
-        "Prompt Builder tested this prompt in a plain chat with no tools, not inside Meta Muse. Test it in your own tool before you rely on it."
+        "This prompt was tested in a plain chat with no tools, not inside Meta Muse. Test it in your own tool before you rely on it."
       ],
       "claims": [
         {
@@ -36423,7 +36423,7 @@
       "guardrails": [
         "WhatsApp needs a paid BotPenguin plan. The template page says its paid plans cover WhatsApp.",
         "The bot never quotes a price or books a time that is not on your list.",
-        "Prompt Builder tested this prompt in a plain chat with no tools, not inside WhatsApp or BotPenguin. Test it in your own tool before you rely on it."
+        "This prompt was tested in a plain chat with no tools, not inside WhatsApp or BotPenguin. Test it in your own tool before you rely on it."
       ],
       "claims": [
         {
@@ -36550,7 +36550,7 @@
       ],
       "guardrails": [
         "The prompt leaves out any number, name or statistic that is not in your text, and says so.",
-        "Prompt Builder tested this prompt in a plain chat with no tools, not inside LinkedIn or Carousel Publisher. Test it in your own tool before you rely on it."
+        "This prompt was tested in a plain chat with no tools, not inside LinkedIn or Carousel Publisher. Test it in your own tool before you rely on it."
       ],
       "claims": [
         {
@@ -36671,7 +36671,7 @@
       "guardrails": [
         "The source's own briefing needed minor edits, and some of its citations were redundant. Check every citation yourself before you pass the briefing on.",
         "The prompt adds no sources, figures or quotes you did not give it.",
-        "Prompt Builder tested this prompt in a plain chat with no tools, not inside Hermes Agent. Test it in your own tool before you rely on it."
+        "This prompt was tested in a plain chat with no tools, not inside Hermes Agent. Test it in your own tool before you rely on it."
       ],
       "claims": [
         {
